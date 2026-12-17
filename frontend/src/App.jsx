@@ -1,12 +1,18 @@
+import { lazy, Suspense } from "react";
 import { Link, Route, Routes } from "react-router-dom";
 import Home from "./pages/Home";
-import City from "./pages/City";
+import CityLayout from "./pages/CityLayout";
+import TopPlaces from "./pages/TopPlaces";
+import Dishes from "./pages/Dishes";
+import DishRanking from "./pages/DishRanking";
+
+const MapView = lazy(() => import("./pages/MapView"));
 
 function NotFound() {
   return (
     <div className="py-24">
-      <p>Page not found.</p>
-      <Link className="link" to="/">Back to all cities</Link>
+      <p className="serif text-3xl">Page not found.</p>
+      <Link className="link" to="/">See all cities</Link>
     </div>
   );
 }
@@ -14,21 +20,37 @@ function NotFound() {
 export default function App() {
   return (
     <div className="wrap">
-      <header className="masthead">
-        <Link to="/">CityEatsInsight</Link>
-        <span className="text-sm muted hidden sm:inline">Where locals on Reddit say to eat</span>
+      <header className="flex items-center justify-between py-6">
+        <Link to="/" className="serif text-2xl font-semibold" style={{ textDecoration: "none" }}>
+          CityEatsInsight
+        </Link>
       </header>
       <Routes>
         <Route path="/" element={<Home />} />
-        <Route path="/city/:slug" element={<City />} />
+        <Route path="/city/:slug" element={<CityLayout />}>
+          <Route index element={<TopPlaces />} />
+          <Route path="dishes" element={<Dishes />} />
+          <Route path="dishes/:dish" element={<DishRanking />} />
+          <Route
+            path="map"
+            element={
+              <Suspense fallback={<p className="muted py-12">Loading map…</p>}>
+                <MapView />
+              </Suspense>
+            }
+          />
+        </Route>
         <Route path="*" element={<NotFound />} />
       </Routes>
-      <footer className="hair mt-24 py-8 text-sm muted grid gap-2 md:grid-cols-2">
+      <footer className="mt-24 py-10 text-sm muted grid gap-3 md:grid-cols-2" style={{ borderTop: "1px solid var(--oat)" }}>
         <p>
-          Rankings are built from public Reddit threads. An AI model reads each comment and records
-          which places it recommends or warns about; every quote links back to its comment.
+          Rankings come from public Reddit threads. An AI model reads each comment and notes which places it recommends
+          or warns about. Each person counts once per place, and every quote links back to its comment.
         </p>
-        <p>Not affiliated with Reddit or with any place listed. Opinions are the commenters' own.</p>
+        <p>
+          Not affiliated with Reddit or with any place listed. Opinions are the commenters' own. Map data ©
+          OpenStreetMap contributors.
+        </p>
       </footer>
     </div>
   );

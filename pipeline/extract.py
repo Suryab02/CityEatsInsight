@@ -15,7 +15,7 @@ from pathlib import Path
 
 from .text import NOT_PLACES, appears_in, fold, is_verbatim, sentence_with
 
-PROMPT_VERSION = "v1"
+PROMPT_VERSION = "v2"
 CHUNK_CHARS = 12_000
 MAX_COMMENT_CHARS = 1_500
 
@@ -25,6 +25,7 @@ CATEGORIES = [
     "Chinese & Asian", "Fast Food", "Bar & Pub", "Vegetarian", "Other",
 ]
 SENTIMENTS = ["positive", "negative", "mixed"]
+PRICES = ["cheap", "mid", "pricey", "unknown"]
 
 RESPONSE_SCHEMA = {
     "type": "object",
@@ -41,8 +42,10 @@ RESPONSE_SCHEMA = {
                     "category": {"type": "string", "enum": CATEGORIES},
                     "sentiment": {"type": "string", "enum": SENTIMENTS},
                     "quote": {"type": "string"},
+                    "price": {"type": "string", "enum": PRICES},
+                    "closed": {"type": "boolean"},
                 },
-                "required": ["comment_id", "place", "category", "sentiment", "quote"],
+                "required": ["comment_id", "place", "category", "sentiment", "quote", "price", "closed"],
             },
         }
     },
@@ -63,17 +66,15 @@ For each mention:
 - category: the best fit from the allowed list.
 - sentiment: positive if recommended, negative if warned against, mixed if both.
 - quote: a short exact phrase copied from the comment (under 25 words) that shows the opinion.
+- price: cheap, mid or pricey only if the comment says or clearly implies it (prices, "budget", "expensive"); else unknown.
+- closed: true only if the comment says the place (or this branch) has shut down for good.
 
 Return {{"mentions": []}} if no comment names a place."""
 
 
 def _chunks(thread: dict):
-    """Split a thread into prompt-sized groups of comments (the opening post counts as one)."""
-    items = []
-    if thread.get("body"):
-        items.append({"id": "op", "body": thread["body"], "score": thread["score"],
-                      "created_utc": thread["created_utc"], "permalink": thread["url"]})
-    items.extend(thread["comments"])
+    """Split a thread into prompt-sized groups of comments."""
+    items = thread["comments"]
 
     chunk, size = [], 0
     for c in items:
@@ -107,29 +108,29 @@ class GeminiModel:
             raise RuntimeError("Missing environment variable: GEMINI_API_KEY")
         self.client = genai.Client(api_key=key)
         self.types = types
-        self.name = model or os.getenv("GEMINI_MODEL", "gemini-2.5-flash")
+        self.name = model or os.getenv("GEMINI_MODEL") or "gemini-2.5-flash"
 
-    def __call__(self, prompt: str) -> dict:
+    def __call__(self, prompt: str, schema: dict | None = None) -> dict:
         response = self.client.models.generate_content(
             model=self.name,
             contents=prompt,
             config=self.types.GenerateContentConfig(
                 temperature=0.1,
                 response_mime_type="application/json",
-                response_json_schema=RESPONSE_SCHEMA,
+                response_json_schema=schema or RESPONSE_SCHEMA,
             ),
         )
         return json.loads(response.text)
 
 
-def _call_with_retry(model, prompt: str, attempts: int = 4) -> dict:
+def call_with_retry(model, prompt: str, schema: dict | None = None, attempts: int = 4) -> dict:
     for i in range(attempts):
         try:
-            return model(prompt)
+            return model(prompt, schema) if schema else model(prompt)
         except Exception:
             if i == attempts - 1:
                 raise
-            time.sleep(2 ** (i + 1))
+            time.sleep(getattr(model, "retry_wait", 2) * 2 ** i)
 
 
 def _clean(raw: dict, thread: dict, chunk: list[dict]) -> list[dict]:
@@ -159,6 +160,9 @@ def _clean(raw: dict, thread: dict, chunk: list[dict]) -> list[dict]:
             "area": " ".join(str(m.get("area", "") or "").split()),
             "dishes": [d for d in dishes if 2 <= len(d) <= 40][:4],
             "category": category,
+            "price": m.get("price") if m.get("price") in PRICES else "unknown",
+            "closed": bool(m.get("closed")),
+            "author": c.get("author") or f"anon-{c['id']}",
             "sentiment": sentiment,
             "quote": quote,
             "comment_id": c["id"],
@@ -171,10 +175,10 @@ def _clean(raw: dict, thread: dict, chunk: list[dict]) -> list[dict]:
     return out
 
 
-def extract_mentions(snapshot: dict, city_name: str, model, cache_dir: Path | None = None,
+def extract_mentions(updates: dict, city_name: str, model, cache_dir: Path | None = None,
                      workers: int = 4, log=print) -> list[dict]:
-    """Return every validated mention in the snapshot. Replies are cached by prompt hash."""
-    jobs = [(t, chunk, _prompt(city_name, t, chunk)) for t in snapshot["threads"] for chunk in _chunks(t)]
+    """Return every validated mention in {"threads": [...]}. Replies are cached by prompt hash."""
+    jobs = [(t, chunk, _prompt(city_name, t, chunk)) for t in updates["threads"] for chunk in _chunks(t)]
     model_name = getattr(model, "name", "model")
     if cache_dir:
         cache_dir.mkdir(parents=True, exist_ok=True)
@@ -187,7 +191,7 @@ def extract_mentions(snapshot: dict, city_name: str, model, cache_dir: Path | No
             raw = json.loads(path.read_text())
         else:
             try:
-                raw = _call_with_retry(model, prompt)
+                raw = call_with_retry(model, prompt)
             except Exception as e:
                 log(f"  AI step failed on thread {thread['id']}: {e}")
                 return None

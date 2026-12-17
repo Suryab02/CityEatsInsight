@@ -28,12 +28,14 @@ export function useJson(path) {
 const dateFmt = new Intl.DateTimeFormat("en-IN", { day: "numeric", month: "short", year: "numeric" });
 export const formatDate = (unix) => dateFmt.format(new Date(unix * 1000));
 export const formatCount = (n) => n.toLocaleString("en-IN");
+export const plural = (n, word, many = `${word}s`) => `${formatCount(n)} ${n === 1 ? word : many}`;
+export const titleCase = (s) => s.replace(/\b\w/g, (c) => c.toUpperCase());
 
 export function timeAgo(unix) {
   const days = Math.floor((Date.now() / 1000 - unix) / 86400);
   if (days < 1) return "today";
-  if (days < 30) return `${days} day${days === 1 ? "" : "s"} ago`;
+  if (days < 30) return `${plural(days, "day")} ago`;
   const months = Math.floor(days / 30);
-  if (months < 12) return `${months} month${months === 1 ? "" : "s"} ago`;
+  if (months < 12) return `${plural(months, "month")} ago`;
   return formatDate(unix);
 }

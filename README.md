@@ -1,41 +1,60 @@
 # CityEatsInsight
 
-**Where locals say to eat.** Restaurants, messes and cafes in Indian cities, ranked by what people in each city's subreddit actually recommend, with every opinion linked back to its comment.
+**Where locals say to eat.** Restaurants, messes, cafes and street stalls in Indian cities, ranked by what people in each city's subreddit actually recommend. Every opinion links back to its comment.
 
 ## How it works
 
 ```
-Reddit threads ──► collect ──► extract (AI) ──► combine ──► frontend/public/data/<city>.json ──► static site
+Reddit ─► collect (new threads/comments only) ─► extract (AI) ─► data/<city>/mentions.jsonl  (kept forever)
+                                                                        │
+          OpenStreetMap ◄─ locate ◄─ rank ◄─ group names + dishes (AI) ◄┘
+                                       │
+                                       ▼
+                     frontend/public/data/<city>.json ─► static site
 ```
 
-1. **Collect** (`pipeline/collect.py`): searches each city's subreddits (r/vizag for Visakhapatnam, r/bangalore and r/bengaluru for Bengaluru, and so on; see `pipeline/cities.py`) with a dozen food queries over the last year. Then it reads the comments of up to 60 of the busiest threads.
-2. **Extract** (`pipeline/extract.py`): Gemini reads the comments in batches and returns structured mentions (place, area, dishes, category, positive/negative/mixed, a short quote). Every mention points back to a comment id, so it keeps that comment's upvotes, date and link. Mentions are checked against the comment text: a place the comment never names is dropped, and a quote that isn't really in the comment is replaced with the actual sentence. Replies are cached by prompt, so re-runs only pay for new threads.
-3. **Combine** (`pipeline/combine.py`): merges spellings of the same place ("Paradise", "Paradise Biryani"), weighs each mention by upvotes and recency (half-life 6 months), and ranks places by positive minus negative weight. Places with few mentions are pulled toward zero, so one glowing comment can't beat twenty good ones. A place needs at least two mentions to be ranked. Places people mostly warn about are listed separately.
-4. **Site** (`frontend/`): React + Vite + Tailwind. It reads the static JSON files, so pages load instantly and a visit never calls Reddit or the AI.
+**Collect** (`pipeline/collect.py`): searches each city's real subreddits (r/vizag for Visakhapatnam, r/bangalore and r/bengaluru for Bengaluru; see `pipeline/cities.py`). It reads a thread only if it's new or has gained comments, and sends only unseen comments to the AI. Commenters are stored as one-way hashes, never usernames.
 
-A daily GitHub Action (`.github/workflows/refresh-data.yml`) rebuilds every city and commits the new JSON. If a city fails, it keeps its previous file.
+**Extract** (`pipeline/extract.py`): Gemini returns structured mentions: place, area, dishes, category, opinion, price level, "has closed", and a short quote. Each mention is tied to a comment id and checked against that comment's text. A place the comment never names is dropped, and an invented quote is replaced with the real sentence.
+
+**Store** (`data/`): every mention is kept (pruned after 3 years). Each run only pays for what's new, and rankings keep history beyond Reddit's one-year search window.
+
+**Group** (`pipeline/canonical.py`): once per run, the AI maps new raw names onto the city's known places ("Paradise Biryani Secunderabad" → Paradise, branch Secunderabad). Each decision is stored, so a name is only decided once. Dish variants are grouped into families ("chicken dum biryani" → biryani). If the AI step fails, word-matching rules decide.
+
+**Rank** (`pipeline/combine.py`):
+- One vote per person per place.
+- Within one thread, the 2nd vote for a place counts 1/√2, the 3rd 1/√3, and so on, so one pile-on thread can't decide the city.
+- Votes are weighted by upvotes (log scale) and age (half-life 1 year).
+- Places with few voters are pulled towards zero.
+- Places reported closed are left out. Places whose last six months are clearly worse (or better) than before get flagged.
+- Each popular dish gets its own ranking, built only from what people said about that dish.
+
+**Locate** (`pipeline/geocode.py`): looks places up on OpenStreetMap's Nominatim within the city's bounds. It sends at most one request per second, caches every answer, and accepts only results tagged as food places with a matching name. OSM coverage in India is patchy, so places it can't find keep a Google Maps search link.
+
+**Site** (`frontend/`): React + Vite + Tailwind. It has top places with search, category and price filters, rankings by dish, and a map. Visitors never trigger Reddit or AI calls.
+
+A daily GitHub Action (`.github/workflows/refresh-data.yml`) updates every city and commits `data/` and the site files. If a city fails, it keeps its previous files.
 
 ## Run it
 
-You need Reddit API credentials (an app at reddit.com/prefs/apps; Reddit now reviews new API access requests) and a Gemini API key.
+You need Reddit API credentials (Reddit reviews new API access requests) and a Gemini API key.
 
 ```bash
 pip install -r requirements.txt
-cp .env.example .env            # fill in the keys
-python -m pipeline.run hyderabad vizag
+cp .env.example .env                       # fill in the keys
+python -m pipeline.run hyderabad vizag     # read new threads, extract, rank, locate
 python -m pipeline.run --all
-python -m pipeline.run hyderabad --from-snapshot   # redo the AI + ranking without asking Reddit again
+python -m pipeline.run hyderabad --offline # re-rank stored mentions without Reddit
+python -m pipeline.run --all --no-map      # skip OpenStreetMap
 ```
 
 ```bash
-cd frontend
-npm install
-npm run dev
+cd frontend && npm install && npm run dev
 ```
 
-Add a city by adding an entry to `pipeline/cities.py`.
+To add a city, add an entry to `pipeline/cities.py`.
 
-For the scheduled refresh, add `REDDIT_CLIENT_ID`, `REDDIT_CLIENT_SECRET` and `GEMINI_API_KEY` as repository secrets. Optionally set a `GEMINI_MODEL` variable (default `gemini-2.5-flash`).
+For the scheduled refresh, add these repository secrets: `REDDIT_CLIENT_ID`, `REDDIT_CLIENT_SECRET` and `GEMINI_API_KEY`. Optional repository variables: `GEMINI_MODEL` (default `gemini-2.5-flash`) and `NOMINATIM_USER_AGENT`. OpenStreetMap asks for an app name with a contact URL or email.
 
 ## Tests
 
@@ -43,4 +62,4 @@ For the scheduled refresh, add `REDDIT_CLIENT_ID`, `REDDIT_CLIENT_SECRET` and `G
 pip install pytest && pytest -q
 ```
 
-The tests use a made-up snapshot and a fake model, so they need no network or keys.
+The tests use made-up threads, a fake Reddit, a fake AI and a fake map server, so they need no network or keys.
