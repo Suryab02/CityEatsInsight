@@ -417,9 +417,6 @@
   "faruzi": {
    "name": "Faruzi"
   },
-  "faruzzi": {
-   "name": "Faruzzi"
-  },
   "fathima-briyani": {
    "name": "Fathima Briyani"
   },
@@ -458,9 +455,6 @@
   },
   "gameistry": {
    "name": "Gameistry"
-  },
-  "geetha-cafe": {
-   "name": "Geetha cafe"
   },
   "geetham": {
    "name": "Geetham"
@@ -575,9 +569,6 @@
   },
   "kaiyendhi-bhavan": {
    "name": "Kaiyendhi Bhavan"
-  },
-  "kaiyenthi-bhavan": {
-   "name": "Kaiyenthi Bhavan"
   },
   "kakada-ramprasad": {
    "name": "Kakada Ramprasad"
@@ -720,9 +711,6 @@
   "marmoris": {
    "name": "Marmoris"
   },
-  "masaledaar": {
-   "name": "masaledaar"
-  },
   "mash": {
    "name": "Mash"
   },
@@ -798,9 +786,6 @@
   "narmada-briyani": {
    "name": "Narmada Briyani"
   },
-  "narmadha-briyani": {
-   "name": "Narmadha Briyani"
-  },
   "nashville": {
    "name": "Nashville"
   },
@@ -869,9 +854,6 @@
   },
   "palmshore": {
    "name": "palmshore"
-  },
-  "pandian-mess": {
-   "name": "Pandian mess"
   },
   "paradise-biryani": {
    "name": "Paradise Biryani"
@@ -2137,7 +2119,7 @@
   },
   "geetha cafe": {
    "branch": "T.Nagar",
-   "place": "geetha-cafe"
+   "place": "geetham"
   },
   "geetham": {
    "branch": "",
@@ -2345,7 +2327,7 @@
   },
   "kaiyenthi bavan": {
    "branch": "Ascendas Road",
-   "place": "kaiyenthi-bhavan"
+   "place": "kaiyendhi-bhavan"
   },
   "kakada ramprasad": {
    "branch": "Sowcarpet",
@@ -2585,7 +2567,7 @@
   },
   "masaledaar": {
    "branch": "",
-   "place": "masaledaar"
+   "place": "maaledaar"
   },
   "mash": {
    "branch": "Besant Nagar",
@@ -2725,7 +2707,7 @@
   },
   "narmada biryani": {
    "branch": "",
-   "place": "narmadha-briyani"
+   "place": "narmada-briyani"
   },
   "narmada briyani": {
    "branch": "",
@@ -2881,7 +2863,7 @@
   },
   "pandian mess": {
    "branch": "Royapettah",
-   "place": "pandian-mess"
+   "place": "hotel-pandian"
   },
   "paradise": {
    "branch": "Sholinganallur",

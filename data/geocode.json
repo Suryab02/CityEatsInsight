@@ -407,6 +407,97 @@
   "lat": 12.9778793,
   "lon": 77.6246697
  },
+ "area:chennai:alwarpet": {
+  "lat": 13.0338602,
+  "lon": 80.2545491
+ },
+ "area:chennai:anna nagar": {
+  "lat": 13.2073706,
+  "lon": 80.3150292
+ },
+ "area:chennai:arumbakkam": {
+  "lat": 13.074371,
+  "lon": 80.2081312
+ },
+ "area:chennai:ashok nagar": {
+  "lat": 13.0359275,
+  "lon": 80.2145697
+ },
+ "area:chennai:besant nagar": {
+  "lat": 12.9996907,
+  "lon": 80.2682259
+ },
+ "area:chennai:ecr": {
+  "lat": null
+ },
+ "area:chennai:egmore": {
+  "lat": 13.0728321,
+  "lon": 80.2576906
+ },
+ "area:chennai:keelkattalai": {
+  "lat": 12.9548473,
+  "lon": 80.1852685
+ },
+ "area:chennai:khader nawaz khan road": {
+  "lat": null
+ },
+ "area:chennai:kilpauk": {
+  "lat": 13.0832149,
+  "lon": 80.2379864
+ },
+ "area:chennai:knk": {
+  "lat": null
+ },
+ "area:chennai:kotturpuram": {
+  "lat": 13.0193703,
+  "lon": 80.2435512
+ },
+ "area:chennai:koyambedu": {
+  "lat": 13.0715193,
+  "lon": 80.1998093
+ },
+ "area:chennai:mahabalipuram": {
+  "lat": null
+ },
+ "area:chennai:near srm": {
+  "lat": null
+ },
+ "area:chennai:nungambakkam": {
+  "lat": 13.0620626,
+  "lon": 80.240487
+ },
+ "area:chennai:pallavaram": {
+  "lat": 12.9654669,
+  "lon": 80.1451178
+ },
+ "area:chennai:periamet": {
+  "lat": 13.0844145,
+  "lon": 80.2692766
+ },
+ "area:chennai:potheri": {
+  "lat": null
+ },
+ "area:chennai:purasawaikam": {
+  "lat": null
+ },
+ "area:chennai:sowcarpet": {
+  "lat": 13.0884967,
+  "lon": 80.2783092
+ },
+ "area:chennai:teynampet": {
+  "lat": null
+ },
+ "area:chennai:triplicane": {
+  "lat": 13.0604285,
+  "lon": 80.2750704
+ },
+ "area:chennai:vandalur": {
+  "lat": null
+ },
+ "area:chennai:velachery": {
+  "lat": 12.9772611,
+  "lon": 80.2209183
+ },
  "area:delhi:connaught place": {
   "lat": 28.6317695,
   "lon": 77.2193804
@@ -1336,44 +1427,65 @@
   "osm_url": "https://www.openstreetmap.org/way/188162844"
  },
  "chennai:akbar": {
-  "checked": 1798194560,
-  "lat": null
+  "approx": "Periamet",
+  "checked": 1798204963,
+  "lat": 13.0844145,
+  "lon": 80.2692766,
+  "v": 2
  },
  "chennai:amadora": {
-  "checked": 1798194560,
-  "lat": null
+  "approx": "Nungambakkam",
+  "checked": 1798204963,
+  "lat": 13.0620626,
+  "lon": 80.240487,
+  "v": 2
  },
  "chennai:ambur-canteen": {
-  "checked": 1798194560,
-  "lat": null
+  "checked": 1798204963,
+  "lat": null,
+  "v": 2
  },
  "chennai:ambur-star-biryani": {
-  "checked": 1798194560,
-  "lat": null
+  "checked": 1798204963,
+  "lat": null,
+  "v": 2
  },
  "chennai:amul": {
-  "checked": 1798194560,
-  "lat": null
+  "checked": 1798204963,
+  "lat": 13.0977809,
+  "lon": 80.280063,
+  "osm_name": "Amul",
+  "osm_url": "https://www.openstreetmap.org/node/10933382920",
+  "v": 2
  },
  "chennai:bask": {
-  "checked": 1798194560,
-  "lat": null
+  "checked": 1798204963,
+  "lat": null,
+  "v": 2
  },
  "chennai:beach-by-madras-square": {
-  "checked": 1798194560,
-  "lat": null
+  "checked": 1798204963,
+  "lat": null,
+  "v": 2
  },
  "chennai:beachville-coffee-roasters": {
-  "checked": 1798194560,
-  "lat": null
+  "approx": "Alwarpet",
+  "checked": 1798204963,
+  "lat": 13.0338602,
+  "lon": 80.2545491,
+  "v": 2
  },
  "chennai:bhai-kadai": {
-  "checked": 1798194560,
-  "lat": null
+  "approx": "Arumbakkam",
+  "checked": 1798204963,
+  "lat": 13.074371,
+  "lon": 80.2081312,
+  "v": 2
  },
  "chennai:bharat-express": {
-  "checked": 1798194560,
-  "lat": null
+  "checked": 1798204963,
+  "lat": null,
+  "v": 2
  },
  "chennai:bilal": {
   "checked": 1798194569,
@@ -1397,8 +1509,9 @@
   "osm_url": "https://www.openstreetmap.org/node/5649401606"
  },
  "chennai:brod": {
-  "checked": 1798194560,
-  "lat": null
+  "checked": 1798204963,
+  "lat": null,
+  "v": 2
  },
  "chennai:buhari": {
   "checked": 1798194628,
@@ -1408,16 +1521,23 @@
   "osm_url": "https://www.openstreetmap.org/node/4411852989"
  },
  "chennai:cafe-ave": {
-  "checked": 1798194560,
-  "lat": null
+  "approx": "Besant Nagar",
+  "checked": 1798204963,
+  "lat": 12.9996907,
+  "lon": 80.2682259,
+  "v": 2
  },
  "chennai:charminar": {
-  "checked": 1798194560,
-  "lat": null
+  "approx": "Triplicane",
+  "checked": 1798204963,
+  "lat": 13.0604285,
+  "lon": 80.2750704,
+  "v": 2
  },
  "chennai:coffee-since-1999": {
-  "checked": 1798194560,
-  "lat": null
+  "checked": 1798204963,
+  "lat": null,
+  "v": 2
  },
  "chennai:cream-centre": {
   "checked": 1798194677,
@@ -1448,8 +1568,9 @@
   "osm_url": "https://www.openstreetmap.org/way/1533900652"
  },
  "chennai:elba-trading-company": {
-  "checked": 1798194560,
-  "lat": null
+  "checked": 1798204963,
+  "lat": null,
+  "v": 2
  },
  "chennai:erode-amman-mess": {
   "checked": 1798194576,
@@ -1459,12 +1580,16 @@
   "osm_url": "https://www.openstreetmap.org/node/14136671938"
  },
  "chennai:faruzi": {
-  "checked": 1798194560,
-  "lat": null
+  "checked": 1798204963,
+  "lat": null,
+  "v": 2
  },
  "chennai:flower-drum": {
-  "checked": 1798194560,
-  "lat": null
+  "approx": "Egmore",
+  "checked": 1798204963,
+  "lat": 13.0728321,
+  "lon": 80.2576906,
+  "v": 2
  },
  "chennai:geetham": {
   "checked": 1798194605,
@@ -1474,40 +1599,69 @@
   "osm_url": "https://www.openstreetmap.org/node/13937483300"
  },
  "chennai:gelarto": {
-  "checked": 1798194560,
-  "lat": null
+  "approx": "Nungambakkam",
+  "checked": 1798204963,
+  "lat": 13.0620626,
+  "lon": 80.240487,
+  "v": 2
  },
  "chennai:golcondas": {
-  "checked": 1798194560,
-  "lat": null
+  "checked": 1798204963,
+  "lat": null,
+  "v": 2
  },
  "chennai:good-flippin-burgers": {
-  "checked": 1798194560,
-  "lat": null
+  "checked": 1798204963,
+  "lat": null,
+  "v": 2
  },
  "chennai:hajiyaar-biryani": {
-  "checked": 1798194560,
-  "lat": null
+  "approx": "Pallavaram",
+  "checked": 1798204963,
+  "lat": 12.9654669,
+  "lon": 80.1451178,
+  "v": 2
  },
  "chennai:hotel-guru": {
-  "checked": 1798194560,
-  "lat": null
+  "checked": 1798204963,
+  "lat": null,
+  "v": 2
+ },
+ "chennai:hotel-pandian": {
+  "checked": 1798204963,
+  "lat": 13.0755628,
+  "lon": 80.2627183,
+  "osm_name": "Hotel Pandian",
+  "osm_url": "https://www.openstreetmap.org/node/5737223347",
+  "v": 2
  },
  "chennai:hotel-paramount": {
-  "checked": 1798194560,
-  "lat": null
+  "approx": "Koyambedu",
+  "checked": 1798204963,
+  "lat": 13.0715193,
+  "lon": 80.1998093,
+  "v": 2
  },
  "chennai:hyatt-regency": {
-  "checked": 1798194560,
-  "lat": null
+  "checked": 1798204963,
+  "lat": 13.04292,
+  "lon": 80.2486373,
+  "osm_name": "Hyatt Regency Chennai",
+  "osm_url": "https://www.openstreetmap.org/way/1136402717",
+  "v": 2
  },
  "chennai:itc-grand-chola": {
-  "checked": 1798194560,
-  "lat": null
+  "checked": 1798204963,
+  "lat": 13.0104846,
+  "lon": 80.2206085,
+  "osm_name": "ITC Grand Chola",
+  "osm_url": "https://www.openstreetmap.org/way/653683972",
+  "v": 2
  },
  "chennai:junior-kuppanna": {
-  "checked": 1798194560,
-  "lat": null
+  "checked": 1798204963,
+  "lat": null,
+  "v": 2
  },
  "chennai:kailash-parbat": {
   "checked": 1798194660,
@@ -1517,16 +1671,21 @@
   "osm_url": "https://www.openstreetmap.org/node/2623046185"
  },
  "chennai:kakada-ramprasad": {
-  "checked": 1798194560,
-  "lat": null
+  "approx": "Sowcarpet",
+  "checked": 1798204963,
+  "lat": 13.0884967,
+  "lon": 80.2783092,
+  "v": 2
  },
  "chennai:kup": {
-  "checked": 1798194560,
-  "lat": null
+  "checked": 1798204963,
+  "lat": null,
+  "v": 2
  },
  "chennai:maison-indulgence": {
-  "checked": 1798194560,
-  "lat": null
+  "checked": 1798204963,
+  "lat": null,
+  "v": 2
  },
  "chennai:malts-pizzeria": {
   "checked": 1798194560,
@@ -1561,8 +1720,9 @@
   "osm_url": "https://www.openstreetmap.org/node/10224910219"
  },
  "chennai:moonrakers": {
-  "checked": 1798194560,
-  "lat": null
+  "checked": 1798204963,
+  "lat": null,
+  "v": 2
  },
  "chennai:nandhana-palace": {
   "checked": 1798194568,
@@ -1572,8 +1732,11 @@
   "osm_url": "https://www.openstreetmap.org/node/14065915991"
  },
  "chennai:narmada": {
-  "checked": 1798194560,
-  "lat": null
+  "approx": "Nungambakkam",
+  "checked": 1798204963,
+  "lat": 13.0620626,
+  "lon": 80.240487,
+  "v": 2
  },
  "chennai:nasi-and-mee": {
   "checked": 1798194663,
@@ -1583,16 +1746,23 @@
   "osm_url": "https://www.openstreetmap.org/node/13463452901"
  },
  "chennai:nayeem": {
-  "checked": 1798194560,
-  "lat": null
+  "approx": "Periamet",
+  "checked": 1798204963,
+  "lat": 13.0844145,
+  "lon": 80.2692766,
+  "v": 2
  },
  "chennai:nithyam-amirtham": {
-  "checked": 1798194560,
-  "lat": null
+  "checked": 1798204963,
+  "lat": null,
+  "v": 2
  },
  "chennai:old-mirchi": {
-  "checked": 1798194560,
-  "lat": null
+  "approx": "Velachery",
+  "checked": 1798204963,
+  "lat": 12.9772611,
+  "lon": 80.2209183,
+  "v": 2
  },
  "chennai:perambur-srinivasa": {
   "checked": 1798194602,
@@ -1609,8 +1779,11 @@
   "osm_url": "https://www.openstreetmap.org/node/4252200443"
  },
  "chennai:ponram": {
-  "checked": 1798194560,
-  "lat": null
+  "approx": "Ashok Nagar",
+  "checked": 1798204963,
+  "lat": 13.0359275,
+  "lon": 80.2145697,
+  "v": 2
  },
  "chennai:pumpkin-tales": {
   "checked": 1798194626,
@@ -1620,12 +1793,19 @@
   "osm_url": "https://www.openstreetmap.org/node/9418560325"
  },
  "chennai:qua": {
-  "checked": 1798194560,
-  "lat": null
+  "approx": "Besant Nagar",
+  "checked": 1798204963,
+  "lat": 12.9996907,
+  "lon": 80.2682259,
+  "v": 2
  },
  "chennai:radisson": {
-  "checked": 1798194560,
-  "lat": null
+  "checked": 1798204963,
+  "lat": 12.9940405,
+  "lon": 80.1876359,
+  "osm_name": "Radisson Blu Hotel",
+  "osm_url": "https://www.openstreetmap.org/node/310830149",
+  "v": 2
  },
  "chennai:ratna-cafe": {
   "checked": 1798194619,
@@ -1635,12 +1815,18 @@
   "osm_url": "https://www.openstreetmap.org/node/7087524685"
  },
  "chennai:rawther-briyani": {
-  "checked": 1798194560,
-  "lat": null
+  "approx": "Keelkattalai",
+  "checked": 1798204963,
+  "lat": 12.9548473,
+  "lon": 80.1852685,
+  "v": 2
  },
  "chennai:sandys-kitchen": {
-  "checked": 1798194560,
-  "lat": null
+  "approx": "Nungambakkam",
+  "checked": 1798204963,
+  "lat": 13.0620626,
+  "lon": 80.240487,
+  "v": 2
  },
  "chennai:sangeetha-veg-restaurant": {
   "checked": 1798194567,
@@ -1650,8 +1836,9 @@
   "osm_url": "https://www.openstreetmap.org/node/4270297092"
  },
  "chennai:shareif-bhai": {
-  "checked": 1798194560,
-  "lat": null
+  "checked": 1798204963,
+  "lat": null,
+  "v": 2
  },
  "chennai:shree-mithai": {
   "checked": 1798194588,
@@ -1661,16 +1848,25 @@
   "osm_url": "https://www.openstreetmap.org/way/354797000"
  },
  "chennai:soroco-house": {
-  "checked": 1798194560,
-  "lat": null
+  "approx": "Nungambakkam",
+  "checked": 1798204963,
+  "lat": 13.0620626,
+  "lon": 80.240487,
+  "v": 2
  },
  "chennai:soy-soi": {
-  "checked": 1798194560,
-  "lat": null
+  "approx": "Kotturpuram",
+  "checked": 1798204963,
+  "lat": 13.0193703,
+  "lon": 80.2435512,
+  "v": 2
  },
  "chennai:ss-hyderabadi": {
-  "checked": 1798194560,
-  "lat": null
+  "approx": "Triplicane",
+  "checked": 1798204963,
+  "lat": 13.0604285,
+  "lon": 80.2750704,
+  "v": 2
  },
  "chennai:starbucks": {
   "checked": 1798194654,
@@ -1687,8 +1883,9 @@
   "osm_url": "https://www.openstreetmap.org/node/9554095005"
  },
  "chennai:summer-house-eatery": {
-  "checked": 1798194560,
-  "lat": null
+  "checked": 1798204963,
+  "lat": null,
+  "v": 2
  },
  "chennai:the-high-joint": {
   "checked": 1798194687,
@@ -1698,20 +1895,28 @@
   "osm_url": "https://www.openstreetmap.org/node/14316051911"
  },
  "chennai:the-noodles-theory": {
-  "checked": 1798194560,
-  "lat": null
+  "approx": "Kilpauk",
+  "checked": 1798204963,
+  "lat": 13.0832149,
+  "lon": 80.2379864,
+  "v": 2
  },
  "chennai:toscano": {
-  "checked": 1798194560,
-  "lat": null
+  "checked": 1798204963,
+  "lat": null,
+  "v": 2
  },
  "chennai:vb-world": {
-  "checked": 1798194560,
-  "lat": null
+  "approx": "Anna Nagar",
+  "checked": 1798204963,
+  "lat": 13.2073706,
+  "lon": 80.3150292,
+  "v": 2
  },
  "chennai:welcome-hotel": {
-  "checked": 1798194560,
-  "lat": null
+  "checked": 1798204963,
+  "lat": null,
+  "v": 2
  },
  "chennai:writers-cafe": {
   "checked": 1798194580,
