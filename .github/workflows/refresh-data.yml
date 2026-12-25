@@ -8,6 +8,9 @@ on:
       cities:
         description: "Cities to rebuild, space-separated (blank = all)"
         required: false
+      ai_budget_inr:
+        description: "Most this run may spend on Gemini, in rupees (blank = no limit; only matters with billing on)"
+        required: false
       rerank_only:
         description: "Only re-rank stored comments and update map pins (no Reddit, no AI quota)"
         type: boolean
@@ -53,6 +56,7 @@ jobs:
           CITIES: ${{ inputs.cities }}
           MODE: ${{ inputs.rerank_only && '--offline' || '' }}
           NEW_PER_RUN: 2
+          AI_BUDGET_INR: ${{ inputs.ai_budget_inr || vars.AI_BUDGET_INR }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898+github-actions[bot]@users.noreply.github.com"

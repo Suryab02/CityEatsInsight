@@ -164,6 +164,50 @@ def _hint(e: Exception) -> str:
     return "See the error above."
 
 
+CACHE_ROOT = Path(__file__).resolve().parent / ".cache"
+
+# ---- spending limit ------------------------------------------------------------
+# With billing on, AI_BUDGET_INR caps what one workflow run may spend. Every reply's real
+# token counts are priced (on the high side) and added to a file shared by the run's
+# per-city processes; once the total reaches the limit, no further request is sent.
+USD_PER_M_TOKENS = {"lite": (0.30, 2.50), "other": (1.00, 8.00)}  # (input, output), deliberately high
+INR_PER_USD = 95  # rounded up
+
+
+class BudgetExceeded(RuntimeError):
+    pass
+
+
+class Budget:
+    def __init__(self, limit_inr: float | None, path: Path):
+        self.limit, self.path = limit_inr, path
+
+    @classmethod
+    def from_env(cls) -> "Budget":
+        limit = float(os.getenv("AI_BUDGET_INR") or 0) or None
+        run = os.getenv("GITHUB_RUN_ID", "local")
+        return cls(limit, CACHE_ROOT / f"spend-{run}.json")
+
+    def spent(self) -> float:
+        try:
+            return json.loads(self.path.read_text())["inr"]
+        except (OSError, ValueError, KeyError):
+            return 0.0
+
+    def check(self) -> None:
+        if self.limit and self.spent() >= self.limit:
+            raise BudgetExceeded(f"AI spending limit reached: Rs {self.spent():.0f} of Rs {self.limit:.0f} "
+                                 "for this run; the rest is left for the next run")
+
+    def add(self, model: str, tokens_in: int, tokens_out: int) -> None:
+        if not self.limit:
+            return
+        cost_in, cost_out = USD_PER_M_TOKENS["lite" if "lite" in model else "other"]
+        inr = (tokens_in * cost_in + tokens_out * cost_out) / 1e6 * INR_PER_USD
+        self.path.parent.mkdir(parents=True, exist_ok=True)
+        self.path.write_text(json.dumps({"inr": self.spent() + inr}))
+
+
 class GeminiModel:
     """Calls Gemini with a JSON schema so the reply is always parseable."""
 
@@ -176,6 +220,8 @@ class GeminiModel:
             raise RuntimeError("GEMINI_API_KEY is not set. Add it as a repository secret.")
         self.client = genai.Client(api_key=key)
         self.types = types
+        self.budget = Budget.from_env()
+        self.budget.check()
         wanted = model or os.getenv("GEMINI_MODEL") or None
         self.name = wanted or DEFAULT_MODEL
         self.fallbacks: list[str] = []
@@ -242,6 +288,9 @@ class GeminiModel:
         raise RuntimeError(f"Gemini models {self.name} and {', '.join(self.fallbacks)} are all unavailable right now")
 
     def _generate(self, name: str, prompt: str, schema: dict | None = None) -> dict:
+        budget = getattr(self, "budget", None)
+        if budget:
+            budget.check()
         response = self.client.models.generate_content(
             model=name,
             contents=prompt,
@@ -251,6 +300,10 @@ class GeminiModel:
                 response_json_schema=schema or RESPONSE_SCHEMA,
             ),
         )
+        if budget and response.usage_metadata:
+            u = response.usage_metadata
+            budget.add(name, u.prompt_token_count or 0,
+                       (u.candidates_token_count or 0) + (getattr(u, "thoughts_token_count", 0) or 0))
         return json.loads(response.text)
 
 
@@ -264,6 +317,8 @@ def call_with_retry(model, prompt: str, schema: dict | None = None, attempts: in
     for i in range(attempts):
         try:
             return model(prompt, schema) if schema else model(prompt)
+        except BudgetExceeded:
+            raise
         except Exception as e:
             # a retired model, refused key or bad request will not fix itself by waiting
             permanent = any(c in str(e) for c in ("403", "400 INVALID")) or (
