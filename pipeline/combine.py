@@ -164,7 +164,7 @@ def build_place(pid: str, name: str, ms: list[dict], city_name: str, now: float,
         "maps_url": "https://www.google.com/maps/search/?api=1&query="
                     + quote_plus(" ".join(x for x in (name, area, city_name) if x)),
     }
-    if geo:
+    if geo and geo.get("lat") is not None and geo.get("lon") is not None:  # misses are cached too
         place["location"] = {"lat": geo["lat"], "lon": geo["lon"], "osm": geo.get("osm_url", "")}
     return place
 

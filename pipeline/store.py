@@ -48,6 +48,18 @@ class CityStore:
         entry["fetched_at"] = int(time.time())
         entry["comments"].update({c["id"]: c["score"] for c in comments})
 
+    def forget_comments(self, thread_id: str, comment_ids: list[str]) -> None:
+        """Mark comments as unread again (their AI batch failed) so the next run retries them."""
+        entry = self.threads.get(thread_id)
+        if not entry:
+            return
+        if any(c.startswith("op-") for c in comment_ids):
+            # the opening post is only read with a new thread: forget the whole thread
+            del self.threads[thread_id]
+            return
+        for c in comment_ids:
+            entry["comments"].pop(c, None)
+
     def refresh_scores(self) -> None:
         """Copy the latest known upvotes onto stored mentions."""
         for m in self.mentions:

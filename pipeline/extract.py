@@ -97,6 +97,9 @@ def _prompt(city_name: str, thread: dict, chunk: list[dict]) -> str:
     return "\n".join(lines)
 
 
+DEFAULT_MODEL = "gemini-3.5-flash-lite"
+
+
 def pick_model(models: list, wanted: str | None = None) -> str:
     return rank_models(models, wanted)[0]
 
@@ -126,8 +129,10 @@ def rank_models(models: list, wanted: str | None = None) -> list[str]:
         stable = [n for n in usable if "flash" in n
                   and not any(w in n for w in ("image", "tts", "audio", "live", "embedding"))]
     if not stable:
-        raise RuntimeError("No Gemini 'flash' model is available to this API key")
-    return sorted(stable, key=lambda n: ("lite" not in n, -version(n), len(n)))[:6]
+        return [DEFAULT_MODEL]
+    ranked = sorted(stable, key=lambda n: ("lite" not in n, -version(n), len(n)))[:6]
+    # the model Google currently recommends goes first, even if the list names it differently
+    return [DEFAULT_MODEL] + [n for n in ranked if n != DEFAULT_MODEL]
 
 
 def suggested_model(e: Exception) -> str | None:
@@ -137,6 +142,11 @@ def suggested_model(e: Exception) -> str | None:
 
 
 BUSY = ("503", "UNAVAILABLE", "429", "RESOURCE_EXHAUSTED", "overloaded", "high demand")
+
+
+def _is_retired(e: Exception) -> bool:
+    text = str(e)
+    return "404" in text and ("no longer available" in text or "not found" in text.lower())
 
 
 def _is_busy(e: Exception) -> bool:
@@ -167,7 +177,7 @@ class GeminiModel:
         self.client = genai.Client(api_key=key)
         self.types = types
         wanted = model or os.getenv("GEMINI_MODEL") or None
-        self.name = wanted or "gemini-2.5-flash"
+        self.name = wanted or DEFAULT_MODEL
         self.fallbacks: list[str] = []
         if check:
             self._pick_working(self._choose(wanted))
@@ -205,9 +215,21 @@ class GeminiModel:
                            f"last error {_short(last)}). {_hint(last)}") from last
 
     def __call__(self, prompt: str, schema: dict | None = None) -> dict:
+        name = self.name
         try:
-            return self._generate(self.name, prompt, schema)
+            return self._generate(name, prompt, schema)
         except Exception as e:
+            if _is_retired(e):
+                # Google retires models gradually, so this can start in the middle of a run:
+                # move every later request to the replacement it names (or the next fallback)
+                alt = suggested_model(e) or (self.fallbacks[0] if self.fallbacks else None)
+                if not alt:
+                    raise
+                if self.name == name:
+                    print(f"Gemini model {name} was retired; switching to {alt}", flush=True)
+                    self.name = alt
+                    self.fallbacks = [f for f in self.fallbacks if f != alt]
+                return self._generate(self.name, prompt, schema)
             if not (_is_busy(e) and self.fallbacks):
                 raise
         # the main model is overloaded: try the fallbacks once each
@@ -292,7 +314,7 @@ def _clean(raw: dict, thread: dict, chunk: list[dict]) -> list[dict]:
 
 
 def extract_mentions(updates: dict, city_name: str, model, cache_dir: Path | None = None,
-                     workers: int = 4, log=print) -> list[dict]:
+                     workers: int = 4, log=print, failed_out: list | None = None) -> list[dict]:
     """Return every validated mention in {"threads": [...]}. Replies are cached by prompt hash."""
     jobs = [(t, chunk, _prompt(city_name, t, chunk)) for t in updates["threads"] for chunk in _chunks(t)]
     model_name = getattr(model, "name", "model")
@@ -312,6 +334,8 @@ def extract_mentions(updates: dict, city_name: str, model, cache_dir: Path | Non
                 raw = call_with_retry(model, prompt)
             except Exception as e:
                 errors.append(_short(e))
+                if failed_out is not None:
+                    failed_out.append((thread["id"], [c["id"] for c in chunk]))
                 log(f"  AI step failed on thread {thread['id']}: {_short(e)}")
                 return None
             if path:

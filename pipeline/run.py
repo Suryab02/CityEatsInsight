@@ -61,8 +61,15 @@ def update_city(slug: str, *, model, source, geocoder, data_dir: Path, out_dir: 
 
     if not offline:
         updates = collect_updates(city, store, source, log=log)
-        new = extract_mentions({"threads": updates}, city["name"], model, cache_dir=cache_dir, log=log)
+        failed: list = []
+        new = extract_mentions({"threads": updates}, city["name"], model, cache_dir=cache_dir, log=log,
+                               failed_out=failed)
+        for thread_id, comment_ids in failed:
+            store.forget_comments(thread_id, comment_ids)
         log(f"  {store.add_mentions(new)} new mentions")
+        if failed:
+            report.warning(f"{slug}: some AI batches failed",
+                           f"{len(failed)} batches will be retried next run")
     store.prune()
     if not store.mentions:
         raise RuntimeError("no mentions stored yet")
