@@ -351,9 +351,8 @@ def test_annotations_only_on_github(monkeypatch, capsys):
 
 def test_overloaded_model_falls_back(monkeypatch):
     from pipeline import extract
-    monkeypatch.setenv("GEMINI_API_KEY", "x")
     monkeypatch.setattr(extract.time, "sleep", lambda s: None)
-    m = extract.GeminiModel(check=False)
+    m = object.__new__(extract.GeminiModel)  # no client: CI does not install google-genai
     calls = []
 
     def fake(name, prompt, schema=None):
