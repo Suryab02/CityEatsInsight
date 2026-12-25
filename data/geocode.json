@@ -811,6 +811,69 @@
  "area:kolkata:southern avenue": {
   "lat": null
  },
+ "area:mumbai:andheri": {
+  "lat": 19.1162591,
+  "lon": 72.8466088
+ },
+ "area:mumbai:andheri west": {
+  "lat": 19.1172495,
+  "lon": 72.833968
+ },
+ "area:mumbai:ballard estate": {
+  "lat": 18.9366512,
+  "lon": 72.8391325
+ },
+ "area:mumbai:bandra": {
+  "lat": null
+ },
+ "area:mumbai:bandra west": {
+  "lat": 19.0583358,
+  "lon": 72.8302669
+ },
+ "area:mumbai:bkc": {
+  "lat": 19.0592671,
+  "lon": 72.861326
+ },
+ "area:mumbai:chembur": {
+  "lat": 19.054818,
+  "lon": 72.8979713
+ },
+ "area:mumbai:colaba": {
+  "lat": 18.915091,
+  "lon": 72.8259691
+ },
+ "area:mumbai:kala ghoda": {
+  "lat": 18.9284581,
+  "lon": 72.8325994
+ },
+ "area:mumbai:khar west": {
+  "lat": 19.0747908,
+  "lon": 72.8335777
+ },
+ "area:mumbai:lower parel": {
+  "lat": 19.0029881,
+  "lon": 72.8303219
+ },
+ "area:mumbai:matunga": {
+  "lat": null
+ },
+ "area:mumbai:mumbai airport": {
+  "lat": null
+ },
+ "area:mumbai:powai": {
+  "lat": 19.1187195,
+  "lon": 72.9073476
+ },
+ "area:mumbai:st regis": {
+  "lat": null
+ },
+ "area:mumbai:t2": {
+  "lat": null
+ },
+ "area:mumbai:versova": {
+  "lat": 19.1309837,
+  "lon": 72.8187345
+ },
  "area:pune:aundh": {
   "lat": 18.5618834,
   "lon": 73.8101957
@@ -4069,12 +4132,16 @@
   "osm_url": "https://www.openstreetmap.org/node/2561264392"
  },
  "mumbai:aadeshwari": {
-  "checked": 1798195875,
-  "lat": null
+  "checked": 1798205133,
+  "lat": null,
+  "v": 2
  },
  "mumbai:americano": {
-  "checked": 1798195875,
-  "lat": null
+  "approx": "Kala Ghoda",
+  "checked": 1798205133,
+  "lat": 18.9284581,
+  "lon": 72.8325994,
+  "v": 2
  },
  "mumbai:anand-bhavan": {
   "checked": 1798195954,
@@ -4084,8 +4151,9 @@
   "osm_url": "https://www.openstreetmap.org/node/6451269285"
  },
  "mumbai:arya-bhavan": {
-  "checked": 1798195875,
-  "lat": null
+  "checked": 1798205133,
+  "lat": null,
+  "v": 2
  },
  "mumbai:ashok-vada-pav": {
   "checked": 1798195980,
@@ -4095,12 +4163,14 @@
   "osm_url": "https://www.openstreetmap.org/node/5209809870"
  },
  "mumbai:avatara": {
-  "checked": 1798195875,
-  "lat": null
+  "checked": 1798205133,
+  "lat": null,
+  "v": 2
  },
  "mumbai:balaji-bar": {
-  "checked": 1798195875,
-  "lat": null
+  "checked": 1798205133,
+  "lat": null,
+  "v": 2
  },
  "mumbai:banana-leaf": {
   "checked": 1798195973,
@@ -4117,12 +4187,18 @@
   "osm_url": "https://www.openstreetmap.org/node/14039199673"
  },
  "mumbai:bayview-cafe": {
-  "checked": 1798195875,
-  "lat": null
+  "approx": "Colaba",
+  "checked": 1798205133,
+  "lat": 18.915091,
+  "lon": 72.8259691,
+  "v": 2
  },
  "mumbai:blondie": {
-  "checked": 1798195875,
-  "lat": null
+  "approx": "Bandra West",
+  "checked": 1798205133,
+  "lat": 19.0583358,
+  "lon": 72.8302669,
+  "v": 2
  },
  "mumbai:bokka": {
   "checked": 1798195909,
@@ -4139,8 +4215,11 @@
   "osm_url": "https://www.openstreetmap.org/node/11298556969"
  },
  "mumbai:britannia-and-co": {
-  "checked": 1798195875,
-  "lat": null
+  "approx": "Ballard Estate",
+  "checked": 1798205133,
+  "lat": 18.9366512,
+  "lon": 72.8391325,
+  "v": 2
  },
  "mumbai:burger-king": {
   "checked": 1798195945,
@@ -4192,8 +4271,11 @@
   "osm_url": "https://www.openstreetmap.org/node/6215441085"
  },
  "mumbai:fictionary": {
-  "checked": 1798195875,
-  "lat": null
+  "approx": "Bandra West",
+  "checked": 1798205133,
+  "lat": 19.0583358,
+  "lon": 72.8302669,
+  "v": 2
  },
  "mumbai:flags": {
   "checked": 1798195993,
@@ -4210,12 +4292,16 @@
   "osm_url": "https://www.openstreetmap.org/way/1451269779"
  },
  "mumbai:go-biryan": {
-  "checked": 1798195875,
-  "lat": null
+  "approx": "Andheri West",
+  "checked": 1798205133,
+  "lat": 19.1172495,
+  "lon": 72.833968,
+  "v": 2
  },
  "mumbai:grey-soul": {
-  "checked": 1798195875,
-  "lat": null
+  "checked": 1798205133,
+  "lat": null,
+  "v": 2
  },
  "mumbai:gurukripa": {
   "checked": 1798195903,
@@ -4232,8 +4318,11 @@
   "osm_url": "https://www.openstreetmap.org/node/12679813301"
  },
  "mumbai:hardev-kripa": {
-  "checked": 1798195875,
-  "lat": null
+  "approx": "Chembur",
+  "checked": 1798205133,
+  "lat": 19.054818,
+  "lon": 72.8979713,
+  "v": 2
  },
  "mumbai:indian-accent": {
   "checked": 1798195881,
@@ -4257,24 +4346,35 @@
   "osm_url": "https://www.openstreetmap.org/node/12334116804"
  },
  "mumbai:jehangir-art-gallery": {
-  "checked": 1798195875,
-  "lat": null
+  "approx": "Kala Ghoda",
+  "checked": 1798205133,
+  "lat": 18.9284581,
+  "lon": 72.8325994,
+  "v": 2
  },
  "mumbai:jimis-burger": {
-  "checked": 1798195875,
-  "lat": null
+  "approx": "Andheri",
+  "checked": 1798205133,
+  "lat": 19.1162591,
+  "lon": 72.8466088,
+  "v": 2
  },
  "mumbai:kaspers": {
-  "checked": 1798195875,
-  "lat": null
+  "checked": 1798205133,
+  "lat": null,
+  "v": 2
  },
  "mumbai:kino-cottage": {
-  "checked": 1798195875,
-  "lat": null
+  "approx": "Versova",
+  "checked": 1798205133,
+  "lat": 19.1309837,
+  "lon": 72.8187345,
+  "v": 2
  },
  "mumbai:koishii": {
-  "checked": 1798195875,
-  "lat": null
+  "checked": 1798205133,
+  "lat": null,
+  "v": 2
  },
  "mumbai:la-loca-maria": {
   "checked": 1798195899,
@@ -4284,8 +4384,11 @@
   "osm_url": "https://www.openstreetmap.org/node/14399731801"
  },
  "mumbai:la-panthera": {
-  "checked": 1798195875,
-  "lat": null
+  "approx": "Bkc",
+  "checked": 1798205133,
+  "lat": 19.0592671,
+  "lon": 72.861326,
+  "v": 2
  },
  "mumbai:leopold-cafe": {
   "checked": 1798195938,
@@ -4295,8 +4398,9 @@
   "osm_url": "https://www.openstreetmap.org/way/40387597"
  },
  "mumbai:mag-st-cafe": {
-  "checked": 1798195875,
-  "lat": null
+  "checked": 1798205133,
+  "lat": null,
+  "v": 2
  },
  "mumbai:manis": {
   "checked": 1798195895,
@@ -4320,8 +4424,11 @@
   "osm_url": "https://www.openstreetmap.org/node/11409102369"
  },
  "mumbai:mekong": {
-  "checked": 1798195875,
-  "lat": null
+  "approx": "Lower Parel",
+  "checked": 1798205133,
+  "lat": 19.0029881,
+  "lon": 72.8303219,
+  "v": 2
  },
  "mumbai:miya-kebabs": {
   "checked": 1798195965,
@@ -4331,8 +4438,9 @@
   "osm_url": "https://www.openstreetmap.org/node/11296371135"
  },
  "mumbai:mizu": {
-  "checked": 1798195875,
-  "lat": null
+  "checked": 1798205133,
+  "lat": null,
+  "v": 2
  },
  "mumbai:mokai": {
   "checked": 1798195968,
@@ -4356,12 +4464,14 @@
   "osm_url": "https://www.openstreetmap.org/node/7112155252"
  },
  "mumbai:oye-kake": {
-  "checked": 1798195875,
-  "lat": null
+  "checked": 1798205133,
+  "lat": null,
+  "v": 2
  },
  "mumbai:oye-kiddan": {
-  "checked": 1798195875,
-  "lat": null
+  "checked": 1798205133,
+  "lat": null,
+  "v": 2
  },
  "mumbai:panshikar": {
   "checked": 1798195949,
@@ -4371,8 +4481,9 @@
   "osm_url": "https://www.openstreetmap.org/node/1579252116"
  },
  "mumbai:papas": {
-  "checked": 1798195875,
-  "lat": null
+  "checked": 1798205133,
+  "lat": null,
+  "v": 2
  },
  "mumbai:persian-darbar": {
   "checked": 1798195928,
@@ -4410,16 +4521,19 @@
   "osm_url": "https://www.openstreetmap.org/node/11296371116"
  },
  "mumbai:ramashray": {
-  "checked": 1798195875,
-  "lat": null
+  "checked": 1798205133,
+  "lat": null,
+  "v": 2
  },
  "mumbai:rue-du-liban": {
-  "checked": 1798195875,
-  "lat": null
+  "checked": 1798205133,
+  "lat": null,
+  "v": 2
  },
  "mumbai:sahib-room": {
-  "checked": 1798195875,
-  "lat": null
+  "checked": 1798205133,
+  "lat": null,
+  "v": 2
  },
  "mumbai:seefah": {
   "checked": 1798195982,
@@ -4450,8 +4564,9 @@
   "osm_url": "https://www.openstreetmap.org/node/11711426769"
  },
  "mumbai:slink-and-bardot": {
-  "checked": 1798195875,
-  "lat": null
+  "checked": 1798205133,
+  "lat": null,
+  "v": 2
  },
  "mumbai:starbucks": {
   "checked": 1798195915,
@@ -4468,16 +4583,23 @@
   "osm_url": "https://www.openstreetmap.org/node/4657376591"
  },
  "mumbai:tanjore-tiffin-room": {
-  "checked": 1798195875,
-  "lat": null
+  "approx": "Khar West",
+  "checked": 1798205133,
+  "lat": 19.0747908,
+  "lon": 72.8335777,
+  "v": 2
  },
  "mumbai:taste-of-hyderabad": {
-  "checked": 1798195875,
-  "lat": null
+  "approx": "Powai",
+  "checked": 1798205133,
+  "lat": 19.1187195,
+  "lon": 72.9073476,
+  "v": 2
  },
  "mumbai:thainaam": {
-  "checked": 1798195875,
-  "lat": null
+  "checked": 1798205133,
+  "lat": null,
+  "v": 2
  },
  "mumbai:the-bombay-canteen": {
   "checked": 1798195886,
@@ -4501,12 +4623,16 @@
   "osm_url": "https://www.openstreetmap.org/node/13619649053"
  },
  "mumbai:tresind": {
-  "checked": 1798195875,
-  "lat": null
+  "approx": "Bkc",
+  "checked": 1798205133,
+  "lat": 19.0592671,
+  "lon": 72.861326,
+  "v": 2
  },
  "mumbai:udaan-cafe": {
-  "checked": 1798195875,
-  "lat": null
+  "checked": 1798205133,
+  "lat": null,
+  "v": 2
  },
  "mumbai:universal": {
   "checked": 1798195970,
