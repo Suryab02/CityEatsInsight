@@ -93,7 +93,7 @@ class FakeSource:
     def __init__(self, threads):
         self.threads = threads  # id -> (post, comments)
 
-    def search(self, sub, query, limit):
+    def search(self, sub, query, limit, time_filter="year"):
         return [p for p, _ in self.threads.values()] if query == "biryani" else []
 
     def comments(self, tid):
@@ -320,7 +320,7 @@ def test_all_searches_failing_is_an_error(tmp_path):
     import pytest
 
     class Broken(FakeSource):
-        def search(self, sub, query, limit):
+        def search(self, sub, query, limit, time_filter="year"):
             raise RuntimeError("received 401 HTTP response")
 
     with pytest.raises(RuntimeError, match="every Reddit search failed.*401"):

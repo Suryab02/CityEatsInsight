@@ -9,9 +9,12 @@ import hashlib
 import os
 import time
 
+from .store import RETENTION_DAYS
 from .cities import SEARCH_QUERIES
 
 THREADS_PER_QUERY = 20
+OLD_THREADS_PER_QUERY = 10   # also look further back than a year, for classic recommendation threads
+MORE_COMMENTS_LOADS = 8      # big threads hide replies behind "load more comments"; open this many
 MAX_READS_PER_RUN = 60
 MIN_COMMENT_CHARS = 15
 REREAD_GROWTH = 5          # re-read a thread once it has this many more comments...
@@ -59,9 +62,10 @@ class PrawSource:
         except pe.RequestException as e:
             raise RuntimeError(f"Could not reach Reddit ({e}).") from e
 
-    def search(self, subreddit: str, query: str, limit: int) -> list[dict]:
+    def search(self, subreddit: str, query: str, limit: int, time_filter: str = "year") -> list[dict]:
         out = []
-        for p in self.reddit.subreddit(subreddit).search(query, sort="relevance", time_filter="year", limit=limit):
+        for p in self.reddit.subreddit(subreddit).search(query, sort="relevance", time_filter=time_filter,
+                                                         limit=limit):
             out.append({"id": p.id, "title": p.title, "body": (p.selftext or "").strip(),
                         "score": int(p.score), "num_comments": int(p.num_comments),
                         "created_utc": float(p.created_utc), "subreddit": str(p.subreddit),
@@ -72,7 +76,8 @@ class PrawSource:
 
     def comments(self, thread_id: str) -> list[dict]:
         post = self.reddit.submission(id=thread_id)
-        post.comments.replace_more(limit=0)
+        # PRAW waits on its own when Reddit's rate limit is near, so these extra requests are safe
+        post.comments.replace_more(limit=MORE_COMMENTS_LOADS, threshold=3)
         out = []
         for c in post.comments.list():
             body = (c.body or "").strip()
@@ -86,6 +91,8 @@ class PrawSource:
 
 
 def _needs_read(post: dict, store, now: float) -> bool:
+    if now - post["created_utc"] > RETENTION_DAYS * 86400:   # older than what we keep
+        return False
     known = store.threads.get(post["id"])
     if not known:
         return post["num_comments"] >= 3
@@ -104,6 +111,8 @@ def collect_updates(city: dict, store, source, log=print, now: float | None = No
             searches += 1
             try:
                 for post in source.search(sub, query, THREADS_PER_QUERY):
+                    found.setdefault(post["id"], post)
+                for post in source.search(sub, query, OLD_THREADS_PER_QUERY, time_filter="all"):
                     found.setdefault(post["id"], post)
             except Exception as e:
                 errors.append(f"r/{sub} '{query}': {type(e).__name__}: {e}")
