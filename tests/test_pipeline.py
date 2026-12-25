@@ -305,14 +305,15 @@ def test_pick_model_prefers_newest_stable_flash():
               ("models/gemini-3.0-flash", ["generateContent"]),
               ("models/gemini-3.0-pro", ["generateContent"]),
               ("models/text-embedding-004", ["embedContent"])]
-    assert pick_model(models) == "gemini-2.5-flash-lite"
-    assert pick_model([m for m in models if "lite" not in m[0]]) == "gemini-3.0-flash"
+    from pipeline.extract import rank_models
+    assert pick_model(models) == "gemini-3.5-flash-lite"
+    assert rank_models(models)[1] == "gemini-2.5-flash-lite"
+    assert rank_models([m for m in models if "lite" not in m[0]])[1] == "gemini-3.0-flash"
     assert pick_model(models, "gemini-2.5-flash") == "gemini-2.5-flash"
     import pytest
     with pytest.raises(RuntimeError, match="not available"):
         pick_model(models, "gemini-1.0-pro")
-    with pytest.raises(RuntimeError, match="No Gemini"):
-        pick_model([("models/text-embedding-004", ["embedContent"])])
+    assert pick_model([("models/text-embedding-004", ["embedContent"])]) == "gemini-3.5-flash-lite"
 
 
 def test_all_searches_failing_is_an_error(tmp_path):
@@ -372,9 +373,8 @@ def test_overloaded_model_falls_back(monkeypatch):
 def test_rank_models_keeps_fallbacks():
     from pipeline.extract import rank_models
     models = [(f"models/gemini-{v}-flash", ["generateContent"]) for v in ("2.0", "2.5", "3.8")]
-    assert rank_models(models) == ["gemini-3.8-flash", "gemini-2.5-flash", "gemini-2.0-flash"]
-    models.append(("models/gemini-3.5-flash-lite", ["generateContent"]))
-    assert rank_models(models)[0] == "gemini-3.5-flash-lite"
+    assert rank_models(models) == ["gemini-3.5-flash-lite", "gemini-3.8-flash", "gemini-2.5-flash",
+                                   "gemini-2.0-flash"]
 
 
 def test_retired_model_follows_google_suggestion(monkeypatch):
@@ -393,3 +393,65 @@ def test_retired_model_follows_google_suggestion(monkeypatch):
     m._generate = fake
     m._pick_working(["gemini-2.5-flash", "gemini-2.0-flash"])
     assert m.name == "gemini-3.5-flash-lite" and calls == ["gemini-2.5-flash", "gemini-3.5-flash-lite"]
+
+
+def test_model_retired_mid_run_switches(monkeypatch):
+    from pipeline import extract
+    m = object.__new__(extract.GeminiModel)
+    m.name, m.fallbacks = "gemini-2.5-flash-lite", ["gemini-2.0-flash"]
+    calls = []
+
+    def fake(name, prompt, schema=None):
+        calls.append(name)
+        if name == "gemini-2.5-flash-lite":
+            raise RuntimeError("404 NOT_FOUND. This model models/gemini-2.5-flash-lite is no longer available to "
+                               "new users. Please update your code to use models/gemini-3.5-flash-lite for the")
+        return {"mentions": []}
+
+    m._generate = fake
+    assert m("a") == {"mentions": []}
+    assert m.name == "gemini-3.5-flash-lite"
+    m("b")
+    assert calls == ["gemini-2.5-flash-lite", "gemini-3.5-flash-lite", "gemini-3.5-flash-lite"]
+
+
+def test_places_osm_could_not_find_have_no_location(tmp_path):
+    run_city(tmp_path, FakeSource({"t1": (THREAD, COMMENTS)}), FakeModel())
+    shared = SharedStore(tmp_path / "data")
+    shared.geocode["hyderabad:shah-ghouse"] = {"lat": None, "checked": 1}          # cached miss
+    shared.geocode["hyderabad:cafe-niloufer"] = {"lat": 17.4, "lon": 78.46, "osm_url": "x"}
+    shared.save()
+    data = run_city(tmp_path, None, FakeModel(), offline=True)
+    by_id = {p["id"]: p for p in data["places"]}
+    assert "location" not in by_id["shah-ghouse"]
+    assert by_id["cafe-niloufer"]["location"]["lat"] == 17.4
+
+
+def test_comments_in_failed_ai_batches_are_retried(tmp_path):
+    class FlakyOnce(FakeModel):
+        down = True
+
+        def __call__(self, prompt, schema=None):
+            if schema is None and self.down:          # mention extraction only
+                raise RuntimeError("503 UNAVAILABLE")
+            return super().__call__(prompt, schema)
+
+    source = FakeSource({"t1": (THREAD, COMMENTS)})
+    model = FlakyOnce()
+    import pytest
+    with pytest.raises(RuntimeError):                  # every batch failed: city fails, nothing marked read
+        run_city(tmp_path, source, model)
+    store = CityStore(tmp_path / "data" / "hyderabad")
+    store.forget_comments("t1", ["c1"])                # no-op on an unknown thread
+    model.down = False
+    data = run_city(tmp_path, source, model)
+    assert data["places"][0]["name"] == "Shah Ghouse"
+
+
+def test_forget_comments_marks_them_unread(tmp_path):
+    store = CityStore(tmp_path)
+    store.record_thread({**THREAD, "num_comments": 2}, [{"id": "a", "score": 1}, {"id": "b", "score": 1}])
+    store.forget_comments(THREAD["id"], ["a"])
+    assert store.seen_comment_ids(THREAD["id"]) == {"b"}
+    store.forget_comments(THREAD["id"], ["op-" + THREAD["id"]])
+    assert THREAD["id"] not in store.threads
