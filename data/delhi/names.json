@@ -78,9 +78,6 @@
   "andhra-bhavan-canteen": {
    "name": "Andhra Bhavan Canteen"
   },
-  "andhra-bhawan": {
-   "name": "Andhra bhawan"
-  },
   "andreas": {
    "name": "andrea’s"
   },
@@ -471,9 +468,6 @@
   "havemore": {
    "name": "Havemore"
   },
-  "havmore": {
-   "name": "Havmore"
-  },
   "hod-foods": {
    "name": "Hod Foods"
   },
@@ -765,12 +759,6 @@
   "nagaland-food-stall": {
    "name": "Nagaland Food Stall"
   },
-  "nagaland-house": {
-   "name": "Nagaland House"
-  },
-  "nagalands-kitchen": {
-   "name": "Nagalands Kitchen"
-  },
   "nagpal": {
    "name": "Nagpal"
   },
@@ -794,9 +782,6 @@
   },
   "nazeer": {
    "name": "Nazeer"
-  },
-  "new-angaar": {
-   "name": "New Angaar"
   },
   "new-sikkim-house": {
    "name": "New Sikkim House"
@@ -2058,7 +2043,7 @@
   },
   "havmore": {
    "branch": "Pandara Road",
-   "place": "havmore"
+   "place": "havemore"
   },
   "hod foods": {
    "branch": "Shaheen Bagh",
@@ -2634,15 +2619,15 @@
   },
   "nagaland house": {
    "branch": "",
-   "place": "nagaland-house"
+   "place": "nagaland-food-stall"
   },
   "nagaland kitchen": {
    "branch": "Green Park",
-   "place": "nagalands-kitchen"
+   "place": "nagaland-food-stall"
   },
   "nagalands kitchen": {
    "branch": "",
-   "place": "nagalands-kitchen"
+   "place": "nagaland-food-stall"
   },
   "nagpal": {
    "branch": "Tilak Nagar",
@@ -2686,7 +2671,7 @@
   },
   "new angaar": {
    "branch": "Karol Bagh",
-   "place": "new-angaar"
+   "place": "angaar"
   },
   "new sikkim house": {
    "branch": "Chanakyapuri",
