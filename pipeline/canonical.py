@@ -12,9 +12,10 @@ Dishes: variants are grouped into the family people search for
 
 import re
 from collections import Counter, defaultdict
+from difflib import SequenceMatcher
 
 from .extract import call_with_retry
-from .text import fold, name_tokens
+from .text import fold, name_tokens, squashed
 
 BATCH = 120
 
@@ -111,6 +112,44 @@ def _rule_assign(names: dict, raw: str) -> dict:
     return {"place": _new_place(names, raw.strip()), "branch": ""}
 
 
+DISH_WORDS = {f.replace(" ", "") for f in DISH_FAMILIES} | {"burger", "burgers", "pizzas", "shawarma", "chaat", "momos"}
+
+
+def _same_name(a: str, b: str) -> bool:
+    """'Shiv Shakti bakers' = 'Shivshakti', 'Khushaal Bakery' = 'Khushal bakery'; short names must match exactly."""
+    if min(len(a), len(b)) < 6 or a in DISH_WORDS or b in DISH_WORDS:  # 'Shawarma Spot' is not 'Shawarma Corner'
+        return False
+    return a == b or SequenceMatcher(None, a, b).ratio() >= 0.9
+
+
+def merge_duplicate_places(store, log=print) -> int:
+    """Join places that differ only in spacing or a letter, keeping the most mentioned spelling.
+    A safety net for when the AI grouping is unavailable or misses one."""
+    names = store.names
+    counts = Counter()
+    for m in store.mentions:
+        pid = names["raw"].get(fold(m["place"]), {}).get("place")
+        if pid:
+            counts[pid] += 1
+    order = sorted(names["places"], key=lambda pid: -counts[pid])
+    keys = {pid: squashed(names["places"][pid]["name"]) for pid in order}
+    merged = {}
+    for i, pid in enumerate(order):
+        if pid in merged:
+            continue
+        for other in order[i + 1:]:
+            if other not in merged and _same_name(keys[pid], keys[other]):
+                merged[other] = pid
+    for entry in names["raw"].values():
+        if entry.get("place") in merged:
+            entry["place"] = merged[entry["place"]]
+    for pid in merged:
+        del names["places"][pid]
+    if merged:
+        log(f"  merged {len(merged)} duplicate spellings")
+    return len(merged)
+
+
 def assign_places(store, city_name: str, model, log=print) -> None:
     """Map every unmapped raw place name in the store to a canonical place."""
     names = store.names
@@ -121,6 +160,7 @@ def assign_places(store, city_name: str, model, log=print) -> None:
             areas[m["place"]][m["area"]] += 1
     pending = [r for r, _ in counts.most_common() if fold(r) not in names["raw"]]
     if not pending:
+        merge_duplicate_places(store, log)
         return
 
     for start in range(0, len(pending), BATCH):
@@ -152,6 +192,7 @@ def assign_places(store, city_name: str, model, log=print) -> None:
         for raw in batch:
             names["raw"][fold(raw)] = decided.get(raw) or _rule_assign(names, raw)
     log(f"  {len(pending)} new names grouped into {len(names['places'])} places")
+    merge_duplicate_places(store, log)
 
 
 def _rule_dish(raw: str) -> str:

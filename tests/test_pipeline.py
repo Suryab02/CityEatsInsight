@@ -4,6 +4,7 @@ import json
 from collections import Counter
 import re
 import time
+from pathlib import Path
 
 from pipeline.canonical import assign_dishes, assign_places
 from pipeline.collect import author_key, collect_updates
@@ -273,7 +274,7 @@ def test_geocoder_accepts_only_matching_food_places():
 
     def fake_get(params):
         calls.append(params)
-        q = params["q"]
+        q = params.get("q") or params.get("amenity")
         if q == "Hyderabad, India":
             return [{"boundingbox": ["17.2", "17.6", "78.2", "78.7"]}]
         if q.startswith("Shah Ghouse"):
@@ -523,3 +524,35 @@ def test_rankings_per_time_window(tmp_path):
     # quotes in a window come only from that window
     oldest = min(q["date"] for p in periods["month"]["places"] for q in p["quotes"])
     assert NOW - oldest <= 30 * DAY
+
+
+def test_geocoder_falls_back_to_the_neighbourhood():
+    def fake_get(params):
+        if params.get("q") == "Hyderabad, India":
+            return [{"boundingbox": ["17.2", "17.6", "78.2", "78.7"]}]
+        if (params.get("q") or "").lower() == "tolichowki, hyderabad":
+            return [{"type": "suburb", "name": "Tolichowki", "lat": "17.39", "lon": "78.41"}]
+        return []                                    # the place itself is not on OSM
+
+    cache = {"hyderabad:shah-ghouse": {"lat": None, "checked": NOW}}   # miss from the old method
+    g = Geocoder(cache, get=fake_get, delay=0, **QUIET)
+    assert g.locate_places(CITY, [{"id": "shah-ghouse", "name": "Shah Ghouse", "area": "tolichowki"}], now=NOW) == 1
+    pin = cache["hyderabad:shah-ghouse"]
+    assert (pin["lat"], pin["approx"]) == (17.39, "Tolichowki")
+
+
+def test_duplicate_spellings_are_merged(tmp_path):
+    from pipeline.canonical import merge_duplicate_places
+    from pipeline.text import fold as f
+    store = CityStore(tmp_path)
+    store.names = {"places": {"shiv-shakti-bakers": {"name": "Shiv Shakti bakers"}, "shivshakti": {"name": "Shivshakti"},
+                              "khushal-bakery": {"name": "Khushal bakery"}, "khushaal-bakery": {"name": "Khushaal Bakery"},
+                              "shawarma-spot": {"name": "The Shawarma Spot"}, "shawarma-corner": {"name": "Shawarma Corner"}},
+                   "raw": {f(n): {"place": pid, "branch": ""} for pid, n in [
+                       ("shiv-shakti-bakers", "Shiv Shakti bakers"), ("shivshakti", "Shivshakti"),
+                       ("khushal-bakery", "Khushal bakery"), ("khushaal-bakery", "Khushaal Bakery"),
+                       ("shawarma-spot", "The Shawarma Spot"), ("shawarma-corner", "Shawarma Corner")]}}
+    store.mentions = [{"place": "Shiv Shakti bakers"}, {"place": "Shiv Shakti bakers"}, {"place": "Shivshakti"}]
+    assert merge_duplicate_places(store, **QUIET) == 2
+    assert store.names["raw"][f("Shivshakti")]["place"] == "shiv-shakti-bakers"   # most mentioned spelling kept
+    assert "shawarma-spot" in store.names["places"]                               # dish words alone never merge

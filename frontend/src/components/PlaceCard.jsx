@@ -29,7 +29,7 @@ export default function PlaceCard({ place, open, onToggle, delay = 0 }) {
         <Plate rank={place.rank} positive={place.positive} mixed={place.mixed} negative={place.negative} breathe={place.rank === 1} />
         <span className="min-w-0 block">
           <span className="flex flex-wrap items-center gap-x-3 gap-y-1">
-            <span className="serif text-2xl md:text-[28px] font-semibold leading-tight">{place.name}</span>
+            <span className="serif text-2xl md:text-[1.75rem] font-semibold leading-tight">{place.name}</span>
             <Trend trend={place.trend} />
           </span>
           {meta.length > 0 && <span className="block text-sm muted mt-1">{meta.join(" · ")}</span>}
