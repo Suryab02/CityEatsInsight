@@ -1,4 +1,238 @@
 {
+ "ahmedabad:amazing-hyderabadi-dum-biriyani": {
+  "checked": 1798198832,
+  "lat": null
+ },
+ "ahmedabad:barbeque-nation": {
+  "checked": 1798198914,
+  "lat": 23.0480405,
+  "lon": 72.526862,
+  "osm_name": "Barbeque Nation",
+  "osm_url": "https://www.openstreetmap.org/node/3241011933"
+ },
+ "ahmedabad:behrouz": {
+  "checked": 1798198832,
+  "lat": null
+ },
+ "ahmedabad:bella-sen": {
+  "checked": 1798198832,
+  "lat": null
+ },
+ "ahmedabad:bhook-lagi-hai": {
+  "checked": 1798198832,
+  "lat": null
+ },
+ "ahmedabad:birmies": {
+  "checked": 1798198832,
+  "lat": null
+ },
+ "ahmedabad:bombay-biryani": {
+  "checked": 1798198832,
+  "lat": null
+ },
+ "ahmedabad:chillies": {
+  "checked": 1798198832,
+  "lat": null
+ },
+ "ahmedabad:china-house": {
+  "checked": 1798198832,
+  "lat": null
+ },
+ "ahmedabad:crazy-noodles": {
+  "checked": 1798198832,
+  "lat": null
+ },
+ "ahmedabad:dheemi-aanch": {
+  "checked": 1798198832,
+  "lat": null
+ },
+ "ahmedabad:diya": {
+  "checked": 1798198832,
+  "lat": null
+ },
+ "ahmedabad:eat-punjab": {
+  "checked": 1798198832,
+  "lat": null
+ },
+ "ahmedabad:falguni-gruh-udhyog": {
+  "checked": 1798198832,
+  "lat": null
+ },
+ "ahmedabad:fayrouz": {
+  "checked": 1798198832,
+  "lat": null
+ },
+ "ahmedabad:food-station": {
+  "checked": 1798198832,
+  "lat": null
+ },
+ "ahmedabad:gajanand-pauva-house": {
+  "checked": 1798198844,
+  "lat": 23.0371776,
+  "lon": 72.5291086,
+  "osm_name": "Gajanand Pauva House",
+  "osm_url": "https://www.openstreetmap.org/node/9296316189"
+ },
+ "ahmedabad:gwalia-sweets-and-fast-food": {
+  "checked": 1798198832,
+  "lat": null
+ },
+ "ahmedabad:hyderabadi-hut": {
+  "checked": 1798198832,
+  "lat": null
+ },
+ "ahmedabad:iscon-gathiya": {
+  "checked": 1798198832,
+  "lat": null
+ },
+ "ahmedabad:itc-narmada": {
+  "checked": 1798198832,
+  "lat": null
+ },
+ "ahmedabad:jalaram-paratha-house": {
+  "checked": 1798198832,
+  "lat": null
+ },
+ "ahmedabad:jamo": {
+  "checked": 1798198832,
+  "lat": null
+ },
+ "ahmedabad:kesar-foods": {
+  "checked": 1798198832,
+  "lat": null
+ },
+ "ahmedabad:leela": {
+  "checked": 1798198858,
+  "lat": 23.0407863,
+  "lon": 72.5275081,
+  "osm_name": "leela sandwich",
+  "osm_url": "https://www.openstreetmap.org/node/10750415885"
+ },
+ "ahmedabad:legends-of-punjab": {
+  "checked": 1798198832,
+  "lat": null
+ },
+ "ahmedabad:lijjat": {
+  "checked": 1798198832,
+  "lat": null
+ },
+ "ahmedabad:lithosphere": {
+  "checked": 1798198832,
+  "lat": null
+ },
+ "ahmedabad:magic-chicken": {
+  "checked": 1798198832,
+  "lat": null
+ },
+ "ahmedabad:maison-27": {
+  "checked": 1798198832,
+  "lat": null
+ },
+ "ahmedabad:manek-chowk": {
+  "checked": 1798198832,
+  "lat": null
+ },
+ "ahmedabad:mehfil": {
+  "checked": 1798198832,
+  "lat": null
+ },
+ "ahmedabad:mirch-masala": {
+  "checked": 1798198832,
+  "lat": null
+ },
+ "ahmedabad:moti-mahal": {
+  "checked": 1798198832,
+  "lat": null
+ },
+ "ahmedabad:patang": {
+  "checked": 1798198854,
+  "lat": 23.0263605,
+  "lon": 72.5721733,
+  "osm_name": "Patang - The Revolving Restaurant",
+  "osm_url": "https://www.openstreetmap.org/way/85209894"
+ },
+ "ahmedabad:pepito": {
+  "checked": 1798198832,
+  "lat": null
+ },
+ "ahmedabad:pihu-baug": {
+  "checked": 1798198832,
+  "lat": null
+ },
+ "ahmedabad:pleasure-trove": {
+  "checked": 1798198832,
+  "lat": null
+ },
+ "ahmedabad:punjab-grill": {
+  "checked": 1798198832,
+  "lat": null
+ },
+ "ahmedabad:rameshwaram-cafe": {
+  "checked": 1798198832,
+  "lat": null
+ },
+ "ahmedabad:rasila": {
+  "checked": 1798198832,
+  "lat": null
+ },
+ "ahmedabad:sahtain": {
+  "checked": 1798198832,
+  "lat": null
+ },
+ "ahmedabad:saladific": {
+  "checked": 1798198832,
+  "lat": null
+ },
+ "ahmedabad:sandwichworkz": {
+  "checked": 1798198832,
+  "lat": null
+ },
+ "ahmedabad:sea-salt-cafe": {
+  "checked": 1798198832,
+  "lat": null
+ },
+ "ahmedabad:simran-farm": {
+  "checked": 1798198832,
+  "lat": null
+ },
+ "ahmedabad:swati-snacks": {
+  "checked": 1798198908,
+  "lat": 23.0244466,
+  "lon": 72.5589826,
+  "osm_name": "Swati Snacks",
+  "osm_url": "https://www.openstreetmap.org/node/8548483880"
+ },
+ "ahmedabad:the-rock": {
+  "checked": 1798198832,
+  "lat": null
+ },
+ "ahmedabad:the-sixth-sense": {
+  "checked": 1798198832,
+  "lat": null
+ },
+ "ahmedabad:theobroma": {
+  "checked": 1798198832,
+  "lat": null
+ },
+ "ahmedabad:topaz": {
+  "checked": 1798198832,
+  "lat": null
+ },
+ "ahmedabad:toroni": {
+  "checked": 1798198832,
+  "lat": null
+ },
+ "ahmedabad:uboat": {
+  "checked": 1798198832,
+  "lat": null
+ },
+ "ahmedabad:upper-crust": {
+  "checked": 1798198853,
+  "lat": 23.0410843,
+  "lon": 72.5269296,
+  "osm_name": "Upper crust cafe",
+  "osm_url": "https://www.openstreetmap.org/way/367198356"
+ },
  "bangalore:a2b": {
   "checked": 1798193560,
   "lat": 12.9244351,
@@ -890,6 +1124,9 @@
   "lon": 80.225507,
   "osm_name": "Zaitoon",
   "osm_url": "https://www.openstreetmap.org/node/3961459333"
+ },
+ "city:ahmedabad": {
+  "viewbox": "72.4200568,23.1815374,72.7400568,22.8615374"
  },
  "city:bangalore": {
   "viewbox": "77.4598797,13.1426196,77.7840639,12.8334905"
