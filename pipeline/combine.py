@@ -29,6 +29,9 @@ RECENT_DAYS = 180
 MIN_VOTERS = 2
 PRIOR = 3              # how hard few-vote places are pulled towards zero
 TOP_PLACES = 80
+# Rankings that use only comments from a recent window, next to the all-time one.
+PERIODS = [("month", 30), ("3months", 90), ("year", 365)]
+PERIOD_TOP = 40
 QUOTES_PER_PLACE = 4
 VALUE = {"positive": 1.0, "mixed": 0.25, "negative": -1.0}
 PRICE_SIGN = {"cheap": "₹", "mid": "₹₹", "pricey": "₹₹₹"}
@@ -241,6 +244,10 @@ def combine(mentions: list[dict], names: dict, dish_map: dict, city: dict, stats
                       key=lambda p: (p["recent_people"] / p["people"], p["recent_people"]), reverse=True)[:6]
     worse = [p for p in ranked if p["trend"] == "worse"][:6]
 
+    closed_ids = {p["id"] for p in places if p["closed"]}
+    periods = {key: period_ranking(mentions, names, dish_map, city, now, geocode, days, closed_ids)
+               for key, days in PERIODS}
+
     return {
         "slug": city["slug"],
         "name": city["name"],
@@ -255,4 +262,21 @@ def combine(mentions: list[dict], names: dict, dish_map: dict, city: dict, stats
         "worse": [p["id"] for p in worse],
         "dishes": dish_rankings(grouped, ranked_ids, now),
         "categories": [c for c, _ in Counter(p["category"] for p in ranked).most_common()],
+        "periods": periods,
     }
+
+
+def period_ranking(mentions, names, dish_map, city, now, geocode, days, closed_ids) -> dict:
+    """Rank places from only the comments of the last `days` days (quotes come from that window too).
+    Places reported closed overall stay out."""
+    recent = [m for m in mentions if now - m["created_utc"] <= days * 86400]
+    places = []
+    for pid, ms in resolve(recent, names, dish_map).items():
+        if pid in closed_ids or len({m["author"] for m in ms}) < MIN_VOTERS:
+            continue
+        places.append(build_place(pid, names["places"][pid]["name"], ms, city["name"], now,
+                                  geocode.get(f"{city['slug']}:{pid}")))
+    ranked = sorted([p for p in places if p["score"] > 0], key=lambda p: p["score"], reverse=True)[:PERIOD_TOP]
+    for i, p in enumerate(ranked, 1):
+        p["rank"] = i
+    return {"days": days, "people": len({m["author"] for m in recent}), "mentions": len(recent), "places": ranked}

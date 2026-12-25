@@ -64,6 +64,18 @@ a { color: inherit; }
     mask-image: linear-gradient(90deg, transparent 0, #000 16px, #000 calc(100% - 24px), transparent); }
   .chip-row::-webkit-scrollbar { display: none; }
 }
+/* segmented control for the time period */
+.seg { display: inline-flex; flex-wrap: wrap; gap: 4px; padding: 4px; border-radius: 999px; background: var(--card);
+  justify-self: start; max-width: 100%; }
+.seg button { font: inherit; font-size: 14px; font-weight: 500; cursor: pointer; border: 0; background: transparent;
+  color: var(--ink); padding: 7px 14px; border-radius: 999px; white-space: nowrap;
+  transition: background 300ms var(--ease), color 300ms var(--ease); }
+.seg button:hover { background: var(--oat); }
+.seg button[aria-pressed="true"] { background: var(--terracotta); color: #fff8ee; }
+@media (max-width: 767px) {
+  .seg { display: grid; grid-template-columns: repeat(4, 1fr); justify-self: stretch; }
+  .seg button { padding: 8px 4px; font-size: 13px; }
+}
 .chip:hover { border-color: var(--ink); }
 .chip[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: var(--sand); }
 
@@ -105,7 +117,7 @@ a { color: inherit; }
 .breathe { animation: breathe 4.5s var(--ease) infinite; transform-origin: center; }
 @media (prefers-reduced-motion: reduce) {
   .breathe { animation: none; }
-  .card, .chip, .tab { transition: none; }
+  .card, .chip, .tab, .seg button { transition: none; }
 }
 
 @keyframes rise { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }

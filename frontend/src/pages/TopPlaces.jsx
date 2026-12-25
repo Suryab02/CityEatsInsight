@@ -6,6 +6,14 @@ import Quote from "../components/Quote";
 import { plural } from "../data";
 
 const PRICES = ["₹", "₹₹", "₹₹₹"];
+// "" is all time; the rest are rankings built only from comments in that window
+const PERIODS = [
+  ["", "All time"],
+  ["year", "1 year"],
+  ["3months", "3 months"],
+  ["month", "1 month"],
+];
+const PERIOD_PHRASE = { year: "the past year", "3months": "the past 3 months", month: "the past month" };
 const PRICE_LABEL = { "₹": "Budget", "₹₹": "Mid-range", "₹₹₹": "Pricey" };
 
 function matches(place, q) {
@@ -29,6 +37,9 @@ export default function TopPlaces() {
   const [params, setParams] = useSearchParams();
   const [openId, setOpenId] = useState(params.get("open"));
 
+  const periodKey = data.periods?.[params.get("period")] ? params.get("period") : "";
+  const period = periodKey ? data.periods[periodKey] : null;
+  const pool = period ? period.places : data.places;
   const category = params.get("category") || "";
   const price = params.get("price") || "";
   const q = (params.get("q") || "").trim().toLowerCase();
@@ -42,12 +53,13 @@ export default function TopPlaces() {
   };
 
   const places = useMemo(
-    () => data.places.filter((p) => (!category || p.category === category) && (!price || p.price === price) && matches(p, q)),
-    [data, category, price, q]
+    () => pool.filter((p) => (!category || p.category === category) && (!price || p.price === price) && matches(p, q)),
+    [pool, category, price, q]
   );
   const byId = useMemo(() => Object.fromEntries(data.places.map((p) => [p.id, p])), [data]);
   const pricesPresent = PRICES.filter((p) => data.places.some((x) => x.price === p));
 
+  const clearFilters = () => setParams(periodKey ? { period: periodKey } : {}, { replace: true });
   const jumpTo = (id) => {
     setParams({}, { replace: true });
     setOpenId(id);
@@ -63,6 +75,28 @@ export default function TopPlaces() {
     <div className="grid gap-10 lg:grid-cols-12">
       <section className="lg:col-span-8">
         <div className="grid gap-4 mb-6">
+          {data.periods && (
+            <div className="grid gap-2">
+              <div className="seg" role="group" aria-label="Time period">
+                {PERIODS.map(([key, label]) => (
+                  <button key={key || "all"} aria-pressed={periodKey === key} onClick={() => setParam("period", key)}>
+                    {label}
+                  </button>
+                ))}
+              </div>
+              <p className="text-sm muted m-0">
+                {period ? (
+                  <>
+                    Top {plural(period.places.length, "place")} from what{" "}
+                    <span className="num">{plural(period.people, "person", "people")}</span> said in {PERIOD_PHRASE[periodKey]}.
+                    {period.places.length < 10 && " Fewer people have posted in this window, so the list is short."}
+                  </>
+                ) : (
+                  <>Every comment counts, with recent ones weighing more.</>
+                )}
+              </p>
+            </div>
+          )}
           <label className="relative block">
             <Search size={18} className="absolute left-4 top-1/2 -translate-y-1/2 muted" aria-hidden />
             <input
@@ -74,7 +108,7 @@ export default function TopPlaces() {
             />
           </label>
           <div className="chip-row flex gap-2 md:flex-wrap" role="group" aria-label="Filters">
-            <button className="chip" aria-pressed={!category && !price} onClick={() => setParams({}, { replace: true })}>
+            <button className="chip" aria-pressed={!category && !price} onClick={clearFilters}>
               All
             </button>
             {data.categories.map((c) => (
@@ -98,8 +132,14 @@ export default function TopPlaces() {
 
         {places.length === 0 ? (
           <p className="card p-6">
-            No places match.{" "}
-            <button className="plain-btn link" onClick={() => setParams({}, { replace: true })}>Clear filters</button>
+            {period && period.places.length === 0 ? (
+              <>Not enough people have posted in {PERIOD_PHRASE[periodKey]} to rank places yet. </>
+            ) : (
+              <>No places match. </>
+            )}
+            <button className="plain-btn link" onClick={() => setParams({}, { replace: true })}>
+              {period && period.places.length === 0 ? "Show all time" : "Clear filters"}
+            </button>
           </p>
         ) : (
           <ol className="grid gap-4 p-0 m-0 list-none">
