@@ -75,9 +75,6 @@
   "amritsar-haveli": {
    "name": "Amritsar Haveli"
   },
-  "amritsari-aangan": {
-   "name": "Amritsari aangan"
-  },
   "amritsari-angan": {
    "name": "Amritsari Angan"
   },
@@ -218,9 +215,6 @@
   },
   "blue-sea": {
    "name": "Blue Sea"
-  },
-  "blue-sea-restaurant": {
-   "name": "Blue Sea Restaurant"
   },
   "blue-tokai": {
    "name": "Blue Tokai"
@@ -474,9 +468,6 @@
   "gokul-chaat": {
    "name": "Gokul Chaat"
   },
-  "gokul-chat": {
-   "name": "Gokul chat"
-  },
   "gol-bungalow": {
    "name": "Gol Bungalow"
   },
@@ -681,9 +672,6 @@
   "kanchi-cafe": {
    "name": "Kanchi Cafe"
   },
-  "kapoor-cafe": {
-   "name": "Kapoor Cafe"
-  },
   "kapoors-cafe": {
    "name": "Kapoor's Cafe"
   },
@@ -873,9 +861,6 @@
   "merigold": {
    "name": "Merigold"
   },
-  "mh-shawarma-point": {
-   "name": "MH Shawarma Point"
-  },
   "mi-pizza": {
    "name": "MI Pizza"
   },
@@ -963,14 +948,8 @@
   "naturals": {
    "name": "Naturals"
   },
-  "nawaabs": {
-   "name": "Nawaab's"
-  },
   "nawabs": {
    "name": "Nawabs"
-  },
-  "nawabs-kitchen": {
-   "name": "Nawabs Kitchen"
   },
   "new-limra-hotel": {
    "name": "New Limra Hotel"
@@ -1341,9 +1320,6 @@
   "sri-sangam-dhaba-exclusive": {
    "name": "Sri Sangam Dhaba Exclusive"
   },
-  "srikanya": {
-   "name": "Srikanya"
-  },
   "starbucks": {
    "name": "Starbucks"
   },
@@ -1440,14 +1416,8 @@
   "thangedu": {
    "name": "Thangedu"
   },
-  "the-exotic-shawarma": {
-   "name": "The Exotic Shawarma"
-  },
   "the-good-spot": {
    "name": "The Good Spot"
-  },
-  "the-jewel-of-nizam": {
-   "name": "The Jewel of Nizam"
   },
   "the-only-tiramisu": {
    "name": "The Only Tiramisu"
@@ -1550,9 +1520,6 @@
   },
   "vedham": {
    "name": "Vedham"
-  },
-  "veer-ji-ka-dhaba": {
-   "name": "Veer ji ka dhaba"
   },
   "veerji-ka-dhaba": {
    "name": "Veerji Ka Dhaba"
@@ -1989,7 +1956,7 @@
   },
   "blue sea restaurant": {
    "branch": "",
-   "place": "blue-sea-restaurant"
+   "place": "blue-sea"
   },
   "blue tokai": {
    "branch": "",
@@ -3129,7 +3096,7 @@
   },
   "mh shawarma point": {
    "branch": "",
-   "place": "mh-shawarma-point"
+   "place": "m-h-shawarma"
   },
   "mi pizza": {
    "branch": "Hitech City",
@@ -3329,7 +3296,7 @@
   },
   "nawabs kitchen": {
    "branch": "RTC X roads",
-   "place": "nawabs-kitchen"
+   "place": "nawabs"
   },
   "nayaab": {
    "branch": "Madina, old city",
@@ -4277,7 +4244,7 @@
   },
   "the exotic shawarma": {
    "branch": "Sainikpuri",
-   "place": "the-exotic-shawarma"
+   "place": "exotic-shawarma"
   },
   "the good spot": {
    "branch": "",
@@ -4285,7 +4252,7 @@
   },
   "the jewel of nizam": {
    "branch": "",
-   "place": "the-jewel-of-nizam"
+   "place": "jewel-of-nizam"
   },
   "the only tiramisu": {
    "branch": "",
