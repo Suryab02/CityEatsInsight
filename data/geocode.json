@@ -1140,6 +1140,9 @@
  "city:hyderabad": {
   "viewbox": "78.2387067,17.5608321,78.6223912,17.2916377"
  },
+ "city:jaipur": {
+  "viewbox": "75.6589817,27.0754576,75.9789817,26.7554576"
+ },
  "city:kochi": {
   "viewbox": "76.0844378,10.1279032,76.4044378,9.8079032"
  },
@@ -2037,6 +2040,117 @@
   "lon": 78.561975,
   "osm_name": "Zam Zam",
   "osm_url": "https://www.openstreetmap.org/node/9369819268"
+ },
+ "jaipur:aunty-ki-bakery": {
+  "checked": 1798200923,
+  "lat": null
+ },
+ "jaipur:bakewell": {
+  "checked": 1798200923,
+  "lat": null
+ },
+ "jaipur:banna-ji-coffee-shop": {
+  "checked": 1798200923,
+  "lat": null
+ },
+ "jaipur:chotu-tea-stall": {
+  "checked": 1798200923,
+  "lat": null
+ },
+ "jaipur:curious-life": {
+  "checked": 1798200951,
+  "lat": 26.9042168,
+  "lon": 75.7969605,
+  "osm_name": "Curious Life Coffee Roasters",
+  "osm_url": "https://www.openstreetmap.org/node/5422169221"
+ },
+ "jaipur:doppler": {
+  "checked": 1798200923,
+  "lat": null
+ },
+ "jaipur:fort": {
+  "checked": 1798200923,
+  "lat": null
+ },
+ "jaipur:half-light": {
+  "checked": 1798200962,
+  "lat": 26.9073874,
+  "lon": 75.7954138,
+  "osm_name": "Half Light Coffee Roasters",
+  "osm_url": "https://www.openstreetmap.org/node/11260402237"
+ },
+ "jaipur:how-sweet": {
+  "checked": 1798200923,
+  "lat": null
+ },
+ "jaipur:jacobs": {
+  "checked": 1798200923,
+  "lat": null
+ },
+ "jaipur:kaefin": {
+  "checked": 1798200923,
+  "lat": null
+ },
+ "jaipur:khushaal-bakery": {
+  "checked": 1798200923,
+  "lat": null
+ },
+ "jaipur:khushal-bakery": {
+  "checked": 1798200923,
+  "lat": null
+ },
+ "jaipur:krishna-bakery": {
+  "checked": 1798200923,
+  "lat": null
+ },
+ "jaipur:mayanagri": {
+  "checked": 1798200923,
+  "lat": null
+ },
+ "jaipur:native": {
+  "checked": 1798200923,
+  "lat": null
+ },
+ "jaipur:nola": {
+  "checked": 1798200923,
+  "lat": null
+ },
+ "jaipur:pandit-pav-bhaji": {
+  "checked": 1798200923,
+  "lat": null
+ },
+ "jaipur:primitive": {
+  "checked": 1798200923,
+  "lat": null
+ },
+ "jaipur:rawat": {
+  "checked": 1798200963,
+  "lat": 26.9932521,
+  "lon": 75.8753694,
+  "osm_name": "Rawat (very good little Dabha)",
+  "osm_url": "https://www.openstreetmap.org/node/7041300286"
+ },
+ "jaipur:royal-bakery": {
+  "checked": 1798200934,
+  "lat": 26.9104383,
+  "lon": 75.7440869,
+  "osm_name": "Royal Bakery",
+  "osm_url": "https://www.openstreetmap.org/node/6976031040"
+ },
+ "jaipur:samrat": {
+  "checked": 1798200946,
+  "lat": 26.921071,
+  "lon": 75.822143,
+  "osm_name": "Samrat street food",
+  "osm_url": "https://www.openstreetmap.org/node/7159785285"
+ },
+ "jaipur:shiv-shakti-bakers": {
+  "checked": 1798200923,
+  "lat": null
+ },
+ "jaipur:shivshakti": {
+  "checked": 1798200923,
+  "lat": null
  },
  "kochi:ajwa": {
   "checked": 1798199571,
