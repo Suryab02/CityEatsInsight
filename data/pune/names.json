@@ -342,9 +342,6 @@
   "garden-vada-pav": {
    "name": "Garden vada pav"
   },
-  "garden-vadapav": {
-   "name": "Garden Vadapav"
-  },
   "garva-biryani": {
    "name": "Garva Biryani"
   },
@@ -1573,7 +1570,7 @@
   },
   "garden vadapav": {
    "branch": "",
-   "place": "garden-vadapav"
+   "place": "garden-vada-pav"
   },
   "garva biryani": {
    "branch": "",
