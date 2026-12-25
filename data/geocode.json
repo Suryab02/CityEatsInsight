@@ -1,0 +1,421 @@
+{
+ "city:hyderabad": {
+  "viewbox": "78.2387067,17.5608321,78.6223912,17.2916377"
+ },
+ "hyderabad:5th-avenue-bakery": {
+  "checked": 1798189984,
+  "lat": 17.4875191,
+  "lon": 78.5427047,
+  "osm_name": "5th Avenue bakery",
+  "osm_url": "https://www.openstreetmap.org/way/355990071"
+ },
+ "hyderabad:7-sisters": {
+  "checked": 1798189861,
+  "lat": null
+ },
+ "hyderabad:al-taza": {
+  "checked": 1798189861,
+  "lat": null
+ },
+ "hyderabad:ala-liberty": {
+  "checked": 1798189861,
+  "lat": null
+ },
+ "hyderabad:amritsar-haveli": {
+  "checked": 1798189861,
+  "lat": null
+ },
+ "hyderabad:amritsari-angan": {
+  "checked": 1798189861,
+  "lat": null
+ },
+ "hyderabad:amul": {
+  "checked": 1798189924,
+  "lat": 17.538414,
+  "lon": 78.3849759,
+  "osm_name": "Amul",
+  "osm_url": "https://www.openstreetmap.org/node/1814711177"
+ },
+ "hyderabad:anand-tiffins": {
+  "checked": 1798189967,
+  "lat": 17.3681913,
+  "lon": 78.5250083,
+  "osm_name": "Anand Tiffins",
+  "osm_url": "https://www.openstreetmap.org/node/6390338960"
+ },
+ "hyderabad:apsara": {
+  "checked": 1798189861,
+  "lat": null
+ },
+ "hyderabad:arun": {
+  "checked": 1798189861,
+  "lat": null
+ },
+ "hyderabad:bawarchi": {
+  "checked": 1798190002,
+  "lat": 17.4412995,
+  "lon": 78.3592889,
+  "osm_name": "Bawarchi",
+  "osm_url": "https://www.openstreetmap.org/way/466872240"
+ },
+ "hyderabad:bikanervala": {
+  "checked": 1798189900,
+  "lat": 17.410736,
+  "lon": 78.4497929,
+  "osm_name": "Bikanervala",
+  "osm_url": "https://www.openstreetmap.org/node/704475632"
+ },
+ "hyderabad:blue-tokai": {
+  "checked": 1798189953,
+  "lat": 17.4676974,
+  "lon": 78.3352922,
+  "osm_name": "Blue Tokai",
+  "osm_url": "https://www.openstreetmap.org/node/14455071693"
+ },
+ "hyderabad:burma-burma": {
+  "checked": 1798189861,
+  "lat": null
+ },
+ "hyderabad:celeste": {
+  "checked": 1798189861,
+  "lat": null
+ },
+ "hyderabad:chaitanya-food-court": {
+  "checked": 1798189955,
+  "lat": 17.485156,
+  "lon": 78.3905902,
+  "osm_name": "Chaitanya Food Court",
+  "osm_url": "https://www.openstreetmap.org/way/332095970"
+ },
+ "hyderabad:chutneys": {
+  "checked": 1798189926,
+  "lat": 17.4963463,
+  "lon": 78.3968413,
+  "osm_name": "Chutneys",
+  "osm_url": "https://www.openstreetmap.org/way/331633267"
+ },
+ "hyderabad:cream-centre": {
+  "checked": 1798189861,
+  "lat": null
+ },
+ "hyderabad:gaurangs-kitchen": {
+  "checked": 1798189861,
+  "lat": null
+ },
+ "hyderabad:grand-hotel": {
+  "checked": 1798189892,
+  "lat": 17.4767264,
+  "lon": 78.5639573,
+  "osm_name": "Hotel Swagath grand",
+  "osm_url": "https://www.openstreetmap.org/node/12538926485"
+ },
+ "hyderabad:green-park": {
+  "checked": 1798189861,
+  "lat": null
+ },
+ "hyderabad:gudgudee": {
+  "checked": 1798189861,
+  "lat": null
+ },
+ "hyderabad:hanok": {
+  "checked": 1798189861,
+  "lat": null
+ },
+ "hyderabad:hibachi": {
+  "checked": 1798189861,
+  "lat": null
+ },
+ "hyderabad:hillstar": {
+  "checked": 1798189861,
+  "lat": null
+ },
+ "hyderabad:huber-&-holly": {
+  "checked": 1798189861,
+  "lat": null
+ },
+ "hyderabad:ibaco": {
+  "checked": 1798189963,
+  "lat": 17.4974576,
+  "lon": 78.3358977,
+  "osm_name": "Ibaco",
+  "osm_url": "https://www.openstreetmap.org/node/6651444886"
+ },
+ "hyderabad:iguru": {
+  "checked": 1798189950,
+  "lat": 17.4181368,
+  "lon": 78.3752194,
+  "osm_name": "IGURU",
+  "osm_url": "https://www.openstreetmap.org/node/13123278412"
+ },
+ "hyderabad:ishtaa": {
+  "checked": 1798189861,
+  "lat": null
+ },
+ "hyderabad:itlu": {
+  "checked": 1798189861,
+  "lat": null
+ },
+ "hyderabad:izumi": {
+  "checked": 1798189861,
+  "lat": null
+ },
+ "hyderabad:kakatiya-mess": {
+  "checked": 1798189889,
+  "lat": 17.4333993,
+  "lon": 78.4471765,
+  "osm_name": "Kakatiya Mess- Take Away",
+  "osm_url": "https://www.openstreetmap.org/node/10280159809"
+ },
+ "hyderabad:kake-di-hatti": {
+  "checked": 1798189861,
+  "lat": null
+ },
+ "hyderabad:kamat": {
+  "checked": 1798189885,
+  "lat": 17.4042686,
+  "lon": 78.4673927,
+  "osm_name": "Hotel Kamat",
+  "osm_url": "https://www.openstreetmap.org/way/627094419"
+ },
+ "hyderabad:kami": {
+  "checked": 1798189861,
+  "lat": null
+ },
+ "hyderabad:kapoors-cafe": {
+  "checked": 1798189861,
+  "lat": null
+ },
+ "hyderabad:ko-ko-kai": {
+  "checked": 1798189861,
+  "lat": null
+ },
+ "hyderabad:little-italy": {
+  "checked": 1798190003,
+  "lat": 17.4160322,
+  "lon": 78.4168158,
+  "osm_name": "Little Italy",
+  "osm_url": "https://www.openstreetmap.org/node/3638711628"
+ },
+ "hyderabad:madhushala": {
+  "checked": 1798189990,
+  "lat": 17.429919,
+  "lon": 78.4317213,
+  "osm_name": "Madhushala",
+  "osm_url": "https://www.openstreetmap.org/way/340235296"
+ },
+ "hyderabad:masala-republic": {
+  "checked": 1798189861,
+  "lat": null
+ },
+ "hyderabad:midori": {
+  "checked": 1798189861,
+  "lat": null
+ },
+ "hyderabad:milano-ice-cream": {
+  "checked": 1798189994,
+  "lat": 17.426585,
+  "lon": 78.4072634,
+  "osm_name": "Milano Ice cream, Jublee Hills",
+  "osm_url": "https://www.openstreetmap.org/node/14143947801"
+ },
+ "hyderabad:minerva": {
+  "checked": 1798189918,
+  "lat": 17.4013136,
+  "lon": 78.4853821,
+  "osm_name": "Minerva Coffee House",
+  "osm_url": "https://www.openstreetmap.org/node/613410619"
+ },
+ "hyderabad:mireil": {
+  "checked": 1798189861,
+  "lat": null
+ },
+ "hyderabad:naanis": {
+  "checked": 1798189861,
+  "lat": null
+ },
+ "hyderabad:naintara": {
+  "checked": 1798189861,
+  "lat": null
+ },
+ "hyderabad:nanking": {
+  "checked": 1798189906,
+  "lat": 17.4421971,
+  "lon": 78.4903362,
+  "osm_name": "Nanking",
+  "osm_url": "https://www.openstreetmap.org/node/889676523"
+ },
+ "hyderabad:nattu-kitchen-and-bar": {
+  "checked": 1798189861,
+  "lat": null
+ },
+ "hyderabad:naturals": {
+  "checked": 1798189896,
+  "lat": 17.438569,
+  "lon": 78.3992127,
+  "osm_name": "Naturals",
+  "osm_url": "https://www.openstreetmap.org/node/5215853462"
+ },
+ "hyderabad:nawabs": {
+  "checked": 1798189869,
+  "lat": 17.5428942,
+  "lon": 78.4921156,
+  "osm_name": "nawabs dine",
+  "osm_url": "https://www.openstreetmap.org/node/7244059226"
+ },
+ "hyderabad:niagra": {
+  "checked": 1798189861,
+  "lat": null
+ },
+ "hyderabad:niloufer": {
+  "checked": 1798189883,
+  "lat": 17.4342994,
+  "lon": 78.3770261,
+  "osm_name": "Niloufer",
+  "osm_url": "https://www.openstreetmap.org/node/13906515288"
+ },
+ "hyderabad:nove": {
+  "checked": 1798189861,
+  "lat": null
+ },
+ "hyderabad:ohris": {
+  "checked": 1798189915,
+  "lat": 17.4083441,
+  "lon": 78.4390226,
+  "osm_name": "Ohris",
+  "osm_url": "https://www.openstreetmap.org/node/2352108916"
+ },
+ "hyderabad:oye-kake": {
+  "checked": 1798189861,
+  "lat": null
+ },
+ "hyderabad:panchakattu-dosa": {
+  "checked": 1798189861,
+  "lat": null
+ },
+ "hyderabad:pancharatan": {
+  "checked": 1798189861,
+  "lat": null
+ },
+ "hyderabad:parampara": {
+  "checked": 1798189861,
+  "lat": null
+ },
+ "hyderabad:peni": {
+  "checked": 1798189861,
+  "lat": null
+ },
+ "hyderabad:pista-house": {
+  "checked": 1798189863,
+  "lat": 17.356383,
+  "lon": 78.4734859,
+  "osm_name": "Pista House",
+  "osm_url": "https://www.openstreetmap.org/node/8978050171"
+ },
+ "hyderabad:ps-cheese": {
+  "checked": 1798189861,
+  "lat": null
+ },
+ "hyderabad:rameshwaram-cafe": {
+  "checked": 1798189910,
+  "lat": 17.4474941,
+  "lon": 78.3861532,
+  "osm_name": "The Rameshwaram Cafe",
+  "osm_url": "https://www.openstreetmap.org/way/744820578"
+ },
+ "hyderabad:rayalaseema-ruchulu": {
+  "checked": 1798189928,
+  "lat": 17.4466084,
+  "lon": 78.38426,
+  "osm_name": "Rayalaseema Ruchulu",
+  "osm_url": "https://www.openstreetmap.org/node/5970759667"
+ },
+ "hyderabad:sarvi": {
+  "checked": 1798189886,
+  "lat": 17.4129094,
+  "lon": 78.4497861,
+  "osm_name": "Sarvi Restaurant",
+  "osm_url": "https://www.openstreetmap.org/node/13536807336"
+ },
+ "hyderabad:sattvam": {
+  "checked": 1798189861,
+  "lat": null
+ },
+ "hyderabad:shoyu": {
+  "checked": 1798189861,
+  "lat": null
+ },
+ "hyderabad:sorrel": {
+  "checked": 1798189861,
+  "lat": null
+ },
+ "hyderabad:spice-6": {
+  "checked": 1798189987,
+  "lat": 17.4865376,
+  "lon": 78.3911763,
+  "osm_name": "rv spice",
+  "osm_url": "https://www.openstreetmap.org/node/7246517950"
+ },
+ "hyderabad:spicy-venue": {
+  "checked": 1798189970,
+  "lat": 17.4350835,
+  "lon": 78.4109333,
+  "osm_name": "The Spicy Venue",
+  "osm_url": "https://www.openstreetmap.org/way/356287939"
+ },
+ "hyderabad:sri-kanya": {
+  "checked": 1798189939,
+  "lat": 17.4296516,
+  "lon": 78.4554308,
+  "osm_name": "Sri Kanya Comfort",
+  "osm_url": "https://www.openstreetmap.org/node/6771713700"
+ },
+ "hyderabad:swaad-of-south": {
+  "checked": 1798189861,
+  "lat": null
+ },
+ "hyderabad:sweekar": {
+  "checked": 1798189919,
+  "lat": 17.3901808,
+  "lon": 78.4908195,
+  "osm_name": "Sweekar",
+  "osm_url": "https://www.openstreetmap.org/node/4980149821"
+ },
+ "hyderabad:tahinah": {
+  "checked": 1798189861,
+  "lat": null
+ },
+ "hyderabad:taj-mahal": {
+  "checked": 1798189861,
+  "lat": null
+ },
+ "hyderabad:tatva": {
+  "checked": 1798189861,
+  "lat": null
+ },
+ "hyderabad:true-black": {
+  "checked": 1798189879,
+  "lat": 17.414278,
+  "lon": 78.4080205,
+  "osm_name": "True Black Filmnagar",
+  "osm_url": "https://www.openstreetmap.org/node/14253889909"
+ },
+ "hyderabad:udan-yatri-cafe": {
+  "checked": 1798189861,
+  "lat": null
+ },
+ "hyderabad:vedham": {
+  "checked": 1798189861,
+  "lat": null
+ },
+ "hyderabad:veg-park": {
+  "checked": 1798189861,
+  "lat": null
+ },
+ "hyderabad:zam-zam": {
+  "checked": 1798189978,
+  "lat": 17.4652555,
+  "lon": 78.561975,
+  "osm_name": "Zam Zam",
+  "osm_url": "https://www.openstreetmap.org/node/9369819268"
+ }
+}
