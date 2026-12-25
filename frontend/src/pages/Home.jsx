@@ -39,7 +39,7 @@ export default function Home() {
         {loading && <p className="muted">Loading…</p>}
         {(error || (data && data.cities.length === 0)) && (
           <p className="card p-6">
-            No cities have been built yet. Run <code>python -m pipeline.run hyderabad</code> to build one.
+            The first city rankings are being prepared from Reddit right now. Check back soon.
           </p>
         )}
         {data && data.cities.length > 0 && cities.length === 0 && <p className="muted">No city matches “{query}”.</p>}
