@@ -903,6 +903,9 @@
  "city:hyderabad": {
   "viewbox": "78.2387067,17.5608321,78.6223912,17.2916377"
  },
+ "city:mumbai": {
+  "viewbox": "72.7760124,19.2694771,72.9817485,18.8921596"
+ },
  "city:pune": {
   "viewbox": "73.6945071,18.6813738,74.0145071,18.3613738"
  },
@@ -1791,6 +1794,467 @@
   "lon": 78.561975,
   "osm_name": "Zam Zam",
   "osm_url": "https://www.openstreetmap.org/node/9369819268"
+ },
+ "mumbai:aadeshwari": {
+  "checked": 1798195875,
+  "lat": null
+ },
+ "mumbai:americano": {
+  "checked": 1798195875,
+  "lat": null
+ },
+ "mumbai:anand-bhavan": {
+  "checked": 1798195954,
+  "lat": 18.9379302,
+  "lon": 72.8369057,
+  "osm_name": "Anand Bhavan",
+  "osm_url": "https://www.openstreetmap.org/node/6451269285"
+ },
+ "mumbai:arya-bhavan": {
+  "checked": 1798195875,
+  "lat": null
+ },
+ "mumbai:ashok-vada-pav": {
+  "checked": 1798195980,
+  "lat": 19.0205197,
+  "lon": 72.8313766,
+  "osm_name": "Ashok Vada Pav",
+  "osm_url": "https://www.openstreetmap.org/node/5209809870"
+ },
+ "mumbai:avatara": {
+  "checked": 1798195875,
+  "lat": null
+ },
+ "mumbai:balaji-bar": {
+  "checked": 1798195875,
+  "lat": null
+ },
+ "mumbai:banana-leaf": {
+  "checked": 1798195973,
+  "lat": 19.1750671,
+  "lon": 72.9433358,
+  "osm_name": "Banana Leaf",
+  "osm_url": "https://www.openstreetmap.org/node/13760642220"
+ },
+ "mumbai:bayroute": {
+  "checked": 1798195985,
+  "lat": 19.1202451,
+  "lon": 72.9070339,
+  "osm_name": "Bayroute",
+  "osm_url": "https://www.openstreetmap.org/node/14039199673"
+ },
+ "mumbai:bayview-cafe": {
+  "checked": 1798195875,
+  "lat": null
+ },
+ "mumbai:blondie": {
+  "checked": 1798195875,
+  "lat": null
+ },
+ "mumbai:bokka": {
+  "checked": 1798195909,
+  "lat": 19.0656452,
+  "lon": 72.8308365,
+  "osm_name": "Bokka Coffee",
+  "osm_url": "https://www.openstreetmap.org/node/13335658515"
+ },
+ "mumbai:boojee": {
+  "checked": 1798195961,
+  "lat": 19.0606201,
+  "lon": 72.8244865,
+  "osm_name": "Boojee Café",
+  "osm_url": "https://www.openstreetmap.org/node/11298556969"
+ },
+ "mumbai:britannia-and-co": {
+  "checked": 1798195875,
+  "lat": null
+ },
+ "mumbai:burger-king": {
+  "checked": 1798195945,
+  "lat": 19.1002085,
+  "lon": 72.8735679,
+  "osm_name": "Burger King",
+  "osm_url": "https://www.openstreetmap.org/way/457728703"
+ },
+ "mumbai:cafe-madras": {
+  "checked": 1798195905,
+  "lat": 19.0276726,
+  "lon": 72.8550473,
+  "osm_name": "Cafe Madras",
+  "osm_url": "https://www.openstreetmap.org/node/1977933168"
+ },
+ "mumbai:cafe-mondegar": {
+  "checked": 1798195936,
+  "lat": 18.9240421,
+  "lon": 72.8321786,
+  "osm_name": "Cafe Mondegar",
+  "osm_url": "https://www.openstreetmap.org/node/669259659"
+ },
+ "mumbai:cafe-mysore": {
+  "checked": 1798196005,
+  "lat": 19.0275709,
+  "lon": 72.8554829,
+  "osm_name": "Cafe Mysore",
+  "osm_url": "https://www.openstreetmap.org/node/13324396403"
+ },
+ "mumbai:candies": {
+  "checked": 1798195900,
+  "lat": 19.0495544,
+  "lon": 72.8298692,
+  "osm_name": "Candies",
+  "osm_url": "https://www.openstreetmap.org/node/5246971908"
+ },
+ "mumbai:dome": {
+  "checked": 1798195918,
+  "lat": 18.935069,
+  "lon": 72.8242843,
+  "osm_name": "The Dome",
+  "osm_url": "https://www.openstreetmap.org/node/669577844"
+ },
+ "mumbai:doolally": {
+  "checked": 1798195930,
+  "lat": 18.9640974,
+  "lon": 72.8077824,
+  "osm_name": "Doolally Taproom",
+  "osm_url": "https://www.openstreetmap.org/node/6215441085"
+ },
+ "mumbai:fictionary": {
+  "checked": 1798195875,
+  "lat": null
+ },
+ "mumbai:flags": {
+  "checked": 1798195993,
+  "lat": 19.1438494,
+  "lon": 72.8291669,
+  "osm_name": "Bennies by Flags",
+  "osm_url": "https://www.openstreetmap.org/node/6565133285"
+ },
+ "mumbai:gallops": {
+  "checked": 1798195935,
+  "lat": 18.9810453,
+  "lon": 72.8172145,
+  "osm_name": "Gallops",
+  "osm_url": "https://www.openstreetmap.org/way/1451269779"
+ },
+ "mumbai:go-biryan": {
+  "checked": 1798195875,
+  "lat": null
+ },
+ "mumbai:grey-soul": {
+  "checked": 1798195875,
+  "lat": null
+ },
+ "mumbai:gurukripa": {
+  "checked": 1798195903,
+  "lat": 19.042935,
+  "lon": 72.8618466,
+  "osm_name": "Gurukripa",
+  "osm_url": "https://www.openstreetmap.org/node/8305227226"
+ },
+ "mumbai:gustoso": {
+  "checked": 1798195950,
+  "lat": 18.9640179,
+  "lon": 72.8079079,
+  "osm_name": "Gustoso",
+  "osm_url": "https://www.openstreetmap.org/node/12679813301"
+ },
+ "mumbai:hardev-kripa": {
+  "checked": 1798195875,
+  "lat": null
+ },
+ "mumbai:indian-accent": {
+  "checked": 1798195881,
+  "lat": 19.0643615,
+  "lon": 72.8662339,
+  "osm_name": "Indian Accent",
+  "osm_url": "https://www.openstreetmap.org/node/10779234835"
+ },
+ "mumbai:iyengar-bangalore": {
+  "checked": 1798196004,
+  "lat": 19.1286228,
+  "lon": 72.8258775,
+  "osm_name": "Bangalore Iyengar's Bakery",
+  "osm_url": "https://www.openstreetmap.org/node/9124377384"
+ },
+ "mumbai:izumi": {
+  "checked": 1798195892,
+  "lat": 19.0643147,
+  "lon": 72.8329755,
+  "osm_name": "Izumi",
+  "osm_url": "https://www.openstreetmap.org/node/12334116804"
+ },
+ "mumbai:jehangir-art-gallery": {
+  "checked": 1798195875,
+  "lat": null
+ },
+ "mumbai:jimis-burger": {
+  "checked": 1798195875,
+  "lat": null
+ },
+ "mumbai:kaspers": {
+  "checked": 1798195875,
+  "lat": null
+ },
+ "mumbai:kino-cottage": {
+  "checked": 1798195875,
+  "lat": null
+ },
+ "mumbai:koishii": {
+  "checked": 1798195875,
+  "lat": null
+ },
+ "mumbai:la-loca-maria": {
+  "checked": 1798195899,
+  "lat": 19.0616061,
+  "lon": 72.8299797,
+  "osm_name": "La Loca Maria",
+  "osm_url": "https://www.openstreetmap.org/node/14399731801"
+ },
+ "mumbai:la-panthera": {
+  "checked": 1798195875,
+  "lat": null
+ },
+ "mumbai:leopold-cafe": {
+  "checked": 1798195938,
+  "lat": 18.9227115,
+  "lon": 72.831763,
+  "osm_name": "Leopold Cafe",
+  "osm_url": "https://www.openstreetmap.org/way/40387597"
+ },
+ "mumbai:mag-st-cafe": {
+  "checked": 1798195875,
+  "lat": null
+ },
+ "mumbai:manis": {
+  "checked": 1798195895,
+  "lat": 19.0227431,
+  "lon": 72.8494997,
+  "osm_name": "mani's",
+  "osm_url": "https://www.openstreetmap.org/node/12531357692"
+ },
+ "mumbai:masque": {
+  "checked": 1798195891,
+  "lat": 18.9898156,
+  "lon": 72.825634,
+  "osm_name": "Masque",
+  "osm_url": "https://www.openstreetmap.org/node/12184157097"
+ },
+ "mumbai:mcdonalds": {
+  "checked": 1798195912,
+  "lat": 18.9806543,
+  "lon": 72.8265395,
+  "osm_name": "McDonald's",
+  "osm_url": "https://www.openstreetmap.org/node/11409102369"
+ },
+ "mumbai:mekong": {
+  "checked": 1798195875,
+  "lat": null
+ },
+ "mumbai:miya-kebabs": {
+  "checked": 1798195965,
+  "lat": 19.0624232,
+  "lon": 72.8308606,
+  "osm_name": "Miya Kebabs",
+  "osm_url": "https://www.openstreetmap.org/node/11296371135"
+ },
+ "mumbai:mizu": {
+  "checked": 1798195875,
+  "lat": null
+ },
+ "mumbai:mokai": {
+  "checked": 1798195968,
+  "lat": 19.0524163,
+  "lon": 72.8285414,
+  "osm_name": "mokai",
+  "osm_url": "https://www.openstreetmap.org/way/1594702629"
+ },
+ "mumbai:o-pedro": {
+  "checked": 1798195905,
+  "lat": 19.059327,
+  "lon": 72.8650376,
+  "osm_name": "O Pedro",
+  "osm_url": "https://www.openstreetmap.org/node/10779234902"
+ },
+ "mumbai:oh-calcutta": {
+  "checked": 1798195962,
+  "lat": 18.9725365,
+  "lon": 72.8155735,
+  "osm_name": "Oh! Calcutta",
+  "osm_url": "https://www.openstreetmap.org/node/7112155252"
+ },
+ "mumbai:oye-kake": {
+  "checked": 1798195875,
+  "lat": null
+ },
+ "mumbai:oye-kiddan": {
+  "checked": 1798195875,
+  "lat": null
+ },
+ "mumbai:panshikar": {
+  "checked": 1798195949,
+  "lat": 19.1038511,
+  "lon": 72.8518624,
+  "osm_name": "Panshikar",
+  "osm_url": "https://www.openstreetmap.org/node/1579252116"
+ },
+ "mumbai:papas": {
+  "checked": 1798195875,
+  "lat": null
+ },
+ "mumbai:persian-darbar": {
+  "checked": 1798195928,
+  "lat": 19.0601764,
+  "lon": 72.8367356,
+  "osm_name": "Persian Darbar",
+  "osm_url": "https://www.openstreetmap.org/node/12853058852"
+ },
+ "mumbai:peshawri": {
+  "checked": 1798195932,
+  "lat": 19.1038245,
+  "lon": 72.8697259,
+  "osm_name": "Peshawri",
+  "osm_url": "https://www.openstreetmap.org/node/4657210592"
+ },
+ "mumbai:pomodoro": {
+  "checked": 1798195952,
+  "lat": 19.0644091,
+  "lon": 72.8310334,
+  "osm_name": "Pomodoro",
+  "osm_url": "https://www.openstreetmap.org/node/12923020640"
+ },
+ "mumbai:prakash": {
+  "checked": 1798195957,
+  "lat": 19.0231855,
+  "lon": 72.8386864,
+  "osm_name": "Prakash",
+  "osm_url": "https://www.openstreetmap.org/node/13506627021"
+ },
+ "mumbai:project-hum": {
+  "checked": 1798195951,
+  "lat": 19.061648,
+  "lon": 72.8289363,
+  "osm_name": "Project Hum",
+  "osm_url": "https://www.openstreetmap.org/node/11296371116"
+ },
+ "mumbai:ramashray": {
+  "checked": 1798195875,
+  "lat": null
+ },
+ "mumbai:rue-du-liban": {
+  "checked": 1798195875,
+  "lat": null
+ },
+ "mumbai:sahib-room": {
+  "checked": 1798195875,
+  "lat": null
+ },
+ "mumbai:seefah": {
+  "checked": 1798195982,
+  "lat": 19.0546688,
+  "lon": 72.8282658,
+  "osm_name": "Seefah",
+  "osm_url": "https://www.openstreetmap.org/node/13064902217"
+ },
+ "mumbai:shalimar": {
+  "checked": 1798195920,
+  "lat": 19.0454241,
+  "lon": 72.84726,
+  "osm_name": "Shalimar",
+  "osm_url": "https://www.openstreetmap.org/way/824809089"
+ },
+ "mumbai:sharda-bhavan": {
+  "checked": 1798195902,
+  "lat": 19.0266841,
+  "lon": 72.8508606,
+  "osm_name": "Sharda Bhavan",
+  "osm_url": "https://www.openstreetmap.org/node/6985454769"
+ },
+ "mumbai:si-nonnas": {
+  "checked": 1798195967,
+  "lat": 19.0028605,
+  "lon": 72.8285575,
+  "osm_name": "Si Nonna's",
+  "osm_url": "https://www.openstreetmap.org/node/11711426769"
+ },
+ "mumbai:slink-and-bardot": {
+  "checked": 1798195875,
+  "lat": null
+ },
+ "mumbai:starbucks": {
+  "checked": 1798195915,
+  "lat": 19.1006024,
+  "lon": 72.8275259,
+  "osm_name": "Starbucks",
+  "osm_url": "https://www.openstreetmap.org/node/2718678717"
+ },
+ "mumbai:swati-snacks": {
+  "checked": 1798195922,
+  "lat": 18.9664905,
+  "lon": 72.8134201,
+  "osm_name": "Swati snacks",
+  "osm_url": "https://www.openstreetmap.org/node/4657376591"
+ },
+ "mumbai:tanjore-tiffin-room": {
+  "checked": 1798195875,
+  "lat": null
+ },
+ "mumbai:taste-of-hyderabad": {
+  "checked": 1798195875,
+  "lat": null
+ },
+ "mumbai:thainaam": {
+  "checked": 1798195875,
+  "lat": null
+ },
+ "mumbai:the-bombay-canteen": {
+  "checked": 1798195886,
+  "lat": 19.0032336,
+  "lon": 72.8275828,
+  "osm_name": "The Bombay Canteen",
+  "osm_url": "https://www.openstreetmap.org/node/5664893622"
+ },
+ "mumbai:the-table": {
+  "checked": 1798195885,
+  "lat": 18.9241821,
+  "lon": 72.8330843,
+  "osm_name": "The Table",
+  "osm_url": "https://www.openstreetmap.org/node/4099677901"
+ },
+ "mumbai:toa-66": {
+  "checked": 1798196006,
+  "lat": 18.9329088,
+  "lon": 72.8267993,
+  "osm_name": "TÓA 66",
+  "osm_url": "https://www.openstreetmap.org/node/13619649053"
+ },
+ "mumbai:tresind": {
+  "checked": 1798195875,
+  "lat": null
+ },
+ "mumbai:udaan-cafe": {
+  "checked": 1798195875,
+  "lat": null
+ },
+ "mumbai:universal": {
+  "checked": 1798195970,
+  "lat": 18.9360889,
+  "lon": 72.8376472,
+  "osm_name": "Cafe Universal",
+  "osm_url": "https://www.openstreetmap.org/way/51937306"
+ },
+ "mumbai:veronicas": {
+  "checked": 1798195934,
+  "lat": 19.0032964,
+  "lon": 72.8276657,
+  "osm_name": "Veronica’s",
+  "osm_url": "https://www.openstreetmap.org/node/14021974262"
+ },
+ "mumbai:yazdani": {
+  "checked": 1798196003,
+  "lat": 18.9331806,
+  "lon": 72.8336019,
+  "osm_name": "Yazdani Bakery",
+  "osm_url": "https://www.openstreetmap.org/node/14100628923"
  },
  "pune:aabchi-misal": {
   "checked": 1798192093,
