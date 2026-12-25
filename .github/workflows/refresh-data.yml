@@ -31,7 +31,7 @@ jobs:
       - run: pip install -r requirements.txt
 
       # AI replies are cached by prompt, so unchanged threads cost nothing on the next run.
-      - uses: actions/cache@v4
+      - uses: actions/cache@v5
         with:
           path: pipeline/.cache/extract
           key: extract-${{ github.run_id }}

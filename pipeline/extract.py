@@ -9,6 +9,7 @@ dropped, and a quote that isn't in the comment is replaced by the real sentence.
 import hashlib
 import json
 import os
+import re
 import time
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
@@ -96,19 +97,70 @@ def _prompt(city_name: str, thread: dict, chunk: list[dict]) -> str:
     return "\n".join(lines)
 
 
+def pick_model(models: list, wanted: str | None = None) -> str:
+    """Choose the Gemini model to use from what the key can actually reach.
+
+    `models` holds (name, supported_actions) pairs. A requested model is used if it is
+    available; otherwise the newest stable "flash" model (fast and cheap) is chosen, so
+    the pipeline keeps working when Google retires an older model.
+    """
+    usable = [n.removeprefix("models/") for n, actions in models
+              if not actions or "generateContent" in actions]
+    if wanted:
+        if wanted.removeprefix("models/") in usable:
+            return wanted.removeprefix("models/")
+        raise RuntimeError(f"GEMINI_MODEL '{wanted}' is not available to this key. "
+                           f"Available flash models: {', '.join(n for n in usable if 'flash' in n) or 'none'}")
+
+    def version(name):
+        m = re.search(r"gemini-(\d+(?:\.\d+)?)", name)
+        return float(m.group(1)) if m else 0.0
+
+    skip = ("lite", "image", "tts", "audio", "live", "thinking", "exp", "embedding", "8b", "native")
+    flash = [n for n in usable if re.fullmatch(r"gemini-[\d.]+-flash(-latest|-\d{3})?", n)
+             and not any(w in n for w in skip)]
+    if not flash:
+        flash = [n for n in usable if "flash" in n and not any(w in n for w in ("image", "tts", "audio", "live"))]
+    if not flash:
+        raise RuntimeError("No Gemini 'flash' model is available to this API key")
+    # newest version first; within a version prefer the plain name over -latest/-001
+    return sorted(flash, key=lambda n: (-version(n), len(n)))[0]
+
+
 class GeminiModel:
     """Calls Gemini with a JSON schema so the reply is always parseable."""
 
-    def __init__(self, model: str | None = None):
+    def __init__(self, model: str | None = None, check: bool = True):
         from google import genai
         from google.genai import types
 
         key = os.getenv("GEMINI_API_KEY")
         if not key:
-            raise RuntimeError("Missing environment variable: GEMINI_API_KEY")
+            raise RuntimeError("GEMINI_API_KEY is not set. Add it as a repository secret.")
         self.client = genai.Client(api_key=key)
         self.types = types
-        self.name = model or os.getenv("GEMINI_MODEL") or "gemini-2.5-flash"
+        wanted = model or os.getenv("GEMINI_MODEL") or None
+        self.name = wanted or "gemini-2.5-flash"
+        if check:
+            self.name = self._choose(wanted)
+            self._test_call()
+
+    def _choose(self, wanted):
+        try:
+            models = [(m.name, m.supported_actions or []) for m in self.client.models.list()]
+        except Exception as e:
+            raise RuntimeError(f"Gemini refused the API key ({_short(e)}). "
+                               "Check the GEMINI_API_KEY secret, or create a new key in Google AI Studio.") from e
+        return pick_model(models, wanted)
+
+    def _test_call(self):
+        try:
+            reply = self("Return an empty list of mentions.", RESPONSE_SCHEMA)
+        except Exception as e:
+            raise RuntimeError(f"Gemini model {self.name} failed a test request ({_short(e)}). "
+                               "This is usually quota or billing on the Google AI Studio project.") from e
+        if not isinstance(reply, dict):
+            raise RuntimeError(f"Gemini model {self.name} did not return JSON")
 
     def __call__(self, prompt: str, schema: dict | None = None) -> dict:
         response = self.client.models.generate_content(
@@ -121,6 +173,11 @@ class GeminiModel:
             ),
         )
         return json.loads(response.text)
+
+
+def _short(e: Exception) -> str:
+    text = " ".join(str(e).split())
+    return f"{type(e).__name__}: {text[:300]}"
 
 
 def call_with_retry(model, prompt: str, schema: dict | None = None, attempts: int = 4) -> dict:
@@ -183,6 +240,8 @@ def extract_mentions(updates: dict, city_name: str, model, cache_dir: Path | Non
     if cache_dir:
         cache_dir.mkdir(parents=True, exist_ok=True)
 
+    errors: list[str] = []
+
     def run(job):
         thread, chunk, prompt = job
         key = hashlib.sha256(f"{PROMPT_VERSION}|{model_name}|{prompt}".encode()).hexdigest()[:32]
@@ -193,7 +252,8 @@ def extract_mentions(updates: dict, city_name: str, model, cache_dir: Path | Non
             try:
                 raw = call_with_retry(model, prompt)
             except Exception as e:
-                log(f"  AI step failed on thread {thread['id']}: {e}")
+                errors.append(_short(e))
+                log(f"  AI step failed on thread {thread['id']}: {_short(e)}")
                 return None
             if path:
                 path.write_text(json.dumps(raw))
@@ -204,6 +264,7 @@ def extract_mentions(updates: dict, city_name: str, model, cache_dir: Path | Non
 
     failed = sum(r is None for r in results)
     if jobs and failed / len(jobs) > 0.5:
-        raise RuntimeError(f"AI step failed on {failed} of {len(jobs)} batches; keeping the previous data")
+        raise RuntimeError(f"AI step failed on {failed} of {len(jobs)} batches; keeping the previous data. "
+                           f"First error: {errors[0] if errors else 'unknown'}")
     log(f"  {len(jobs)} batches read, {failed} failed")
     return [m for r in results if r for m in r]

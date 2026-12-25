@@ -14,8 +14,10 @@ import argparse
 import json
 import sys
 import time
+import traceback
 from pathlib import Path
 
+from . import report
 from .canonical import assign_dishes, assign_places
 from .cities import CITIES, get_city
 from .collect import PrawSource, collect_updates
@@ -99,8 +101,21 @@ def main(argv=None) -> int:
     except ImportError:
         pass
 
-    model = GeminiModel()
-    source = None if args.offline else PrawSource()
+    # check both services before spending time on any city
+    try:
+        model = GeminiModel()
+        print(f"Gemini model: {model.name}")
+    except Exception as e:
+        report.error("Gemini setup failed", str(e))
+        return 1
+    source = None
+    if not args.offline:
+        try:
+            source = PrawSource()
+            source.check(get_city(slugs[0])["subreddits"][0])
+        except Exception as e:
+            report.error("Reddit setup failed", str(e))
+            return 1
     shared = SharedStore(DATA_DIR)
     geocoder = None if args.no_map else Geocoder(shared.geocode)
 
@@ -112,15 +127,17 @@ def main(argv=None) -> int:
             data = update_city(slug, model=model, source=source, geocoder=geocoder, data_dir=DATA_DIR,
                                out_dir=OUT_DIR, shared=shared, offline=args.offline)
             top = ", ".join(p["name"] for p in data["places"][:3])
-            print(f"  {len(data['places'])} places ranked in {time.time() - start:.0f}s (top: {top})")
+            report.notice(f"{slug} updated", f"{len(data['places'])} places ranked in {time.time() - start:.0f}s "
+                                             f"(top: {top})")
         except Exception as e:
             failures.append(slug)
-            print(f"  FAILED: {e}")
+            traceback.print_exc()
+            report.error(f"{slug} failed", f"{type(e).__name__}: {e}")
         shared.save()
 
     write_index(OUT_DIR)
     if failures:
-        print(f"Failed: {', '.join(failures)}")
+        report.warning("Some cities failed", ", ".join(failures))
     return 1 if failures and len(failures) == len(slugs) else 0
 
 

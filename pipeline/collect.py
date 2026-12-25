@@ -41,6 +41,24 @@ class PrawSource:
             check_for_async=False,
         )
 
+    def check(self, subreddit: str) -> None:
+        """Make one cheap request so bad keys fail straight away with a clear message."""
+        from prawcore import exceptions as pe
+
+        try:
+            next(iter(self.reddit.subreddit(subreddit).new(limit=1)), None)
+        except pe.OAuthException as e:
+            raise RuntimeError(f"Reddit refused the client ID/secret ({e}). Check the REDDIT_CLIENT_ID and "
+                               "REDDIT_CLIENT_SECRET secrets, and that the Reddit app type is 'script'.") from e
+        except pe.ResponseException as e:
+            status = getattr(e.response, "status_code", "?")
+            hint = {401: "the keys were not accepted; check both Reddit secrets",
+                    403: "Reddit blocked this app; it may not be approved for API access yet",
+                    429: "Reddit is rate limiting; try again later"}.get(status, "unexpected response")
+            raise RuntimeError(f"Reddit answered HTTP {status}: {hint}.") from e
+        except pe.RequestException as e:
+            raise RuntimeError(f"Could not reach Reddit ({e}).") from e
+
     def search(self, subreddit: str, query: str, limit: int) -> list[dict]:
         out = []
         for p in self.reddit.subreddit(subreddit).search(query, sort="relevance", time_filter="year", limit=limit):
@@ -80,13 +98,18 @@ def collect_updates(city: dict, store, source, log=print, now: float | None = No
     """Return threads holding only comments the AI hasn't seen yet (the opening post counts once)."""
     now = now or time.time()
     found: dict[str, dict] = {}
+    errors, searches = [], 0
     for sub in city["subreddits"]:
         for query in SEARCH_QUERIES:
+            searches += 1
             try:
                 for post in source.search(sub, query, THREADS_PER_QUERY):
                     found.setdefault(post["id"], post)
             except Exception as e:
+                errors.append(f"r/{sub} '{query}': {type(e).__name__}: {e}")
                 log(f"  r/{sub} search '{query}' failed: {e}")
+    if errors and len(errors) == searches:
+        raise RuntimeError(f"every Reddit search failed; first error: {errors[0]}")
 
     to_read = sorted((p for p in found.values() if _needs_read(p, store, now)),
                      key=lambda p: p["num_comments"], reverse=True)[:MAX_READS_PER_RUN]

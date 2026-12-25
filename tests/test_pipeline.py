@@ -292,3 +292,57 @@ def test_geocoder_accepts_only_matching_food_places():
     assert len(calls) == n
     g.locate_places(CITY, places, now=NOW + 31 * DAY)               # misses retried after 30 days
     assert len(calls) > n
+
+
+# ---- setup checks and error reporting ------------------------------------------
+
+def test_pick_model_prefers_newest_stable_flash():
+    from pipeline.extract import pick_model
+    models = [("models/gemini-2.0-flash", ["generateContent"]),
+              ("models/gemini-2.5-flash", ["generateContent"]),
+              ("models/gemini-2.5-flash-lite", ["generateContent"]),
+              ("models/gemini-3.0-flash-image", ["generateContent"]),
+              ("models/gemini-3.0-flash", ["generateContent"]),
+              ("models/gemini-3.0-pro", ["generateContent"]),
+              ("models/text-embedding-004", ["embedContent"])]
+    assert pick_model(models) == "gemini-3.0-flash"
+    assert pick_model(models, "gemini-2.5-flash") == "gemini-2.5-flash"
+    import pytest
+    with pytest.raises(RuntimeError, match="not available"):
+        pick_model(models, "gemini-1.0-pro")
+    with pytest.raises(RuntimeError, match="No Gemini"):
+        pick_model([("models/text-embedding-004", ["embedContent"])])
+
+
+def test_all_searches_failing_is_an_error(tmp_path):
+    import pytest
+
+    class Broken(FakeSource):
+        def search(self, sub, query, limit):
+            raise RuntimeError("received 401 HTTP response")
+
+    with pytest.raises(RuntimeError, match="every Reddit search failed.*401"):
+        collect_updates(CITY, CityStore(tmp_path), Broken({}), now=NOW, **QUIET)
+
+
+def test_ai_failures_name_the_first_error(tmp_path):
+    import pytest
+
+    class Down(FakeModel):
+        def __call__(self, prompt, schema=None):
+            raise RuntimeError("429 quota exceeded")
+
+    thread = {**THREAD, "comments": [{**x, "author": "a"} for x in COMMENTS]}
+    with pytest.raises(RuntimeError, match="First error: RuntimeError: 429 quota"):
+        extract_mentions({"threads": [thread]}, "Hyderabad", Down(), cache_dir=tmp_path, **QUIET)
+
+
+def test_annotations_only_on_github(monkeypatch, capsys):
+    from pipeline import report
+    monkeypatch.delenv("GITHUB_ACTIONS", raising=False)
+    report.error("hyderabad failed", "line one\nline two")
+    assert "::error" not in capsys.readouterr().out
+    monkeypatch.setenv("GITHUB_ACTIONS", "true")
+    report.error("hyderabad failed: 50%", "line one\nline two")
+    out = capsys.readouterr().out
+    assert "::error title=hyderabad failed%3A 50%25::line one%0Aline two" in out
