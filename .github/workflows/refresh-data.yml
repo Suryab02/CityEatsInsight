@@ -23,7 +23,7 @@ concurrency:
 jobs:
   refresh:
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 240
     steps:
       - uses: actions/checkout@v5
 
@@ -52,12 +52,18 @@ jobs:
           NOMINATIM_USER_AGENT: ${{ vars.NOMINATIM_USER_AGENT }}
           CITIES: ${{ inputs.cities }}
           MODE: ${{ inputs.rerank_only && '--offline' || '' }}
+          NEW_PER_RUN: 2
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898+github-actions[bot]@users.noreply.github.com"
           list="$CITIES"
           if [ -z "$list" ]; then
-            list=$(python -c "from pipeline.cities import CITIES; print(' '.join(CITIES))")
+            # daily: refresh every built city, and build at most NEW_PER_RUN new ones (first),
+            # so new cities never use up the free AI quota the refreshes need
+            list=$(python -c "from pathlib import Path; from pipeline.cities import CITIES
+          built = [c for c in CITIES if Path(f'frontend/public/data/{c}.json').exists()]
+          new = [c for c in CITIES if c not in built][:$NEW_PER_RUN]
+          print(' '.join(new + built))")
           fi
           failed=""
           for city in $list; do
