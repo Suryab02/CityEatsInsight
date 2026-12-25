@@ -17,7 +17,7 @@ from pathlib import Path
 from .text import NOT_PLACES, appears_in, fold, is_verbatim, sentence_with
 
 PROMPT_VERSION = "v2"
-CHUNK_CHARS = 12_000
+CHUNK_CHARS = 36_000   # comments per AI request; bigger = fewer requests, which keeps us inside the free daily limit
 MAX_COMMENT_CHARS = 1_500
 
 CATEGORIES = [
