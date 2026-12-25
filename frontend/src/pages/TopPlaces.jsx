@@ -1,0 +1,163 @@
+import { useEffect, useMemo, useState } from "react";
+import { useOutletContext, useSearchParams } from "react-router-dom";
+import { Search } from "lucide-react";
+import PlaceCard from "../components/PlaceCard";
+import Quote from "../components/Quote";
+import { plural } from "../data";
+
+const PRICES = ["₹", "₹₹", "₹₹₹"];
+const PRICE_LABEL = { "₹": "Budget", "₹₹": "Mid-range", "₹₹₹": "Pricey" };
+
+function matches(place, q) {
+  if (!q) return true;
+  const hay = [place.name, place.area, place.category, ...place.aliases, ...place.dishes.map((d) => d.name),
+    ...place.branches.map((b) => b.name)].join(" ").toLowerCase();
+  return q.split(/\s+/).every((w) => hay.includes(w));
+}
+
+function Side({ title, children }) {
+  return (
+    <section className="card p-6">
+      <h2 className="serif text-xl font-semibold m-0 mb-4">{title}</h2>
+      {children}
+    </section>
+  );
+}
+
+export default function TopPlaces() {
+  const data = useOutletContext();
+  const [params, setParams] = useSearchParams();
+  const [openId, setOpenId] = useState(params.get("open"));
+
+  const category = params.get("category") || "";
+  const price = params.get("price") || "";
+  const q = (params.get("q") || "").trim().toLowerCase();
+
+  const setParam = (key, value) => {
+    const next = new URLSearchParams(params);
+    next.delete("open");
+    if (value) next.set(key, value);
+    else next.delete(key);
+    setParams(next, { replace: true });
+  };
+
+  const places = useMemo(
+    () => data.places.filter((p) => (!category || p.category === category) && (!price || p.price === price) && matches(p, q)),
+    [data, category, price, q]
+  );
+  const byId = useMemo(() => Object.fromEntries(data.places.map((p) => [p.id, p])), [data]);
+  const pricesPresent = PRICES.filter((p) => data.places.some((x) => x.price === p));
+
+  const jumpTo = (id) => {
+    setParams({}, { replace: true });
+    setOpenId(id);
+  };
+  useEffect(() => {
+    if (openId) requestAnimationFrame(() => document.getElementById(openId)?.scrollIntoView({ behavior: "smooth", block: "start" }));
+  }, [openId]);
+
+  const trending = data.trending.map((id) => byId[id]).filter(Boolean);
+  const worse = data.worse.map((id) => byId[id]).filter(Boolean);
+
+  return (
+    <div className="grid gap-10 lg:grid-cols-12">
+      <section className="lg:col-span-8">
+        <div className="grid gap-4 mb-6">
+          <label className="relative block">
+            <Search size={18} className="absolute left-4 top-1/2 -translate-y-1/2 muted" aria-hidden />
+            <input
+              className="field"
+              placeholder="Search places, dishes or areas"
+              aria-label="Search places, dishes or areas"
+              value={params.get("q") || ""}
+              onChange={(e) => setParam("q", e.target.value)}
+            />
+          </label>
+          <div className="flex flex-wrap gap-2" role="group" aria-label="Filters">
+            <button className="chip" aria-pressed={!category && !price} onClick={() => setParams({}, { replace: true })}>
+              All
+            </button>
+            {data.categories.map((c) => (
+              <button key={c} className="chip" aria-pressed={category === c} onClick={() => setParam("category", category === c ? "" : c)}>
+                {c}
+              </button>
+            ))}
+            {pricesPresent.map((p) => (
+              <button key={p} className="chip" aria-pressed={price === p} onClick={() => setParam("price", price === p ? "" : p)} title={PRICE_LABEL[p]}>
+                {p} <span className="sr-only">{PRICE_LABEL[p]}</span>
+              </button>
+            ))}
+          </div>
+          <p className="text-xs muted flex flex-wrap items-center gap-x-4 gap-y-1">
+            <span>Plate rim shows how people felt:</span>
+            <span className="inline-flex items-center gap-1.5"><i className="inline-block w-2.5 h-2.5 rounded-full" style={{ background: "var(--moss)" }} /> recommend</span>
+            <span className="inline-flex items-center gap-1.5"><i className="inline-block w-2.5 h-2.5 rounded-full" style={{ background: "var(--ochre)" }} /> mixed</span>
+            <span className="inline-flex items-center gap-1.5"><i className="inline-block w-2.5 h-2.5 rounded-full" style={{ background: "var(--ember)" }} /> warn against</span>
+          </p>
+        </div>
+
+        {places.length === 0 ? (
+          <p className="card p-6">
+            No places match.{" "}
+            <button className="plain-btn link" onClick={() => setParams({}, { replace: true })}>Clear filters</button>
+          </p>
+        ) : (
+          <ol className="grid gap-4 p-0 m-0 list-none">
+            {places.map((p, i) => (
+              <PlaceCard key={p.id} place={p} delay={Math.min(i, 8) * 40} open={openId === p.id} onToggle={() => setOpenId(openId === p.id ? null : p.id)} />
+            ))}
+          </ol>
+        )}
+      </section>
+
+      <aside className="lg:col-span-4 grid gap-5 content-start">
+        {trending.length > 0 && (
+          <Side title="Talked about this month">
+            <ul className="grid gap-2.5">
+              {trending.map((p) => (
+                <li key={p.id} className="flex justify-between gap-4">
+                  <button className="plain-btn link text-left" onClick={() => jumpTo(p.id)}>{p.name}</button>
+                  <span className="text-sm muted num whitespace-nowrap">{plural(p.recent_people, "person", "people")}</span>
+                </li>
+              ))}
+            </ul>
+          </Side>
+        )}
+
+        {worse.length > 0 && (
+          <Side title="Recent reviews worse">
+            <p className="text-sm muted mb-3">Still ranked, but people in the last six months are much less happy than before.</p>
+            <ul className="grid gap-2">
+              {worse.map((p) => (
+                <li key={p.id}><button className="plain-btn link" onClick={() => jumpTo(p.id)}>{p.name}</button></li>
+              ))}
+            </ul>
+          </Side>
+        )}
+
+        {data.avoid.length > 0 && (
+          <Side title="People warn about">
+            <ul className="grid gap-6">
+              {data.avoid.map((p) => (
+                <li key={p.id}>
+                  <p className="font-semibold m-0">{p.name}</p>
+                  <p className="text-xs muted mb-2 num">{p.negative} of {plural(p.people, "person", "people")} negative</p>
+                  {p.quotes.filter((x) => x.sentiment === "negative").slice(0, 1).map((x) => <Quote key={x.url} quote={x} />)}
+                </li>
+              ))}
+            </ul>
+          </Side>
+        )}
+
+        {data.closed.length > 0 && (
+          <Side title="Reported closed">
+            <p className="text-sm muted mb-3">Commenters say these have shut down, so they are left out of the rankings.</p>
+            <ul className="grid gap-1">
+              {data.closed.map((p) => <li key={p.id}>{p.name}{p.area && <span className="muted"> · {p.area}</span>}</li>)}
+            </ul>
+          </Side>
+        )}
+      </aside>
+    </div>
+  );
+}

@@ -1,0 +1,294 @@
+"""Pipeline tests. Made-up threads, a fake Reddit, a fake AI and a fake map server: no network, no keys."""
+
+import json
+from collections import Counter
+import re
+import time
+
+from pipeline.canonical import assign_dishes, assign_places
+from pipeline.collect import author_key, collect_updates
+from pipeline.combine import combine, is_closed, score_votes, trend, votes
+from pipeline.extract import extract_mentions
+from pipeline.geocode import Geocoder
+from pipeline.run import update_city, write_index
+from pipeline.store import CityStore, SharedStore
+from pipeline.text import appears_in, fold, name_tokens
+
+NOW = time.time()
+DAY = 86400
+CITY = {"slug": "hyderabad", "name": "Hyderabad", "subreddits": ["hyderabad"]}
+QUIET = dict(log=lambda *_: None)
+
+
+def c(cid, body, author, score=10, days_ago=10):
+    return {"id": cid, "body": body, "score": score, "created_utc": NOW - days_ago * DAY,
+            "permalink": f"https://www.reddit.com/r/hyderabad/comments/t1/x/{cid}/", "author": author}
+
+
+THREAD = {"id": "t1", "title": "Best biryani right now?", "body": "", "score": 50, "num_comments": 8,
+          "created_utc": NOW - 20 * DAY, "subreddit": "hyderabad",
+          "url": "https://www.reddit.com/r/hyderabad/comments/t1/", "author": "op"}
+COMMENTS = [
+    c("c1", "Shah Ghouse in Tolichowki, the mutton biryani is still the best.", "ana", 120, 5),
+    c("c2", "Paradise is overrated now, biryani was dry last time.", "bob", 40, 8),
+    c("c3", "Paradise Biryani at Secunderabad was bad, really oily.", "cat", 15, 12),
+    c("c4", "Shah Ghouse every time. Get the haleem in Ramzan.", "dev", 60, 3),
+    c("c5", "Cafe Niloufer for chai and osmania biscuits, cheap and always good.", "eve", 80, 2),
+    c("c6", "Niloufer chai is unbeatable early morning.", "fay", 30, 40),
+    c("c7", "Order from Swiggy, any place works lol", "gus", 2, 4),
+    c("c8", "Shah Ghouse Tolichowki again, the chicken biryani too.", "ana", 5, 1),
+]
+
+EXTRACT = {
+    "c1": [("Shah Ghouse", "Tolichowki", ["Mutton Biryani"], "Biryani", "positive", "the mutton biryani is still the best")],
+    "c2": [("Paradise", "", ["biryani"], "Biryani", "negative", "Paradise is overrated now")],
+    "c3": [("Paradise Biryani", "Secunderabad", [], "Biryani", "negative", "a made-up quote")],
+    "c4": [("Shah Ghouse", "", ["haleem"], "Biryani", "positive", "Shah Ghouse every time.")],
+    "c5": [("Cafe Niloufer", "", ["irani chai", "osmania biscuits"], "Cafe", "positive", "always good")],
+    "c6": [("Niloufer", "", ["chai"], "Cafe", "positive", "Niloufer chai is unbeatable early morning.")],
+    "c7": [("Swiggy", "", [], "Other", "positive", "Order from Swiggy"), ("Bawarchi", "", [], "Biryani", "positive", "x")],
+    "c8": [("Shah Ghouse Tolichowki", "", ["chicken biryani"], "Biryani", "positive", "the chicken biryani too")],
+}
+CANON = {"Shah Ghouse": ("Shah Ghouse", ""), "Shah Ghouse Tolichowki": ("Shah Ghouse", "Tolichowki"),
+         "Paradise": ("Paradise", ""), "Paradise Biryani": ("Paradise", "Secunderabad"),
+         "Cafe Niloufer": ("Cafe Niloufer", ""), "Niloufer": ("Cafe Niloufer", "")}
+DISHES = {"mutton biryani": "biryani", "chicken biryani": "biryani", "biryani": "biryani", "haleem": "haleem",
+          "irani chai": "chai", "chai": "chai", "osmania biscuits": "osmania biscuit"}
+
+
+class FakeModel:
+    name = "fake"
+    retry_wait = 0
+
+    def __init__(self, fail_names=False):
+        self.calls, self.fail_names = Counter(), fail_names
+
+    def __call__(self, prompt, schema=None):
+        if schema and "assignments" in schema["properties"]:
+            self.calls["names"] += 1
+            if self.fail_names:
+                raise RuntimeError("quota")
+            raws = re.findall(r"^- (.+) \(\d+x", prompt, re.M)
+            return {"assignments": [{"raw": r, "place": CANON[r][0], "branch": CANON[r][1], "not_a_place": False}
+                                    for r in raws if r in CANON]}
+        if schema and "dishes" in schema["properties"]:
+            self.calls["dishes"] += 1
+            return {"dishes": [{"raw": d, "dish": DISHES.get(d, d)} for d in prompt.split("Dish names:\n")[1].splitlines()]}
+        self.calls["extract"] += 1
+        out = []
+        for cid in re.findall(r"^\[(\w+)\]", prompt, re.M):
+            for place, area, dishes, cat, sent, quote in EXTRACT.get(cid, []):
+                out.append({"comment_id": cid, "place": place, "area": area, "dishes": dishes, "category": cat,
+                            "sentiment": sent, "quote": quote, "price": "cheap" if cid == "c5" else "unknown",
+                            "closed": False})
+        out.append({"comment_id": "nope", "place": "Ghost Kitchen", "category": "Other", "sentiment": "positive",
+                    "quote": "", "price": "unknown", "closed": False})
+        return {"mentions": out}
+
+
+
+
+
+class FakeSource:
+    def __init__(self, threads):
+        self.threads = threads  # id -> (post, comments)
+
+    def search(self, sub, query, limit):
+        return [p for p, _ in self.threads.values()] if query == "biryani" else []
+
+    def comments(self, tid):
+        return [{**x, "author": author_key(x["author"], x["id"])} for x in self.threads[tid][1]]
+
+
+def run_city(tmp_path, source, model, **kw):
+    shared = SharedStore(tmp_path / "data")
+    data = update_city("hyderabad", model=model, source=source, geocoder=None, data_dir=tmp_path / "data",
+                       out_dir=tmp_path / "out", shared=shared, cache_dir=tmp_path / "cache", **QUIET, **kw)
+    shared.save()
+    return data
+
+
+# ---- text ---------------------------------------------------------------
+
+def test_text_helpers():
+    assert fold("Café Niloufer!") == "cafe niloufer"
+    assert name_tokens("Paradise Biryani Restaurant") == {"paradise"}
+    assert appears_in("Shah Ghouse Cafe", "went to shah ghouse yesterday")
+    assert not appears_in("Bawarchi", "any place works")
+
+
+# ---- collect + extract ---------------------------------------------------
+
+def test_extract_validates_against_comment_text(tmp_path):
+    thread = {**THREAD, "comments": [{**x, "author": author_key(x["author"], x["id"])} for x in COMMENTS]}
+    ms = extract_mentions({"threads": [thread]}, "Hyderabad", FakeModel(), cache_dir=tmp_path, **QUIET)
+    places = {m["place"] for m in ms}
+    assert not places & {"Swiggy", "Bawarchi", "Ghost Kitchen"}
+    c3 = next(m for m in ms if m["comment_id"] == "c3")
+    assert c3["quote"].startswith("Paradise Biryani at Secunderabad")
+    assert next(m for m in ms if m["comment_id"] == "c5")["price"] == "cheap"
+    # the same person, two comments: same author key
+    assert len({m["author"] for m in ms if m["place"].startswith("Shah")}) == 2
+
+
+def test_collect_reads_only_new_comments(tmp_path):
+    store = CityStore(tmp_path)
+    source = FakeSource({"t1": (THREAD, COMMENTS[:4])})
+    first = collect_updates(CITY, store, source, now=NOW, **QUIET)
+    assert [x["id"] for x in first[0]["comments"]] == ["c1", "c2", "c3", "c4"]
+    # nothing new: thread isn't read again
+    assert collect_updates(CITY, store, source, now=NOW, **QUIET) == []
+    # thread grew: only the new comments come back; old upvotes are refreshed
+    grown = dict(THREAD, num_comments=20)
+    bumped = [dict(COMMENTS[0], score=500)] + COMMENTS[1:]
+    source = FakeSource({"t1": (grown, bumped)})
+    second = collect_updates(CITY, store, source, now=NOW, **QUIET)
+    assert [x["id"] for x in second[0]["comments"]] == ["c5", "c6", "c7", "c8"]
+    assert store.threads["t1"]["comments"]["c1"] == 500
+
+
+# ---- grouping -------------------------------------------------------------
+
+def _store_with_mentions(tmp_path, model):
+    thread = {**THREAD, "comments": [{**x, "author": author_key(x["author"], x["id"])} for x in COMMENTS]}
+    store = CityStore(tmp_path / "s")
+    store.add_mentions(extract_mentions({"threads": [thread]}, "Hyderabad", model, cache_dir=tmp_path, **QUIET))
+    return store
+
+
+def test_ai_groups_names_and_branches(tmp_path):
+    model = FakeModel()
+    store = _store_with_mentions(tmp_path, model)
+    assign_places(store, "Hyderabad", model, **QUIET)
+    raw = store.names["raw"]
+    assert raw[fold("Paradise Biryani")] == {"place": "paradise", "branch": "Secunderabad"}
+    assert raw[fold("Niloufer")]["place"] == raw[fold("Cafe Niloufer")]["place"]
+    calls = model.calls["names"]
+    assign_places(store, "Hyderabad", model, **QUIET)  # already decided: no new AI call
+    assert model.calls["names"] == calls
+
+
+def test_word_matching_fallback_when_ai_fails(tmp_path):
+    model = FakeModel(fail_names=True)
+    store = _store_with_mentions(tmp_path, FakeModel())
+    assign_places(store, "Hyderabad", model, **QUIET)
+    raw = store.names["raw"]
+    assert raw[fold("Paradise Biryani")]["place"] == raw[fold("Paradise")]["place"]
+    assert raw[fold("Shah Ghouse Tolichowki")] == {"place": raw[fold("Shah Ghouse")]["place"], "branch": "Tolichowki"}
+
+
+def test_dish_families(tmp_path):
+    model = FakeModel()
+    store = _store_with_mentions(tmp_path, model)
+    shared = SharedStore(tmp_path / "shared")
+    assign_dishes(store, shared, model, **QUIET)
+    assert shared.dishes["mutton biryani"] == "biryani" and shared.dishes["irani chai"] == "chai"
+    shared2 = SharedStore(tmp_path / "shared2")
+    assign_dishes(store, shared2, None, **QUIET)  # no AI: keyword rules
+    assert shared2.dishes["chicken biryani"] == "biryani"
+
+
+# ---- scoring --------------------------------------------------------------
+
+def _m(author, sentiment="positive", thread="t1", score=10, days_ago=10, **kw):
+    return {"author": author, "sentiment": sentiment, "thread_id": thread, "comment_score": score,
+            "created_utc": NOW - days_ago * DAY, **kw}
+
+
+def test_one_vote_per_person():
+    vs = votes([_m("a"), _m("a"), _m("a"), _m("b")], NOW)
+    assert len(vs) == 2
+
+
+def test_one_thread_pile_on_counts_less_than_spread_out_praise():
+    pile_on = score_votes(votes([_m(f"u{i}") for i in range(8)], NOW))
+    spread = score_votes(votes([_m(f"u{i}", thread=f"t{i}") for i in range(8)], NOW))
+    assert pile_on < spread * 0.6
+
+
+def test_few_voices_pulled_towards_zero():
+    one = score_votes(votes([_m("a", score=500)], NOW))
+    many = score_votes(votes([_m(f"u{i}", thread=f"t{i}") for i in range(10)], NOW))
+    assert one < many / 4
+
+
+def test_trend_and_closed():
+    old_good = [_m(f"o{i}", days_ago=400) for i in range(4)]
+    new_bad = [_m(f"n{i}", "negative", days_ago=20) for i in range(4)]
+    assert trend(votes(old_good + new_bad, NOW), NOW) == "worse"
+    assert is_closed([_m("a", closed=True, days_ago=5), _m("b", days_ago=50)])
+    assert not is_closed([_m("a", closed=True, days_ago=50), _m("b", days_ago=5)])
+    assert is_closed([_m("a", closed=True), _m("b", closed=True), _m("c", days_ago=1)])
+    assert not is_closed([_m("a", closed=True, branch="RTC"), _m("b", closed=True, branch="RTC")])
+
+
+# ---- end to end -------------------------------------------------------------
+
+def test_update_city_end_to_end(tmp_path):
+    source = FakeSource({"t1": (THREAD, COMMENTS)})
+    data = run_city(tmp_path, source, FakeModel())
+    names = [p["name"] for p in data["places"]]
+    assert names[0] == "Shah Ghouse"
+    shah = data["places"][0]
+    assert shah["people"] == 2 and shah["mentions"] == 3      # ana twice, dev once
+    assert shah["branches"][0]["name"] == "Tolichowki"
+    assert {d["name"] for d in shah["dishes"]} == {"biryani", "haleem"}
+    niloufer = next(p for p in data["places"] if p["id"] == "cafe-niloufer")
+    assert niloufer["people"] == 2 and niloufer["category"] == "Cafe"
+    assert [p["name"] for p in data["avoid"]] == ["Paradise"]
+    assert "Paradise" not in names
+    assert {d["name"] for d in data["dishes"]} <= {"biryani", "chai", "haleem", "osmania biscuit"}
+
+    # stored history: mentions file written, and an offline re-rank gives the same answer
+    assert (tmp_path / "data" / "hyderabad" / "mentions.jsonl").exists()
+    again = run_city(tmp_path, None, FakeModel(), offline=True)
+    assert [p["name"] for p in again["places"]] == names
+
+    write_index(tmp_path / "out")
+    index = json.loads((tmp_path / "out" / "index.json").read_text())
+    assert index["cities"][0]["top"][0] == "Shah Ghouse"
+
+
+def test_dish_rankings():
+    names = {"places": {"a": {"name": "A"}, "b": {"name": "B"}},
+             "raw": {"a": {"place": "a", "branch": ""}, "b": {"place": "b", "branch": ""}}}
+
+    def mm(place, author, thread):
+        return {"place": place, "author": author, "thread_id": thread, "sentiment": "positive", "comment_score": 5,
+                "created_utc": NOW - DAY, "dishes": ["dosa"], "area": "", "category": "South Indian",
+                "price": "unknown", "closed": False, "quote": "", "url": f"u{author}{place}", "comment_id": author + place}
+    ms = [mm("a", f"x{i}", f"t{i}") for i in range(5)] + [mm("b", f"y{i}", f"s{i}") for i in range(2)]
+    data = combine(ms, names, {}, CITY, {"threads": 7, "comments": 7}, now=NOW)
+    dosa = data["dishes"][0]
+    assert dosa["name"] == "dosa" and [r["id"] for r in dosa["places"]] == ["a", "b"]
+
+
+# ---- map --------------------------------------------------------------------
+
+def test_geocoder_accepts_only_matching_food_places():
+    calls = []
+
+    def fake_get(params):
+        calls.append(params)
+        q = params["q"]
+        if q == "Hyderabad, India":
+            return [{"boundingbox": ["17.2", "17.6", "78.2", "78.7"]}]
+        if q.startswith("Shah Ghouse"):
+            return [{"type": "restaurant", "name": "Shah Ghouse Cafe", "lat": "17.4", "lon": "78.4",
+                     "osm_type": "node", "osm_id": 1}]
+        return [{"type": "hospital", "name": "Niloufer Hospital", "lat": "17.3", "lon": "78.4",
+                 "osm_type": "way", "osm_id": 2}]
+
+    cache = {}
+    g = Geocoder(cache, get=fake_get, delay=0, **QUIET)
+    places = [{"id": "shah-ghouse", "name": "Shah Ghouse", "area": "Tolichowki"},
+              {"id": "cafe-niloufer", "name": "Cafe Niloufer", "area": ""}]
+    assert g.locate_places(CITY, places, now=NOW) == 1
+    assert cache["hyderabad:shah-ghouse"]["lat"] == 17.4
+    assert cache["hyderabad:cafe-niloufer"]["lat"] is None          # a hospital is not a cafe
+    assert calls[1]["viewbox"] == "78.2,17.6,78.7,17.2" and calls[1]["bounded"] == 1
+    n = len(calls)
+    g.locate_places(CITY, places, now=NOW)                          # both cached: no requests
+    assert len(calls) == n
+    g.locate_places(CITY, places, now=NOW + 31 * DAY)               # misses retried after 30 days
+    assert len(calls) > n

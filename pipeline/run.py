@@ -1,0 +1,128 @@
+"""Update city rankings.
+
+    python -m pipeline.run hyderabad vizag     # read new Reddit threads, extract, rank
+    python -m pipeline.run --all               # every city in cities.py
+    python -m pipeline.run hyderabad --offline # re-rank from stored mentions only (no Reddit)
+    python -m pipeline.run --all --no-map      # skip OpenStreetMap lookups
+
+Stored data lives in data/ (commit it: it is the history). The site reads
+frontend/public/data/<city>.json and index.json. A city that fails keeps its
+previous files.
+"""
+
+import argparse
+import json
+import sys
+import time
+from pathlib import Path
+
+from .canonical import assign_dishes, assign_places
+from .cities import CITIES, get_city
+from .collect import PrawSource, collect_updates
+from .combine import combine
+from .extract import GeminiModel, extract_mentions
+from .geocode import Geocoder
+from .store import CityStore, SharedStore
+
+ROOT = Path(__file__).resolve().parent.parent
+DATA_DIR = ROOT / "data"
+OUT_DIR = ROOT / "frontend" / "public" / "data"
+CACHE_DIR = ROOT / "pipeline" / ".cache" / "extract"
+
+
+def write_json(path: Path, data) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    tmp = path.with_suffix(".tmp")
+    tmp.write_text(json.dumps(data, ensure_ascii=False, separators=(",", ":")))
+    tmp.replace(path)
+
+
+def write_index(out_dir: Path) -> None:
+    cities = []
+    for f in sorted(out_dir.glob("*.json")):
+        if f.name == "index.json":
+            continue
+        d = json.loads(f.read_text())
+        cities.append({
+            "slug": d["slug"], "name": d["name"], "generated_at": d["generated_at"],
+            "places": len(d["places"]), "people": d["stats"]["people"],
+            "top": [p["name"] for p in d["places"][:3]],
+            "dishes": [x["name"] for x in d["dishes"][:4]],
+        })
+    write_json(out_dir / "index.json", {"cities": cities})
+
+
+def update_city(slug: str, *, model, source, geocoder, data_dir: Path, out_dir: Path,
+                shared: SharedStore, offline=False, cache_dir: Path | None = CACHE_DIR, log=print) -> dict:
+    city = get_city(slug)
+    store = CityStore(data_dir / slug)
+
+    if not offline:
+        updates = collect_updates(city, store, source, log=log)
+        new = extract_mentions({"threads": updates}, city["name"], model, cache_dir=cache_dir, log=log)
+        log(f"  {store.add_mentions(new)} new mentions")
+    store.prune()
+    if not store.mentions:
+        raise RuntimeError("no mentions stored yet")
+
+    assign_places(store, city["name"], model, log=log)
+    assign_dishes(store, shared, model, log=log)
+
+    stats = {"threads": len(store.threads),
+             "comments": sum(len(t.get("comments", {})) for t in store.threads.values())}
+    data = combine(store.mentions, store.names, shared.dishes, city, stats, shared.geocode)
+    if geocoder and data["places"]:
+        if geocoder.locate_places(city, data["places"]):
+            data = combine(store.mentions, store.names, shared.dishes, city, stats, shared.geocode)
+
+    store.save()  # history is kept even if ranking finds nothing new
+    if not data["places"]:
+        raise RuntimeError("no places ranked; keeping the previous rankings")
+    write_json(out_dir / f"{slug}.json", data)
+    return data
+
+
+def main(argv=None) -> int:
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("cities", nargs="*")
+    ap.add_argument("--all", action="store_true", help="every city in cities.py")
+    ap.add_argument("--offline", action="store_true", help="re-rank stored mentions without reading Reddit")
+    ap.add_argument("--no-map", action="store_true", help="skip OpenStreetMap lookups")
+    args = ap.parse_args(argv)
+
+    slugs = list(CITIES) if args.all else args.cities
+    if not slugs:
+        ap.error("name at least one city, or pass --all")
+    try:
+        from dotenv import load_dotenv
+        load_dotenv(ROOT / ".env")
+    except ImportError:
+        pass
+
+    model = GeminiModel()
+    source = None if args.offline else PrawSource()
+    shared = SharedStore(DATA_DIR)
+    geocoder = None if args.no_map else Geocoder(shared.geocode)
+
+    failures = []
+    for slug in slugs:
+        start = time.time()
+        print(f"{slug}:")
+        try:
+            data = update_city(slug, model=model, source=source, geocoder=geocoder, data_dir=DATA_DIR,
+                               out_dir=OUT_DIR, shared=shared, offline=args.offline)
+            top = ", ".join(p["name"] for p in data["places"][:3])
+            print(f"  {len(data['places'])} places ranked in {time.time() - start:.0f}s (top: {top})")
+        except Exception as e:
+            failures.append(slug)
+            print(f"  FAILED: {e}")
+        shared.save()
+
+    write_index(OUT_DIR)
+    if failures:
+        print(f"Failed: {', '.join(failures)}")
+    return 1 if failures and len(failures) == len(slugs) else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

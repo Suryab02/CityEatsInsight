@@ -1,23 +1,57 @@
-import { Routes, Route } from "react-router-dom";
-import { useState } from "react";
-import Navbar from "./components/Navbar";
-import CitySearch from "./pages/CitySearch";
-import CityInsights from "./pages/CityInsights";
+import { lazy, Suspense } from "react";
+import { Link, Route, Routes } from "react-router-dom";
+import Home from "./pages/Home";
+import CityLayout from "./pages/CityLayout";
+import TopPlaces from "./pages/TopPlaces";
+import Dishes from "./pages/Dishes";
+import DishRanking from "./pages/DishRanking";
 
-function App() {
-  const [data, setData] = useState(null);
+const MapView = lazy(() => import("./pages/MapView"));
 
+function NotFound() {
   return (
-    <div className="min-h-screen bg-neutral-50 dark:bg-neutral-950 text-neutral-900 dark:text-neutral-100 transition-colors">
-      <Navbar />
-      <main className="pt-4">
-        <Routes>
-          <Route path="/" element={<CitySearch onSearch={setData} />} />
-          <Route path="/insights" element={<CityInsights data={data} />} />
-        </Routes>
-      </main>
+    <div className="py-24">
+      <p className="serif text-3xl">Page not found.</p>
+      <Link className="link" to="/">See all cities</Link>
     </div>
   );
 }
 
-export default App;
+export default function App() {
+  return (
+    <div className="wrap">
+      <header className="flex items-center justify-between py-6">
+        <Link to="/" className="serif text-2xl font-semibold" style={{ textDecoration: "none" }}>
+          CityEatsInsight
+        </Link>
+      </header>
+      <Routes>
+        <Route path="/" element={<Home />} />
+        <Route path="/city/:slug" element={<CityLayout />}>
+          <Route index element={<TopPlaces />} />
+          <Route path="dishes" element={<Dishes />} />
+          <Route path="dishes/:dish" element={<DishRanking />} />
+          <Route
+            path="map"
+            element={
+              <Suspense fallback={<p className="muted py-12">Loading map…</p>}>
+                <MapView />
+              </Suspense>
+            }
+          />
+        </Route>
+        <Route path="*" element={<NotFound />} />
+      </Routes>
+      <footer className="mt-24 py-10 text-sm muted grid gap-3 md:grid-cols-2" style={{ borderTop: "1px solid var(--oat)" }}>
+        <p>
+          Rankings come from public Reddit threads. An AI model reads each comment and notes which places it recommends
+          or warns about. Each person counts once per place, and every quote links back to its comment.
+        </p>
+        <p>
+          Not affiliated with Reddit or with any place listed. Opinions are the commenters' own. Map data ©
+          OpenStreetMap contributors.
+        </p>
+      </footer>
+    </div>
+  );
+}
