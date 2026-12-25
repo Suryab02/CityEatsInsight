@@ -903,6 +903,9 @@
  "city:hyderabad": {
   "viewbox": "78.2387067,17.5608321,78.6223912,17.2916377"
  },
+ "city:kolkata": {
+  "viewbox": "88.2421429,22.6325679,88.4589549,22.4335321"
+ },
  "city:mumbai": {
   "viewbox": "72.7760124,19.2694771,72.9817485,18.8921596"
  },
@@ -1794,6 +1797,401 @@
   "lon": 78.561975,
   "osm_name": "Zam Zam",
   "osm_url": "https://www.openstreetmap.org/node/9369819268"
+ },
+ "kolkata:6-ballygunge-place": {
+  "checked": 1798197278,
+  "lat": 22.5902422,
+  "lon": 88.4092378,
+  "osm_name": "6 Ballygunge Place",
+  "osm_url": "https://www.openstreetmap.org/node/4679601931"
+ },
+ "kolkata:akira": {
+  "checked": 1798197267,
+  "lat": null
+ },
+ "kolkata:aminia": {
+  "checked": 1798197296,
+  "lat": 22.6150903,
+  "lon": 88.4119743,
+  "osm_name": "Aminia",
+  "osm_url": "https://www.openstreetmap.org/node/9992983419"
+ },
+ "kolkata:anirban": {
+  "checked": 1798197267,
+  "lat": null
+ },
+ "kolkata:arsalan": {
+  "checked": 1798197268,
+  "lat": 22.5438718,
+  "lon": 88.3659522,
+  "osm_name": "Arsalan",
+  "osm_url": "https://www.openstreetmap.org/node/4937969021"
+ },
+ "kolkata:balaram-mullick-radharaman-mullick": {
+  "checked": 1798197348,
+  "lat": 22.5522399,
+  "lon": 88.353005,
+  "osm_name": "Balaram Mullick and Radharaman Mullick",
+  "osm_url": "https://www.openstreetmap.org/node/6144992694"
+ },
+ "kolkata:balwant-singh-dhaba": {
+  "checked": 1798197267,
+  "lat": null
+ },
+ "kolkata:banchharam": {
+  "checked": 1798197267,
+  "lat": null
+ },
+ "kolkata:behrouz-biryani": {
+  "checked": 1798197267,
+  "lat": null
+ },
+ "kolkata:bharat-biriyani": {
+  "checked": 1798197377,
+  "lat": 22.6308525,
+  "lon": 88.3795652,
+  "osm_name": "Arshalan Biriyani",
+  "osm_url": "https://www.openstreetmap.org/node/13914738998"
+ },
+ "kolkata:bhojohari-manna": {
+  "checked": 1798197267,
+  "lat": null
+ },
+ "kolkata:bhooter-raja-dilo-bor": {
+  "checked": 1798197267,
+  "lat": null
+ },
+ "kolkata:biriyani-babu": {
+  "checked": 1798197267,
+  "lat": null
+ },
+ "kolkata:biriyani-plaza": {
+  "checked": 1798197267,
+  "lat": null
+ },
+ "kolkata:burma-burma": {
+  "checked": 1798197267,
+  "lat": null
+ },
+ "kolkata:chimichanga": {
+  "checked": 1798197267,
+  "lat": null
+ },
+ "kolkata:chowman": {
+  "checked": 1798197399,
+  "lat": 22.4589696,
+  "lon": 88.3839778,
+  "osm_name": "Chowman",
+  "osm_url": "https://www.openstreetmap.org/node/11263213112"
+ },
+ "kolkata:citi": {
+  "checked": 1798197267,
+  "lat": null
+ },
+ "kolkata:d-bapi": {
+  "checked": 1798197267,
+  "lat": null
+ },
+ "kolkata:dawat-e-hind": {
+  "checked": 1798197267,
+  "lat": null
+ },
+ "kolkata:dough-as-you-like": {
+  "checked": 1798197305,
+  "lat": 22.5720614,
+  "lon": 88.3890676,
+  "osm_name": "Dough As You Like",
+  "osm_url": "https://www.openstreetmap.org/node/13290284991"
+ },
+ "kolkata:fabbrica": {
+  "checked": 1798197323,
+  "lat": 22.5367944,
+  "lon": 88.3511606,
+  "osm_name": "Fabbrica",
+  "osm_url": "https://www.openstreetmap.org/node/7030576887"
+ },
+ "kolkata:galawats": {
+  "checked": 1798197267,
+  "lat": null
+ },
+ "kolkata:golden-joy": {
+  "checked": 1798197267,
+  "lat": null
+ },
+ "kolkata:haji-saheb": {
+  "checked": 1798197273,
+  "lat": 22.4997456,
+  "lon": 88.3173187,
+  "osm_name": "Haji Saheb",
+  "osm_url": "https://www.openstreetmap.org/node/4147768799"
+ },
+ "kolkata:hanglaatherium": {
+  "checked": 1798197267,
+  "lat": null
+ },
+ "kolkata:haringhata-meat": {
+  "checked": 1798197267,
+  "lat": null
+ },
+ "kolkata:hatari": {
+  "checked": 1798197267,
+  "lat": null
+ },
+ "kolkata:himur-heshel": {
+  "checked": 1798197267,
+  "lat": null
+ },
+ "kolkata:hosshi-ramen": {
+  "checked": 1798197267,
+  "lat": null
+ },
+ "kolkata:india-restaurant": {
+  "checked": 1798197270,
+  "lat": 22.5388442,
+  "lon": 88.3222081,
+  "osm_name": "India Restaurant",
+  "osm_url": "https://www.openstreetmap.org/node/6700835187"
+ },
+ "kolkata:karims": {
+  "checked": 1798197267,
+  "lat": null
+ },
+ "kolkata:kasturi": {
+  "checked": 1798197304,
+  "lat": 22.5580361,
+  "lon": 88.3542614,
+  "osm_name": "Kasturi",
+  "osm_url": "https://www.openstreetmap.org/node/6143232471"
+ },
+ "kolkata:little-pleasures": {
+  "checked": 1798197267,
+  "lat": null
+ },
+ "kolkata:maharani": {
+  "checked": 1798197267,
+  "lat": null
+ },
+ "kolkata:mandarin": {
+  "checked": 1798197267,
+  "lat": null
+ },
+ "kolkata:manzilats": {
+  "checked": 1798197267,
+  "lat": null
+ },
+ "kolkata:master-jackie": {
+  "checked": 1798197267,
+  "lat": null
+ },
+ "kolkata:mio-amore": {
+  "checked": 1798197299,
+  "lat": 22.4778245,
+  "lon": 88.3761792,
+  "osm_name": "Mio Amore",
+  "osm_url": "https://www.openstreetmap.org/node/12778278592"
+ },
+ "kolkata:mitra-cafe": {
+  "checked": 1798197391,
+  "lat": 22.6194826,
+  "lon": 88.3918249,
+  "osm_name": "Mitra Cafe",
+  "osm_url": "https://www.openstreetmap.org/node/13023099259"
+ },
+ "kolkata:mukherjees-restaurant": {
+  "checked": 1798197267,
+  "lat": null
+ },
+ "kolkata:nahoums": {
+  "checked": 1798197267,
+  "lat": null
+ },
+ "kolkata:new-aliah-hotel": {
+  "checked": 1798197267,
+  "lat": null
+ },
+ "kolkata:nizams": {
+  "checked": 1798197298,
+  "lat": 22.5763607,
+  "lon": 88.4308164,
+  "osm_name": "Nizams Express",
+  "osm_url": "https://www.openstreetmap.org/node/12209860059"
+ },
+ "kolkata:nusrats": {
+  "checked": 1798197267,
+  "lat": null
+ },
+ "kolkata:oh-calcutta": {
+  "checked": 1798197301,
+  "lat": 22.5380621,
+  "lon": 88.3512175,
+  "osm_name": "Oh! Calcutta",
+  "osm_url": "https://www.openstreetmap.org/node/2234881738"
+ },
+ "kolkata:oudh": {
+  "checked": 1798197277,
+  "lat": 22.5921214,
+  "lon": 88.4118194,
+  "osm_name": "Oudh 1590",
+  "osm_url": "https://www.openstreetmap.org/node/6700824101"
+ },
+ "kolkata:oudh-1590": {
+  "checked": 1798197287,
+  "lat": 22.5152042,
+  "lon": 88.3583503,
+  "osm_name": "Oudh 1590",
+  "osm_url": "https://www.openstreetmap.org/way/359782669"
+ },
+ "kolkata:papaya": {
+  "checked": 1798197383,
+  "lat": 22.5510609,
+  "lon": 88.353222,
+  "osm_name": "Papaya",
+  "osm_url": "https://www.openstreetmap.org/node/13290845372"
+ },
+ "kolkata:pico": {
+  "checked": 1798197267,
+  "lat": null
+ },
+ "kolkata:pronto": {
+  "checked": 1798197267,
+  "lat": null
+ },
+ "kolkata:punjab-restaurant": {
+  "checked": 1798197370,
+  "lat": 22.5836175,
+  "lon": 88.4347856,
+  "osm_name": "The Punjab Mirchi",
+  "osm_url": "https://www.openstreetmap.org/node/10092532718"
+ },
+ "kolkata:punjabee-rasoi": {
+  "checked": 1798197357,
+  "lat": 22.5158957,
+  "lon": 88.392403,
+  "osm_name": "Punjabee Rasoi",
+  "osm_url": "https://www.openstreetmap.org/node/13299331901"
+ },
+ "kolkata:rinki": {
+  "checked": 1798197267,
+  "lat": null
+ },
+ "kolkata:roastery-coffee-house": {
+  "checked": 1798197267,
+  "lat": null
+ },
+ "kolkata:royal-china": {
+  "checked": 1798197267,
+  "lat": null
+ },
+ "kolkata:royal-indian-hotel": {
+  "checked": 1798197267,
+  "lat": null
+ },
+ "kolkata:saffron-tree": {
+  "checked": 1798197267,
+  "lat": null
+ },
+ "kolkata:saldanha-bakery": {
+  "checked": 1798197267,
+  "lat": null
+ },
+ "kolkata:saptapadi": {
+  "checked": 1798197267,
+  "lat": null
+ },
+ "kolkata:sei-vui": {
+  "checked": 1798197267,
+  "lat": null
+ },
+ "kolkata:shimla-biryani": {
+  "checked": 1798197267,
+  "lat": null
+ },
+ "kolkata:shio": {
+  "checked": 1798197267,
+  "lat": null
+ },
+ "kolkata:shiraz-golden-restaurant": {
+  "checked": 1798197267,
+  "lat": null
+ },
+ "kolkata:sienna-store-&-cafe": {
+  "checked": 1798197322,
+  "lat": 22.5175563,
+  "lon": 88.3629545,
+  "osm_name": "Sienna Store & Cafe",
+  "osm_url": "https://www.openstreetmap.org/node/7030467285"
+ },
+ "kolkata:sonar-tori": {
+  "checked": 1798197267,
+  "lat": null
+ },
+ "kolkata:sorano": {
+  "checked": 1798197267,
+  "lat": null
+ },
+ "kolkata:soy-yum": {
+  "checked": 1798197267,
+  "lat": null
+ },
+ "kolkata:spice-kraft": {
+  "checked": 1798197267,
+  "lat": null
+ },
+ "kolkata:splash": {
+  "checked": 1798197267,
+  "lat": null
+ },
+ "kolkata:tamarind": {
+  "checked": 1798197267,
+  "lat": null
+ },
+ "kolkata:tandoor-park": {
+  "checked": 1798197312,
+  "lat": 22.5065539,
+  "lon": 88.3673187,
+  "osm_name": "Tandoor Park",
+  "osm_url": "https://www.openstreetmap.org/way/358819089"
+ },
+ "kolkata:the-bhoj-company": {
+  "checked": 1798197267,
+  "lat": null
+ },
+ "kolkata:tibetan-delight": {
+  "checked": 1798197267,
+  "lat": null
+ },
+ "kolkata:tung-fong": {
+  "checked": 1798197316,
+  "lat": 22.5533895,
+  "lon": 88.3532362,
+  "osm_name": "Tung Fong",
+  "osm_url": "https://www.openstreetmap.org/node/6138458286"
+ },
+ "kolkata:tung-nam": {
+  "checked": 1798197267,
+  "lat": null
+ },
+ "kolkata:yauatcha": {
+  "checked": 1798197267,
+  "lat": null
+ },
+ "kolkata:yokocho": {
+  "checked": 1798197267,
+  "lat": null
+ },
+ "kolkata:zam-zam": {
+  "checked": 1798197275,
+  "lat": 22.552713,
+  "lon": 88.367282,
+  "osm_name": "ZAM ZAM",
+  "osm_url": "https://www.openstreetmap.org/node/4377474296"
+ },
+ "kolkata:zeeshan": {
+  "checked": 1798197336,
+  "lat": 22.5413282,
+  "lon": 88.365897,
+  "osm_name": "Zeeshan",
+  "osm_url": "https://www.openstreetmap.org/node/2561264392"
  },
  "mumbai:aadeshwari": {
   "checked": 1798195875,
