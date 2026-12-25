@@ -1,4 +1,486 @@
 {
+ "bangalore:a2b": {
+  "checked": 1798193560,
+  "lat": 12.9244351,
+  "lon": 77.6885399,
+  "osm_name": "A2B",
+  "osm_url": "https://www.openstreetmap.org/node/13372172901"
+ },
+ "bangalore:aditya-nati-style-hotel": {
+  "checked": 1798193472,
+  "lat": null
+ },
+ "bangalore:akshatha-nati-style": {
+  "checked": 1798193509,
+  "lat": 12.9651352,
+  "lon": 77.7181073,
+  "osm_name": "Akshatha Nati Style",
+  "osm_url": "https://www.openstreetmap.org/node/10967301613"
+ },
+ "bangalore:al-bek": {
+  "checked": 1798193602,
+  "lat": 12.9942736,
+  "lon": 77.5715823,
+  "osm_name": "Al Bek",
+  "osm_url": "https://www.openstreetmap.org/node/3971246020"
+ },
+ "bangalore:aligarh-house": {
+  "checked": 1798193568,
+  "lat": 12.964643,
+  "lon": 77.7173111,
+  "osm_name": "Aligarh House",
+  "osm_url": "https://www.openstreetmap.org/node/13114959387"
+ },
+ "bangalore:ambur-biryani": {
+  "checked": 1798193513,
+  "lat": 12.9385622,
+  "lon": 77.6975519,
+  "osm_name": "Ambur Biryani",
+  "osm_url": "https://www.openstreetmap.org/node/9843123491"
+ },
+ "bangalore:ambur-star-biriyani": {
+  "checked": 1798193504,
+  "lat": 12.8848113,
+  "lon": 77.5826946,
+  "osm_name": "Star Biriyani Ambur",
+  "osm_url": "https://www.openstreetmap.org/node/2954412630"
+ },
+ "bangalore:annapurna": {
+  "checked": 1798193586,
+  "lat": 12.95904,
+  "lon": 77.6382864,
+  "osm_name": "Annapurna",
+  "osm_url": "https://www.openstreetmap.org/node/3453556764"
+ },
+ "bangalore:antera": {
+  "checked": 1798193542,
+  "lat": 12.9624873,
+  "lon": 77.6414252,
+  "osm_name": "Antera",
+  "osm_url": "https://www.openstreetmap.org/node/14008132001"
+ },
+ "bangalore:arogya-ahaara": {
+  "checked": 1798193520,
+  "lat": 12.9108057,
+  "lon": 77.5821293,
+  "osm_name": "Arogya Ahaara",
+  "osm_url": "https://www.openstreetmap.org/node/11303632425"
+ },
+ "bangalore:aromas-of-biryani": {
+  "checked": 1798193516,
+  "lat": 12.9133576,
+  "lon": 77.635162,
+  "osm_name": "Aromas of Biryani",
+  "osm_url": "https://www.openstreetmap.org/node/11259899018"
+ },
+ "bangalore:asha-tiffins": {
+  "checked": 1798193554,
+  "lat": 12.9645665,
+  "lon": 77.7144081,
+  "osm_name": "Asha Tiffins",
+  "osm_url": "https://www.openstreetmap.org/way/1102153947"
+ },
+ "bangalore:babai-tiffins": {
+  "checked": 1798193526,
+  "lat": 12.926437,
+  "lon": 77.7381353,
+  "osm_name": "Babai Tiffins",
+  "osm_url": "https://www.openstreetmap.org/node/14242626863"
+ },
+ "bangalore:basaveshwar-khanavali": {
+  "checked": 1798193557,
+  "lat": 12.9728678,
+  "lon": 77.6094161,
+  "osm_name": "Basaveshwar Khanavali",
+  "osm_url": "https://www.openstreetmap.org/node/12648044975"
+ },
+ "bangalore:beyondburg": {
+  "checked": 1798193496,
+  "lat": 12.9706868,
+  "lon": 77.7086163,
+  "osm_name": "BeyondBurg",
+  "osm_url": "https://www.openstreetmap.org/node/14122477589"
+ },
+ "bangalore:biryani-zest": {
+  "checked": 1798193598,
+  "lat": 13.0213595,
+  "lon": 77.7125577,
+  "osm_name": "Biryani Zest",
+  "osm_url": "https://www.openstreetmap.org/node/14337956049"
+ },
+ "bangalore:biryani-zone": {
+  "checked": 1798193498,
+  "lat": 13.1037262,
+  "lon": 77.5840102,
+  "osm_name": "Biryani Zone",
+  "osm_url": "https://www.openstreetmap.org/node/7220757470"
+ },
+ "bangalore:brahmins": {
+  "checked": 1798193528,
+  "lat": 12.9539396,
+  "lon": 77.5688104,
+  "osm_name": "Brahmin's Coffee Bar",
+  "osm_url": "https://www.openstreetmap.org/node/1617398428"
+ },
+ "bangalore:brik-oven": {
+  "checked": 1798193573,
+  "lat": 12.9642609,
+  "lon": 77.7128559,
+  "osm_name": "Brik Oven",
+  "osm_url": "https://www.openstreetmap.org/node/14011116166"
+ },
+ "bangalore:burgery": {
+  "checked": 1798193494,
+  "lat": 12.9681018,
+  "lon": 77.6510775,
+  "osm_name": "The Burgery In",
+  "osm_url": "https://www.openstreetmap.org/node/13384664051"
+ },
+ "bangalore:by2coffee": {
+  "checked": 1798193481,
+  "lat": 12.9983957,
+  "lon": 77.5695335,
+  "osm_name": "By2Coffee",
+  "osm_url": "https://www.openstreetmap.org/node/11212197325"
+ },
+ "bangalore:chalukya-samrat": {
+  "checked": 1798193544,
+  "lat": 12.988547,
+  "lon": 77.5772027,
+  "osm_name": "Chalukya Samrat",
+  "osm_url": "https://www.openstreetmap.org/node/12846419059"
+ },
+ "bangalore:charminaar-biryani-house": {
+  "checked": 1798193472,
+  "lat": null
+ },
+ "bangalore:chulha-chauki-ka-dhaba": {
+  "checked": 1798193472,
+  "lat": null
+ },
+ "bangalore:ctr": {
+  "checked": 1798193597,
+  "lat": 12.9982568,
+  "lon": 77.5694946,
+  "osm_name": "Shree Sagar CTR",
+  "osm_url": "https://www.openstreetmap.org/node/1289833985"
+ },
+ "bangalore:deagh": {
+  "checked": 1798193472,
+  "lat": null
+ },
+ "bangalore:dindigul-thalappakatti": {
+  "checked": 1798193497,
+  "lat": 12.972361,
+  "lon": 77.6186442,
+  "osm_name": "Dindigul Thalappakatti",
+  "osm_url": "https://www.openstreetmap.org/node/9230655289"
+ },
+ "bangalore:empire-restaurant": {
+  "checked": 1798193541,
+  "lat": 12.8831068,
+  "lon": 77.5486654,
+  "osm_name": "Empire Restaurant",
+  "osm_url": "https://www.openstreetmap.org/node/10285017654"
+ },
+ "bangalore:fat-smash": {
+  "checked": 1798193472,
+  "lat": null
+ },
+ "bangalore:guerilla-diner": {
+  "checked": 1798193569,
+  "lat": 12.9717604,
+  "lon": 77.6275714,
+  "osm_name": "Guerilla Diner",
+  "osm_url": "https://www.openstreetmap.org/node/12287375450"
+ },
+ "bangalore:halli-jonne-biryani": {
+  "checked": 1798193472,
+  "lat": null
+ },
+ "bangalore:halli-mane": {
+  "checked": 1798193472,
+  "lat": null
+ },
+ "bangalore:hot-coffee": {
+  "checked": 1798193472,
+  "lat": null
+ },
+ "bangalore:hotel-navayuga": {
+  "checked": 1798193472,
+  "lat": null
+ },
+ "bangalore:hyderabadi-biryani-house": {
+  "checked": 1798193472,
+  "lat": null
+ },
+ "bangalore:indira-canteen": {
+  "checked": 1798193580,
+  "lat": 12.9095581,
+  "lon": 77.7028629,
+  "osm_name": "Indira Canteen",
+  "osm_url": "https://www.openstreetmap.org/way/1347515205"
+ },
+ "bangalore:jethros": {
+  "checked": 1798193472,
+  "lat": null
+ },
+ "bangalore:kaapi-katte": {
+  "checked": 1798193547,
+  "lat": 12.9162563,
+  "lon": 77.520671,
+  "osm_name": "Kaapi Katte",
+  "osm_url": "https://www.openstreetmap.org/node/4210670194"
+ },
+ "bangalore:kritunga": {
+  "checked": 1798193590,
+  "lat": 12.8417945,
+  "lon": 77.6465222,
+  "osm_name": "Kritunga",
+  "osm_url": "https://www.openstreetmap.org/node/4820053321"
+ },
+ "bangalore:mallika-biryani": {
+  "checked": 1798193472,
+  "lat": null
+ },
+ "bangalore:manis": {
+  "checked": 1798193494,
+  "lat": 13.058685,
+  "lon": 77.5924599,
+  "osm_name": "Mani's Dum Biryani",
+  "osm_url": "https://www.openstreetmap.org/node/11209916090"
+ },
+ "bangalore:manis-dum-biryani": {
+  "checked": 1798193478,
+  "lat": 12.9147614,
+  "lon": 77.6102769,
+  "osm_name": "Mani's Dum Biryani",
+  "osm_url": "https://www.openstreetmap.org/node/14323462507"
+ },
+ "bangalore:maruthi-dosa-camp": {
+  "checked": 1798193472,
+  "lat": null
+ },
+ "bangalore:meghana-foods": {
+  "checked": 1798193485,
+  "lat": 12.9728223,
+  "lon": 77.6091815,
+  "osm_name": "Meghana Foods",
+  "osm_url": "https://www.openstreetmap.org/node/3384450215"
+ },
+ "bangalore:mtr": {
+  "checked": 1798193511,
+  "lat": 12.9163355,
+  "lon": 77.6445573,
+  "osm_name": "MTR",
+  "osm_url": "https://www.openstreetmap.org/way/347415933"
+ },
+ "bangalore:nagarjuna": {
+  "checked": 1798193474,
+  "lat": 12.97323,
+  "lon": 77.609195,
+  "osm_name": "Nagarjuna",
+  "osm_url": "https://www.openstreetmap.org/node/3761074634"
+ },
+ "bangalore:namaste": {
+  "checked": 1798193530,
+  "lat": 12.9117926,
+  "lon": 77.6398193,
+  "osm_name": "Namaste",
+  "osm_url": "https://www.openstreetmap.org/way/609531878"
+ },
+ "bangalore:nandhana-palace": {
+  "checked": 1798193479,
+  "lat": 12.9490913,
+  "lon": 77.6996578,
+  "osm_name": "Nandhana Palace",
+  "osm_url": "https://www.openstreetmap.org/node/4444328401"
+ },
+ "bangalore:nandini-deluxe": {
+  "checked": 1798193472,
+  "lat": null
+ },
+ "bangalore:nandus": {
+  "checked": 1798193472,
+  "lat": null
+ },
+ "bangalore:narmada": {
+  "checked": 1798193522,
+  "lat": 12.948416,
+  "lon": 77.6995832,
+  "osm_name": "Narmada",
+  "osm_url": "https://www.openstreetmap.org/node/11091793277"
+ },
+ "bangalore:new-krishna-bhavan": {
+  "checked": 1798193539,
+  "lat": 12.9721073,
+  "lon": 77.6528331,
+  "osm_name": "Sri Krishna Bhavan",
+  "osm_url": "https://www.openstreetmap.org/node/12366463178"
+ },
+ "bangalore:nexus-kora": {
+  "checked": 1798193472,
+  "lat": null
+ },
+ "bangalore:original-burger-co": {
+  "checked": 1798193559,
+  "lat": 13.0216922,
+  "lon": 77.6400017,
+  "osm_name": "Original Burger Co.",
+  "osm_url": "https://www.openstreetmap.org/node/12862846441"
+ },
+ "bangalore:paragon": {
+  "checked": 1798193551,
+  "lat": 12.9752499,
+  "lon": 77.6023564,
+  "osm_name": "Paragon",
+  "osm_url": "https://www.openstreetmap.org/node/11035536950"
+ },
+ "bangalore:pizza-bakery": {
+  "checked": 1798193507,
+  "lat": 12.9065116,
+  "lon": 77.5917977,
+  "osm_name": "The Pizza Bakery",
+  "osm_url": "https://www.openstreetmap.org/node/11293484229"
+ },
+ "bangalore:pizza4ps": {
+  "checked": 1798193472,
+  "lat": null
+ },
+ "bangalore:potful": {
+  "checked": 1798193532,
+  "lat": 12.9060271,
+  "lon": 77.5957624,
+  "osm_name": "PotFul",
+  "osm_url": "https://www.openstreetmap.org/node/11296562025"
+ },
+ "bangalore:prashanth-hotel": {
+  "checked": 1798193472,
+  "lat": null
+ },
+ "bangalore:ragigudda-temple": {
+  "checked": 1798193472,
+  "lat": null
+ },
+ "bangalore:rahhams": {
+  "checked": 1798193491,
+  "lat": 13.000752,
+  "lon": 77.6131248,
+  "osm_name": "Richies Rahhams Families International",
+  "osm_url": "https://www.openstreetmap.org/node/3342219979"
+ },
+ "bangalore:rajanna-military-hotel": {
+  "checked": 1798193575,
+  "lat": 12.9662399,
+  "lon": 77.5351318,
+  "osm_name": "Rajanna Military Hotel",
+  "osm_url": "https://www.openstreetmap.org/node/11494322420"
+ },
+ "bangalore:rasoiya-street": {
+  "checked": 1798193472,
+  "lat": null
+ },
+ "bangalore:rnr-biryani": {
+  "checked": 1798193472,
+  "lat": null
+ },
+ "bangalore:savory": {
+  "checked": 1798193472,
+  "lat": null
+ },
+ "bangalore:sgs-gundu-pulav": {
+  "checked": 1798193472,
+  "lat": null
+ },
+ "bangalore:sharief-bhai": {
+  "checked": 1798193552,
+  "lat": 12.9332287,
+  "lon": 77.6146102,
+  "osm_name": "Sharief Bhai",
+  "osm_url": "https://www.openstreetmap.org/node/9654389704"
+ },
+ "bangalore:shiv-sagar-signature": {
+  "checked": 1798193556,
+  "lat": 12.9166102,
+  "lon": 77.5914577,
+  "osm_name": "Shiv Sagar Signature",
+  "osm_url": "https://www.openstreetmap.org/node/1465122303"
+ },
+ "bangalore:shivaji-military-hotel": {
+  "checked": 1798193472,
+  "lat": null
+ },
+ "bangalore:slv-corner": {
+  "checked": 1798193582,
+  "lat": 12.9483651,
+  "lon": 77.5685364,
+  "osm_name": "SLV Corner",
+  "osm_url": "https://www.openstreetmap.org/node/4445269296"
+ },
+ "bangalore:slyys": {
+  "checked": 1798193472,
+  "lat": null
+ },
+ "bangalore:smash-guys": {
+  "checked": 1798193529,
+  "lat": 12.947597,
+  "lon": 77.6918659,
+  "osm_name": "Smash Guys",
+  "osm_url": "https://www.openstreetmap.org/node/13816702096"
+ },
+ "bangalore:star-biryani": {
+  "checked": 1798193524,
+  "lat": 12.914592,
+  "lon": 77.6367272,
+  "osm_name": "Star Biryani",
+  "osm_url": "https://www.openstreetmap.org/node/2901369804"
+ },
+ "bangalore:taaza-thindi": {
+  "checked": 1798193501,
+  "lat": 12.922828,
+  "lon": 77.5932092,
+  "osm_name": "Taaza Thindi",
+  "osm_url": "https://www.openstreetmap.org/way/349513865"
+ },
+ "bangalore:taj": {
+  "checked": 1798193472,
+  "lat": null
+ },
+ "bangalore:tenzin-kitchen": {
+  "checked": 1798193601,
+  "lat": 12.9347176,
+  "lon": 77.612634,
+  "osm_name": "Tenzin Kitchen",
+  "osm_url": "https://www.openstreetmap.org/node/14237974974"
+ },
+ "bangalore:thalairaj": {
+  "checked": 1798193472,
+  "lat": null
+ },
+ "bangalore:udupi-krishna-bhavan": {
+  "checked": 1798193596,
+  "lat": 12.9716342,
+  "lon": 77.5741018,
+  "osm_name": "Udupi Sri Krishna Bhavan",
+  "osm_url": "https://www.openstreetmap.org/node/6419145385"
+ },
+ "bangalore:venus": {
+  "checked": 1798193547,
+  "lat": 12.9703857,
+  "lon": 77.6509916,
+  "osm_name": "Venu's Bake Point",
+  "osm_url": "https://www.openstreetmap.org/node/12409828771"
+ },
+ "bangalore:vidyarthi-bhavan": {
+  "checked": 1798193486,
+  "lat": 12.9450065,
+  "lon": 77.5714721,
+  "osm_name": "Vidyarthi Bhavan",
+  "osm_url": "https://www.openstreetmap.org/node/4447135317"
+ },
+ "city:bangalore": {
+  "viewbox": "77.4598797,13.1426196,77.7840639,12.8334905"
+ },
  "city:delhi": {
   "viewbox": "76.8388351,28.8834464,77.3453379,28.4046285"
  },
