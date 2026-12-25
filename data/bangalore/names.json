@@ -183,9 +183,6 @@
   "bheemas": {
    "name": "Bheema's"
   },
-  "big-brewski": {
-   "name": "Big Brewski"
-  },
   "biggane": {
    "name": "Biggane"
   },
@@ -708,9 +705,6 @@
   "malgudi-mylari-mane": {
    "name": "Malgudi Mylari Mane"
   },
-  "malika": {
-   "name": "malika"
-  },
   "mall-of-asia": {
    "name": "Mall Of Asia"
   },
@@ -773,12 +767,6 @@
   },
   "meghana-foods": {
    "name": "Meghana Foods"
-  },
-  "meghanas": {
-   "name": "Meghanas"
-  },
-  "meghna": {
-   "name": "Meghna"
   },
   "mg-donne-biryani": {
    "name": "Mg Donne Biryani"
@@ -1118,9 +1106,6 @@
   },
   "shanti-sagar": {
    "name": "Shanti Sagar"
-  },
-  "shareef-bhai": {
-   "name": "Shareef bhai"
   },
   "sharief-bhai": {
    "name": "Sharief Bhai"
@@ -1759,7 +1744,7 @@
   },
   "big brewski": {
    "branch": "Gubbi Circle",
-   "place": "big-brewski"
+   "place": "byg-brewski"
   },
   "biggane": {
    "branch": "",
@@ -2867,7 +2852,7 @@
   },
   "meghna foods": {
    "branch": "",
-   "place": "meghna"
+   "place": "meghana-foods"
   },
   "mg donne biryani": {
    "branch": "",
