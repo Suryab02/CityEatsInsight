@@ -1,7 +1,7 @@
 import { ChevronDown, MapPin, TrendingDown, TrendingUp } from "lucide-react";
 import Plate from "./Plate";
 import Quote from "./Quote";
-import { plural, titleCase } from "../data";
+import { plural, safeUrl, titleCase } from "../data";
 
 export function Trend({ trend }) {
   if (trend === "worse")
@@ -21,7 +21,7 @@ export function Trend({ trend }) {
 
 export default function PlaceCard({ place, open, onToggle, delay = 0 }) {
   const panelId = `panel-${place.id}`;
-  const meta = [place.category !== "Other" && place.category, place.area, place.price].filter(Boolean);
+  const meta = [place.category !== "Other" && place.category, place.area && titleCase(place.area), place.price].filter(Boolean);
 
   return (
     <li id={place.id} className="card rise" style={{ animationDelay: `${delay}ms`, scrollMarginTop: 24 }}>
@@ -69,11 +69,11 @@ export default function PlaceCard({ place, open, onToggle, delay = 0 }) {
           )}
 
           <div className="flex flex-wrap gap-x-6 gap-y-2 text-sm">
-            <a className="link inline-flex items-center gap-1" href={place.maps_url} target="_blank" rel="noopener noreferrer">
+            <a className="link inline-flex items-center gap-1" href={safeUrl(place.maps_url)} target="_blank" rel="noopener noreferrer">
               <MapPin size={14} aria-hidden /> Open in Google Maps
             </a>
             {place.location?.osm && (
-              <a className="link" href={place.location.osm} target="_blank" rel="noopener noreferrer">
+              <a className="link" href={safeUrl(place.location.osm)} target="_blank" rel="noopener noreferrer">
                 OpenStreetMap
               </a>
             )}

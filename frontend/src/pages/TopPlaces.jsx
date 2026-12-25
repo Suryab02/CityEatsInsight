@@ -73,7 +73,7 @@ export default function TopPlaces() {
               onChange={(e) => setParam("q", e.target.value)}
             />
           </label>
-          <div className="flex flex-wrap gap-2" role="group" aria-label="Filters">
+          <div className="chip-row flex gap-2 md:flex-wrap" role="group" aria-label="Filters">
             <button className="chip" aria-pressed={!category && !price} onClick={() => setParams({}, { replace: true })}>
               All
             </button>

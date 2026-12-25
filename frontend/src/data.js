@@ -29,6 +29,9 @@ const dateFmt = new Intl.DateTimeFormat("en-IN", { day: "numeric", month: "short
 export const formatDate = (unix) => dateFmt.format(new Date(unix * 1000));
 export const formatCount = (n) => n.toLocaleString("en-IN");
 export const plural = (n, word, many = `${word}s`) => `${formatCount(n)} ${n === 1 ? word : many}`;
+// Only let https links through, so a bad value in the data can never become a script link.
+export const safeUrl = (url) => (typeof url === "string" && /^https:\/\//i.test(url) ? url : undefined);
+
 export const titleCase = (s) => s.replace(/\b\w/g, (c) => c.toUpperCase());
 
 export function timeAgo(unix) {

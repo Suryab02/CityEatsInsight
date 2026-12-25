@@ -2,7 +2,7 @@ import { Link, useOutletContext, useParams } from "react-router-dom";
 import { ArrowLeft } from "lucide-react";
 import Plate from "../components/Plate";
 import { Trend } from "../components/PlaceCard";
-import { plural } from "../data";
+import { plural, titleCase } from "../data";
 
 export default function DishRanking() {
   const data = useOutletContext();
@@ -42,7 +42,7 @@ export default function DishRanking() {
                   <Trend trend={p.trend} />
                 </p>
                 <p className="text-sm muted mt-1 mb-0">
-                  {[p.area, p.price].filter(Boolean).join(" · ")}
+                  {[p.area && titleCase(p.area), p.price].filter(Boolean).join(" · ")}
                   {(p.area || p.price) && " · "}
                   {r.positive} of {plural(r.people, "person", "people")} recommend the {entry.name} ·{" "}
                   <Link className="link" to={`/city/${slug}?open=${p.id}`}>reviews</Link>

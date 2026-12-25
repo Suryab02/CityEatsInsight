@@ -1,5 +1,5 @@
 import { ExternalLink } from "lucide-react";
-import { formatCount, timeAgo } from "../data";
+import { formatCount, safeUrl, timeAgo } from "../data";
 
 const TONE = { positive: "var(--moss)", mixed: "var(--ochre)", negative: "var(--ember)" };
 
@@ -11,7 +11,7 @@ export default function Quote({ quote }) {
         <span className="num">{formatCount(quote.upvotes)} upvotes</span>
         <span>{timeAgo(quote.date)}</span>
         {quote.branch && <span>{quote.branch} branch</span>}
-        <a className="link inline-flex items-center gap-1" href={quote.url} target="_blank" rel="noopener noreferrer">
+        <a className="link inline-flex items-center gap-1" href={safeUrl(quote.url)} target="_blank" rel="noopener noreferrer">
           View comment <ExternalLink size={12} aria-hidden />
         </a>
       </figcaption>
