@@ -23,6 +23,20 @@ CITIES = {
     "chandigarh": {"name": "Chandigarh", "subreddits": ["chandigarh"], "state": "Chandigarh", "aliases": ["tricity", "mohali", "panchkula"]},
     "goa": {"name": "Goa", "subreddits": ["goa"], "state": "Goa", "aliases": ["panaji", "panjim", "margao"]},
     "coimbatore": {"name": "Coimbatore", "subreddits": ["coimbatore"], "state": "Tamil Nadu", "aliases": ["kovai"]},
+    "nagpur": {"name": "Nagpur", "subreddits": ["nagpur"], "state": "Maharashtra", "aliases": []},
+    "surat": {"name": "Surat", "subreddits": ["surat"], "state": "Gujarat", "aliases": []},
+    "vadodara": {"name": "Vadodara", "subreddits": ["vadodara"], "state": "Gujarat", "aliases": ["baroda"]},
+    "bhubaneswar": {"name": "Bhubaneswar", "subreddits": ["bhubaneswar"], "state": "Odisha", "aliases": ["bbsr", "cuttack"]},
+    "mysore": {"name": "Mysuru", "subreddits": ["mysore"], "state": "Karnataka", "aliases": ["mysore", "mysuru"]},
+    "mangalore": {"name": "Mangaluru", "subreddits": ["mangalore"], "state": "Karnataka", "aliases": ["mangalore", "mangaluru", "udupi"]},
+    "trivandrum": {"name": "Thiruvananthapuram", "subreddits": ["trivandrum"], "state": "Kerala", "aliases": ["trivandrum", "tvm"]},
+    "vijayawada": {"name": "Vijayawada", "subreddits": ["vijayawada"], "state": "Andhra Pradesh", "aliases": ["bezawada", "guntur"]},
+    "bhopal": {"name": "Bhopal", "subreddits": ["bhopal"], "state": "Madhya Pradesh", "aliases": []},
+    "dehradun": {"name": "Dehradun", "subreddits": ["dehradun"], "state": "Uttarakhand", "aliases": ["mussoorie"]},
+    "guwahati": {"name": "Guwahati", "subreddits": ["guwahati"], "state": "Assam", "aliases": []},
+    "patna": {"name": "Patna", "subreddits": ["patna"], "state": "Bihar", "aliases": []},
+    "madurai": {"name": "Madurai", "subreddits": ["madurai"], "state": "Tamil Nadu", "aliases": []},
+    "nashik": {"name": "Nashik", "subreddits": ["nashik"], "state": "Maharashtra", "aliases": ["nasik"]},
 }
 
 # Searched in every subreddit; one search per query, results merged and de-duplicated.
