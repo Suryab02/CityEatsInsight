@@ -556,3 +556,17 @@ def test_duplicate_spellings_are_merged(tmp_path):
     assert merge_duplicate_places(store, **QUIET) == 2
     assert store.names["raw"][f("Shivshakti")]["place"] == "shiv-shakti-bakers"   # most mentioned spelling kept
     assert "shawarma-spot" in store.names["places"]                               # dish words alone never merge
+
+
+def test_spending_limit_stops_requests(tmp_path):
+    from pipeline.extract import Budget, BudgetExceeded
+    b = Budget(10.0, tmp_path / "spend.json")
+    b.check()                                                    # nothing spent yet
+    b.add("gemini-3.5-flash-lite", 2_000_000, 400_000)          # priced high: (0.6 + 1.0) USD * 95 = Rs 152
+    assert round(b.spent()) == 152
+    try:
+        b.check()
+        raise AssertionError("should have stopped")
+    except BudgetExceeded as e:
+        assert "spending limit" in str(e)
+    assert Budget(None, tmp_path / "x.json").add("m", 10**9, 10**9) is None   # no limit: nothing tracked
