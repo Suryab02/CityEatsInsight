@@ -219,27 +219,27 @@ class GeminiModel:
         try:
             return self._generate(name, prompt, schema)
         except Exception as e:
-            if _is_retired(e):
+            alt = suggested_model(e) if _is_retired(e) else None
+            if alt and alt != name:
                 # Google retires models gradually, so this can start in the middle of a run:
-                # move every later request to the replacement it names (or the next fallback)
-                alt = suggested_model(e) or (self.fallbacks[0] if self.fallbacks else None)
-                if not alt:
-                    raise
+                # move every later request to the replacement it names
                 if self.name == name:
                     print(f"Gemini model {name} was retired; switching to {alt}", flush=True)
                     self.name = alt
                     self.fallbacks = [f for f in self.fallbacks if f != alt]
                 return self._generate(self.name, prompt, schema)
-            if not (_is_busy(e) and self.fallbacks):
+            # Google sometimes answers a request for the recommended model with a "retired"
+            # 404 about an older one; like an overload, that passes, so treat it the same way
+            if not ((_is_busy(e) or _is_retired(e)) and self.fallbacks):
                 raise
         # the main model is overloaded: try the fallbacks once each
         for name in self.fallbacks:
             try:
                 return self._generate(name, prompt, schema)
             except Exception as e:
-                if not _is_busy(e):
+                if not (_is_busy(e) or _is_retired(e)):
                     raise
-        raise RuntimeError(f"Gemini models {self.name} and {', '.join(self.fallbacks)} are all overloaded (503)")
+        raise RuntimeError(f"Gemini models {self.name} and {', '.join(self.fallbacks)} are all unavailable right now")
 
     def _generate(self, name: str, prompt: str, schema: dict | None = None) -> dict:
         response = self.client.models.generate_content(
@@ -266,7 +266,9 @@ def call_with_retry(model, prompt: str, schema: dict | None = None, attempts: in
             return model(prompt, schema) if schema else model(prompt)
         except Exception as e:
             # a retired model, refused key or bad request will not fix itself by waiting
-            if i == attempts - 1 or any(c in str(e) for c in ("404", "403", "400 INVALID")):
+            permanent = any(c in str(e) for c in ("403", "400 INVALID")) or (
+                "404" in str(e) and "no longer available" not in str(e))
+            if i == attempts - 1 or permanent:
                 raise
             time.sleep(wait * 2 ** i)
 
@@ -331,7 +333,7 @@ def extract_mentions(updates: dict, city_name: str, model, cache_dir: Path | Non
             raw = json.loads(path.read_text())
         else:
             try:
-                raw = call_with_retry(model, prompt)
+                raw = call_with_retry(model, prompt, attempts=5)
             except Exception as e:
                 errors.append(_short(e))
                 if failed_out is not None:

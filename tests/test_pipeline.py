@@ -395,7 +395,9 @@ def test_retired_model_follows_google_suggestion(monkeypatch):
 
     m._generate = fake
     m._pick_working(["gemini-2.5-flash", "gemini-2.0-flash"])
-    assert m.name == "gemini-3.5-flash-lite" and calls == ["gemini-2.5-flash", "gemini-3.5-flash-lite"]
+    # the "retired" answer is retried (it can be a passing fault), then the named replacement is used
+    assert m.name == "gemini-3.5-flash-lite" and calls[-1] == "gemini-3.5-flash-lite"
+    assert set(calls[:-1]) == {"gemini-2.5-flash"}
 
 
 def test_model_retired_mid_run_switches(monkeypatch):
@@ -458,3 +460,50 @@ def test_forget_comments_marks_them_unread(tmp_path):
     assert store.seen_comment_ids(THREAD["id"]) == {"b"}
     store.forget_comments(THREAD["id"], ["op-" + THREAD["id"]])
     assert THREAD["id"] not in store.threads
+
+
+FLAKY_404 = ("404 NOT_FOUND. This model models/gemini-2.5-flash-lite is no longer available to new users. "
+             "Please update your code to use models/gemini-3.5-flash-lite for the latest features")
+
+
+def test_flaky_404_for_current_model_uses_fallback():
+    from pipeline import extract
+    m = object.__new__(extract.GeminiModel)
+    m.name, m.fallbacks = "gemini-3.5-flash-lite", ["gemini-2.5-flash-lite", "gemini-3.8-flash"]
+    calls = []
+
+    def fake(name, prompt, schema=None):
+        calls.append(name)
+        if name != "gemini-3.8-flash":
+            raise RuntimeError(FLAKY_404)
+        return {"mentions": []}
+
+    m._generate = fake
+    assert m("x") == {"mentions": []}
+    assert m.name == "gemini-3.5-flash-lite"          # stays on the recommended model
+    assert calls == ["gemini-3.5-flash-lite", "gemini-2.5-flash-lite", "gemini-3.8-flash"]
+
+
+def test_flaky_404_is_retried(monkeypatch):
+    from pipeline import extract
+    monkeypatch.setattr(extract.time, "sleep", lambda s: None)
+    replies = [RuntimeError(FLAKY_404), RuntimeError(FLAKY_404), {"mentions": []}]
+
+    def model(prompt, schema=None):
+        r = replies.pop(0)
+        if isinstance(r, Exception):
+            raise r
+        return r
+
+    assert extract.call_with_retry(model, "p", attempts=5) == {"mentions": []}
+    # a refused key is not retried
+    calls = []
+
+    def refused(prompt, schema=None):
+        calls.append(1)
+        raise RuntimeError("403 PERMISSION_DENIED")
+
+    import pytest
+    with pytest.raises(RuntimeError):
+        extract.call_with_retry(refused, "p", attempts=5)
+    assert len(calls) == 1
