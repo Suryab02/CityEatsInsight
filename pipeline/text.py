@@ -38,6 +38,11 @@ def name_tokens(name: str) -> frozenset[str]:
     return frozenset(t for t in fold(name).split() if t not in GENERIC_WORDS and len(t) > 1)
 
 
+def squashed(name: str) -> str:
+    """Distinctive words run together, so 'Shiv Shakti Bakers' and 'Shivshakti' give the same key."""
+    return "".join(t for t in fold(name).split() if t not in GENERIC_WORDS)
+
+
 def appears_in(name: str, text: str) -> bool:
     """True if a distinctive word of `name` (3+ letters) occurs in `text`, so the AI can't invent places."""
     words = set(fold(text).split())

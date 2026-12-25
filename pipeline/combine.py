@@ -169,6 +169,8 @@ def build_place(pid: str, name: str, ms: list[dict], city_name: str, now: float,
     }
     if geo and geo.get("lat") is not None and geo.get("lon") is not None:  # misses are cached too
         place["location"] = {"lat": geo["lat"], "lon": geo["lon"], "osm": geo.get("osm_url", "")}
+        if geo.get("approx"):
+            place["location"]["approx"] = geo["approx"]  # pinned at its neighbourhood, not the exact door
     return place
 
 
@@ -223,18 +225,9 @@ def combine(mentions: list[dict], names: dict, dish_map: dict, city: dict, stats
     now = now or time.time()
     geocode = geocode or {}
     grouped = resolve(mentions, names, dish_map)
-
-    places = []
-    for pid, ms in grouped.items():
-        if len({m["author"] for m in ms}) < MIN_VOTERS:
-            continue
-        places.append(build_place(pid, names["places"][pid]["name"], ms, city["name"], now,
-                                  geocode.get(f"{city['slug']}:{pid}")))
-
+    places = _build_places(grouped, names, city, now, geocode)
     open_places = [p for p in places if not p["closed"]]
-    ranked = sorted([p for p in open_places if p["score"] > 0], key=lambda p: p["score"], reverse=True)[:TOP_PLACES]
-    for i, p in enumerate(ranked, 1):
-        p["rank"] = i
+    ranked = _rank(open_places, TOP_PLACES)
     ranked_ids = {p["id"] for p in ranked}
 
     avoid = sorted([p for p in open_places if p["negative"] >= 2 and p["negative"] > p["positive"]],
@@ -266,17 +259,22 @@ def combine(mentions: list[dict], names: dict, dish_map: dict, city: dict, stats
     }
 
 
+def _build_places(grouped, names, city, now, geocode, skip=frozenset()) -> list[dict]:
+    return [build_place(pid, names["places"][pid]["name"], ms, city["name"], now, geocode.get(f"{city['slug']}:{pid}"))
+            for pid, ms in grouped.items()
+            if pid not in skip and len({m["author"] for m in ms}) >= MIN_VOTERS]
+
+
+def _rank(places: list[dict], limit: int) -> list[dict]:
+    ranked = sorted((p for p in places if p["score"] > 0), key=lambda p: p["score"], reverse=True)[:limit]
+    for i, p in enumerate(ranked, 1):
+        p["rank"] = i
+    return ranked
+
+
 def period_ranking(mentions, names, dish_map, city, now, geocode, days, closed_ids) -> dict:
     """Rank places from only the comments of the last `days` days (quotes come from that window too).
     Places reported closed overall stay out."""
     recent = [m for m in mentions if now - m["created_utc"] <= days * 86400]
-    places = []
-    for pid, ms in resolve(recent, names, dish_map).items():
-        if pid in closed_ids or len({m["author"] for m in ms}) < MIN_VOTERS:
-            continue
-        places.append(build_place(pid, names["places"][pid]["name"], ms, city["name"], now,
-                                  geocode.get(f"{city['slug']}:{pid}")))
-    ranked = sorted([p for p in places if p["score"] > 0], key=lambda p: p["score"], reverse=True)[:PERIOD_TOP]
-    for i, p in enumerate(ranked, 1):
-        p["rank"] = i
+    ranked = _rank(_build_places(resolve(recent, names, dish_map), names, city, now, geocode, closed_ids), PERIOD_TOP)
     return {"days": days, "people": len({m["author"] for m in recent}), "mentions": len(recent), "places": ranked}

@@ -36,6 +36,10 @@ body::before {
 a { color: inherit; }
 
 .wrap { max-width: 1180px; margin: 0 auto; padding: 0 20px; }
+@media (min-width: 768px) { .wrap { padding: 0 32px; } }
+/* large monitors: use more of the width and scale type up a little (Tailwind sizes are in rem) */
+@media (min-width: 1700px) { html { font-size: 17px; } .wrap { max-width: 1440px; } }
+@media (min-width: 2200px) { html { font-size: 19px; } .wrap { max-width: 1720px; } .map-shell { height: 720px; } }
 .serif { font-family: var(--serif); font-optical-sizing: auto; }
 .muted { color: var(--muted); }
 .num { font-variant-numeric: tabular-nums; }
@@ -53,11 +57,12 @@ a { color: inherit; }
 .card-link:hover { transform: translateY(-3px); box-shadow: 0 14px 30px -18px rgba(43, 36, 24, 0.45); }
 
 .chip {
-  font: inherit; font-size: 14px; cursor: pointer; border-radius: 999px;
+  font: inherit; font-size: 0.875rem; cursor: pointer; border-radius: 999px;
   border: 1px solid var(--oat); background: transparent; color: var(--ink); padding: 6px 14px;
   transition: background 300ms var(--ease), color 300ms var(--ease), border-color 300ms var(--ease);
 }
 .chip { white-space: nowrap; flex: none; }
+.chip-row { min-width: 0; } /* inside a grid it would otherwise stretch to the full width of its chips */
 /* phones: filters sit on one line that scrolls sideways instead of filling the screen */
 @media (max-width: 767px) {
   .chip-row { overflow-x: auto; scrollbar-width: none; margin-left: -20px; margin-right: -20px; padding: 2px 20px;
@@ -67,14 +72,14 @@ a { color: inherit; }
 /* segmented control for the time period */
 .seg { display: inline-flex; flex-wrap: wrap; gap: 4px; padding: 4px; border-radius: 999px; background: var(--card);
   justify-self: start; max-width: 100%; }
-.seg button { font: inherit; font-size: 14px; font-weight: 500; cursor: pointer; border: 0; background: transparent;
+.seg button { font: inherit; font-size: 0.875rem; font-weight: 500; cursor: pointer; border: 0; background: transparent;
   color: var(--ink); padding: 7px 14px; border-radius: 999px; white-space: nowrap;
   transition: background 300ms var(--ease), color 300ms var(--ease); }
 .seg button:hover { background: var(--oat); }
 .seg button[aria-pressed="true"] { background: var(--terracotta); color: #fff8ee; }
 @media (max-width: 767px) {
   .seg { display: grid; grid-template-columns: repeat(4, 1fr); justify-self: stretch; }
-  .seg button { padding: 8px 4px; font-size: 13px; }
+  .seg button { padding: 8px 4px; font-size: 0.8125rem; }
 }
 .chip:hover { border-color: var(--ink); }
 .chip[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: var(--sand); }
@@ -131,6 +136,7 @@ a { color: inherit; }
   background: var(--terracotta); color: var(--sand); font: 600 13px var(--sans);
   border: 3px solid var(--sand); box-shadow: 0 4px 10px -4px rgba(43, 36, 24, 0.6);
 }
+.pin-approx { background: var(--sand); color: var(--terracotta); border: 2px dashed var(--terracotta); }
 .leaflet-popup-content-wrapper { background: var(--sand); color: var(--ink); border-radius: 16px; font-family: var(--sans); }
 .leaflet-popup-tip { background: var(--sand); }
 

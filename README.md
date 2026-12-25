@@ -29,7 +29,7 @@ Reddit ─► collect (new threads/comments only) ─► extract (AI) ─► dat
 - Places reported closed are left out. Places whose last six months are clearly worse (or better) than before get flagged.
 - Each popular dish gets its own ranking, built only from what people said about that dish.
 
-**Locate** (`pipeline/geocode.py`): looks places up on OpenStreetMap's Nominatim within the city's bounds. It sends at most one request per second, caches every answer, and accepts only results tagged as food places with a matching name. OSM coverage in India is patchy, so places it can't find keep a Google Maps search link.
+**Locate** (`pipeline/geocode.py`): looks places up on OpenStreetMap's Nominatim within the city's bounds. It sends at most one request per second, caches every answer, and accepts only results tagged as food places with a matching name. Each place is tried by OSM's point-of-interest search, then name + area, then name alone. OSM coverage in India is patchy, so a place still not found but with a known neighbourhood gets an approximate (dashed) pin there; every place also keeps a Google Maps search link.
 
 **Site** (`frontend/`): React + Vite + Tailwind. It has top places with search, category and price filters, rankings by dish, and a map. Visitors never trigger Reddit or AI calls.
 
@@ -44,7 +44,7 @@ pip install -r requirements.txt
 cp .env.example .env                       # fill in the keys
 python -m pipeline.run hyderabad vizag     # read new threads, extract, rank, locate
 python -m pipeline.run --all
-python -m pipeline.run hyderabad --offline # re-rank stored mentions without Reddit
+python -m pipeline.run hyderabad --offline # re-rank and re-pin stored mentions; no Reddit, no AI quota
 python -m pipeline.run --all --no-map      # skip OpenStreetMap
 ```
 
@@ -54,7 +54,7 @@ cd frontend && npm install && npm run dev
 
 To add a city, add an entry to `pipeline/cities.py`.
 
-For the scheduled refresh, add these repository secrets: `REDDIT_CLIENT_ID`, `REDDIT_CLIENT_SECRET` and `GEMINI_API_KEY`. Optional repository variables: `GEMINI_MODEL` (default `gemini-2.5-flash`) and `NOMINATIM_USER_AGENT`. OpenStreetMap asks for an app name with a contact URL or email.
+For the scheduled refresh, add these repository secrets: `REDDIT_CLIENT_ID`, `REDDIT_CLIENT_SECRET` and `GEMINI_API_KEY`. Optional repository variables: `GEMINI_MODEL` (default `gemini-3.5-flash-lite`) and `NOMINATIM_USER_AGENT`. OpenStreetMap asks for an app name with a contact URL or email.
 
 ## Tests
 

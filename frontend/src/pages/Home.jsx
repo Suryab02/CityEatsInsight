@@ -11,16 +11,6 @@ function matches(city, q) {
   return [city.name, city.slug, city.state, ...(city.aliases || [])].some((s) => fold(s).includes(q));
 }
 
-function groupByState(list) {
-  const groups = new Map();
-  for (const c of list) {
-    const key = c.state || "";
-    if (!groups.has(key)) groups.set(key, []);
-    groups.get(key).push(c);
-  }
-  return [...groups.entries()].sort(([a], [b]) => (a === "") - (b === "") || a.localeCompare(b));
-}
-
 export default function Home() {
   const { data, error, loading } = useJson("/data/index.json");
   const [params, setParams] = useSearchParams();
@@ -49,9 +39,6 @@ export default function Home() {
   const keep = (c) => (!state || c.state === state) && matches(c, q);
   const ranked = built.filter(keep).sort((a, b) => b.people - a.people);
   const soon = all.filter((c) => c.upcoming && keep(c));
-  // ranked cities get state headings once there are enough of them to need it
-  const grouped = !q && !state && ranked.length >= 7 && states.length > 1;
-  const groups = grouped ? groupByState(ranked) : [["", ranked]];
   const nothing = all.length > 0 && ranked.length === 0 && soon.length === 0;
 
   return (
@@ -121,35 +108,15 @@ export default function Home() {
         )}
 
         <div className="grid gap-12">
-          {grouped ? (
-            // state groups flow side by side, so states with one city don't each take a full row
-            <div className="grid gap-x-5 gap-y-10 md:grid-cols-2 lg:grid-cols-3 items-start">
-              {groups.map(([groupState, list]) => (
-                <section key={groupState || "other"} aria-label={groupState || "Other cities"}>
-                  <h3 className="serif text-xl font-semibold mb-3 flex items-baseline gap-3">
-                    {groupState || "Other"}
-                    <span className="text-sm muted font-normal num">{plural(list.length, "city", "cities")}</span>
-                  </h3>
-                  <ul className="grid gap-5">
-                    {list.map((c) => (
-                      <li key={c.slug} className="rise">
-                        <CityCard city={c} showState={false} />
-                      </li>
-                    ))}
-                  </ul>
-                </section>
+          {/* biggest cities first; the state is on each card and the chips above filter by it */}
+          {ranked.length > 0 && (
+            <ul className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3 2xl:grid-cols-4">
+              {ranked.map((c, i) => (
+                <li key={c.slug} className="rise" style={{ animationDelay: `${Math.min(i, 8) * 50}ms` }}>
+                  <CityCard city={c} />
+                </li>
               ))}
-            </div>
-          ) : (
-            ranked.length > 0 && (
-              <ul className="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
-                {ranked.map((c, i) => (
-                  <li key={c.slug} className="rise" style={{ animationDelay: `${Math.min(i, 8) * 50}ms` }}>
-                    <CityCard city={c} showState />
-                  </li>
-                ))}
-              </ul>
-            )
+            </ul>
           )}
 
           {soon.length > 0 && (
@@ -172,14 +139,14 @@ export default function Home() {
   );
 }
 
-function CityCard({ city: c, showState }) {
+function CityCard({ city: c }) {
   return (
-    <Link to={`/city/${c.slug}`} className="card card-link block p-6 h-full" style={{ textDecoration: "none" }}>
+    <Link to={`/city/${c.slug}`} className="card card-link flex flex-col p-6 h-full" style={{ textDecoration: "none" }}>
       <div className="flex items-baseline justify-between gap-4">
-        <span className="serif text-[34px] font-semibold leading-none">{c.name}</span>
+        <span className="serif text-[2.125rem] font-semibold leading-none">{c.name}</span>
         <span className="text-sm muted num whitespace-nowrap">{plural(c.places, "place")}</span>
       </div>
-      {showState && c.state && <p className="text-sm muted mt-1 mb-0">{c.state}</p>}
+      {c.state && c.state !== c.name && <p className="text-sm muted mt-1 mb-0">{c.state}</p>}
       {c.top?.length > 0 && (
         <ol className="mt-5 grid gap-1.5">
           {c.top.map((name, j) => (
@@ -197,7 +164,7 @@ function CityCard({ city: c, showState }) {
           ))}
         </div>
       )}
-      <p className="mt-5 text-xs muted">
+      <p className="mt-auto pt-5 text-xs muted mb-0">
         {plural(c.people, "person", "people")} · updated {formatDate(c.generated_at)}
       </p>
     </Link>

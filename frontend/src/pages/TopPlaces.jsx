@@ -73,7 +73,7 @@ export default function TopPlaces() {
 
   return (
     <div className="grid gap-10 lg:grid-cols-12">
-      <section className="lg:col-span-8">
+      <section className="lg:col-span-8 min-w-0">
         <div className="grid gap-4 mb-6">
           {data.periods && (
             <div className="grid gap-2">
@@ -150,7 +150,7 @@ export default function TopPlaces() {
         )}
       </section>
 
-      <aside className="lg:col-span-4 grid gap-5 content-start">
+      <aside className="lg:col-span-4 grid gap-5 content-start min-w-0">
         {trending.length > 0 && (
           <Side title="Talked about this month">
             <ul className="grid gap-2.5">

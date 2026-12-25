@@ -100,7 +100,8 @@ def main(argv=None) -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("cities", nargs="*")
     ap.add_argument("--all", action="store_true", help="every city in cities.py")
-    ap.add_argument("--offline", action="store_true", help="re-rank stored mentions without reading Reddit")
+    ap.add_argument("--offline", action="store_true",
+                    help="re-rank stored mentions and update map pins; uses neither Reddit nor the AI")
     ap.add_argument("--no-map", action="store_true", help="skip OpenStreetMap lookups")
     args = ap.parse_args(argv)
 
@@ -114,14 +115,14 @@ def main(argv=None) -> int:
         pass
 
     # check both services before spending time on any city
-    try:
-        model = GeminiModel()
-        print(f"Gemini model: {model.name}")
-    except Exception as e:
-        report.error("Gemini setup failed", str(e))
-        return 1
-    source = None
+    model = source = None
     if not args.offline:
+        try:
+            model = GeminiModel()
+            print(f"Gemini model: {model.name}")
+        except Exception as e:
+            report.error("Gemini setup failed", str(e))
+            return 1
         try:
             source = PrawSource()
             source.check(get_city(slugs[0])["subreddits"][0])
