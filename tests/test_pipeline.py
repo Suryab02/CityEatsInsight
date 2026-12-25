@@ -305,7 +305,8 @@ def test_pick_model_prefers_newest_stable_flash():
               ("models/gemini-3.0-flash", ["generateContent"]),
               ("models/gemini-3.0-pro", ["generateContent"]),
               ("models/text-embedding-004", ["embedContent"])]
-    assert pick_model(models) == "gemini-3.0-flash"
+    assert pick_model(models) == "gemini-2.5-flash"
+    assert pick_model([m for m in models if "2.5" not in m[0]]) == "gemini-3.0-flash"
     assert pick_model(models, "gemini-2.5-flash") == "gemini-2.5-flash"
     import pytest
     with pytest.raises(RuntimeError, match="not available"):
@@ -372,4 +373,4 @@ def test_overloaded_model_falls_back(monkeypatch):
 def test_rank_models_keeps_fallbacks():
     from pipeline.extract import rank_models
     models = [(f"models/gemini-{v}-flash", ["generateContent"]) for v in ("2.0", "2.5", "3.8")]
-    assert rank_models(models) == ["gemini-3.8-flash", "gemini-2.5-flash", "gemini-2.0-flash"]
+    assert rank_models(models) == ["gemini-2.5-flash", "gemini-3.8-flash", "gemini-2.0-flash"]

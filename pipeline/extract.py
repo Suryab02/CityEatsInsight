@@ -97,6 +97,9 @@ def _prompt(city_name: str, thread: dict, chunk: list[dict]) -> str:
     return "\n".join(lines)
 
 
+PREFERRED = "gemini-2.5-flash"
+
+
 def pick_model(models: list, wanted: str | None = None) -> str:
     return rank_models(models, wanted)[0]
 
@@ -128,8 +131,9 @@ def rank_models(models: list, wanted: str | None = None) -> list[str]:
     if not flash:
         raise RuntimeError("No Gemini 'flash' model is available to this API key")
     # newest version first; within a version prefer the plain name over -latest/-001
-    # newest first, with older models kept as fallbacks when the newest one is overloaded
-    return sorted(flash, key=lambda n: (-version(n), len(n)))[:4]
+    # the steady, widely used model first; newer ones only as fallbacks when it is busy
+    ranked = sorted(flash, key=lambda n: (n != PREFERRED, -version(n), len(n)))
+    return ranked[:4]
 
 
 BUSY = ("503", "UNAVAILABLE", "429", "RESOURCE_EXHAUSTED", "overloaded", "high demand")
