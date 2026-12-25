@@ -98,6 +98,10 @@ def _prompt(city_name: str, thread: dict, chunk: list[dict]) -> str:
 
 
 def pick_model(models: list, wanted: str | None = None) -> str:
+    return rank_models(models, wanted)[0]
+
+
+def rank_models(models: list, wanted: str | None = None) -> list[str]:
     """Choose the Gemini model to use from what the key can actually reach.
 
     `models` holds (name, supported_actions) pairs. A requested model is used if it is
@@ -108,7 +112,7 @@ def pick_model(models: list, wanted: str | None = None) -> str:
               if not actions or "generateContent" in actions]
     if wanted:
         if wanted.removeprefix("models/") in usable:
-            return wanted.removeprefix("models/")
+            return [wanted.removeprefix("models/")]
         raise RuntimeError(f"GEMINI_MODEL '{wanted}' is not available to this key. "
                            f"Available flash models: {', '.join(n for n in usable if 'flash' in n) or 'none'}")
 
@@ -124,7 +128,26 @@ def pick_model(models: list, wanted: str | None = None) -> str:
     if not flash:
         raise RuntimeError("No Gemini 'flash' model is available to this API key")
     # newest version first; within a version prefer the plain name over -latest/-001
-    return sorted(flash, key=lambda n: (-version(n), len(n)))[0]
+    # newest first, with older models kept as fallbacks when the newest one is overloaded
+    return sorted(flash, key=lambda n: (-version(n), len(n)))[:4]
+
+
+BUSY = ("503", "UNAVAILABLE", "429", "RESOURCE_EXHAUSTED", "overloaded", "high demand")
+
+
+def _is_busy(e: Exception) -> bool:
+    return any(word in str(e) for word in BUSY)
+
+
+def _hint(e: Exception) -> str:
+    text = str(e)
+    if "429" in text or "RESOURCE_EXHAUSTED" in text:
+        return "The free quota for this key is used up; wait a day or enable billing in Google AI Studio."
+    if _is_busy(e):
+        return "Google's servers are overloaded right now; the next run will try again."
+    if "403" in text or "PERMISSION_DENIED" in text or "API_KEY_INVALID" in text:
+        return "The key was refused; check the GEMINI_API_KEY secret."
+    return "See the error above."
 
 
 class GeminiModel:
@@ -141,9 +164,9 @@ class GeminiModel:
         self.types = types
         wanted = model or os.getenv("GEMINI_MODEL") or None
         self.name = wanted or "gemini-2.5-flash"
+        self.fallbacks: list[str] = []
         if check:
-            self.name = self._choose(wanted)
-            self._test_call()
+            self._pick_working(self._choose(wanted))
 
     def _choose(self, wanted):
         try:
@@ -151,20 +174,44 @@ class GeminiModel:
         except Exception as e:
             raise RuntimeError(f"Gemini refused the API key ({_short(e)}). "
                                "Check the GEMINI_API_KEY secret, or create a new key in Google AI Studio.") from e
-        return pick_model(models, wanted)
+        return rank_models(models, wanted)
 
-    def _test_call(self):
-        try:
-            reply = self("Return an empty list of mentions.", RESPONSE_SCHEMA)
-        except Exception as e:
-            raise RuntimeError(f"Gemini model {self.name} failed a test request ({_short(e)}). "
-                               "This is usually quota or billing on the Google AI Studio project.") from e
-        if not isinstance(reply, dict):
-            raise RuntimeError(f"Gemini model {self.name} did not return JSON")
+    def _pick_working(self, candidates: list[str]) -> None:
+        """Use the first candidate that answers a small test request; keep the rest as fallbacks."""
+        errors = []
+        for i, name in enumerate(candidates):
+            try:
+                reply = call_with_retry(lambda p, s: self._generate(name, p, s),
+                                        "Return an empty list of mentions.", RESPONSE_SCHEMA, attempts=3)
+            except Exception as e:
+                errors.append(e)
+                print(f"Gemini model {name} not usable now: {_short(e)}", flush=True)
+                continue
+            if isinstance(reply, dict):
+                self.name, self.fallbacks = name, candidates[i + 1:]
+                return
+        last = errors[-1] if errors else RuntimeError("no reply")
+        raise RuntimeError(f"No Gemini model answered a test request (tried {', '.join(candidates)}; "
+                           f"last error {_short(last)}). {_hint(last)}") from last
 
     def __call__(self, prompt: str, schema: dict | None = None) -> dict:
+        try:
+            return self._generate(self.name, prompt, schema)
+        except Exception as e:
+            if not (_is_busy(e) and self.fallbacks):
+                raise
+        # the main model is overloaded: try the fallbacks once each
+        for name in self.fallbacks:
+            try:
+                return self._generate(name, prompt, schema)
+            except Exception as e:
+                if not _is_busy(e):
+                    raise
+        raise RuntimeError(f"Gemini models {self.name} and {', '.join(self.fallbacks)} are all overloaded (503)")
+
+    def _generate(self, name: str, prompt: str, schema: dict | None = None) -> dict:
         response = self.client.models.generate_content(
-            model=self.name,
+            model=name,
             contents=prompt,
             config=self.types.GenerateContentConfig(
                 temperature=0.1,
@@ -181,13 +228,14 @@ def _short(e: Exception) -> str:
 
 
 def call_with_retry(model, prompt: str, schema: dict | None = None, attempts: int = 4) -> dict:
+    wait = getattr(model, "retry_wait", 5 if attempts < 4 else 2)
     for i in range(attempts):
         try:
             return model(prompt, schema) if schema else model(prompt)
         except Exception:
             if i == attempts - 1:
                 raise
-            time.sleep(getattr(model, "retry_wait", 2) * 2 ** i)
+            time.sleep(wait * 2 ** i)
 
 
 def _clean(raw: dict, thread: dict, chunk: list[dict]) -> list[dict]:

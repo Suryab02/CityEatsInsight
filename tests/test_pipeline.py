@@ -346,3 +346,30 @@ def test_annotations_only_on_github(monkeypatch, capsys):
     report.error("hyderabad failed: 50%", "line one\nline two")
     out = capsys.readouterr().out
     assert "::error title=hyderabad failed%3A 50%25::line one%0Aline two" in out
+
+
+def test_overloaded_model_falls_back(monkeypatch):
+    from pipeline import extract
+    monkeypatch.setenv("GEMINI_API_KEY", "x")
+    monkeypatch.setattr(extract.time, "sleep", lambda s: None)
+    m = extract.GeminiModel(check=False)
+    calls = []
+
+    def fake(name, prompt, schema=None):
+        calls.append(name)
+        if name == "gemini-3.8-flash":
+            raise RuntimeError("503 UNAVAILABLE. This model is currently experiencing high demand.")
+        return {"mentions": []}
+
+    m._generate = fake
+    m._pick_working(["gemini-3.8-flash", "gemini-2.5-flash"])
+    assert m.name == "gemini-2.5-flash" and calls.count("gemini-3.8-flash") == 3
+
+    m.name, m.fallbacks = "gemini-3.8-flash", ["gemini-2.5-flash"]
+    assert m("hi") == {"mentions": []} and calls[-1] == "gemini-2.5-flash"
+
+
+def test_rank_models_keeps_fallbacks():
+    from pipeline.extract import rank_models
+    models = [(f"models/gemini-{v}-flash", ["generateContent"]) for v in ("2.0", "2.5", "3.8")]
+    assert rank_models(models) == ["gemini-3.8-flash", "gemini-2.5-flash", "gemini-2.0-flash"]
