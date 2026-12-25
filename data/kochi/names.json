@@ -24,9 +24,6 @@
   "al-reem": {
    "name": "al reem"
   },
-  "al-reems": {
-   "name": "Al reems"
-  },
   "al-taza": {
    "name": "Al Taza"
   },
@@ -90,17 +87,11 @@
   "bhavanas": {
    "name": "Bhavanas"
   },
-  "bhrindavan": {
-   "name": "Bhrindavan"
-  },
   "big-mouth": {
    "name": "Big Mouth"
   },
   "bird-sanctuary": {
    "name": "bird sanctuary"
-  },
-  "birindavan": {
-   "name": "Birindavan"
   },
   "biriyani-chemb": {
    "name": "biriyani chemb"
@@ -125,9 +116,6 @@
   },
   "breadworld": {
    "name": "breadworld"
-  },
-  "brindavan": {
-   "name": "brindavan"
   },
   "brindhavan": {
    "name": "brindhavan"
@@ -177,9 +165,6 @@
   "ceylon-biriyani": {
    "name": "ceylon biriyani"
   },
-  "ceylone-bake-house": {
-   "name": "ceylone bake house"
-  },
   "chakolas": {
    "name": "Chakolas"
   },
@@ -194,9 +179,6 @@
   },
   "chennai-biriyani-center": {
    "name": "Chennai Biriyani Center"
-  },
-  "chiang": {
-   "name": "Chiang"
   },
   "chiyang": {
    "name": "Chiyang"
@@ -264,9 +246,6 @@
   "dindigul-thalapakkati": {
    "name": "Dindigul thalapakkati"
   },
-  "dindigul-thalappakatti-restaurant": {
-   "name": "Dindigul Thalappakatti Restaurant"
-  },
   "district-7-encore": {
    "name": "District 7 Encore"
   },
@@ -290,9 +269,6 @@
   },
   "fish-market-restaurant": {
    "name": "Fish Market Restaurant"
-  },
-  "fishmarket": {
-   "name": "FishMarket"
   },
   "fort-house": {
    "name": "fort house"
@@ -336,17 +312,11 @@
   "heart-land": {
    "name": "Heart land"
   },
-  "heartland": {
-   "name": "heartland"
-  },
   "hortis": {
    "name": "hortis"
   },
   "hot-box": {
    "name": "hot box"
-  },
-  "hotbox": {
-   "name": "Hotbox"
   },
   "hotel-abida": {
    "name": "Hotel Abida"
@@ -404,9 +374,6 @@
   },
   "karthiyani": {
    "name": "Karthiyani"
-  },
-  "karthiyayini": {
-   "name": "Karthiyayini"
   },
   "kashi-art-cafe": {
    "name": "Kashi art cafe"
@@ -516,9 +483,6 @@
   "old-harbour-hotel": {
    "name": "old harbour hotel"
   },
-  "ootpura": {
-   "name": "ootpura"
-  },
   "ootupura": {
    "name": "ootupura"
   },
@@ -530,9 +494,6 @@
   },
   "palaaram-restaurant": {
    "name": "Palaaram restaurant"
-  },
-  "palaram": {
-   "name": "PALARAM"
   },
   "pandhal": {
    "name": "Pandhal"
@@ -582,9 +543,6 @@
   "rahmania": {
    "name": "Rahmania"
   },
-  "rahumania": {
-   "name": "Rahumania"
-  },
   "rahumaniya": {
    "name": "Rahumaniya"
   },
@@ -593,9 +551,6 @@
   },
   "rakaudella-chocolates": {
    "name": "rakaudella chocolates"
-  },
-  "rakkaudella": {
-   "name": "rakkaudella"
   },
   "reddys-kitchen": {
    "name": "Reddys kitchen"
@@ -636,17 +591,11 @@
   "samridhi": {
    "name": "samridhi"
   },
-  "san-joe": {
-   "name": "san joe"
-  },
   "sanjoe-restaurant": {
    "name": "Sanjoe Restaurant"
   },
   "saravana-bhavan": {
    "name": "Saravana bhavan"
-  },
-  "saravana-bhavans": {
-   "name": "Saravana Bhavans"
   },
   "sarovaram": {
    "name": "Sarovaram"
@@ -702,9 +651,6 @@
   "steves-smokehouse": {
    "name": "Steves Smokehouse"
   },
-  "sub-urban-restaurant": {
-   "name": "Sub urban restaurant"
-  },
   "suburban": {
    "name": "Suburban"
   },
@@ -743,9 +689,6 @@
   },
   "the-burger-junction": {
    "name": "The burger junction"
-  },
-  "the-burgery-in": {
-   "name": "The Burgery In"
   },
   "the-last-coconut": {
    "name": "The Last Coconut"
@@ -789,9 +732,6 @@
   "vella-kanthari": {
    "name": "vella kanthari"
   },
-  "vellakanthari": {
-   "name": "vellakanthari"
-  },
   "velocity": {
    "name": "Velocity"
   },
@@ -806,9 +746,6 @@
   },
   "whatsons": {
    "name": "whatsons"
-  },
-  "woodland-restaurant": {
-   "name": "Woodland restaurant"
   },
   "woodlands": {
    "name": "Woodlands"
@@ -866,7 +803,7 @@
   },
   "al reems": {
    "branch": "",
-   "place": "al-reems"
+   "place": "al-reem"
   },
   "al taza": {
    "branch": "",
@@ -954,7 +891,7 @@
   },
   "bhrindavan": {
    "branch": "",
-   "place": "bhrindavan"
+   "place": "brindhavan"
   },
   "big mouth": {
    "branch": "",
@@ -966,7 +903,7 @@
   },
   "birindavan": {
    "branch": "",
-   "place": "birindavan"
+   "place": "brindhavan"
   },
   "biriyani chemb": {
    "branch": "",
@@ -1002,7 +939,7 @@
   },
   "brindavan": {
    "branch": "",
-   "place": "brindavan"
+   "place": "brindhavan"
   },
   "brindhavan": {
    "branch": "",
@@ -1070,7 +1007,7 @@
   },
   "ceylone bake house": {
    "branch": "",
-   "place": "ceylone-bake-house"
+   "place": "ceylon-bake-house"
   },
   "chakolas": {
    "branch": "",
@@ -1094,7 +1031,7 @@
   },
   "chiang": {
    "branch": "",
-   "place": "chiang"
+   "place": "chiyang"
   },
   "chiyang": {
    "branch": "",
@@ -1186,7 +1123,7 @@
   },
   "dindigul thalappakatti restaurant": {
    "branch": "",
-   "place": "dindigul-thalappakatti-restaurant"
+   "place": "dindigul-thalapakkati"
   },
   "district 7 encore": {
    "branch": "",
@@ -1222,7 +1159,7 @@
   },
   "fishmarket": {
    "branch": "",
-   "place": "fishmarket"
+   "place": "fish-market-restaurant"
   },
   "fort house": {
    "branch": "",
@@ -1306,7 +1243,7 @@
   },
   "heartland": {
    "branch": "",
-   "place": "heartland"
+   "place": "heart-land"
   },
   "hortis": {
    "branch": "",
@@ -1318,11 +1255,11 @@
   },
   "hotbox": {
    "branch": "",
-   "place": "hotbox"
+   "place": "hot-box"
   },
   "hotbox biriyani": {
    "branch": "Biriyani",
-   "place": "hotbox"
+   "place": "hot-box"
   },
   "hotel abida": {
    "branch": "",
@@ -1422,11 +1359,11 @@
   },
   "karthiyayini": {
    "branch": "",
-   "place": "karthiyayini"
+   "place": "karthiyani"
   },
   "karthiyayini seafood restaurant": {
    "branch": "Seafood",
-   "place": "karthiyayini"
+   "place": "karthiyani"
   },
   "kashi": {
    "branch": "",
@@ -1582,7 +1519,7 @@
   },
   "ootpura": {
    "branch": "",
-   "place": "ootpura"
+   "place": "ootupura"
   },
   "ootupura": {
    "branch": "",
@@ -1606,7 +1543,7 @@
   },
   "palaram": {
    "branch": "",
-   "place": "palaram"
+   "place": "palaaram-restaurant"
   },
   "pandhal": {
    "branch": "",
@@ -1682,7 +1619,7 @@
   },
   "rahumania": {
    "branch": "",
-   "place": "rahumania"
+   "place": "rahumaniya"
   },
   "rahumaniya": {
    "branch": "",
@@ -1702,7 +1639,7 @@
   },
   "rakkaudella": {
    "branch": "",
-   "place": "rakkaudella"
+   "place": "rakaudella"
   },
   "reddys kitchen": {
    "branch": "",
@@ -1770,7 +1707,7 @@
   },
   "san joe": {
    "branch": "",
-   "place": "san-joe"
+   "place": "sanjoe-restaurant"
   },
   "sanjoe": {
    "branch": "",
@@ -1786,7 +1723,7 @@
   },
   "saravana bhavans": {
    "branch": "",
-   "place": "saravana-bhavans"
+   "place": "saravana-bhavan"
   },
   "sarovaram": {
    "branch": "",
@@ -1862,7 +1799,7 @@
   },
   "sub urban restaurant": {
    "branch": "",
-   "place": "sub-urban-restaurant"
+   "place": "suburban"
   },
   "suburban": {
    "branch": "",
@@ -1922,7 +1859,7 @@
   },
   "the burgery in": {
    "branch": "",
-   "place": "the-burgery-in"
+   "place": "burgerry"
   },
   "the fish market": {
    "branch": "",
@@ -1990,7 +1927,7 @@
   },
   "vellakanthari": {
    "branch": "",
-   "place": "vellakanthari"
+   "place": "vella-kanthari"
   },
   "velocity": {
    "branch": "",
@@ -2014,7 +1951,7 @@
   },
   "woodland restaurant": {
    "branch": "",
-   "place": "woodland-restaurant"
+   "place": "woodlands"
   },
   "woodlands": {
    "branch": "",

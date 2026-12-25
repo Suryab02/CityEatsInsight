@@ -595,6 +595,45 @@
  "area:jaipur:subhash nagar": {
   "lat": null
  },
+ "area:kochi:banerji road": {
+  "lat": null
+ },
+ "area:kochi:biriyani": {
+  "lat": null
+ },
+ "area:kochi:fort kochi": {
+  "lat": 9.967569,
+  "lon": 76.2421901
+ },
+ "area:kochi:high court jnct": {
+  "lat": null
+ },
+ "area:kochi:kadavanthra": {
+  "lat": null
+ },
+ "area:kochi:kakkanad": {
+  "lat": null
+ },
+ "area:kochi:kaloor": {
+  "lat": 9.9931326,
+  "lon": 76.2924851
+ },
+ "area:kochi:mg road": {
+  "lat": null
+ },
+ "area:kochi:near forum mall": {
+  "lat": null
+ },
+ "area:kochi:off mg road": {
+  "lat": null
+ },
+ "area:kochi:panampilly": {
+  "lat": 9.9627979,
+  "lon": 76.2943869
+ },
+ "area:kochi:st benedict road": {
+  "lat": null
+ },
  "area:pune:aundh": {
   "lat": 18.5618834,
   "lon": 73.8101957
@@ -2860,16 +2899,22 @@
   "osm_url": "https://www.openstreetmap.org/node/7503498235"
  },
  "kochi:avenue-regent": {
-  "checked": 1798199481,
-  "lat": null
+  "checked": 1798204682,
+  "lat": 9.966796,
+  "lon": 76.2866774,
+  "osm_name": "The Avenue Regent",
+  "osm_url": "https://www.openstreetmap.org/way/798009406",
+  "v": 2
  },
  "kochi:bar-repeat": {
-  "checked": 1798199481,
-  "lat": null
+  "checked": 1798204682,
+  "lat": null,
+  "v": 2
  },
  "kochi:beyond-burg": {
-  "checked": 1798199481,
-  "lat": null
+  "checked": 1798204682,
+  "lat": null,
+  "v": 2
  },
  "kochi:big-mouth": {
   "checked": 1798199573,
@@ -2879,8 +2924,9 @@
   "osm_url": "https://www.openstreetmap.org/node/11519304759"
  },
  "kochi:biriyani-store": {
-  "checked": 1798199481,
-  "lat": null
+  "checked": 1798204682,
+  "lat": null,
+  "v": 2
  },
  "kochi:brindhavan": {
   "checked": 1798199564,
@@ -2890,12 +2936,25 @@
   "osm_url": "https://www.openstreetmap.org/way/1202942265"
  },
  "kochi:brunton-boatyard": {
-  "checked": 1798199481,
-  "lat": null
+  "checked": 1798204682,
+  "lat": 9.9685865,
+  "lon": 76.2455815,
+  "osm_name": "Brunton Boatyard",
+  "osm_url": "https://www.openstreetmap.org/way/722975370",
+  "v": 2
  },
  "kochi:bth": {
-  "checked": 1798199481,
-  "lat": null
+  "checked": 1798204682,
+  "lat": 9.9613728,
+  "lon": 76.2681978,
+  "osm_name": "BTH Harbour Gate",
+  "osm_url": "https://www.openstreetmap.org/node/7747052618",
+  "v": 2
+ },
+ "kochi:burgerry": {
+  "checked": 1798204682,
+  "lat": null,
+  "v": 2
  },
  "kochi:cafficana": {
   "checked": 1798199497,
@@ -2912,8 +2971,9 @@
   "osm_url": "https://www.openstreetmap.org/way/1340012207"
  },
  "kochi:ceylon-bakehouse": {
-  "checked": 1798199481,
-  "lat": null
+  "checked": 1798204682,
+  "lat": null,
+  "v": 2
  },
  "kochi:chiyang": {
   "checked": 1798199489,
@@ -2923,12 +2983,14 @@
   "osm_url": "https://www.openstreetmap.org/way/992481932"
  },
  "kochi:choc-o-lick": {
-  "checked": 1798199481,
-  "lat": null
+  "checked": 1798204682,
+  "lat": null,
+  "v": 2
  },
  "kochi:chocochi": {
-  "checked": 1798199481,
-  "lat": null
+  "checked": 1798204682,
+  "lat": null,
+  "v": 2
  },
  "kochi:cocoa-tree": {
   "checked": 1798199525,
@@ -2945,12 +3007,18 @@
   "osm_url": "https://www.openstreetmap.org/way/1351758983"
  },
  "kochi:david-hall": {
-  "checked": 1798199481,
-  "lat": null
+  "approx": "Fort Kochi",
+  "checked": 1798204682,
+  "lat": 9.967569,
+  "lon": 76.2421901,
+  "v": 2
  },
  "kochi:deshabhimani-canteen": {
-  "checked": 1798199481,
-  "lat": null
+  "approx": "Kaloor",
+  "checked": 1798204682,
+  "lat": 9.9931326,
+  "lon": 76.2924851,
+  "v": 2
  },
  "kochi:district-7-encore": {
   "checked": 1798199498,
@@ -2960,16 +3028,19 @@
   "osm_url": "https://www.openstreetmap.org/node/12062820816"
  },
  "kochi:donut-factory": {
-  "checked": 1798199481,
-  "lat": null
+  "checked": 1798204682,
+  "lat": null,
+  "v": 2
  },
  "kochi:ela-oonu": {
-  "checked": 1798199481,
-  "lat": null
+  "checked": 1798204682,
+  "lat": null,
+  "v": 2
  },
  "kochi:fish-market-restaurant": {
-  "checked": 1798199481,
-  "lat": null
+  "checked": 1798204682,
+  "lat": null,
+  "v": 2
  },
  "kochi:francis": {
   "checked": 1798199506,
@@ -2986,8 +3057,12 @@
   "osm_url": "https://www.openstreetmap.org/node/4561240967"
  },
  "kochi:galaxy": {
-  "checked": 1798199481,
-  "lat": null
+  "checked": 1798204682,
+  "lat": 10.0130366,
+  "lon": 76.3286381,
+  "osm_name": "Hotel Galaxy Family Restaurant",
+  "osm_url": "https://www.openstreetmap.org/node/13379195181",
+  "v": 2
  },
  "kochi:gokul": {
   "checked": 1798199581,
@@ -3018,20 +3093,23 @@
   "osm_url": "https://www.openstreetmap.org/node/7478238952"
  },
  "kochi:hot-box": {
-  "checked": 1798199481,
-  "lat": null
+  "checked": 1798204682,
+  "lat": null,
+  "v": 2
  },
  "kochi:hotbox": {
   "checked": 1798199481,
   "lat": null
  },
  "kochi:ideli": {
-  "checked": 1798199481,
-  "lat": null
+  "checked": 1798204682,
+  "lat": null,
+  "v": 2
  },
  "kochi:karthiyani": {
-  "checked": 1798199481,
-  "lat": null
+  "checked": 1798204682,
+  "lat": null,
+  "v": 2
  },
  "kochi:karthiyayini": {
   "checked": 1798199481,
@@ -3073,8 +3151,9 @@
   "osm_url": "https://www.openstreetmap.org/node/12016445419"
  },
  "kochi:malaya": {
-  "checked": 1798199481,
-  "lat": null
+  "checked": 1798204682,
+  "lat": null,
+  "v": 2
  },
  "kochi:matha-hotel": {
   "checked": 1798199516,
@@ -3091,12 +3170,14 @@
   "osm_url": "https://www.openstreetmap.org/node/11070735508"
  },
  "kochi:mercy": {
-  "checked": 1798199481,
-  "lat": null
+  "checked": 1798204682,
+  "lat": null,
+  "v": 2
  },
  "kochi:nooriya": {
-  "checked": 1798199481,
-  "lat": null
+  "checked": 1798204682,
+  "lat": null,
+  "v": 2
  },
  "kochi:palaaram-restaurant": {
   "checked": 1798199547,
@@ -3120,12 +3201,14 @@
   "osm_url": "https://www.openstreetmap.org/node/13372325727"
  },
  "kochi:pathal": {
-  "checked": 1798199481,
-  "lat": null
+  "checked": 1798204682,
+  "lat": null,
+  "v": 2
  },
  "kochi:porkeato": {
-  "checked": 1798199481,
-  "lat": null
+  "checked": 1798204682,
+  "lat": null,
+  "v": 2
  },
  "kochi:rahumania": {
   "checked": 1798199528,
@@ -3141,6 +3224,13 @@
   "osm_name": "Rahumaniya Biryani",
   "osm_url": "https://www.openstreetmap.org/node/12395752538"
  },
+ "kochi:rakaudella": {
+  "approx": "Panampilly",
+  "checked": 1798204682,
+  "lat": 9.9627979,
+  "lon": 76.2943869,
+  "v": 2
+ },
  "kochi:renai": {
   "checked": 1798199544,
   "lat": 10.0053678,
@@ -3149,8 +3239,17 @@
   "osm_url": "https://www.openstreetmap.org/way/799588200"
  },
  "kochi:sanjoe-restaurant": {
-  "checked": 1798199481,
-  "lat": null
+  "checked": 1798204682,
+  "lat": null,
+  "v": 2
+ },
+ "kochi:saravana-bhavan": {
+  "checked": 1798204682,
+  "lat": 9.9847576,
+  "lon": 76.2767021,
+  "osm_name": "Saravana Bhavan",
+  "osm_url": "https://www.openstreetmap.org/node/2701412840",
+  "v": 2
  },
  "kochi:seagull": {
   "checked": 1798199563,
@@ -3181,12 +3280,14 @@
   "osm_url": "https://www.openstreetmap.org/node/11051624900"
  },
  "kochi:tbj": {
-  "checked": 1798199481,
-  "lat": null
+  "checked": 1798204682,
+  "lat": null,
+  "v": 2
  },
  "kochi:vella-kanthari": {
-  "checked": 1798199481,
-  "lat": null
+  "checked": 1798204682,
+  "lat": null,
+  "v": 2
  },
  "kochi:velocity": {
   "checked": 1798199509,
@@ -3201,6 +3302,14 @@
   "lon": 76.3419881,
   "osm_name": "The Voyager Diner (24/7)",
   "osm_url": "https://www.openstreetmap.org/node/13346760716"
+ },
+ "kochi:woodlands": {
+  "checked": 1798204682,
+  "lat": 9.9699408,
+  "lon": 76.2854532,
+  "osm_name": "Woodlands",
+  "osm_url": "https://www.openstreetmap.org/way/1190531989",
+  "v": 2
  },
  "kolkata:6-ballygunge-place": {
   "checked": 1798197278,
