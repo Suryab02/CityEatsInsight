@@ -13,7 +13,7 @@ Reddit ─► collect (new threads/comments only) ─► extract (AI) ─► dat
                      frontend/public/data/<city>.json ─► static site
 ```
 
-**Collect** (`pipeline/collect.py`): searches each city's real subreddits (r/vizag for Visakhapatnam, r/bangalore and r/bengaluru for Bengaluru; see `pipeline/cities.py`). It reads a thread only if it's new or has gained comments, and sends only unseen comments to the AI. Commenters are stored as one-way hashes, never usernames.
+**Collect** (`pipeline/collect.py`): searches each city's real subreddits (r/visakhapatnam for Visakhapatnam, r/bangalore and r/bengaluru for Bengaluru; see `pipeline/cities.py`). It reads a thread only if it's new or has gained comments, and sends only unseen comments to the AI. Commenters are stored as one-way hashes, never usernames.
 
 **Extract** (`pipeline/extract.py`): Gemini returns structured mentions: place, area, dishes, category, opinion, price level, "has closed", and a short quote. Each mention is tied to a comment id and checked against that comment's text. A place the comment never names is dropped, and an invented quote is replaced with the real sentence.
 

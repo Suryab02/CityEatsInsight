@@ -1,6 +1,6 @@
 """Cities the pipeline builds, and the subreddits each one is read from.
 
-A city's own subreddit name is often not its official name (Visakhapatnam is r/vizag,
+A city's own subreddit name is often not its official name (Hyderabad is r/hyderabad but
 Bengaluru is r/bangalore), so every city lists its subreddits explicitly.
 Add a city by adding an entry here; the slug becomes its URL (/city/<slug>).
 "state" groups cities on the home page; "aliases" are other names people search for.
@@ -15,7 +15,7 @@ CITIES = {
     "pune": {"name": "Pune", "subreddits": ["pune"], "state": "Maharashtra", "aliases": ["poona"]},
     "kolkata": {"name": "Kolkata", "subreddits": ["kolkata"], "state": "West Bengal", "aliases": ["calcutta"]},
     "ahmedabad": {"name": "Ahmedabad", "subreddits": ["ahmedabad"], "state": "Gujarat", "aliases": ["amdavad"]},
-    "vizag": {"name": "Visakhapatnam", "subreddits": ["vizag"], "state": "Andhra Pradesh", "aliases": ["vizag", "visakhapatnam", "vishakapatnam"]},
+    "vizag": {"name": "Visakhapatnam", "subreddits": ["visakhapatnam"], "state": "Andhra Pradesh", "aliases": ["vizag", "visakhapatnam", "vishakapatnam"]},
     "kochi": {"name": "Kochi", "subreddits": ["kochi"], "state": "Kerala", "aliases": ["cochin", "ernakulam"]},
     "jaipur": {"name": "Jaipur", "subreddits": ["jaipur"], "state": "Rajasthan", "aliases": ["pink city"]},
     "lucknow": {"name": "Lucknow", "subreddits": ["lucknow"], "state": "Uttar Pradesh", "aliases": []},
