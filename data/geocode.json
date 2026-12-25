@@ -478,8 +478,424 @@
   "osm_name": "Vidyarthi Bhavan",
   "osm_url": "https://www.openstreetmap.org/node/4447135317"
  },
+ "chennai:abids": {
+  "checked": 1798194619,
+  "lat": 13.0716807,
+  "lon": 80.2504038,
+  "osm_name": "Abid's Restaurant",
+  "osm_url": "https://www.openstreetmap.org/node/12546654989"
+ },
+ "chennai:adyar-ananda-bhavan": {
+  "checked": 1798194574,
+  "lat": 12.9732002,
+  "lon": 80.2203482,
+  "osm_name": "Adyar Ananda Bhavan",
+  "osm_url": "https://www.openstreetmap.org/way/188162844"
+ },
+ "chennai:akbar": {
+  "checked": 1798194560,
+  "lat": null
+ },
+ "chennai:amadora": {
+  "checked": 1798194560,
+  "lat": null
+ },
+ "chennai:ambur-canteen": {
+  "checked": 1798194560,
+  "lat": null
+ },
+ "chennai:ambur-star-biryani": {
+  "checked": 1798194560,
+  "lat": null
+ },
+ "chennai:amul": {
+  "checked": 1798194560,
+  "lat": null
+ },
+ "chennai:bask": {
+  "checked": 1798194560,
+  "lat": null
+ },
+ "chennai:beach-by-madras-square": {
+  "checked": 1798194560,
+  "lat": null
+ },
+ "chennai:beachville-coffee-roasters": {
+  "checked": 1798194560,
+  "lat": null
+ },
+ "chennai:bhai-kadai": {
+  "checked": 1798194560,
+  "lat": null
+ },
+ "chennai:bharat-express": {
+  "checked": 1798194560,
+  "lat": null
+ },
+ "chennai:bilal": {
+  "checked": 1798194569,
+  "lat": 12.8980963,
+  "lon": 80.2474598,
+  "osm_name": "Mount Road Bilal",
+  "osm_url": "https://www.openstreetmap.org/node/13935509159"
+ },
+ "chennai:bombay-halwa-house": {
+  "checked": 1798194641,
+  "lat": 13.0688689,
+  "lon": 80.2717553,
+  "osm_name": "Bombay Halwa House",
+  "osm_url": "https://www.openstreetmap.org/node/367869160"
+ },
+ "chennai:brew-room": {
+  "checked": 1798194614,
+  "lat": 13.0454715,
+  "lon": 80.2615074,
+  "osm_name": "Brew Room",
+  "osm_url": "https://www.openstreetmap.org/node/5649401606"
+ },
+ "chennai:brod": {
+  "checked": 1798194560,
+  "lat": null
+ },
+ "chennai:buhari": {
+  "checked": 1798194628,
+  "lat": 13.014394,
+  "lon": 80.1931117,
+  "osm_name": "Buhari",
+  "osm_url": "https://www.openstreetmap.org/node/4411852989"
+ },
+ "chennai:cafe-ave": {
+  "checked": 1798194560,
+  "lat": null
+ },
+ "chennai:charminar": {
+  "checked": 1798194560,
+  "lat": null
+ },
+ "chennai:coffee-since-1999": {
+  "checked": 1798194560,
+  "lat": null
+ },
+ "chennai:cream-centre": {
+  "checked": 1798194677,
+  "lat": 13.026914,
+  "lon": 80.2556765,
+  "osm_name": "Cream Centre",
+  "osm_url": "https://www.openstreetmap.org/node/378688532"
+ },
+ "chennai:crescent": {
+  "checked": 1798194660,
+  "lat": 13.0643655,
+  "lon": 80.2433336,
+  "osm_name": "Crescent Hotel",
+  "osm_url": "https://www.openstreetmap.org/node/4359466590"
+ },
+ "chennai:dindigul-thalappakatti": {
+  "checked": 1798194690,
+  "lat": 13.0075263,
+  "lon": 80.2069847,
+  "osm_name": "Dindigul Thalappakatti",
+  "osm_url": "https://www.openstreetmap.org/way/354539805"
+ },
+ "chennai:dominos": {
+  "checked": 1798194639,
+  "lat": 13.1245522,
+  "lon": 80.1512202,
+  "osm_name": "Domino's",
+  "osm_url": "https://www.openstreetmap.org/way/1533900652"
+ },
+ "chennai:elba-trading-company": {
+  "checked": 1798194560,
+  "lat": null
+ },
+ "chennai:erode-amman-mess": {
+  "checked": 1798194576,
+  "lat": 12.9721577,
+  "lon": 80.2191312,
+  "osm_name": "Erode Amman Mess",
+  "osm_url": "https://www.openstreetmap.org/node/14136671938"
+ },
+ "chennai:faruzi": {
+  "checked": 1798194560,
+  "lat": null
+ },
+ "chennai:flower-drum": {
+  "checked": 1798194560,
+  "lat": null
+ },
+ "chennai:geetham": {
+  "checked": 1798194605,
+  "lat": 13.0702667,
+  "lon": 80.2052092,
+  "osm_name": "Geetham",
+  "osm_url": "https://www.openstreetmap.org/node/13937483300"
+ },
+ "chennai:gelarto": {
+  "checked": 1798194560,
+  "lat": null
+ },
+ "chennai:golcondas": {
+  "checked": 1798194560,
+  "lat": null
+ },
+ "chennai:good-flippin-burgers": {
+  "checked": 1798194560,
+  "lat": null
+ },
+ "chennai:hajiyaar-biryani": {
+  "checked": 1798194560,
+  "lat": null
+ },
+ "chennai:hotel-guru": {
+  "checked": 1798194560,
+  "lat": null
+ },
+ "chennai:hotel-paramount": {
+  "checked": 1798194560,
+  "lat": null
+ },
+ "chennai:hyatt-regency": {
+  "checked": 1798194560,
+  "lat": null
+ },
+ "chennai:itc-grand-chola": {
+  "checked": 1798194560,
+  "lat": null
+ },
+ "chennai:junior-kuppanna": {
+  "checked": 1798194560,
+  "lat": null
+ },
+ "chennai:kailash-parbat": {
+  "checked": 1798194660,
+  "lat": 12.989024,
+  "lon": 80.2183798,
+  "osm_name": "Kailash Parbat",
+  "osm_url": "https://www.openstreetmap.org/node/2623046185"
+ },
+ "chennai:kakada-ramprasad": {
+  "checked": 1798194560,
+  "lat": null
+ },
+ "chennai:kup": {
+  "checked": 1798194560,
+  "lat": null
+ },
+ "chennai:maison-indulgence": {
+  "checked": 1798194560,
+  "lat": null
+ },
+ "chennai:malts-pizzeria": {
+  "checked": 1798194560,
+  "lat": null
+ },
+ "chennai:manis": {
+  "checked": 1798194615,
+  "lat": 12.9890604,
+  "lon": 80.2183901,
+  "osm_name": "Mani's Dum Biryani",
+  "osm_url": "https://www.openstreetmap.org/node/13735001633"
+ },
+ "chennai:manis-dum-biryani": {
+  "checked": 1798194565,
+  "lat": 12.9890604,
+  "lon": 80.2183901,
+  "osm_name": "Mani's Dum Biryani",
+  "osm_url": "https://www.openstreetmap.org/node/13735001633"
+ },
+ "chennai:manjal": {
+  "checked": 1798194631,
+  "lat": 13.0453571,
+  "lon": 80.2555131,
+  "osm_name": "Manjal",
+  "osm_url": "https://www.openstreetmap.org/node/10173145886"
+ },
+ "chennai:mezze": {
+  "checked": 1798194648,
+  "lat": 13.0294985,
+  "lon": 80.2488332,
+  "osm_name": "Mezze",
+  "osm_url": "https://www.openstreetmap.org/node/10224910219"
+ },
+ "chennai:moonrakers": {
+  "checked": 1798194560,
+  "lat": null
+ },
+ "chennai:nandhana-palace": {
+  "checked": 1798194568,
+  "lat": 12.9830986,
+  "lon": 80.2175647,
+  "osm_name": "Nandhana Palace",
+  "osm_url": "https://www.openstreetmap.org/node/14065915991"
+ },
+ "chennai:narmada": {
+  "checked": 1798194560,
+  "lat": null
+ },
+ "chennai:nasi-and-mee": {
+  "checked": 1798194663,
+  "lat": 13.0608518,
+  "lon": 80.2498334,
+  "osm_name": "Nasi and Mee",
+  "osm_url": "https://www.openstreetmap.org/node/13463452901"
+ },
+ "chennai:nayeem": {
+  "checked": 1798194560,
+  "lat": null
+ },
+ "chennai:nithyam-amirtham": {
+  "checked": 1798194560,
+  "lat": null
+ },
+ "chennai:old-mirchi": {
+  "checked": 1798194560,
+  "lat": null
+ },
+ "chennai:perambur-srinivasa": {
+  "checked": 1798194602,
+  "lat": 13.1206844,
+  "lon": 80.1487091,
+  "osm_name": "Perambur Sri Srinivasa Sweets, Snacks and restaurant (Pure veg)",
+  "osm_url": "https://www.openstreetmap.org/way/1533546777"
+ },
+ "chennai:pind": {
+  "checked": 1798194607,
+  "lat": 12.9758138,
+  "lon": 80.2220064,
+  "osm_name": "Pind Restaurent",
+  "osm_url": "https://www.openstreetmap.org/node/4252200443"
+ },
+ "chennai:ponram": {
+  "checked": 1798194560,
+  "lat": null
+ },
+ "chennai:pumpkin-tales": {
+  "checked": 1798194626,
+  "lat": 13.0335737,
+  "lon": 80.2552947,
+  "osm_name": "Pumpkin Tales",
+  "osm_url": "https://www.openstreetmap.org/node/9418560325"
+ },
+ "chennai:qua": {
+  "checked": 1798194560,
+  "lat": null
+ },
+ "chennai:radisson": {
+  "checked": 1798194560,
+  "lat": null
+ },
+ "chennai:ratna-cafe": {
+  "checked": 1798194619,
+  "lat": 13.03232,
+  "lon": 80.268977,
+  "osm_name": "Triplicane Ratna Cafe",
+  "osm_url": "https://www.openstreetmap.org/node/7087524685"
+ },
+ "chennai:rawther-briyani": {
+  "checked": 1798194560,
+  "lat": null
+ },
+ "chennai:sandys-kitchen": {
+  "checked": 1798194560,
+  "lat": null
+ },
+ "chennai:sangeetha-veg-restaurant": {
+  "checked": 1798194567,
+  "lat": 13.0701906,
+  "lon": 80.2246466,
+  "osm_name": "Sangeetha Veg Restaurant - Aminjikkarai",
+  "osm_url": "https://www.openstreetmap.org/node/4270297092"
+ },
+ "chennai:shareif-bhai": {
+  "checked": 1798194560,
+  "lat": null
+ },
+ "chennai:shree-mithai": {
+  "checked": 1798194588,
+  "lat": 13.0328717,
+  "lon": 80.2122038,
+  "osm_name": "Shree Mithai",
+  "osm_url": "https://www.openstreetmap.org/way/354797000"
+ },
+ "chennai:soroco-house": {
+  "checked": 1798194560,
+  "lat": null
+ },
+ "chennai:soy-soi": {
+  "checked": 1798194560,
+  "lat": null
+ },
+ "chennai:ss-hyderabadi": {
+  "checked": 1798194560,
+  "lat": null
+ },
+ "chennai:starbucks": {
+  "checked": 1798194654,
+  "lat": 13.0691372,
+  "lon": 80.2376569,
+  "osm_name": "Starbucks",
+  "osm_url": "https://www.openstreetmap.org/node/14486187901"
+ },
+ "chennai:sukkubhai": {
+  "checked": 1798194598,
+  "lat": 13.0004562,
+  "lon": 80.2005863,
+  "osm_name": "Sukkubhai Biryani",
+  "osm_url": "https://www.openstreetmap.org/node/9554095005"
+ },
+ "chennai:summer-house-eatery": {
+  "checked": 1798194560,
+  "lat": null
+ },
+ "chennai:the-high-joint": {
+  "checked": 1798194687,
+  "lat": 13.0256804,
+  "lon": 80.1757221,
+  "osm_name": "The High Joint",
+  "osm_url": "https://www.openstreetmap.org/node/14316051911"
+ },
+ "chennai:the-noodles-theory": {
+  "checked": 1798194560,
+  "lat": null
+ },
+ "chennai:toscano": {
+  "checked": 1798194560,
+  "lat": null
+ },
+ "chennai:vb-world": {
+  "checked": 1798194560,
+  "lat": null
+ },
+ "chennai:welcome-hotel": {
+  "checked": 1798194560,
+  "lat": null
+ },
+ "chennai:writers-cafe": {
+  "checked": 1798194580,
+  "lat": 13.0542899,
+  "lon": 80.2573889,
+  "osm_name": "Writer's Cafe",
+  "osm_url": "https://www.openstreetmap.org/node/11617872869"
+ },
+ "chennai:yaa-mohaideen": {
+  "checked": 1798194591,
+  "lat": 12.9645381,
+  "lon": 80.1473952,
+  "osm_name": "Yaa Mohaideen",
+  "osm_url": "https://www.openstreetmap.org/node/7652499552"
+ },
+ "chennai:zaitoon": {
+  "checked": 1798194586,
+  "lat": 13.0835126,
+  "lon": 80.225507,
+  "osm_name": "Zaitoon",
+  "osm_url": "https://www.openstreetmap.org/node/3961459333"
+ },
  "city:bangalore": {
   "viewbox": "77.4598797,13.1426196,77.7840639,12.8334905"
+ },
+ "city:chennai": {
+  "viewbox": "80.1339233,13.2351580,80.3328982,12.8519771"
  },
  "city:delhi": {
   "viewbox": "76.8388351,28.8834464,77.3453379,28.4046285"
