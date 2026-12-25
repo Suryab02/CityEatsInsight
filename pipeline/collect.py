@@ -14,6 +14,7 @@ from .cities import SEARCH_QUERIES
 
 THREADS_PER_QUERY = 20
 OLD_THREADS_PER_QUERY = 10   # also look further back than a year, for classic recommendation threads
+NEW_THREADS_PER_QUERY = 10   # and the newest posts of the past month, so recent rankings stay current
 MORE_COMMENTS_LOADS = 8      # big threads hide replies behind "load more comments"; open this many
 MAX_READS_PER_RUN = 60
 MIN_COMMENT_CHARS = 15
@@ -62,10 +63,10 @@ class PrawSource:
         except pe.RequestException as e:
             raise RuntimeError(f"Could not reach Reddit ({e}).") from e
 
-    def search(self, subreddit: str, query: str, limit: int, time_filter: str = "year") -> list[dict]:
+    def search(self, subreddit: str, query: str, limit: int, time_filter: str = "year",
+               sort: str = "relevance") -> list[dict]:
         out = []
-        for p in self.reddit.subreddit(subreddit).search(query, sort="relevance", time_filter=time_filter,
-                                                         limit=limit):
+        for p in self.reddit.subreddit(subreddit).search(query, sort=sort, time_filter=time_filter, limit=limit):
             out.append({"id": p.id, "title": p.title, "body": (p.selftext or "").strip(),
                         "score": int(p.score), "num_comments": int(p.num_comments),
                         "created_utc": float(p.created_utc), "subreddit": str(p.subreddit),
@@ -114,6 +115,8 @@ def collect_updates(city: dict, store, source, log=print, now: float | None = No
                     found.setdefault(post["id"], post)
                 for post in source.search(sub, query, OLD_THREADS_PER_QUERY, time_filter="all"):
                     found.setdefault(post["id"], post)
+                for post in source.search(sub, query, NEW_THREADS_PER_QUERY, time_filter="month", sort="new"):
+                    found.setdefault(post["id"], post)
             except Exception as e:
                 errors.append(f"r/{sub} '{query}': {type(e).__name__}: {e}")
                 log(f"  r/{sub} search '{query}' failed: {e}")
@@ -121,7 +124,8 @@ def collect_updates(city: dict, store, source, log=print, now: float | None = No
         raise RuntimeError(f"every Reddit search failed; first error: {errors[0]}")
 
     to_read = sorted((p for p in found.values() if _needs_read(p, store, now)),
-                     key=lambda p: p["num_comments"], reverse=True)[:MAX_READS_PER_RUN]
+                     key=lambda p: (now - p["created_utc"] <= 90 * 86400, p["num_comments"]),
+                     reverse=True)[:MAX_READS_PER_RUN]
     log(f"  {len(found)} threads found, {len(to_read)} new or grown")
 
     updates = []

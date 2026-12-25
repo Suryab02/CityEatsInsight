@@ -93,7 +93,7 @@ class FakeSource:
     def __init__(self, threads):
         self.threads = threads  # id -> (post, comments)
 
-    def search(self, sub, query, limit, time_filter="year"):
+    def search(self, sub, query, limit, time_filter="year", sort="relevance"):
         return [p for p, _ in self.threads.values()] if query == "biryani" else []
 
     def comments(self, tid):
@@ -323,7 +323,7 @@ def test_all_searches_failing_is_an_error(tmp_path):
     import pytest
 
     class Broken(FakeSource):
-        def search(self, sub, query, limit, time_filter="year"):
+        def search(self, sub, query, limit, time_filter="year", sort="relevance"):
             raise RuntimeError("received 401 HTTP response")
 
     with pytest.raises(RuntimeError, match="every Reddit search failed.*401"):
@@ -507,3 +507,19 @@ def test_flaky_404_is_retried(monkeypatch):
     with pytest.raises(RuntimeError):
         extract.call_with_retry(refused, "p", attempts=5)
     assert len(calls) == 1
+
+
+def test_rankings_per_time_window(tmp_path):
+    data = run_city(tmp_path, FakeSource({"t1": (THREAD, COMMENTS)}), FakeModel())
+    periods = data["periods"]
+    assert set(periods) == {"month", "3months", "year"}
+    month = [p["id"] for p in periods["month"]["places"]]
+    three = [p["id"] for p in periods["3months"]["places"]]
+    assert month[0] == "shah-ghouse"
+    assert "cafe-niloufer" not in month      # only one of its two fans spoke in the last 30 days
+    assert "cafe-niloufer" in three          # both did within 90 days
+    assert periods["month"]["places"][0]["rank"] == 1
+    assert periods["month"]["people"] < data["stats"]["people"]
+    # quotes in a window come only from that window
+    oldest = min(q["date"] for p in periods["month"]["places"] for q in p["quotes"])
+    assert NOW - oldest <= 30 * DAY
