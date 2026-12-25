@@ -183,9 +183,6 @@
   "gopi-nath": {
    "name": "Gopi Nath"
   },
-  "gopinath": {
-   "name": "Gopinath"
-  },
   "govindam-restorent": {
    "name": "Govindam restorent"
   },
@@ -209,9 +206,6 @@
   },
   "hulk-burger": {
    "name": "Hulk Burger"
-  },
-  "hulks-burger": {
-   "name": "Hulks burger"
   },
   "idli-fresh": {
    "name": "Idli fresh"
@@ -264,14 +258,8 @@
   "khandelwal-dhaba": {
    "name": "Khandelwal Dhaba"
   },
-  "khushaal-bakery": {
-   "name": "Khushaal Bakery"
-  },
   "khushal-bakery": {
    "name": "Khushal bakery"
-  },
-  "khushhal-bakers": {
-   "name": "khushhal bakers"
   },
   "krishna-bakery": {
    "name": "Krishna bakery"
@@ -279,20 +267,11 @@
   "krishna-beckry": {
    "name": "Krishna beckry"
   },
-  "kushal-bakery": {
-   "name": "kushal bakery"
-  },
   "lala-ji-burger": {
    "name": "lala ji burger"
   },
   "lala-laya-burger": {
    "name": "Lala laya burger"
-  },
-  "lala-laya-burgers": {
-   "name": "lala laya burgers"
-  },
-  "lalaji-burger": {
-   "name": "lalaji burger"
   },
   "lalu-ji": {
    "name": "lalu ji"
@@ -311,9 +290,6 @@
   },
   "maple-and-thyme": {
    "name": "Maple and Thyme"
-  },
-  "mayanagari": {
-   "name": "mayanagari"
   },
   "mayanagri": {
    "name": "MAYANAGRI"
@@ -411,9 +387,6 @@
   "savoury-bites": {
    "name": "savoury bites"
   },
-  "savoury-bytes": {
-   "name": "Savoury Bytes"
-  },
   "seoul-burgers-and-shakes": {
    "name": "Seoul burgers and shakes"
   },
@@ -422,9 +395,6 @@
   },
   "shiv-shakti-bakers": {
    "name": "Shiv Shakti bakers"
-  },
-  "shivshakti": {
-   "name": "Shivshakti"
   },
   "shree-bakers": {
    "name": "shree bakers"
@@ -777,7 +747,7 @@
   },
   "gopinath": {
    "branch": "",
-   "place": "gopinath"
+   "place": "gopi-nath"
   },
   "govindam restorent": {
    "branch": "",
@@ -813,7 +783,7 @@
   },
   "hulks burger": {
    "branch": "",
-   "place": "hulks-burger"
+   "place": "hulk-burger"
   },
   "idli fresh": {
    "branch": "",
@@ -885,7 +855,7 @@
   },
   "khushaal bakery": {
    "branch": "",
-   "place": "khushaal-bakery"
+   "place": "khushal-bakery"
   },
   "khushal": {
    "branch": "",
@@ -897,7 +867,7 @@
   },
   "khushhal bakers": {
    "branch": "",
-   "place": "khushhal-bakers"
+   "place": "khushal-bakery"
   },
   "krishna bakery": {
    "branch": "",
@@ -909,7 +879,7 @@
   },
   "kushal bakery": {
    "branch": "",
-   "place": "kushal-bakery"
+   "place": "khushal-bakery"
   },
   "lala ji burger": {
    "branch": "",
@@ -921,11 +891,11 @@
   },
   "lala laya burgers": {
    "branch": "",
-   "place": "lala-laya-burgers"
+   "place": "lala-laya-burger"
   },
   "lalaji burger": {
    "branch": "",
-   "place": "lalaji-burger"
+   "place": "lala-ji-burger"
   },
   "lalu ji": {
    "branch": "",
@@ -953,7 +923,7 @@
   },
   "mayanagari": {
    "branch": "",
-   "place": "mayanagari"
+   "place": "mayanagri"
   },
   "mayanagri": {
    "branch": "",
@@ -1085,7 +1055,7 @@
   },
   "savoury bytes": {
    "branch": "",
-   "place": "savoury-bytes"
+   "place": "savoury-bites"
   },
   "seoul burgers and shakes": {
    "branch": "",
@@ -1109,11 +1079,11 @@
   },
   "shivshakti": {
    "branch": "",
-   "place": "shivshakti"
+   "place": "shiv-shakti-bakers"
   },
   "shivshakti bakers": {
    "branch": "",
-   "place": "shivshakti"
+   "place": "shiv-shakti-bakers"
   },
   "shree bakers": {
    "branch": "",

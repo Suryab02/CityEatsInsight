@@ -233,6 +233,41 @@
   "osm_name": "Upper crust cafe",
   "osm_url": "https://www.openstreetmap.org/way/367198356"
  },
+ "area:jaipur:behing icg sfs mansarovar": {
+  "lat": null
+ },
+ "area:jaipur:c scheme": {
+  "lat": null
+ },
+ "area:jaipur:khajaane waalo ka rasta": {
+  "lat": null
+ },
+ "area:jaipur:lal kothi": {
+  "lat": 26.8814555,
+  "lon": 75.7991292
+ },
+ "area:jaipur:malviya nagar": {
+  "lat": null
+ },
+ "area:jaipur:mansarovar plaza": {
+  "lat": null
+ },
+ "area:jaipur:near birla mandir": {
+  "lat": null
+ },
+ "area:jaipur:nursery circle": {
+  "lat": 26.911369,
+  "lon": 75.7383779
+ },
+ "area:jaipur:raja park": {
+  "lat": null
+ },
+ "area:jaipur:sardar patel marg": {
+  "lat": null
+ },
+ "area:jaipur:subhash nagar": {
+  "lat": null
+ },
  "bangalore:a2b": {
   "checked": 1798193560,
   "lat": 12.9244351,
@@ -2042,20 +2077,24 @@
   "osm_url": "https://www.openstreetmap.org/node/9369819268"
  },
  "jaipur:aunty-ki-bakery": {
-  "checked": 1798200923,
-  "lat": null
+  "checked": 1798203959,
+  "lat": null,
+  "v": 2
  },
  "jaipur:bakewell": {
-  "checked": 1798200923,
-  "lat": null
+  "checked": 1798203959,
+  "lat": null,
+  "v": 2
  },
  "jaipur:banna-ji-coffee-shop": {
-  "checked": 1798200923,
-  "lat": null
+  "checked": 1798203959,
+  "lat": null,
+  "v": 2
  },
  "jaipur:chotu-tea-stall": {
-  "checked": 1798200923,
-  "lat": null
+  "checked": 1798203959,
+  "lat": null,
+  "v": 2
  },
  "jaipur:curious-life": {
   "checked": 1798200951,
@@ -2065,12 +2104,17 @@
   "osm_url": "https://www.openstreetmap.org/node/5422169221"
  },
  "jaipur:doppler": {
-  "checked": 1798200923,
-  "lat": null
+  "checked": 1798203959,
+  "lat": null,
+  "v": 2
  },
  "jaipur:fort": {
-  "checked": 1798200923,
-  "lat": null
+  "checked": 1798203959,
+  "lat": 26.8497651,
+  "lon": 75.7999042,
+  "osm_name": "Fort",
+  "osm_url": "https://www.openstreetmap.org/node/12384988439",
+  "v": 2
  },
  "jaipur:half-light": {
   "checked": 1798200962,
@@ -2080,48 +2124,67 @@
   "osm_url": "https://www.openstreetmap.org/node/11260402237"
  },
  "jaipur:how-sweet": {
-  "checked": 1798200923,
-  "lat": null
+  "approx": "Lal Kothi",
+  "checked": 1798203959,
+  "lat": 26.8814555,
+  "lon": 75.7991292,
+  "v": 2
  },
  "jaipur:jacobs": {
-  "checked": 1798200923,
-  "lat": null
+  "checked": 1798203959,
+  "lat": null,
+  "v": 2
  },
  "jaipur:kaefin": {
-  "checked": 1798200923,
-  "lat": null
+  "checked": 1798203959,
+  "lat": null,
+  "v": 2
  },
  "jaipur:khushaal-bakery": {
   "checked": 1798200923,
   "lat": null
  },
  "jaipur:khushal-bakery": {
-  "checked": 1798200923,
-  "lat": null
+  "checked": 1798203959,
+  "lat": null,
+  "v": 2
  },
  "jaipur:krishna-bakery": {
-  "checked": 1798200923,
-  "lat": null
+  "checked": 1798203959,
+  "lat": null,
+  "v": 2
+ },
+ "jaipur:lala-laya-burger": {
+  "approx": "Nursery Circle",
+  "checked": 1798203959,
+  "lat": 26.911369,
+  "lon": 75.7383779,
+  "v": 2
  },
  "jaipur:mayanagri": {
-  "checked": 1798200923,
-  "lat": null
+  "checked": 1798203959,
+  "lat": null,
+  "v": 2
  },
  "jaipur:native": {
-  "checked": 1798200923,
-  "lat": null
+  "checked": 1798203959,
+  "lat": null,
+  "v": 2
  },
  "jaipur:nola": {
-  "checked": 1798200923,
-  "lat": null
+  "checked": 1798203959,
+  "lat": null,
+  "v": 2
  },
  "jaipur:pandit-pav-bhaji": {
-  "checked": 1798200923,
-  "lat": null
+  "checked": 1798203959,
+  "lat": null,
+  "v": 2
  },
  "jaipur:primitive": {
-  "checked": 1798200923,
-  "lat": null
+  "checked": 1798203959,
+  "lat": null,
+  "v": 2
  },
  "jaipur:rawat": {
   "checked": 1798200963,
@@ -2144,9 +2207,15 @@
   "osm_name": "Samrat street food",
   "osm_url": "https://www.openstreetmap.org/node/7159785285"
  },
+ "jaipur:savoury-bites": {
+  "checked": 1798203959,
+  "lat": null,
+  "v": 2
+ },
  "jaipur:shiv-shakti-bakers": {
-  "checked": 1798200923,
-  "lat": null
+  "checked": 1798203959,
+  "lat": null,
+  "v": 2
  },
  "jaipur:shivshakti": {
   "checked": 1798200923,
