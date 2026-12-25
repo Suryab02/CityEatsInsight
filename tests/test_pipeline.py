@@ -305,8 +305,8 @@ def test_pick_model_prefers_newest_stable_flash():
               ("models/gemini-3.0-flash", ["generateContent"]),
               ("models/gemini-3.0-pro", ["generateContent"]),
               ("models/text-embedding-004", ["embedContent"])]
-    assert pick_model(models) == "gemini-2.5-flash"
-    assert pick_model([m for m in models if "2.5" not in m[0]]) == "gemini-3.0-flash"
+    assert pick_model(models) == "gemini-2.5-flash-lite"
+    assert pick_model([m for m in models if "lite" not in m[0]]) == "gemini-3.0-flash"
     assert pick_model(models, "gemini-2.5-flash") == "gemini-2.5-flash"
     import pytest
     with pytest.raises(RuntimeError, match="not available"):
@@ -372,4 +372,24 @@ def test_overloaded_model_falls_back(monkeypatch):
 def test_rank_models_keeps_fallbacks():
     from pipeline.extract import rank_models
     models = [(f"models/gemini-{v}-flash", ["generateContent"]) for v in ("2.0", "2.5", "3.8")]
-    assert rank_models(models) == ["gemini-2.5-flash", "gemini-3.8-flash", "gemini-2.0-flash"]
+    assert rank_models(models) == ["gemini-3.8-flash", "gemini-2.5-flash", "gemini-2.0-flash"]
+    models.append(("models/gemini-3.5-flash-lite", ["generateContent"]))
+    assert rank_models(models)[0] == "gemini-3.5-flash-lite"
+
+
+def test_retired_model_follows_google_suggestion(monkeypatch):
+    from pipeline import extract
+    monkeypatch.setattr(extract.time, "sleep", lambda s: None)
+    m = object.__new__(extract.GeminiModel)
+    calls = []
+
+    def fake(name, prompt, schema=None):
+        calls.append(name)
+        if name == "gemini-2.5-flash":
+            raise RuntimeError("404 NOT_FOUND. This model models/gemini-2.5-flash is no longer available "
+                               "to new users. Please update your code to use models/gemini-3.5-flash-lite for")
+        return {"mentions": []}
+
+    m._generate = fake
+    m._pick_working(["gemini-2.5-flash", "gemini-2.0-flash"])
+    assert m.name == "gemini-3.5-flash-lite" and calls == ["gemini-2.5-flash", "gemini-3.5-flash-lite"]

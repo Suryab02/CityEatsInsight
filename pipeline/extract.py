@@ -97,19 +97,17 @@ def _prompt(city_name: str, thread: dict, chunk: list[dict]) -> str:
     return "\n".join(lines)
 
 
-PREFERRED = "gemini-2.5-flash"
-
-
 def pick_model(models: list, wanted: str | None = None) -> str:
     return rank_models(models, wanted)[0]
 
 
 def rank_models(models: list, wanted: str | None = None) -> list[str]:
-    """Choose the Gemini model to use from what the key can actually reach.
+    """Order the Gemini models this key can use, best choice first.
 
     `models` holds (name, supported_actions) pairs. A requested model is used if it is
-    available; otherwise the newest stable "flash" model (fast and cheap) is chosen, so
-    the pipeline keeps working when Google retires an older model.
+    available. Otherwise "flash-lite" models come first (cheap, high quota, rarely
+    overloaded, and enough for pulling names out of comments), then plain "flash"
+    models, newest first within each, so a retired or busy model has fallbacks.
     """
     usable = [n.removeprefix("models/") for n, actions in models
               if not actions or "generateContent" in actions]
@@ -123,17 +121,19 @@ def rank_models(models: list, wanted: str | None = None) -> list[str]:
         m = re.search(r"gemini-(\d+(?:\.\d+)?)", name)
         return float(m.group(1)) if m else 0.0
 
-    skip = ("lite", "image", "tts", "audio", "live", "thinking", "exp", "embedding", "8b", "native")
-    flash = [n for n in usable if re.fullmatch(r"gemini-[\d.]+-flash(-latest|-\d{3})?", n)
-             and not any(w in n for w in skip)]
-    if not flash:
-        flash = [n for n in usable if "flash" in n and not any(w in n for w in ("image", "tts", "audio", "live"))]
-    if not flash:
+    stable = [n for n in usable if re.fullmatch(r"gemini-[\d.]+-flash(-lite)?(-latest|-\d{3})?", n)]
+    if not stable:
+        stable = [n for n in usable if "flash" in n
+                  and not any(w in n for w in ("image", "tts", "audio", "live", "embedding"))]
+    if not stable:
         raise RuntimeError("No Gemini 'flash' model is available to this API key")
-    # newest version first; within a version prefer the plain name over -latest/-001
-    # the steady, widely used model first; newer ones only as fallbacks when it is busy
-    ranked = sorted(flash, key=lambda n: (n != PREFERRED, -version(n), len(n)))
-    return ranked[:4]
+    return sorted(stable, key=lambda n: ("lite" not in n, -version(n), len(n)))[:6]
+
+
+def suggested_model(e: Exception) -> str | None:
+    """Google's 404 for a retired model names its replacement ('use models/X')."""
+    m = re.search(r"use models/([\w.-]+)", str(e))
+    return m.group(1).rstrip(".") if m else None
 
 
 BUSY = ("503", "UNAVAILABLE", "429", "RESOURCE_EXHAUSTED", "overloaded", "high demand")
@@ -182,14 +182,20 @@ class GeminiModel:
 
     def _pick_working(self, candidates: list[str]) -> None:
         """Use the first candidate that answers a small test request; keep the rest as fallbacks."""
-        errors = []
-        for i, name in enumerate(candidates):
+        errors, candidates = [], list(candidates)
+        i = -1
+        while i + 1 < len(candidates):
+            i += 1
+            name = candidates[i]
             try:
                 reply = call_with_retry(lambda p, s: self._generate(name, p, s),
                                         "Return an empty list of mentions.", RESPONSE_SCHEMA, attempts=3)
             except Exception as e:
                 errors.append(e)
                 print(f"Gemini model {name} not usable now: {_short(e)}", flush=True)
+                alt = suggested_model(e)
+                if alt and alt not in candidates:
+                    candidates.insert(i + 1, alt)
                 continue
             if isinstance(reply, dict):
                 self.name, self.fallbacks = name, candidates[i + 1:]
@@ -236,8 +242,9 @@ def call_with_retry(model, prompt: str, schema: dict | None = None, attempts: in
     for i in range(attempts):
         try:
             return model(prompt, schema) if schema else model(prompt)
-        except Exception:
-            if i == attempts - 1:
+        except Exception as e:
+            # a retired model, refused key or bad request will not fix itself by waiting
+            if i == attempts - 1 or any(c in str(e) for c in ("404", "403", "400 INVALID")):
                 raise
             time.sleep(wait * 2 ** i)
 
