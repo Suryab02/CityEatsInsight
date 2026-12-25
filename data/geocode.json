@@ -1,7 +1,10 @@
 {
  "ahmedabad:amazing-hyderabadi-dum-biriyani": {
-  "checked": 1798198832,
-  "lat": null
+  "approx": "Vastrapur",
+  "checked": 1798204026,
+  "lat": 23.0400861,
+  "lon": 72.5290418,
+  "v": 2
  },
  "ahmedabad:barbeque-nation": {
   "checked": 1798198914,
@@ -11,60 +14,85 @@
   "osm_url": "https://www.openstreetmap.org/node/3241011933"
  },
  "ahmedabad:behrouz": {
-  "checked": 1798198832,
-  "lat": null
+  "checked": 1798204026,
+  "lat": null,
+  "v": 2
  },
  "ahmedabad:bella-sen": {
-  "checked": 1798198832,
-  "lat": null
+  "checked": 1798204026,
+  "lat": null,
+  "v": 2
  },
  "ahmedabad:bhook-lagi-hai": {
-  "checked": 1798198832,
-  "lat": null
+  "approx": "Navrangpura",
+  "checked": 1798204026,
+  "lat": 23.0359998,
+  "lon": 72.5643429,
+  "v": 2
  },
  "ahmedabad:birmies": {
-  "checked": 1798198832,
-  "lat": null
+  "approx": "Bodakdev",
+  "checked": 1798204026,
+  "lat": 23.0445921,
+  "lon": 72.517344,
+  "v": 2
  },
  "ahmedabad:bombay-biryani": {
-  "checked": 1798198832,
-  "lat": null
+  "checked": 1798204026,
+  "lat": null,
+  "v": 2
  },
  "ahmedabad:chillies": {
-  "checked": 1798198832,
-  "lat": null
+  "checked": 1798204026,
+  "lat": null,
+  "v": 2
  },
  "ahmedabad:china-house": {
-  "checked": 1798198832,
-  "lat": null
+  "checked": 1798204026,
+  "lat": null,
+  "v": 2
  },
  "ahmedabad:crazy-noodles": {
-  "checked": 1798198832,
-  "lat": null
+  "approx": "Prahladnagar",
+  "checked": 1798204026,
+  "lat": 23.0114464,
+  "lon": 72.5092934,
+  "v": 2
  },
  "ahmedabad:dheemi-aanch": {
-  "checked": 1798198832,
-  "lat": null
+  "checked": 1798204026,
+  "lat": null,
+  "v": 2
  },
  "ahmedabad:diya": {
-  "checked": 1798198832,
-  "lat": null
+  "checked": 1798204026,
+  "lat": null,
+  "v": 2
  },
  "ahmedabad:eat-punjab": {
-  "checked": 1798198832,
-  "lat": null
+  "checked": 1798204026,
+  "lat": null,
+  "v": 2
  },
  "ahmedabad:falguni-gruh-udhyog": {
-  "checked": 1798198832,
-  "lat": null
+  "approx": "Vastrapur",
+  "checked": 1798204026,
+  "lat": 23.0400861,
+  "lon": 72.5290418,
+  "v": 2
  },
  "ahmedabad:fayrouz": {
-  "checked": 1798198832,
-  "lat": null
+  "checked": 1798204026,
+  "lat": null,
+  "v": 2
  },
  "ahmedabad:food-station": {
-  "checked": 1798198832,
-  "lat": null
+  "checked": 1798204026,
+  "lat": 23.0322805,
+  "lon": 72.5551823,
+  "osm_name": "The Waffling Station",
+  "osm_url": "https://www.openstreetmap.org/node/9348528050",
+  "v": 2
  },
  "ahmedabad:gajanand-pauva-house": {
   "checked": 1798198844,
@@ -74,32 +102,47 @@
   "osm_url": "https://www.openstreetmap.org/node/9296316189"
  },
  "ahmedabad:gwalia-sweets-and-fast-food": {
-  "checked": 1798198832,
-  "lat": null
+  "approx": "Navrangpura",
+  "checked": 1798204026,
+  "lat": 23.0359998,
+  "lon": 72.5643429,
+  "v": 2
  },
  "ahmedabad:hyderabadi-hut": {
-  "checked": 1798198832,
-  "lat": null
+  "approx": "Juhapura",
+  "checked": 1798204026,
+  "lat": 23.0040778,
+  "lon": 72.5285046,
+  "v": 2
  },
  "ahmedabad:iscon-gathiya": {
-  "checked": 1798198832,
-  "lat": null
+  "checked": 1798204026,
+  "lat": null,
+  "v": 2
  },
  "ahmedabad:itc-narmada": {
-  "checked": 1798198832,
-  "lat": null
+  "checked": 1798204026,
+  "lat": null,
+  "v": 2
  },
  "ahmedabad:jalaram-paratha-house": {
-  "checked": 1798198832,
-  "lat": null
+  "approx": "Vastrapur Lake",
+  "checked": 1798204026,
+  "lat": 23.0393069,
+  "lon": 72.5272265,
+  "v": 2
  },
  "ahmedabad:jamo": {
-  "checked": 1798198832,
-  "lat": null
+  "checked": 1798204026,
+  "lat": null,
+  "v": 2
  },
  "ahmedabad:kesar-foods": {
-  "checked": 1798198832,
-  "lat": null
+  "approx": "Vastrapur",
+  "checked": 1798204026,
+  "lat": 23.0400861,
+  "lon": 72.5290418,
+  "v": 2
  },
  "ahmedabad:leela": {
   "checked": 1798198858,
@@ -109,40 +152,53 @@
   "osm_url": "https://www.openstreetmap.org/node/10750415885"
  },
  "ahmedabad:legends-of-punjab": {
-  "checked": 1798198832,
-  "lat": null
+  "approx": "Gulbai Tekra",
+  "checked": 1798204026,
+  "lat": 23.0265739,
+  "lon": 72.5489628,
+  "v": 2
  },
  "ahmedabad:lijjat": {
-  "checked": 1798198832,
-  "lat": null
+  "checked": 1798204026,
+  "lat": null,
+  "v": 2
  },
  "ahmedabad:lithosphere": {
-  "checked": 1798198832,
-  "lat": null
+  "checked": 1798204026,
+  "lat": null,
+  "v": 2
  },
  "ahmedabad:magic-chicken": {
-  "checked": 1798198832,
-  "lat": null
+  "checked": 1798204026,
+  "lat": null,
+  "v": 2
  },
  "ahmedabad:maison-27": {
-  "checked": 1798198832,
-  "lat": null
+  "checked": 1798204026,
+  "lat": null,
+  "v": 2
  },
  "ahmedabad:manek-chowk": {
-  "checked": 1798198832,
-  "lat": null
+  "checked": 1798204026,
+  "lat": null,
+  "v": 2
  },
  "ahmedabad:mehfil": {
-  "checked": 1798198832,
-  "lat": null
+  "approx": "Thaltej",
+  "checked": 1798204026,
+  "lat": 23.0485393,
+  "lon": 72.511742,
+  "v": 2
  },
  "ahmedabad:mirch-masala": {
-  "checked": 1798198832,
-  "lat": null
+  "checked": 1798204026,
+  "lat": null,
+  "v": 2
  },
  "ahmedabad:moti-mahal": {
-  "checked": 1798198832,
-  "lat": null
+  "checked": 1798204026,
+  "lat": null,
+  "v": 2
  },
  "ahmedabad:patang": {
   "checked": 1798198854,
@@ -152,48 +208,61 @@
   "osm_url": "https://www.openstreetmap.org/way/85209894"
  },
  "ahmedabad:pepito": {
-  "checked": 1798198832,
-  "lat": null
+  "checked": 1798204026,
+  "lat": null,
+  "v": 2
  },
  "ahmedabad:pihu-baug": {
-  "checked": 1798198832,
-  "lat": null
+  "checked": 1798204026,
+  "lat": null,
+  "v": 2
  },
  "ahmedabad:pleasure-trove": {
-  "checked": 1798198832,
-  "lat": null
+  "checked": 1798204026,
+  "lat": null,
+  "v": 2
  },
  "ahmedabad:punjab-grill": {
-  "checked": 1798198832,
-  "lat": null
+  "checked": 1798204026,
+  "lat": null,
+  "v": 2
  },
  "ahmedabad:rameshwaram-cafe": {
-  "checked": 1798198832,
-  "lat": null
+  "checked": 1798204026,
+  "lat": null,
+  "v": 2
  },
  "ahmedabad:rasila": {
-  "checked": 1798198832,
-  "lat": null
+  "approx": "Bodakdev",
+  "checked": 1798204026,
+  "lat": 23.0445921,
+  "lon": 72.517344,
+  "v": 2
  },
  "ahmedabad:sahtain": {
-  "checked": 1798198832,
-  "lat": null
+  "checked": 1798204026,
+  "lat": null,
+  "v": 2
  },
  "ahmedabad:saladific": {
-  "checked": 1798198832,
-  "lat": null
+  "checked": 1798204026,
+  "lat": null,
+  "v": 2
  },
  "ahmedabad:sandwichworkz": {
-  "checked": 1798198832,
-  "lat": null
+  "checked": 1798204026,
+  "lat": null,
+  "v": 2
  },
  "ahmedabad:sea-salt-cafe": {
-  "checked": 1798198832,
-  "lat": null
+  "checked": 1798204026,
+  "lat": null,
+  "v": 2
  },
  "ahmedabad:simran-farm": {
-  "checked": 1798198832,
-  "lat": null
+  "checked": 1798204026,
+  "lat": null,
+  "v": 2
  },
  "ahmedabad:swati-snacks": {
   "checked": 1798198908,
@@ -203,28 +272,36 @@
   "osm_url": "https://www.openstreetmap.org/node/8548483880"
  },
  "ahmedabad:the-rock": {
-  "checked": 1798198832,
-  "lat": null
+  "checked": 1798204026,
+  "lat": null,
+  "v": 2
  },
  "ahmedabad:the-sixth-sense": {
-  "checked": 1798198832,
-  "lat": null
+  "approx": "Thaltej",
+  "checked": 1798204026,
+  "lat": 23.0485393,
+  "lon": 72.511742,
+  "v": 2
  },
  "ahmedabad:theobroma": {
-  "checked": 1798198832,
-  "lat": null
+  "checked": 1798204026,
+  "lat": null,
+  "v": 2
  },
  "ahmedabad:topaz": {
-  "checked": 1798198832,
-  "lat": null
+  "checked": 1798204026,
+  "lat": null,
+  "v": 2
  },
  "ahmedabad:toroni": {
-  "checked": 1798198832,
-  "lat": null
+  "checked": 1798204026,
+  "lat": null,
+  "v": 2
  },
  "ahmedabad:uboat": {
-  "checked": 1798198832,
-  "lat": null
+  "checked": 1798204026,
+  "lat": null,
+  "v": 2
  },
  "ahmedabad:upper-crust": {
   "checked": 1798198853,
@@ -232,6 +309,62 @@
   "lon": 72.5269296,
   "osm_name": "Upper crust cafe",
   "osm_url": "https://www.openstreetmap.org/way/367198356"
+ },
+ "area:ahmedabad:airport road": {
+  "lat": null
+ },
+ "area:ahmedabad:ashram road": {
+  "lat": null
+ },
+ "area:ahmedabad:bodakdev": {
+  "lat": 23.0445921,
+  "lon": 72.517344
+ },
+ "area:ahmedabad:chandkheda and satellite": {
+  "lat": null
+ },
+ "area:ahmedabad:gulbai tekra": {
+  "lat": 23.0265739,
+  "lon": 72.5489628
+ },
+ "area:ahmedabad:iim road": {
+  "lat": null
+ },
+ "area:ahmedabad:juhapura": {
+  "lat": 23.0040778,
+  "lon": 72.5285046
+ },
+ "area:ahmedabad:navrangpura": {
+  "lat": 23.0359998,
+  "lon": 72.5643429
+ },
+ "area:ahmedabad:panjrapol": {
+  "lat": null
+ },
+ "area:ahmedabad:prahladnagar": {
+  "lat": 23.0114464,
+  "lon": 72.5092934
+ },
+ "area:ahmedabad:sagar avenue": {
+  "lat": null
+ },
+ "area:ahmedabad:thaltej": {
+  "lat": 23.0485393,
+  "lon": 72.511742
+ },
+ "area:ahmedabad:vastrapur": {
+  "lat": 23.0400861,
+  "lon": 72.5290418
+ },
+ "area:ahmedabad:vastrapur lake": {
+  "lat": 23.0393069,
+  "lon": 72.5272265
+ },
+ "area:ahmedabad:vijay cross road": {
+  "lat": null
+ },
+ "area:ahmedabad:vijay crossroads": {
+  "lat": null
  },
  "area:jaipur:behing icg sfs mansarovar": {
   "lat": null
