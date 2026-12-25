@@ -57,6 +57,13 @@ a { color: inherit; }
   border: 1px solid var(--oat); background: transparent; color: var(--ink); padding: 6px 14px;
   transition: background 300ms var(--ease), color 300ms var(--ease), border-color 300ms var(--ease);
 }
+.chip { white-space: nowrap; flex: none; }
+/* phones: filters sit on one line that scrolls sideways instead of filling the screen */
+@media (max-width: 767px) {
+  .chip-row { overflow-x: auto; scrollbar-width: none; margin: 0 -20px; padding: 2px 20px;
+    mask-image: linear-gradient(90deg, transparent 0, #000 16px, #000 calc(100% - 24px), transparent); }
+  .chip-row::-webkit-scrollbar { display: none; }
+}
 .chip:hover { border-color: var(--ink); }
 .chip[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: var(--sand); }
 

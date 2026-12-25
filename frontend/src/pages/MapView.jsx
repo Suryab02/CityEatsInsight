@@ -26,7 +26,7 @@ export default function MapView() {
         .bindPopup(
           `<strong style="font-family:var(--serif);font-size:17px">${escape(p.name)}</strong><br>` +
             `${p.positive} of ${plural(p.people, "person", "people")} positive<br>` +
-            `<a href="/city/${data.slug}?open=${p.id}">Read reviews</a>`
+            `<a href="/city/${data.slug}?open=${encodeURIComponent(p.id)}">Read reviews</a>`
         )
         .addTo(map)
     );
