@@ -247,6 +247,9 @@ def test_update_city_end_to_end(tmp_path):
     write_index(tmp_path / "out")
     index = json.loads((tmp_path / "out" / "index.json").read_text())
     assert index["cities"][0]["top"][0] == "Shah Ghouse"
+    assert index["cities"][0]["state"] == "Telangana"
+    up = {c["slug"]: c for c in index["upcoming"]}
+    assert "hyderabad" not in up and up["chennai"]["aliases"] == ["madras"]
 
 
 def test_dish_rankings():

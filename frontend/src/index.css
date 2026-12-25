@@ -60,7 +60,7 @@ a { color: inherit; }
 .chip { white-space: nowrap; flex: none; }
 /* phones: filters sit on one line that scrolls sideways instead of filling the screen */
 @media (max-width: 767px) {
-  .chip-row { overflow-x: auto; scrollbar-width: none; margin: 0 -20px; padding: 2px 20px;
+  .chip-row { overflow-x: auto; scrollbar-width: none; margin-left: -20px; margin-right: -20px; padding: 2px 20px;
     mask-image: linear-gradient(90deg, transparent 0, #000 16px, #000 calc(100% - 24px), transparent); }
   .chip-row::-webkit-scrollbar { display: none; }
 }
@@ -121,3 +121,7 @@ a { color: inherit; }
 }
 .leaflet-popup-content-wrapper { background: var(--sand); color: var(--ink); border-radius: 16px; font-family: var(--sans); }
 .leaflet-popup-tip { background: var(--sand); }
+
+/* cities on the list but not built yet: a compact dashed list, so ranked cities stay first */
+.upcoming-list { list-style: none; margin: 0; padding: 18px 22px; border: 1.5px dashed var(--oat); border-radius: 24px;
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 10px 24px; }

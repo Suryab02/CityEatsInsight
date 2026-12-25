@@ -45,13 +45,18 @@ def write_index(out_dir: Path) -> None:
         if f.name == "index.json":
             continue
         d = json.loads(f.read_text())
+        info = CITIES.get(d["slug"], {})
         cities.append({
             "slug": d["slug"], "name": d["name"], "generated_at": d["generated_at"],
+            "state": info.get("state", ""), "aliases": info.get("aliases", []),
             "places": len(d["places"]), "people": d["stats"]["people"],
             "top": [p["name"] for p in d["places"][:3]],
             "dishes": [x["name"] for x in d["dishes"][:4]],
         })
-    write_json(out_dir / "index.json", {"cities": cities})
+    built = {c["slug"] for c in cities}
+    upcoming = [{"slug": slug, "name": c["name"], "state": c.get("state", ""), "aliases": c.get("aliases", [])}
+                for slug, c in CITIES.items() if slug not in built]
+    write_json(out_dir / "index.json", {"cities": cities, "upcoming": upcoming})
 
 
 def update_city(slug: str, *, model, source, geocoder, data_dir: Path, out_dir: Path,
