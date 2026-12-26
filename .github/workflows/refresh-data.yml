@@ -72,7 +72,8 @@ jobs:
           failed=""
           for city in $list; do
             echo "::group::$city"
-            python -m pipeline.run $MODE "$city" || failed="$failed $city"
+            # a cap per city, so one stuck city cannot use up the whole run
+            timeout --kill-after=1m 45m python -u -m pipeline.run $MODE "$city" || failed="$failed $city"
             git add data frontend/public/data
             if ! git diff --cached --quiet; then
               git commit -q -m "Refresh $city rankings"
