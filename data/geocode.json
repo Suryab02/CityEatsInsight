@@ -1404,6 +1404,71 @@
  "area:surat:vesu": {
   "lat": null
  },
+ "area:vadodara:akota": {
+  "lat": null
+ },
+ "area:vadodara:alembic city campus": {
+  "lat": null
+ },
+ "area:vadodara:alkapuri": {
+  "lat": 22.3101726,
+  "lon": 73.1756893
+ },
+ "area:vadodara:bhayli": {
+  "lat": 22.2905178,
+  "lon": 73.1269699
+ },
+ "area:vadodara:chakli circle": {
+  "lat": null
+ },
+ "area:vadodara:dhanyavi": {
+  "lat": null
+ },
+ "area:vadodara:fatehgunj": {
+  "lat": null
+ },
+ "area:vadodara:genda circle": {
+  "lat": null
+ },
+ "area:vadodara:harni": {
+  "lat": null
+ },
+ "area:vadodara:highway": {
+  "lat": 22.296681,
+  "lon": 73.2535718
+ },
+ "area:vadodara:in front of ellora milk centre": {
+  "lat": null
+ },
+ "area:vadodara:jetalpur": {
+  "lat": null
+ },
+ "area:vadodara:makarpura": {
+  "lat": null
+ },
+ "area:vadodara:near gaylord muskaban": {
+  "lat": null
+ },
+ "area:vadodara:op road": {
+  "lat": 22.3272413,
+  "lon": 73.2138004
+ },
+ "area:vadodara:race course road": {
+  "lat": null
+ },
+ "area:vadodara:sama savli road": {
+  "lat": null
+ },
+ "area:vadodara:sevasi": {
+  "lat": null
+ },
+ "area:vadodara:sursagar": {
+  "lat": null
+ },
+ "area:vadodara:tandalja": {
+  "lat": 22.2867702,
+  "lon": 73.1499454
+ },
  "area:vizag:cbm compound": {
   "lat": null
  },
@@ -2932,6 +2997,9 @@
  },
  "city:surat": {
   "viewbox": "72.6717058,21.3694892,72.9917058,21.0494892"
+ },
+ "city:vadodara": {
+  "viewbox": "73.0342567,22.4573142,73.3542567,22.1373142"
  },
  "city:vizag": {
   "viewbox": "83.1321297,17.8535526,83.4521297,17.5335526"
@@ -8393,6 +8461,426 @@
  },
  "surat:zero": {
   "checked": 1798279273,
+  "lat": null,
+  "v": 2
+ },
+ "vadodara:1331": {
+  "checked": 1798279873,
+  "lat": null,
+  "v": 2
+ },
+ "vadodara:aticha-cafe-&-diner": {
+  "checked": 1798279873,
+  "lat": null,
+  "v": 2
+ },
+ "vadodara:banana-leaf": {
+  "checked": 1798279873,
+  "lat": null,
+  "v": 2
+ },
+ "vadodara:bendys": {
+  "checked": 1798279873,
+  "lat": null,
+  "v": 2
+ },
+ "vadodara:bento-b": {
+  "checked": 1798279873,
+  "lat": null,
+  "v": 2
+ },
+ "vadodara:bheetar": {
+  "checked": 1798279873,
+  "lat": null,
+  "v": 2
+ },
+ "vadodara:bombay-bhatiyara": {
+  "approx": "Tandalja",
+  "checked": 1798279873,
+  "lat": 22.2867702,
+  "lon": 73.1499454,
+  "v": 2
+ },
+ "vadodara:bong-flavours": {
+  "checked": 1798279873,
+  "lat": null,
+  "v": 2
+ },
+ "vadodara:brew-13": {
+  "checked": 1798279873,
+  "lat": null,
+  "v": 2
+ },
+ "vadodara:bufala-pizzeria": {
+  "checked": 1798279873,
+  "lat": null,
+  "v": 2
+ },
+ "vadodara:cafe-amistoso": {
+  "checked": 1798279873,
+  "lat": null,
+  "v": 2
+ },
+ "vadodara:cafe-local-patio": {
+  "checked": 1798279873,
+  "lat": null,
+  "v": 2
+ },
+ "vadodara:cakelotes-by-sweta": {
+  "checked": 1798279873,
+  "lat": null,
+  "v": 2
+ },
+ "vadodara:casaro": {
+  "checked": 1798279873,
+  "lat": null,
+  "v": 2
+ },
+ "vadodara:charmant-cafe": {
+  "checked": 1798279873,
+  "lat": null,
+  "v": 2
+ },
+ "vadodara:creekyard": {
+  "checked": 1798279873,
+  "lat": null,
+  "v": 2
+ },
+ "vadodara:curators": {
+  "checked": 1798279873,
+  "lat": null,
+  "v": 2
+ },
+ "vadodara:curators-coffee": {
+  "checked": 1798279873,
+  "lat": null,
+  "v": 2
+ },
+ "vadodara:dawat-restaurant": {
+  "approx": "Highway",
+  "checked": 1798279873,
+  "lat": 22.296681,
+  "lon": 73.2535718,
+  "v": 2
+ },
+ "vadodara:ellora-milk-center": {
+  "checked": 1798279873,
+  "lat": null,
+  "v": 2
+ },
+ "vadodara:finca": {
+  "approx": "Bhayli",
+  "checked": 1798279873,
+  "lat": 22.2905178,
+  "lon": 73.1269699,
+  "v": 2
+ },
+ "vadodara:fitoor": {
+  "approx": "Op Road",
+  "checked": 1798279873,
+  "lat": 22.3272413,
+  "lon": 73.2138004,
+  "v": 2
+ },
+ "vadodara:flavour-restaurant": {
+  "checked": 1798279873,
+  "lat": null,
+  "v": 2
+ },
+ "vadodara:food-express": {
+  "checked": 1798279873,
+  "lat": 22.30613,
+  "lon": 73.1655462,
+  "osm_name": "Delhi Express",
+  "osm_url": "https://www.openstreetmap.org/node/3320465231",
+  "v": 2
+ },
+ "vadodara:gazra-cafe": {
+  "checked": 1798279873,
+  "lat": null,
+  "v": 2
+ },
+ "vadodara:gourmesserie": {
+  "checked": 1798279873,
+  "lat": null,
+  "v": 2
+ },
+ "vadodara:greenr": {
+  "checked": 1798279873,
+  "lat": null,
+  "v": 2
+ },
+ "vadodara:grills-&-gravies": {
+  "checked": 1798279873,
+  "lat": null,
+  "v": 2
+ },
+ "vadodara:hotel-sudha": {
+  "checked": 1798279873,
+  "lat": null,
+  "v": 2
+ },
+ "vadodara:house-of-makhni": {
+  "checked": 1798279873,
+  "lat": null,
+  "v": 2
+ },
+ "vadodara:hyderabadis": {
+  "checked": 1798279873,
+  "lat": null,
+  "v": 2
+ },
+ "vadodara:italian-affair": {
+  "checked": 1798279873,
+  "lat": null,
+  "v": 2
+ },
+ "vadodara:kareems": {
+  "checked": 1798279873,
+  "lat": null,
+  "v": 2
+ },
+ "vadodara:kerala-kitchenz": {
+  "checked": 1798279873,
+  "lat": null,
+  "v": 2
+ },
+ "vadodara:ks-charcoal": {
+  "checked": 1798279873,
+  "lat": null,
+  "v": 2
+ },
+ "vadodara:ks-verandah": {
+  "checked": 1798279873,
+  "lat": null,
+  "v": 2
+ },
+ "vadodara:la-benito": {
+  "checked": 1798279873,
+  "lat": null,
+  "v": 2
+ },
+ "vadodara:lazeez": {
+  "approx": "Alkapuri",
+  "checked": 1798279873,
+  "lat": 22.3101726,
+  "lon": 73.1756893,
+  "v": 2
+ },
+ "vadodara:le-prive": {
+  "checked": 1798279873,
+  "lat": null,
+  "v": 2
+ },
+ "vadodara:little-italy": {
+  "checked": 1798279873,
+  "lat": null,
+  "v": 2
+ },
+ "vadodara:lollo-rosso": {
+  "checked": 1798279873,
+  "lat": null,
+  "v": 2
+ },
+ "vadodara:mahakali-sev-usal": {
+  "checked": 1798279873,
+  "lat": null,
+  "v": 2
+ },
+ "vadodara:mauj-by-mishri": {
+  "checked": 1798279873,
+  "lat": null,
+  "v": 2
+ },
+ "vadodara:mezbaan": {
+  "checked": 1798279873,
+  "lat": null,
+  "v": 2
+ },
+ "vadodara:mirch-masala": {
+  "checked": 1798279873,
+  "lat": null,
+  "v": 2
+ },
+ "vadodara:modernist": {
+  "checked": 1798279873,
+  "lat": null,
+  "v": 2
+ },
+ "vadodara:mysa": {
+  "checked": 1798279873,
+  "lat": null,
+  "v": 2
+ },
+ "vadodara:nanking": {
+  "checked": 1798279873,
+  "lat": null,
+  "v": 2
+ },
+ "vadodara:old-school": {
+  "checked": 1798279873,
+  "lat": null,
+  "v": 2
+ },
+ "vadodara:omaai": {
+  "checked": 1798279873,
+  "lat": null,
+  "v": 2
+ },
+ "vadodara:pane-e-terraa": {
+  "checked": 1798279873,
+  "lat": null,
+  "v": 2
+ },
+ "vadodara:paras-pan": {
+  "approx": "Alkapuri",
+  "checked": 1798279873,
+  "lat": 22.3101726,
+  "lon": 73.1756893,
+  "v": 2
+ },
+ "vadodara:peshawari": {
+  "checked": 1798279873,
+  "lat": null,
+  "v": 2
+ },
+ "vadodara:piatto-italiano": {
+  "checked": 1798279873,
+  "lat": null,
+  "v": 2
+ },
+ "vadodara:pizzawala": {
+  "checked": 1798279873,
+  "lat": null,
+  "v": 2
+ },
+ "vadodara:poca": {
+  "checked": 1798279873,
+  "lat": null,
+  "v": 2
+ },
+ "vadodara:prasadam": {
+  "checked": 1798279873,
+  "lat": null,
+  "v": 2
+ },
+ "vadodara:rajesthan-panipuri": {
+  "approx": "Op Road",
+  "checked": 1798279873,
+  "lat": 22.3272413,
+  "lon": 73.2138004,
+  "v": 2
+ },
+ "vadodara:rangoli": {
+  "checked": 1798279873,
+  "lat": null,
+  "v": 2
+ },
+ "vadodara:royal-kasbah": {
+  "checked": 1798279873,
+  "lat": null,
+  "v": 2
+ },
+ "vadodara:sakura": {
+  "checked": 1798279873,
+  "lat": null,
+  "v": 2
+ },
+ "vadodara:sayaji": {
+  "checked": 1798279873,
+  "lat": null,
+  "v": 2
+ },
+ "vadodara:shaka": {
+  "checked": 1798279873,
+  "lat": null,
+  "v": 2
+ },
+ "vadodara:shozo-baker": {
+  "checked": 1798279873,
+  "lat": null,
+  "v": 2
+ },
+ "vadodara:spice-kraft": {
+  "checked": 1798279873,
+  "lat": 22.3077172,
+  "lon": 73.1659009,
+  "osm_name": "Spice Kraft",
+  "osm_url": "https://www.openstreetmap.org/node/8932000241",
+  "v": 2
+ },
+ "vadodara:table-at-splatter": {
+  "checked": 1798279873,
+  "lat": null,
+  "v": 2
+ },
+ "vadodara:tandur-by-old-school": {
+  "checked": 1798279873,
+  "lat": null,
+  "v": 2
+ },
+ "vadodara:tara-suns": {
+  "checked": 1798279873,
+  "lat": null,
+  "v": 2
+ },
+ "vadodara:the-bombay-kitchn": {
+  "checked": 1798279873,
+  "lat": null,
+  "v": 2
+ },
+ "vadodara:the-coffee-next-door": {
+  "checked": 1798279873,
+  "lat": null,
+  "v": 2
+ },
+ "vadodara:the-epicure-cafe": {
+  "checked": 1798279873,
+  "lat": null,
+  "v": 2
+ },
+ "vadodara:the-outhouse": {
+  "checked": 1798279873,
+  "lat": null,
+  "v": 2
+ },
+ "vadodara:the-secret-kitchen": {
+  "checked": 1798279873,
+  "lat": null,
+  "v": 2
+ },
+ "vadodara:the-table": {
+  "checked": 1798279873,
+  "lat": null,
+  "v": 2
+ },
+ "vadodara:thyme-&-whisk": {
+  "checked": 1798279873,
+  "lat": null,
+  "v": 2
+ },
+ "vadodara:tomatoes": {
+  "checked": 1798279873,
+  "lat": null,
+  "v": 2
+ },
+ "vadodara:tulip-touch": {
+  "checked": 1798279873,
+  "lat": null,
+  "v": 2
+ },
+ "vadodara:ustaad-miyaa": {
+  "checked": 1798279873,
+  "lat": null,
+  "v": 2
+ },
+ "vadodara:vibes-the-bistro": {
+  "checked": 1798279873,
+  "lat": null,
+  "v": 2
+ },
+ "vadodara:work-brew": {
+  "checked": 1798279873,
   "lat": null,
   "v": 2
  },
