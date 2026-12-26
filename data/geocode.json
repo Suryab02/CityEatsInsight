@@ -1362,6 +1362,48 @@
   "lat": 18.5703877,
   "lon": 73.9133336
  },
+ "area:surat:adajan": {
+  "lat": null
+ },
+ "area:surat:dimple row house": {
+  "lat": null
+ },
+ "area:surat:gopipura": {
+  "lat": null
+ },
+ "area:surat:jade blue circle": {
+  "lat": null
+ },
+ "area:surat:katargam": {
+  "lat": null
+ },
+ "area:surat:nanpura": {
+  "lat": null
+ },
+ "area:surat:opposite gokulam dairy": {
+  "lat": null
+ },
+ "area:surat:pal road": {
+  "lat": null
+ },
+ "area:surat:parle point": {
+  "lat": null
+ },
+ "area:surat:piplod": {
+  "lat": null
+ },
+ "area:surat:rander": {
+  "lat": null
+ },
+ "area:surat:timaliwad": {
+  "lat": null
+ },
+ "area:surat:um road": {
+  "lat": null
+ },
+ "area:surat:vesu": {
+  "lat": null
+ },
  "area:vizag:cbm compound": {
   "lat": null
  },
@@ -2887,6 +2929,9 @@
  },
  "city:pune": {
   "viewbox": "73.6945071,18.6813738,74.0145071,18.3613738"
+ },
+ "city:surat": {
+  "viewbox": "72.6717058,21.3694892,72.9917058,21.0494892"
  },
  "city:vizag": {
   "viewbox": "83.1321297,17.8535526,83.4521297,17.5335526"
@@ -8149,6 +8194,206 @@
   "checked": 1798204459,
   "lat": 18.5703877,
   "lon": 73.9133336,
+  "v": 2
+ },
+ "surat:al-khalifa": {
+  "checked": 1798279273,
+  "lat": null,
+  "v": 2
+ },
+ "surat:avami": {
+  "checked": 1798279273,
+  "lat": null,
+  "v": 2
+ },
+ "surat:banana-patra": {
+  "checked": 1798279273,
+  "lat": null,
+  "v": 2
+ },
+ "surat:bouee": {
+  "checked": 1798279273,
+  "lat": null,
+  "v": 2
+ },
+ "surat:capiche": {
+  "checked": 1798279273,
+  "lat": null,
+  "v": 2
+ },
+ "surat:cave": {
+  "checked": 1798279273,
+  "lat": null,
+  "v": 2
+ },
+ "surat:cc-origins": {
+  "checked": 1798279273,
+  "lat": null,
+  "v": 2
+ },
+ "surat:cucina-marinara": {
+  "checked": 1798279273,
+  "lat": null,
+  "v": 2
+ },
+ "surat:dumb-dessert": {
+  "checked": 1798279273,
+  "lat": null,
+  "v": 2
+ },
+ "surat:dvg-benne-dosa": {
+  "checked": 1798279273,
+  "lat": null,
+  "v": 2
+ },
+ "surat:epiquria": {
+  "checked": 1798279273,
+  "lat": null,
+  "v": 2
+ },
+ "surat:ganesh-aloopuri": {
+  "checked": 1798279273,
+  "lat": null,
+  "v": 2
+ },
+ "surat:goswami-panipuri": {
+  "checked": 1798279273,
+  "lat": null,
+  "v": 2
+ },
+ "surat:gustos-pizzeria": {
+  "checked": 1798279273,
+  "lat": null,
+  "v": 2
+ },
+ "surat:indian-chicken-express": {
+  "checked": 1798279273,
+  "lat": null,
+  "v": 2
+ },
+ "surat:jalaram-locho": {
+  "checked": 1798279273,
+  "lat": null,
+  "v": 2
+ },
+ "surat:jani-locho": {
+  "checked": 1798279273,
+  "lat": null,
+  "v": 2
+ },
+ "surat:kailash-parbat": {
+  "checked": 1798279273,
+  "lat": null,
+  "v": 2
+ },
+ "surat:kashmiri-biryani": {
+  "checked": 1798279273,
+  "lat": null,
+  "v": 2
+ },
+ "surat:khalid": {
+  "checked": 1798279273,
+  "lat": null,
+  "v": 2
+ },
+ "surat:konditori": {
+  "checked": 1798279273,
+  "lat": null,
+  "v": 2
+ },
+ "surat:ks-charcoal": {
+  "checked": 1798279273,
+  "lat": null,
+  "v": 2
+ },
+ "surat:leonardo": {
+  "checked": 1798279273,
+  "lat": null,
+  "v": 2
+ },
+ "surat:litmus-brasserie": {
+  "checked": 1798279273,
+  "lat": null,
+  "v": 2
+ },
+ "surat:meraki": {
+  "checked": 1798279273,
+  "lat": null,
+  "v": 2
+ },
+ "surat:mirch-masala": {
+  "checked": 1798279273,
+  "lat": null,
+  "v": 2
+ },
+ "surat:pakiki-seeds": {
+  "checked": 1798279273,
+  "lat": null,
+  "v": 2
+ },
+ "surat:pashto": {
+  "checked": 1798279273,
+  "lat": null,
+  "v": 2
+ },
+ "surat:pizza-and-friends": {
+  "checked": 1798279273,
+  "lat": null,
+  "v": 2
+ },
+ "surat:sainath-dosa": {
+  "checked": 1798279273,
+  "lat": null,
+  "v": 2
+ },
+ "surat:sale-&-pepe": {
+  "checked": 1798279273,
+  "lat": null,
+  "v": 2
+ },
+ "surat:sampurn-benne": {
+  "checked": 1798279273,
+  "lat": null,
+  "v": 2
+ },
+ "surat:si-nonnas": {
+  "checked": 1798279273,
+  "lat": null,
+  "v": 2
+ },
+ "surat:thalaiva": {
+  "checked": 1798279273,
+  "lat": null,
+  "v": 2
+ },
+ "surat:third-wave-coffee": {
+  "checked": 1798279273,
+  "lat": null,
+  "v": 2
+ },
+ "surat:thundercane": {
+  "checked": 1798279273,
+  "lat": null,
+  "v": 2
+ },
+ "surat:topboy": {
+  "checked": 1798279273,
+  "lat": null,
+  "v": 2
+ },
+ "surat:uncle-goons": {
+  "checked": 1798279273,
+  "lat": null,
+  "v": 2
+ },
+ "surat:zaitoon": {
+  "checked": 1798279273,
+  "lat": null,
+  "v": 2
+ },
+ "surat:zero": {
+  "checked": 1798279273,
+  "lat": null,
   "v": 2
  },
  "vizag:amritsar-haveli": {
