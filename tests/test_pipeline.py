@@ -570,3 +570,20 @@ def test_spending_limit_stops_requests(tmp_path):
     except BudgetExceeded as e:
         assert "spending limit" in str(e)
     assert Budget(None, tmp_path / "x.json").add("m", 10**9, 10**9) is None   # no limit: nothing tracked
+
+
+def test_used_up_quota_is_named_in_the_error():
+    from pipeline import extract
+    m = object.__new__(extract.GeminiModel)
+    m.name, m.fallbacks = "gemini-3.5-flash-lite", ["gemini-3.8-flash"]
+
+    def fake(name, prompt, schema=None):
+        raise RuntimeError("429 RESOURCE_EXHAUSTED. You exceeded your current quota")
+
+    m._generate = fake
+    try:
+        m("a")
+    except RuntimeError as e:
+        assert "unavailable right now" in str(e) and "429 RESOURCE_EXHAUSTED" in str(e)
+    else:
+        raise AssertionError("expected an error")
