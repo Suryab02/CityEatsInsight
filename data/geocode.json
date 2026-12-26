@@ -1719,6 +1719,44 @@
   "lat": 22.2867702,
   "lon": 73.1499454
  },
+ "area:vijayawada:1town": {
+  "lat": null
+ },
+ "area:vijayawada:benz circle": {
+  "lat": null
+ },
+ "area:vijayawada:besant road & moghalrajapuram": {
+  "lat": null
+ },
+ "area:vijayawada:gandhinagar": {
+  "lat": null
+ },
+ "area:vijayawada:gurunanak colony": {
+  "lat": null
+ },
+ "area:vijayawada:mangalgiri vijayawada": {
+  "lat": null
+ },
+ "area:vijayawada:patamata": {
+  "lat": 16.4948783,
+  "lon": 80.662537
+ },
+ "area:vijayawada:power one mall": {
+  "lat": null
+ },
+ "area:vijayawada:prasadampadu": {
+  "lat": 16.521091,
+  "lon": 80.68948
+ },
+ "area:vijayawada:pvp lane": {
+  "lat": null
+ },
+ "area:vijayawada:satyanarayanapuram": {
+  "lat": null
+ },
+ "area:vijayawada:thadepalli": {
+  "lat": null
+ },
  "area:vizag:cbm compound": {
   "lat": null
  },
@@ -3580,6 +3618,9 @@
  },
  "city:vadodara": {
   "viewbox": "73.0342567,22.4573142,73.3542567,22.1373142"
+ },
+ "city:vijayawada": {
+  "viewbox": "80.4638204,16.6791525,80.7838204,16.3591525"
  },
  "city:vizag": {
   "viewbox": "83.1321297,17.8535526,83.4521297,17.5335526"
@@ -10834,6 +10875,266 @@
  "vadodara:work-brew": {
   "checked": 1798279873,
   "lat": null,
+  "v": 2
+ },
+ "vijayawada:ajanta-hotel": {
+  "checked": 1798290173,
+  "lat": null,
+  "v": 2
+ },
+ "vijayawada:alpha-cafe": {
+  "checked": 1798290173,
+  "lat": null,
+  "v": 2
+ },
+ "vijayawada:aromas": {
+  "checked": 1798290173,
+  "lat": 16.5002716,
+  "lon": 80.6481832,
+  "osm_name": "Aromas",
+  "osm_url": "https://www.openstreetmap.org/node/12871689290",
+  "v": 2
+ },
+ "vijayawada:babai-military-hotel": {
+  "approx": "Prasadampadu",
+  "checked": 1798290173,
+  "lat": 16.521091,
+  "lon": 80.68948,
+  "v": 2
+ },
+ "vijayawada:besta": {
+  "checked": 1798290173,
+  "lat": null,
+  "v": 2
+ },
+ "vijayawada:bismillah-hotel": {
+  "checked": 1798290173,
+  "lat": null,
+  "v": 2
+ },
+ "vijayawada:brat": {
+  "checked": 1798290173,
+  "lat": null,
+  "v": 2
+ },
+ "vijayawada:brunit": {
+  "checked": 1798290173,
+  "lat": null,
+  "v": 2
+ },
+ "vijayawada:dv-manor": {
+  "checked": 1798290173,
+  "lat": 16.5003054,
+  "lon": 80.648192,
+  "osm_name": "Hotel DV Manor",
+  "osm_url": "https://www.openstreetmap.org/node/2294633473",
+  "v": 2
+ },
+ "vijayawada:eeswarecha": {
+  "checked": 1798290173,
+  "lat": null,
+  "v": 2
+ },
+ "vijayawada:food-republic": {
+  "checked": 1798290173,
+  "lat": null,
+  "v": 2
+ },
+ "vijayawada:fortune-murali-park": {
+  "checked": 1798290173,
+  "lat": 16.5012804,
+  "lon": 80.6459331,
+  "osm_name": "Furtune Murali Park",
+  "osm_url": "https://www.openstreetmap.org/way/342928286",
+  "v": 2
+ },
+ "vijayawada:hotel-indraprastha": {
+  "checked": 1798290173,
+  "lat": null,
+  "v": 2
+ },
+ "vijayawada:ismail-biryani": {
+  "checked": 1798290173,
+  "lat": null,
+  "v": 2
+ },
+ "vijayawada:jamindar-haus": {
+  "checked": 1798290173,
+  "lat": null,
+  "v": 2
+ },
+ "vijayawada:kanuma": {
+  "checked": 1798290173,
+  "lat": null,
+  "v": 2
+ },
+ "vijayawada:kava": {
+  "checked": 1798290173,
+  "lat": null,
+  "v": 2
+ },
+ "vijayawada:kodikura-pappuchaaru": {
+  "checked": 1798290173,
+  "lat": null,
+  "v": 2
+ },
+ "vijayawada:kyodo": {
+  "checked": 1798290173,
+  "lat": null,
+  "v": 2
+ },
+ "vijayawada:mtr": {
+  "checked": 1798290173,
+  "lat": null,
+  "v": 2
+ },
+ "vijayawada:murugan-hotel": {
+  "checked": 1798290173,
+  "lat": 16.5114527,
+  "lon": 80.6388213,
+  "osm_name": "Hotel Murugan Grand",
+  "osm_url": "https://www.openstreetmap.org/node/12852942604",
+  "v": 2
+ },
+ "vijayawada:new-hyderabad-biryani": {
+  "checked": 1798290173,
+  "lat": null,
+  "v": 2
+ },
+ "vijayawada:nicoli": {
+  "checked": 1798290173,
+  "lat": null,
+  "v": 2
+ },
+ "vijayawada:novotel": {
+  "checked": 1798290173,
+  "lat": 16.5091128,
+  "lon": 80.6656527,
+  "osm_name": "Novotel Vijayawada Varun",
+  "osm_url": "https://www.openstreetmap.org/way/403215873",
+  "v": 2
+ },
+ "vijayawada:our-place": {
+  "checked": 1798290173,
+  "lat": null,
+  "v": 2
+ },
+ "vijayawada:ramesh-pulka-point": {
+  "checked": 1798290173,
+  "lat": null,
+  "v": 2
+ },
+ "vijayawada:rasoie": {
+  "checked": 1798290173,
+  "lat": 16.5011762,
+  "lon": 80.6461647,
+  "osm_name": "Rasoie",
+  "osm_url": "https://www.openstreetmap.org/node/4446645573",
+  "v": 2
+ },
+ "vijayawada:rusted-spoon": {
+  "checked": 1798290173,
+  "lat": null,
+  "v": 2
+ },
+ "vijayawada:sairam-tiffins": {
+  "checked": 1798290173,
+  "lat": 16.5091141,
+  "lon": 80.6406258,
+  "osm_name": "Sairam Tiffins Mess",
+  "osm_url": "https://www.openstreetmap.org/node/12852858673",
+  "v": 2
+ },
+ "vijayawada:satya-sai-tiffins": {
+  "checked": 1798290173,
+  "lat": null,
+  "v": 2
+ },
+ "vijayawada:silver-dum-biryani": {
+  "checked": 1798290173,
+  "lat": null,
+  "v": 2
+ },
+ "vijayawada:soul-of-south": {
+  "checked": 1798290173,
+  "lat": null,
+  "v": 2
+ },
+ "vijayawada:sss-idly": {
+  "checked": 1798290173,
+  "lat": 16.5018995,
+  "lon": 80.6529406,
+  "osm_name": "SSS Idly",
+  "osm_url": "https://www.openstreetmap.org/way/342986338",
+  "v": 2
+ },
+ "vijayawada:star-biryani": {
+  "checked": 1798290173,
+  "lat": null,
+  "v": 2
+ },
+ "vijayawada:swagramam-thali": {
+  "checked": 1798290173,
+  "lat": null,
+  "v": 2
+ },
+ "vijayawada:sweet-magic": {
+  "checked": 1798290173,
+  "lat": 16.4996223,
+  "lon": 80.6484609,
+  "osm_name": "Sweet Magic",
+  "osm_url": "https://www.openstreetmap.org/way/342934426",
+  "v": 2
+ },
+ "vijayawada:thrayam": {
+  "checked": 1798290173,
+  "lat": null,
+  "v": 2
+ },
+ "vijayawada:udayam-cafe": {
+  "approx": "Patamata",
+  "checked": 1798290173,
+  "lat": 16.4948783,
+  "lon": 80.662537,
+  "v": 2
+ },
+ "vijayawada:united-telugu-kitchen": {
+  "checked": 1798290173,
+  "lat": 16.5045322,
+  "lon": 80.6474356,
+  "osm_name": "United Telugu Kitchen",
+  "osm_url": "https://www.openstreetmap.org/node/14058657701",
+  "v": 2
+ },
+ "vijayawada:vault": {
+  "checked": 1798290173,
+  "lat": 16.5010615,
+  "lon": 80.6567799,
+  "osm_name": "Vault Brewery",
+  "osm_url": "https://www.openstreetmap.org/node/8441962506",
+  "v": 2
+ },
+ "vijayawada:verandah-cafe": {
+  "checked": 1798290173,
+  "lat": null,
+  "v": 2
+ },
+ "vijayawada:vijay-bhaskar-tiffins": {
+  "checked": 1798290173,
+  "lat": null,
+  "v": 2
+ },
+ "vijayawada:vindhu-bhojanam": {
+  "checked": 1798290173,
+  "lat": null,
+  "v": 2
+ },
+ "vijayawada:zaara": {
+  "checked": 1798290173,
+  "lat": 16.5373051,
+  "lon": 80.6365733,
+  "osm_name": "zaara",
+  "osm_url": "https://www.openstreetmap.org/way/400361067",
   "v": 2
  },
  "vizag:amritsar-haveli": {
