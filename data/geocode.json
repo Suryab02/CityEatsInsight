@@ -407,6 +407,55 @@
   "lat": 12.9778793,
   "lon": 77.6246697
  },
+ "area:bhubaneswar:chandrashekharpur": {
+  "lat": null
+ },
+ "area:bhubaneswar:college square": {
+  "lat": null
+ },
+ "area:bhubaneswar:cspur": {
+  "lat": null
+ },
+ "area:bhubaneswar:desi": {
+  "lat": null
+ },
+ "area:bhubaneswar:infocity square": {
+  "lat": null
+ },
+ "area:bhubaneswar:jagamara": {
+  "lat": null
+ },
+ "area:bhubaneswar:kalpana square": {
+  "lat": null
+ },
+ "area:bhubaneswar:kiit road": {
+  "lat": null
+ },
+ "area:bhubaneswar:laxmi sagar": {
+  "lat": null
+ },
+ "area:bhubaneswar:near iskcon": {
+  "lat": null
+ },
+ "area:bhubaneswar:neeladri vihar": {
+  "lat": null
+ },
+ "area:bhubaneswar:pan asian": {
+  "lat": null
+ },
+ "area:bhubaneswar:patia": {
+  "lat": 20.3604502,
+  "lon": 85.8247661
+ },
+ "area:bhubaneswar:ravi talkies": {
+  "lat": null
+ },
+ "area:bhubaneswar:sahid nagar": {
+  "lat": null
+ },
+ "area:bhubaneswar:unit4": {
+  "lat": null
+ },
  "area:chandigarh:elante": {
   "lat": null
  },
@@ -2030,6 +2079,324 @@
   "osm_name": "Vidyarthi Bhavan",
   "osm_url": "https://www.openstreetmap.org/node/4447135317"
  },
+ "bhubaneswar:aasife": {
+  "checked": 1798287841,
+  "lat": null,
+  "v": 2
+ },
+ "bhubaneswar:asian-delicacy": {
+  "checked": 1798287841,
+  "lat": null,
+  "v": 2
+ },
+ "bhubaneswar:atithee-devo-bhaba": {
+  "checked": 1798287841,
+  "lat": null,
+  "v": 2
+ },
+ "bhubaneswar:basil": {
+  "checked": 1798287841,
+  "lat": null,
+  "v": 2
+ },
+ "bhubaneswar:beyrut": {
+  "checked": 1798287841,
+  "lat": null,
+  "v": 2
+ },
+ "bhubaneswar:bikkgane-biryani": {
+  "checked": 1798287841,
+  "lat": null,
+  "v": 2
+ },
+ "bhubaneswar:biryani-box": {
+  "checked": 1798287841,
+  "lat": null,
+  "v": 2
+ },
+ "bhubaneswar:cabana": {
+  "checked": 1798287841,
+  "lat": null,
+  "v": 2
+ },
+ "bhubaneswar:charminar-to-chowringhee": {
+  "checked": 1798287841,
+  "lat": null,
+  "v": 2
+ },
+ "bhubaneswar:dada-biryani": {
+  "checked": 1798287841,
+  "lat": null,
+  "v": 2
+ },
+ "bhubaneswar:dalma": {
+  "checked": 1798287841,
+  "lat": 20.2839853,
+  "lon": 85.8346924,
+  "osm_name": "Dalma Hotel",
+  "osm_url": "https://www.openstreetmap.org/way/305234644",
+  "v": 2
+ },
+ "bhubaneswar:delhi-zaika": {
+  "checked": 1798287841,
+  "lat": null,
+  "v": 2
+ },
+ "bhubaneswar:dfc": {
+  "checked": 1798287841,
+  "lat": null,
+  "v": 2
+ },
+ "bhubaneswar:dum-ladidh": {
+  "checked": 1798287841,
+  "lat": null,
+  "v": 2
+ },
+ "bhubaneswar:ekaiva": {
+  "checked": 1798287841,
+  "lat": null,
+  "v": 2
+ },
+ "bhubaneswar:gato-house": {
+  "checked": 1798287841,
+  "lat": null,
+  "v": 2
+ },
+ "bhubaneswar:golden-bird-pushpak": {
+  "checked": 1798287841,
+  "lat": null,
+  "v": 2
+ },
+ "bhubaneswar:grains": {
+  "checked": 1798287841,
+  "lat": null,
+  "v": 2
+ },
+ "bhubaneswar:hare-krishna": {
+  "checked": 1798287841,
+  "lat": 20.2694807,
+  "lon": 85.8414768,
+  "osm_name": "Hare Krishna veg restaurant",
+  "osm_url": "https://www.openstreetmap.org/node/6155336087",
+  "v": 2
+ },
+ "bhubaneswar:hotel-priya": {
+  "checked": 1798287841,
+  "lat": null,
+  "v": 2
+ },
+ "bhubaneswar:hyderabad-express": {
+  "checked": 1798287841,
+  "lat": null,
+  "v": 2
+ },
+ "bhubaneswar:jugaad-jn": {
+  "checked": 1798287841,
+  "lat": null,
+  "v": 2
+ },
+ "bhubaneswar:kabab-king": {
+  "checked": 1798287841,
+  "lat": null,
+  "v": 2
+ },
+ "bhubaneswar:kake-da-minar": {
+  "checked": 1798287841,
+  "lat": null,
+  "v": 2
+ },
+ "bhubaneswar:kake-di-hatti": {
+  "checked": 1798287841,
+  "lat": null,
+  "v": 2
+ },
+ "bhubaneswar:karims": {
+  "checked": 1798287841,
+  "lat": null,
+  "v": 2
+ },
+ "bhubaneswar:keggs-n-barrels": {
+  "checked": 1798287841,
+  "lat": null,
+  "v": 2
+ },
+ "bhubaneswar:kohfee-brew": {
+  "checked": 1798287841,
+  "lat": null,
+  "v": 2
+ },
+ "bhubaneswar:lazeez-affaire": {
+  "checked": 1798287841,
+  "lat": null,
+  "v": 2
+ },
+ "bhubaneswar:lemon-grass": {
+  "checked": 1798287841,
+  "lat": null,
+  "v": 2
+ },
+ "bhubaneswar:lemon-tree-premier": {
+  "checked": 1798287841,
+  "lat": 20.3115601,
+  "lon": 85.8169682,
+  "osm_name": "Lemon Tree Premier",
+  "osm_url": "https://www.openstreetmap.org/node/12435628588",
+  "v": 2
+ },
+ "bhubaneswar:lyfe": {
+  "checked": 1798287841,
+  "lat": null,
+  "v": 2
+ },
+ "bhubaneswar:mainland-china": {
+  "checked": 1798287841,
+  "lat": 20.2922517,
+  "lon": 85.8188084,
+  "osm_name": "Mainland China",
+  "osm_url": "https://www.openstreetmap.org/way/1368068509",
+  "v": 2
+ },
+ "bhubaneswar:malva": {
+  "approx": "Patia",
+  "checked": 1798287841,
+  "lat": 20.3604502,
+  "lon": 85.8247661,
+  "v": 2
+ },
+ "bhubaneswar:moody-blues": {
+  "checked": 1798287841,
+  "lat": null,
+  "v": 2
+ },
+ "bhubaneswar:mutton-chulha-chauki": {
+  "checked": 1798287841,
+  "lat": null,
+  "v": 2
+ },
+ "bhubaneswar:nandi-tales": {
+  "checked": 1798287841,
+  "lat": null,
+  "v": 2
+ },
+ "bhubaneswar:nawabs-biryani": {
+  "checked": 1798287841,
+  "lat": null,
+  "v": 2
+ },
+ "bhubaneswar:nimantran": {
+  "checked": 1798287841,
+  "lat": null,
+  "v": 2
+ },
+ "bhubaneswar:oberai-bakers-and-cafe": {
+  "checked": 1798287841,
+  "lat": null,
+  "v": 2
+ },
+ "bhubaneswar:odisha-hotel": {
+  "checked": 1798287841,
+  "lat": 20.2639696,
+  "lon": 85.8387259,
+  "osm_name": "Hotel Tazz Odisha",
+  "osm_url": "https://www.openstreetmap.org/node/11391076721",
+  "v": 2
+ },
+ "bhubaneswar:odraa": {
+  "checked": 1798287841,
+  "lat": null,
+  "v": 2
+ },
+ "bhubaneswar:old-town-cafe": {
+  "checked": 1798287841,
+  "lat": null,
+  "v": 2
+ },
+ "bhubaneswar:postcard": {
+  "checked": 1798287841,
+  "lat": null,
+  "v": 2
+ },
+ "bhubaneswar:rolling-crunchys": {
+  "checked": 1798287841,
+  "lat": null,
+  "v": 2
+ },
+ "bhubaneswar:sabooz": {
+  "checked": 1798287841,
+  "lat": null,
+  "v": 2
+ },
+ "bhubaneswar:sips": {
+  "checked": 1798287841,
+  "lat": null,
+  "v": 2
+ },
+ "bhubaneswar:smrutishree": {
+  "checked": 1798287841,
+  "lat": null,
+  "v": 2
+ },
+ "bhubaneswar:tandoori-hot": {
+  "checked": 1798287841,
+  "lat": null,
+  "v": 2
+ },
+ "bhubaneswar:te-amo": {
+  "checked": 1798287841,
+  "lat": null,
+  "v": 2
+ },
+ "bhubaneswar:three-kings": {
+  "checked": 1798287841,
+  "lat": null,
+  "v": 2
+ },
+ "bhubaneswar:truptee-restaurant": {
+  "checked": 1798287841,
+  "lat": 20.2588786,
+  "lon": 85.8419619,
+  "osm_name": "Truptee",
+  "osm_url": "https://www.openstreetmap.org/node/5846842385",
+  "v": 2
+ },
+ "bhubaneswar:umami-cha": {
+  "checked": 1798287841,
+  "lat": null,
+  "v": 2
+ },
+ "bhubaneswar:venus-inn": {
+  "checked": 1798287841,
+  "lat": 20.256833,
+  "lon": 85.8358972,
+  "osm_name": "Venus Inn Restaurant",
+  "osm_url": "https://www.openstreetmap.org/node/6996191603",
+  "v": 2
+ },
+ "bhubaneswar:village-culture": {
+  "checked": 1798287841,
+  "lat": null,
+  "v": 2
+ },
+ "bhubaneswar:vtr": {
+  "checked": 1798287841,
+  "lat": null,
+  "v": 2
+ },
+ "bhubaneswar:wok": {
+  "checked": 1798287841,
+  "lat": null,
+  "v": 2
+ },
+ "bhubaneswar:yeti-the-monk": {
+  "checked": 1798287841,
+  "lat": null,
+  "v": 2
+ },
+ "bhubaneswar:zingiber": {
+  "checked": 1798287841,
+  "lat": null,
+  "v": 2
+ },
  "chandigarh:aja": {
   "checked": 1798275732,
   "lat": 30.74284,
@@ -2952,6 +3319,9 @@
  },
  "city:bangalore": {
   "viewbox": "77.4598797,13.1426196,77.7840639,12.8334905"
+ },
+ "city:bhubaneswar": {
+  "viewbox": "85.6794521,20.4202964,85.9994521,20.1002964"
  },
  "city:chandigarh": {
   "viewbox": "76.6197143,30.8934421,76.9397143,30.5734421"
