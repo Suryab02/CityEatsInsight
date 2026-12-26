@@ -279,6 +279,7 @@ class GeminiModel:
             # 404 about an older one; like an overload, that passes, so treat it the same way
             if not ((_is_busy(e) or _is_retired(e)) and self.fallbacks):
                 raise
+            last = e
         # the main model is overloaded: try the fallbacks once each
         for name in self.fallbacks:
             try:
@@ -286,7 +287,10 @@ class GeminiModel:
             except Exception as e:
                 if not (_is_busy(e) or _is_retired(e)):
                     raise
-        raise RuntimeError(f"Gemini models {self.name} and {', '.join(self.fallbacks)} are all unavailable right now")
+                last = e
+        # say why (a 429 means the free daily quota is used up), so the run log shows it
+        raise RuntimeError(f"Gemini models {self.name} and {', '.join(self.fallbacks)} are all "
+                           f"unavailable right now. Last error: {_short(last)}")
 
     def _generate(self, name: str, prompt: str, schema: dict | None = None) -> dict:
         budget = getattr(self, "budget", None)
