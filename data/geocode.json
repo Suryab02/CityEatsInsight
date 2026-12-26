@@ -936,6 +936,28 @@
   "lat": 18.5703877,
   "lon": 73.9133336
  },
+ "area:vizag:cbm compound": {
+  "lat": null
+ },
+ "area:vizag:diamond park": {
+  "lat": null
+ },
+ "area:vizag:novotel": {
+  "lat": null
+ },
+ "area:vizag:ram nagar": {
+  "lat": 17.7189376,
+  "lon": 83.3092799
+ },
+ "area:vizag:rtc complex": {
+  "lat": null
+ },
+ "area:vizag:yendada": {
+  "lat": null
+ },
+ "area:vizag:yendada junction": {
+  "lat": null
+ },
  "bangalore:a2b": {
   "checked": 1798193560,
   "lat": 12.9244351,
@@ -2031,6 +2053,9 @@
  },
  "city:pune": {
   "viewbox": "73.6945071,18.6813738,74.0145071,18.3613738"
+ },
+ "city:vizag": {
+  "viewbox": "83.1321297,17.8535526,83.4521297,17.5335526"
  },
  "delhi:a2b": {
   "approx": "Connaught Place",
@@ -5166,6 +5191,334 @@
   "checked": 1798204459,
   "lat": 18.5703877,
   "lon": 73.9133336,
+  "v": 2
+ },
+ "vizag:amritsar-haveli": {
+  "checked": 1798273635,
+  "lat": 17.7234725,
+  "lon": 83.3099803,
+  "osm_name": "Amritsar Haveli",
+  "osm_url": "https://www.openstreetmap.org/node/11609610101",
+  "v": 2
+ },
+ "vizag:bake-my-wish": {
+  "checked": 1798273635,
+  "lat": 17.7315374,
+  "lon": 83.3391674,
+  "osm_name": "Bake my wish",
+  "osm_url": "https://www.openstreetmap.org/way/470874683",
+  "v": 2
+ },
+ "vizag:barkaas": {
+  "checked": 1798273635,
+  "lat": null,
+  "v": 2
+ },
+ "vizag:bhale-biryani": {
+  "checked": 1798273635,
+  "lat": null,
+  "v": 2
+ },
+ "vizag:brew-&-bistro": {
+  "checked": 1798273635,
+  "lat": 17.7352901,
+  "lon": 83.3408515,
+  "osm_name": "Brew N Bistro",
+  "osm_url": "https://www.openstreetmap.org/node/5987691289",
+  "v": 2
+ },
+ "vizag:buddhil-park-hotel": {
+  "checked": 1798273635,
+  "lat": null,
+  "v": 2
+ },
+ "vizag:chutneys": {
+  "checked": 1798273635,
+  "lat": 17.7272525,
+  "lon": 83.3009483,
+  "osm_name": "Chutneys",
+  "osm_url": "https://www.openstreetmap.org/node/13316889185",
+  "v": 2
+ },
+ "vizag:circars": {
+  "checked": 1798273635,
+  "lat": null,
+  "v": 2
+ },
+ "vizag:cosmic-house": {
+  "checked": 1798273635,
+  "lat": null,
+  "v": 2
+ },
+ "vizag:daspalla": {
+  "checked": 1798273635,
+  "lat": 17.7107041,
+  "lon": 83.3004353,
+  "osm_name": "daspalla",
+  "osm_url": "https://www.openstreetmap.org/way/430692544",
+  "v": 2
+ },
+ "vizag:deepak-punjabi-dhaba": {
+  "checked": 1798273635,
+  "lat": 17.7357544,
+  "lon": 83.3045788,
+  "osm_name": "New Deepak Punjabi Dhaba",
+  "osm_url": "https://www.openstreetmap.org/node/11690446183",
+  "v": 2
+ },
+ "vizag:flying-spaghetti-monster": {
+  "checked": 1798273635,
+  "lat": 17.7212175,
+  "lon": 83.3148642,
+  "osm_name": "Flying Spaghetti Monster",
+  "osm_url": "https://www.openstreetmap.org/node/4305483196",
+  "v": 2
+ },
+ "vizag:four-points-by-sheraton": {
+  "checked": 1798273635,
+  "lat": 17.7208225,
+  "lon": 83.3124377,
+  "osm_name": "Four Points by Sheraton",
+  "osm_url": "https://www.openstreetmap.org/way/1414032410",
+  "v": 2
+ },
+ "vizag:gana-mama": {
+  "checked": 1798273635,
+  "lat": null,
+  "v": 2
+ },
+ "vizag:gramam": {
+  "checked": 1798273635,
+  "lat": null,
+  "v": 2
+ },
+ "vizag:grandbay-hotel": {
+  "checked": 1798273635,
+  "lat": null,
+  "v": 2
+ },
+ "vizag:green-park": {
+  "checked": 1798273635,
+  "lat": 17.7153753,
+  "lon": 83.306264,
+  "osm_name": "Green Park",
+  "osm_url": "https://www.openstreetmap.org/node/8318854765",
+  "v": 2
+ },
+ "vizag:harbour-vue": {
+  "checked": 1798273635,
+  "lat": null,
+  "v": 2
+ },
+ "vizag:helapuri-restaurant": {
+  "checked": 1798273635,
+  "lat": 17.7250819,
+  "lon": 83.3058498,
+  "osm_name": "Helapuri",
+  "osm_url": "https://www.openstreetmap.org/node/13096493263",
+  "v": 2
+ },
+ "vizag:house-of-spice": {
+  "checked": 1798273635,
+  "lat": null,
+  "v": 2
+ },
+ "vizag:inavars": {
+  "checked": 1798273635,
+  "lat": null,
+  "v": 2
+ },
+ "vizag:ironhill": {
+  "checked": 1798273635,
+  "lat": null,
+  "v": 2
+ },
+ "vizag:kai": {
+  "checked": 1798273635,
+  "lat": null,
+  "v": 2
+ },
+ "vizag:kailash-parbat": {
+  "checked": 1798273635,
+  "lat": null,
+  "v": 2
+ },
+ "vizag:kalyani-mess": {
+  "checked": 1798273635,
+  "lat": 17.7372579,
+  "lon": 83.3357449,
+  "osm_name": "Kalyani Mess",
+  "osm_url": "https://www.openstreetmap.org/node/12992712260",
+  "v": 2
+ },
+ "vizag:kamat": {
+  "checked": 1798273635,
+  "lat": 17.7218843,
+  "lon": 83.318374,
+  "osm_name": "Kamat",
+  "osm_url": "https://www.openstreetmap.org/node/4052542463",
+  "v": 2
+ },
+ "vizag:latte-cafe": {
+  "checked": 1798273635,
+  "lat": 17.7396306,
+  "lon": 83.3420411,
+  "osm_name": "Latte Cafe and Kitchen",
+  "osm_url": "https://www.openstreetmap.org/node/13418621533",
+  "v": 2
+ },
+ "vizag:maya": {
+  "checked": 1798273635,
+  "lat": null,
+  "v": 2
+ },
+ "vizag:mekong": {
+  "approx": "Ram Nagar",
+  "checked": 1798273635,
+  "lat": 17.7189376,
+  "lon": 83.3092799,
+  "v": 2
+ },
+ "vizag:misaki": {
+  "checked": 1798273635,
+  "lat": 17.717486,
+  "lon": 83.3088035,
+  "osm_name": "Misaki",
+  "osm_url": "https://www.openstreetmap.org/node/14508906668",
+  "v": 2
+ },
+ "vizag:moon-bar-and-kitchen": {
+  "checked": 1798273635,
+  "lat": null,
+  "v": 2
+ },
+ "vizag:muntaj": {
+  "checked": 1798273635,
+  "lat": 17.798121,
+  "lon": 83.2111845,
+  "osm_name": "Hotel muntaj",
+  "osm_url": "https://www.openstreetmap.org/node/12959438398",
+  "v": 2
+ },
+ "vizag:myzuno": {
+  "checked": 1798273635,
+  "lat": null,
+  "v": 2
+ },
+ "vizag:naturals": {
+  "checked": 1798273635,
+  "lat": 17.718953,
+  "lon": 83.310924,
+  "osm_name": "Naturals",
+  "osm_url": "https://www.openstreetmap.org/node/14317242014",
+  "v": 2
+ },
+ "vizag:novotel": {
+  "checked": 1798273635,
+  "lat": 17.7106163,
+  "lon": 83.3159274,
+  "osm_name": "Novotel",
+  "osm_url": "https://www.openstreetmap.org/way/1357997852",
+  "v": 2
+ },
+ "vizag:qubaa": {
+  "checked": 1798273635,
+  "lat": null,
+  "v": 2
+ },
+ "vizag:radisson-blu": {
+  "checked": 1798273635,
+  "lat": 17.7712529,
+  "lon": 83.3730726,
+  "osm_name": "Radisson Blu Resort Visakhapatnam",
+  "osm_url": "https://www.openstreetmap.org/way/1126724813",
+  "v": 2
+ },
+ "vizag:rasa-by-vivaana": {
+  "checked": 1798273635,
+  "lat": null,
+  "v": 2
+ },
+ "vizag:ruchi-lounge": {
+  "checked": 1798273635,
+  "lat": null,
+  "v": 2
+ },
+ "vizag:sairam-tiffins": {
+  "checked": 1798273635,
+  "lat": 17.7358516,
+  "lon": 83.3211329,
+  "osm_name": "Sri Sairam Tiffins & Meals",
+  "osm_url": "https://www.openstreetmap.org/node/1474488177",
+  "v": 2
+ },
+ "vizag:sams-griddle": {
+  "checked": 1798273635,
+  "lat": null,
+  "v": 2
+ },
+ "vizag:somaa": {
+  "checked": 1798273635,
+  "lat": 17.7782046,
+  "lon": 83.3542709,
+  "osm_name": "Somaa",
+  "osm_url": "https://www.openstreetmap.org/node/11740544055",
+  "v": 2
+ },
+ "vizag:spicy-venue": {
+  "checked": 1798273635,
+  "lat": null,
+  "v": 2
+ },
+ "vizag:sree-padham": {
+  "checked": 1798273635,
+  "lat": null,
+  "v": 2
+ },
+ "vizag:stonewater": {
+  "checked": 1798273635,
+  "lat": null,
+  "v": 2
+ },
+ "vizag:the-park": {
+  "checked": 1798273635,
+  "lat": 17.7212695,
+  "lon": 83.3367706,
+  "osm_name": "The Park Hotel",
+  "osm_url": "https://www.openstreetmap.org/way/1337015269",
+  "v": 2
+ },
+ "vizag:upland-bistro": {
+  "checked": 1798273635,
+  "lat": null,
+  "v": 2
+ },
+ "vizag:vaikuntam-maha-ruchulu": {
+  "checked": 1798273635,
+  "lat": null,
+  "v": 2
+ },
+ "vizag:venkatadri-vantaillu": {
+  "checked": 1798273635,
+  "lat": null,
+  "v": 2
+ },
+ "vizag:vuex": {
+  "checked": 1798273635,
+  "lat": null,
+  "v": 2
+ },
+ "vizag:zaarvi": {
+  "checked": 1798273635,
+  "lat": null,
+  "v": 2
+ },
+ "vizag:zeeshan": {
+  "checked": 1798273635,
+  "lat": 17.8043638,
+  "lon": 83.3528357,
+  "osm_name": "Zeeshan",
+  "osm_url": "https://www.openstreetmap.org/node/11738939277",
   "v": 2
  }
 }
