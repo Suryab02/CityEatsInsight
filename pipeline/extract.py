@@ -218,7 +218,8 @@ class GeminiModel:
         key = os.getenv("GEMINI_API_KEY")
         if not key:
             raise RuntimeError("GEMINI_API_KEY is not set. Add it as a repository secret.")
-        self.client = genai.Client(api_key=key)
+        # without a time limit one stuck reply hangs the whole run; a timeout is retried
+        self.client = genai.Client(api_key=key, http_options=types.HttpOptions(timeout=120_000))
         self.types = types
         self.budget = Budget.from_env()
         self.budget.check()
