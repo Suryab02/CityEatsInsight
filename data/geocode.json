@@ -1578,6 +1578,82 @@
  "area:surat:vesu": {
   "lat": null
  },
+ "area:trivandrum:aristo junction": {
+  "lat": null
+ },
+ "area:trivandrum:karamana": {
+  "lat": 8.4817066,
+  "lon": 76.9663027
+ },
+ "area:trivandrum:kazhakkoottam": {
+  "lat": 8.5660255,
+  "lon": 76.8737867
+ },
+ "area:trivandrum:kazhakkuttam": {
+  "lat": null
+ },
+ "area:trivandrum:kazhakootam": {
+  "lat": null
+ },
+ "area:trivandrum:kazhakoottam": {
+  "lat": null
+ },
+ "area:trivandrum:kazhakuttom": {
+  "lat": null
+ },
+ "area:trivandrum:kulathoor": {
+  "lat": 8.5403647,
+  "lon": 76.8806316
+ },
+ "area:trivandrum:nanthancode": {
+  "lat": 8.5150529,
+  "lon": 76.9550726
+ },
+ "area:trivandrum:near infosys": {
+  "lat": null
+ },
+ "area:trivandrum:near phase 3": {
+  "lat": null
+ },
+ "area:trivandrum:opposite to cet": {
+  "lat": null
+ },
+ "area:trivandrum:palayam": {
+  "lat": 8.5030538,
+  "lon": 76.9500997
+ },
+ "area:trivandrum:pmg": {
+  "lat": 8.5093458,
+  "lon": 76.9491531
+ },
+ "area:trivandrum:sasthamangalam": {
+  "lat": 8.5128328,
+  "lon": 76.9720602
+ },
+ "area:trivandrum:south fort": {
+  "lat": 8.4785905,
+  "lon": 76.9442511
+ },
+ "area:trivandrum:thampanoor": {
+  "lat": 8.4876666,
+  "lon": 76.952434
+ },
+ "area:trivandrum:valiyashalai": {
+  "lat": null
+ },
+ "area:trivandrum:vellayambalam": {
+  "lat": 8.511472,
+  "lon": 76.9622965
+ },
+ "area:trivandrum:vellaybalam junction": {
+  "lat": null
+ },
+ "area:trivandrum:west street": {
+  "lat": null
+ },
+ "area:trivandrum:ymr road": {
+  "lat": null
+ },
  "area:vadodara:akota": {
   "lat": null
  },
@@ -3498,6 +3574,9 @@
  },
  "city:surat": {
   "viewbox": "72.6717058,21.3694892,72.9917058,21.0494892"
+ },
+ "city:trivandrum": {
+  "viewbox": "76.7875510,8.6482267,77.1075510,8.3282267"
  },
  "city:vadodara": {
   "viewbox": "73.0342567,22.4573142,73.3542567,22.1373142"
@@ -9807,6 +9886,534 @@
  "surat:zero": {
   "checked": 1798279273,
   "lat": null,
+  "v": 2
+ },
+ "trivandrum:aasife-biriyani": {
+  "checked": 1798289533,
+  "lat": null,
+  "v": 2
+ },
+ "trivandrum:absolut-kitchen": {
+  "approx": "Sasthamangalam",
+  "checked": 1798289533,
+  "lat": 8.5128328,
+  "lon": 76.9720602,
+  "v": 2
+ },
+ "trivandrum:ajwa": {
+  "checked": 1798289533,
+  "lat": 8.5547543,
+  "lon": 76.8763374,
+  "osm_name": "Ajwa Biriyani",
+  "osm_url": "https://www.openstreetmap.org/node/7464555442",
+  "v": 2
+ },
+ "trivandrum:alibaba": {
+  "checked": 1798289533,
+  "lat": 8.5117809,
+  "lon": 76.9659627,
+  "osm_name": "Alibaba and 41 dishes",
+  "osm_url": "https://www.openstreetmap.org/node/7471331884",
+  "v": 2
+ },
+ "trivandrum:all-spice": {
+  "checked": 1798289533,
+  "lat": 8.5229048,
+  "lon": 76.9513238,
+  "osm_name": "All Spice Restaurant",
+  "osm_url": "https://www.openstreetmap.org/node/2444936674",
+  "v": 2
+ },
+ "trivandrum:amrutham": {
+  "approx": "Nanthancode",
+  "checked": 1798289533,
+  "lat": 8.5150529,
+  "lon": 76.9550726,
+  "v": 2
+ },
+ "trivandrum:anand-hotel": {
+  "checked": 1798289533,
+  "lat": 8.5486715,
+  "lon": 76.9174981,
+  "osm_name": "Hotel Anand",
+  "osm_url": "https://www.openstreetmap.org/node/4910145694",
+  "v": 2
+ },
+ "trivandrum:annapoorna": {
+  "checked": 1798289533,
+  "lat": 8.4817375,
+  "lon": 76.9588271,
+  "osm_name": "Annapoorna",
+  "osm_url": "https://www.openstreetmap.org/way/957605897",
+  "v": 2
+ },
+ "trivandrum:arm-royal": {
+  "checked": 1798289533,
+  "lat": null,
+  "v": 2
+ },
+ "trivandrum:artists-cafe": {
+  "checked": 1798289533,
+  "lat": null,
+  "v": 2
+ },
+ "trivandrum:arya-nivas": {
+  "approx": "Thampanoor",
+  "checked": 1798289533,
+  "lat": 8.4876666,
+  "lon": 76.952434,
+  "v": 2
+ },
+ "trivandrum:asquare": {
+  "checked": 1798289533,
+  "lat": null,
+  "v": 2
+ },
+ "trivandrum:azad-restaurant": {
+  "checked": 1798289533,
+  "lat": 8.4826796,
+  "lon": 76.9492996,
+  "osm_name": "Azad Restaurant",
+  "osm_url": "https://www.openstreetmap.org/way/1196099761",
+  "v": 2
+ },
+ "trivandrum:bait": {
+  "checked": 1798289533,
+  "lat": 8.4047465,
+  "lon": 76.9706903,
+  "osm_name": "Bait Restaurant, Taj Green Cove Hotel",
+  "osm_url": "https://www.openstreetmap.org/way/623091883",
+  "v": 2
+ },
+ "trivandrum:bakers-arch": {
+  "checked": 1798289533,
+  "lat": null,
+  "v": 2
+ },
+ "trivandrum:bbq-nation": {
+  "checked": 1798289533,
+  "lat": null,
+  "v": 2
+ },
+ "trivandrum:bekal-kitchen": {
+  "checked": 1798289533,
+  "lat": null,
+  "v": 2
+ },
+ "trivandrum:billy-goat": {
+  "checked": 1798289533,
+  "lat": null,
+  "v": 2
+ },
+ "trivandrum:bismi": {
+  "checked": 1798289533,
+  "lat": 8.5100362,
+  "lon": 77.0829753,
+  "osm_name": "Bismi restaurant",
+  "osm_url": "https://www.openstreetmap.org/node/7633029408",
+  "v": 2
+ },
+ "trivandrum:bread-factory": {
+  "checked": 1798289533,
+  "lat": 8.5230828,
+  "lon": 76.9580655,
+  "osm_name": "Bread Factory",
+  "osm_url": "https://www.openstreetmap.org/way/1582227264",
+  "v": 2
+ },
+ "trivandrum:broco": {
+  "checked": 1798289533,
+  "lat": null,
+  "v": 2
+ },
+ "trivandrum:cafe-shubhangam": {
+  "checked": 1798289533,
+  "lat": null,
+  "v": 2
+ },
+ "trivandrum:calicut-cuisine": {
+  "approx": "Kazhakkoottam",
+  "checked": 1798289533,
+  "lat": 8.5660255,
+  "lon": 76.8737867,
+  "v": 2
+ },
+ "trivandrum:chennai-biriyani": {
+  "approx": "Pmg",
+  "checked": 1798289533,
+  "lat": 8.5093458,
+  "lon": 76.9491531,
+  "v": 2
+ },
+ "trivandrum:coach": {
+  "checked": 1798289533,
+  "lat": null,
+  "v": 2
+ },
+ "trivandrum:divine-sweets": {
+  "approx": "South Fort",
+  "checked": 1798289533,
+  "lat": 8.4785905,
+  "lon": 76.9442511,
+  "v": 2
+ },
+ "trivandrum:elite": {
+  "checked": 1798289533,
+  "lat": 8.56256,
+  "lon": 76.8757018,
+  "osm_name": "Elite inn",
+  "osm_url": "https://www.openstreetmap.org/node/14480108403",
+  "v": 2
+ },
+ "trivandrum:eves-coffee": {
+  "checked": 1798289533,
+  "lat": 8.5027143,
+  "lon": 76.9195024,
+  "osm_name": "Eve's Coffee",
+  "osm_url": "https://www.openstreetmap.org/node/9951556719",
+  "v": 2
+ },
+ "trivandrum:food-text": {
+  "approx": "Palayam",
+  "checked": 1798289533,
+  "lat": 8.5030538,
+  "lon": 76.9500997,
+  "v": 2
+ },
+ "trivandrum:hotel-chinnus": {
+  "checked": 1798289533,
+  "lat": 8.5302121,
+  "lon": 76.9390737,
+  "osm_name": "Hotel Chinnus",
+  "osm_url": "https://www.openstreetmap.org/way/799115976",
+  "v": 2
+ },
+ "trivandrum:hoy-punjab": {
+  "checked": 1798289533,
+  "lat": null,
+  "v": 2
+ },
+ "trivandrum:hyatt-oriental-kitchen": {
+  "checked": 1798289533,
+  "lat": null,
+  "v": 2
+ },
+ "trivandrum:imperial-kitchen": {
+  "checked": 1798289533,
+  "lat": 8.5169222,
+  "lon": 76.9581612,
+  "osm_name": "Imperial Kitchen",
+  "osm_url": "https://www.openstreetmap.org/node/8309076476",
+  "v": 2
+ },
+ "trivandrum:irani": {
+  "checked": 1798289533,
+  "lat": 8.5155845,
+  "lon": 76.9541135,
+  "osm_name": "Irani",
+  "osm_url": "https://www.openstreetmap.org/node/7053517276",
+  "v": 2
+ },
+ "trivandrum:jai-sita": {
+  "checked": 1798289533,
+  "lat": null,
+  "v": 2
+ },
+ "trivandrum:jeff": {
+  "checked": 1798289533,
+  "lat": null,
+  "v": 2
+ },
+ "trivandrum:kochanna": {
+  "approx": "Karamana",
+  "checked": 1798289533,
+  "lat": 8.4817066,
+  "lon": 76.9663027,
+  "v": 2
+ },
+ "trivandrum:kumar-cafe": {
+  "checked": 1798289533,
+  "lat": 8.4814512,
+  "lon": 76.9575326,
+  "osm_name": "Kumar Cafe",
+  "osm_url": "https://www.openstreetmap.org/way/906509375",
+  "v": 2
+ },
+ "trivandrum:le-lumier": {
+  "checked": 1798289533,
+  "lat": null,
+  "v": 2
+ },
+ "trivandrum:leela": {
+  "checked": 1798289533,
+  "lat": 8.3936848,
+  "lon": 76.9720203,
+  "osm_name": "The Leela Kovalam",
+  "osm_url": "https://www.openstreetmap.org/way/27760569",
+  "v": 2
+ },
+ "trivandrum:lf-eats": {
+  "checked": 1798289533,
+  "lat": null,
+  "v": 2
+ },
+ "trivandrum:loaded": {
+  "checked": 1798289533,
+  "lat": 8.5244284,
+  "lon": 76.9524381,
+  "osm_name": "Loaded",
+  "osm_url": "https://www.openstreetmap.org/node/14063082060",
+  "v": 2
+ },
+ "trivandrum:longtime": {
+  "checked": 1798289533,
+  "lat": null,
+  "v": 2
+ },
+ "trivandrum:malabar-bites": {
+  "checked": 1798289533,
+  "lat": 8.5234808,
+  "lon": 76.955827,
+  "osm_name": "Malabar Bites",
+  "osm_url": "https://www.openstreetmap.org/way/1208319538",
+  "v": 2
+ },
+ "trivandrum:malabar-qissa": {
+  "checked": 1798289533,
+  "lat": 8.5359015,
+  "lon": 76.8808835,
+  "osm_name": "Malabar Qissa",
+  "osm_url": "https://www.openstreetmap.org/node/14401407030",
+  "v": 2
+ },
+ "trivandrum:milano": {
+  "checked": 1798289533,
+  "lat": 8.4992246,
+  "lon": 76.9601665,
+  "osm_name": "Milano",
+  "osm_url": "https://www.openstreetmap.org/node/13340471549",
+  "v": 2
+ },
+ "trivandrum:mishti-and-more": {
+  "checked": 1798289533,
+  "lat": null,
+  "v": 2
+ },
+ "trivandrum:modern": {
+  "checked": 1798289533,
+  "lat": 8.5886066,
+  "lon": 76.8537091,
+  "osm_name": "Modern Bakery",
+  "osm_url": "https://www.openstreetmap.org/node/8308390006",
+  "v": 2
+ },
+ "trivandrum:mothers-veg-plaza": {
+  "checked": 1798289533,
+  "lat": null,
+  "v": 2
+ },
+ "trivandrum:nagas": {
+  "checked": 1798289533,
+  "lat": null,
+  "v": 2
+ },
+ "trivandrum:namma-veedu-vasanta-bhavan": {
+  "checked": 1798289533,
+  "lat": null,
+  "v": 2
+ },
+ "trivandrum:nandhas": {
+  "checked": 1798289533,
+  "lat": 8.4316521,
+  "lon": 77.0242199,
+  "osm_name": "Nandhas Bakery and Juice Hub",
+  "osm_url": "https://www.openstreetmap.org/way/1307315557",
+  "v": 2
+ },
+ "trivandrum:niramaya": {
+  "checked": 1798289533,
+  "lat": null,
+  "v": 2
+ },
+ "trivandrum:o-by-tamara": {
+  "checked": 1798289533,
+  "lat": 8.5126282,
+  "lon": 76.9017889,
+  "osm_name": "O by Tamara",
+  "osm_url": "https://www.openstreetmap.org/node/11067370106",
+  "v": 2
+ },
+ "trivandrum:ovenly": {
+  "checked": 1798289533,
+  "lat": 8.5064519,
+  "lon": 76.9631808,
+  "osm_name": "Ovenly",
+  "osm_url": "https://www.openstreetmap.org/node/14398211124",
+  "v": 2
+ },
+ "trivandrum:pandhal": {
+  "checked": 1798289533,
+  "lat": null,
+  "v": 2
+ },
+ "trivandrum:paragon": {
+  "checked": 1798289533,
+  "lat": 8.529435,
+  "lon": 76.9341848,
+  "osm_name": "Paragon Restaurant",
+  "osm_url": "https://www.openstreetmap.org/way/1579475799",
+  "v": 2
+ },
+ "trivandrum:pauls-creamery": {
+  "checked": 1798289533,
+  "lat": 8.5151005,
+  "lon": 76.8981105,
+  "osm_name": "Paul's Creamery",
+  "osm_url": "https://www.openstreetmap.org/node/9343660555",
+  "v": 2
+ },
+ "trivandrum:rajila": {
+  "checked": 1798289533,
+  "lat": 8.4679788,
+  "lon": 76.9325737,
+  "osm_name": "Rajila Hotel",
+  "osm_url": "https://www.openstreetmap.org/node/8571656503",
+  "v": 2
+ },
+ "trivandrum:ruchi": {
+  "checked": 1798289533,
+  "lat": 8.6239757,
+  "lon": 76.8609964,
+  "osm_name": "ruchi",
+  "osm_url": "https://www.openstreetmap.org/node/7466266951",
+  "v": 2
+ },
+ "trivandrum:salwa-dine": {
+  "checked": 1798289533,
+  "lat": 8.5120616,
+  "lon": 76.9633702,
+  "osm_name": "Salwa Dine",
+  "osm_url": "https://www.openstreetmap.org/node/8866024888",
+  "v": 2
+ },
+ "trivandrum:samurai-hanzo": {
+  "checked": 1798289533,
+  "lat": null,
+  "v": 2
+ },
+ "trivandrum:sasthas-sweets": {
+  "checked": 1798289533,
+  "lat": null,
+  "v": 2
+ },
+ "trivandrum:sp-grand-days": {
+  "checked": 1798289533,
+  "lat": 8.4962395,
+  "lon": 76.9556443,
+  "osm_name": "SP Grand Days",
+  "osm_url": "https://www.openstreetmap.org/way/800962752",
+  "v": 2
+ },
+ "trivandrum:spicebridge": {
+  "checked": 1798289533,
+  "lat": null,
+  "v": 2
+ },
+ "trivandrum:star-biriyani": {
+  "checked": 1798289533,
+  "lat": null,
+  "v": 2
+ },
+ "trivandrum:supreme": {
+  "checked": 1798289533,
+  "lat": 8.5228548,
+  "lon": 76.9513882,
+  "osm_name": "Supreme : The Food Co.",
+  "osm_url": "https://www.openstreetmap.org/way/797861575",
+  "v": 2
+ },
+ "trivandrum:supreme-dhariya": {
+  "checked": 1798289533,
+  "lat": null,
+  "v": 2
+ },
+ "trivandrum:supreme-upper-crust": {
+  "approx": "Kulathoor",
+  "checked": 1798289533,
+  "lat": 8.5403647,
+  "lon": 76.8806316,
+  "v": 2
+ },
+ "trivandrum:sweet-rani": {
+  "checked": 1798289533,
+  "lat": 8.452551,
+  "lon": 76.9510431,
+  "osm_name": "Sweet Rani",
+  "osm_url": "https://www.openstreetmap.org/node/8967782636",
+  "v": 2
+ },
+ "trivandrum:thalappakkatti": {
+  "checked": 1798289533,
+  "lat": null,
+  "v": 2
+ },
+ "trivandrum:thalassery-biriyani-centre": {
+  "checked": 1798289533,
+  "lat": null,
+  "v": 2
+ },
+ "trivandrum:the-butter-half": {
+  "approx": "Vellayambalam",
+  "checked": 1798289533,
+  "lat": 8.511472,
+  "lon": 76.9622965,
+  "v": 2
+ },
+ "trivandrum:trivandrum-club": {
+  "checked": 1798289533,
+  "lat": null,
+  "v": 2
+ },
+ "trivandrum:upstair-cafe": {
+  "checked": 1798289533,
+  "lat": null,
+  "v": 2
+ },
+ "trivandrum:valiyakadayil": {
+  "checked": 1798289533,
+  "lat": 8.5369243,
+  "lon": 76.9662781,
+  "osm_name": "Valiyakadayil",
+  "osm_url": "https://www.openstreetmap.org/node/7474283226",
+  "v": 2
+ },
+ "trivandrum:yellow-chilli": {
+  "checked": 1798289533,
+  "lat": 8.513894,
+  "lon": 76.9525259,
+  "osm_name": "The Yellow Chilli",
+  "osm_url": "https://www.openstreetmap.org/node/7469443598",
+  "v": 2
+ },
+ "trivandrum:yummy-spot": {
+  "checked": 1798289533,
+  "lat": null,
+  "v": 2
+ },
+ "trivandrum:zam-zam": {
+  "checked": 1798289533,
+  "lat": 8.5304252,
+  "lon": 76.8854023,
+  "osm_name": "Zam zam",
+  "osm_url": "https://www.openstreetmap.org/node/11067370406",
+  "v": 2
+ },
+ "trivandrum:zammil-rahumaniya": {
+  "checked": 1798289533,
+  "lat": 8.5233679,
+  "lon": 76.9545002,
+  "osm_name": "Zammil Rahumaniya Biriyani",
+  "osm_url": "https://www.openstreetmap.org/node/13919152970",
   "v": 2
  },
  "vadodara:1331": {
