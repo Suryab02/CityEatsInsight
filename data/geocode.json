@@ -651,6 +651,72 @@
   "lat": 17.4002904,
   "lon": 78.4118051
  },
+ "area:indore:ab road": {
+  "lat": null
+ },
+ "area:indore:annapurna vaishali nagar": {
+  "lat": null
+ },
+ "area:indore:bhanwarkua": {
+  "lat": null
+ },
+ "area:indore:geeta bhavan": {
+  "lat": 22.7183783,
+  "lon": 75.8843134
+ },
+ "area:indore:narendra tiwari marg": {
+  "lat": null
+ },
+ "area:indore:near apple hospital": {
+  "lat": null
+ },
+ "area:indore:palasia": {
+  "lat": null
+ },
+ "area:indore:phoenix": {
+  "lat": null
+ },
+ "area:indore:rau": {
+  "lat": null
+ },
+ "area:indore:saket": {
+  "lat": 22.7253641,
+  "lon": 75.8946654
+ },
+ "area:indore:sarafa": {
+  "lat": 22.7180063,
+  "lon": 75.8532874
+ },
+ "area:indore:sarwate bus stand": {
+  "lat": null
+ },
+ "area:indore:satya sai": {
+  "lat": 22.7551996,
+  "lon": 75.8967627
+ },
+ "area:indore:sayaji": {
+  "lat": null
+ },
+ "area:indore:scheme 103": {
+  "lat": 22.7515036,
+  "lon": 75.904292
+ },
+ "area:indore:scheme 54": {
+  "lat": null
+ },
+ "area:indore:scheme 78": {
+  "lat": null
+ },
+ "area:indore:sindhi colony": {
+  "lat": null
+ },
+ "area:indore:vijay nagar": {
+  "lat": 22.7511477,
+  "lon": 75.8955492
+ },
+ "area:indore:vijaynagar": {
+  "lat": null
+ },
  "area:jaipur:behing icg sfs mansarovar": {
   "lat": null
  },
@@ -2136,6 +2202,9 @@
  "city:hyderabad": {
   "viewbox": "78.2387067,17.5608321,78.6223912,17.2916377"
  },
+ "city:indore": {
+  "viewbox": "75.7081996,22.8803616,76.0281996,22.5603616"
+ },
  "city:jaipur": {
   "viewbox": "75.6589817,27.0754576,75.9789817,26.7554576"
  },
@@ -3210,6 +3279,406 @@
   "lon": 78.561975,
   "osm_name": "Zam Zam",
   "osm_url": "https://www.openstreetmap.org/node/9369819268"
+ },
+ "indore:apna-sweets": {
+  "checked": 1798275019,
+  "lat": 22.7495428,
+  "lon": 75.8956996,
+  "osm_name": "Apna Sweets",
+  "osm_url": "https://www.openstreetmap.org/way/702007062",
+  "v": 2
+ },
+ "indore:apno-bundelkhand": {
+  "checked": 1798275019,
+  "lat": null,
+  "v": 2
+ },
+ "indore:arab-nama": {
+  "checked": 1798275019,
+  "lat": null,
+  "v": 2
+ },
+ "indore:asian-bistro": {
+  "checked": 1798275019,
+  "lat": null,
+  "v": 2
+ },
+ "indore:bablu-ji": {
+  "approx": "Satya Sai",
+  "checked": 1798275019,
+  "lat": 22.7551996,
+  "lon": 75.8967627,
+  "v": 2
+ },
+ "indore:barkaas": {
+  "approx": "Vijay Nagar",
+  "checked": 1798275019,
+  "lat": 22.7511477,
+  "lon": 75.8955492,
+  "v": 2
+ },
+ "indore:bawarchikhana": {
+  "checked": 1798275019,
+  "lat": null,
+  "v": 2
+ },
+ "indore:berlin": {
+  "checked": 1798275019,
+  "lat": null,
+  "v": 2
+ },
+ "indore:bhanvarilal-mithaiwaala": {
+  "checked": 1798275019,
+  "lat": null,
+  "v": 2
+ },
+ "indore:bikganne": {
+  "checked": 1798275019,
+  "lat": null,
+  "v": 2
+ },
+ "indore:cafe-reuniono": {
+  "checked": 1798275019,
+  "lat": null,
+  "v": 2
+ },
+ "indore:chawlas-2": {
+  "checked": 1798275019,
+  "lat": null,
+  "v": 2
+ },
+ "indore:chef-sunnys-kitchen": {
+  "checked": 1798275019,
+  "lat": null,
+  "v": 2
+ },
+ "indore:chefs-pizzeria": {
+  "checked": 1798275019,
+  "lat": null,
+  "v": 2
+ },
+ "indore:chopsticks": {
+  "checked": 1798275019,
+  "lat": null,
+  "v": 2
+ },
+ "indore:delhi-darbaar": {
+  "checked": 1798275019,
+  "lat": null,
+  "v": 2
+ },
+ "indore:eggoz": {
+  "checked": 1798275019,
+  "lat": null,
+  "v": 2
+ },
+ "indore:elora": {
+  "approx": "Scheme 103",
+  "checked": 1798275019,
+  "lat": 22.7515036,
+  "lon": 75.904292,
+  "v": 2
+ },
+ "indore:gareeb-nawaz": {
+  "checked": 1798275019,
+  "lat": null,
+  "v": 2
+ },
+ "indore:gfc": {
+  "checked": 1798275019,
+  "lat": null,
+  "v": 2
+ },
+ "indore:ground-baking-co": {
+  "checked": 1798275019,
+  "lat": null,
+  "v": 2
+ },
+ "indore:gyaniji-ka-khalsa-dhaba": {
+  "checked": 1798275019,
+  "lat": null,
+  "v": 2
+ },
+ "indore:hinkargiri": {
+  "checked": 1798275019,
+  "lat": null,
+  "v": 2
+ },
+ "indore:hong-kong": {
+  "checked": 1798275019,
+  "lat": null,
+  "v": 2
+ },
+ "indore:hopin": {
+  "checked": 1798275019,
+  "lat": null,
+  "v": 2
+ },
+ "indore:hyderabadi-point": {
+  "checked": 1798275019,
+  "lat": null,
+  "v": 2
+ },
+ "indore:indian-coffee-house": {
+  "checked": 1798275019,
+  "lat": 22.68702,
+  "lon": 75.8724283,
+  "osm_name": "Indian Coffee House",
+  "osm_url": "https://www.openstreetmap.org/node/1802074259",
+  "v": 2
+ },
+ "indore:inizio": {
+  "checked": 1798275019,
+  "lat": null,
+  "v": 2
+ },
+ "indore:joshi-dahi-bada-house": {
+  "approx": "Sarafa",
+  "checked": 1798275019,
+  "lat": 22.7180063,
+  "lon": 75.8532874,
+  "v": 2
+ },
+ "indore:k-bhagat-tara-chand": {
+  "checked": 1798275019,
+  "lat": null,
+  "v": 2
+ },
+ "indore:kaner-baag": {
+  "checked": 1798275019,
+  "lat": null,
+  "v": 2
+ },
+ "indore:kara-by-k&y": {
+  "checked": 1798275019,
+  "lat": null,
+  "v": 2
+ },
+ "indore:karigari": {
+  "checked": 1798275019,
+  "lat": null,
+  "v": 2
+ },
+ "indore:kebabsville": {
+  "checked": 1798275019,
+  "lat": 22.7508667,
+  "lon": 75.8893939,
+  "osm_name": "Kebabsville",
+  "osm_url": "https://www.openstreetmap.org/node/4623146658",
+  "v": 2
+ },
+ "indore:love-over-coffee": {
+  "checked": 1798275019,
+  "lat": null,
+  "v": 2
+ },
+ "indore:madni-darbar": {
+  "checked": 1798275019,
+  "lat": null,
+  "v": 2
+ },
+ "indore:mr-beans": {
+  "checked": 1798275019,
+  "lat": 22.7232375,
+  "lon": 75.896927,
+  "osm_name": "Mr. Beans",
+  "osm_url": "https://www.openstreetmap.org/node/4618038489",
+  "v": 2
+ },
+ "indore:nafees": {
+  "checked": 1798275019,
+  "lat": 22.7257453,
+  "lon": 75.8883492,
+  "osm_name": "Nafees",
+  "osm_url": "https://www.openstreetmap.org/node/3348620811",
+  "v": 2
+ },
+ "indore:nanaksar-restaurant": {
+  "approx": "Geeta Bhavan",
+  "checked": 1798275019,
+  "lat": 22.7183783,
+  "lon": 75.8843134,
+  "v": 2
+ },
+ "indore:neighborhood-cafe": {
+  "approx": "Saket",
+  "checked": 1798275019,
+  "lat": 22.7253641,
+  "lon": 75.8946654,
+  "v": 2
+ },
+ "indore:nom-nom-chinese": {
+  "checked": 1798275019,
+  "lat": null,
+  "v": 2
+ },
+ "indore:ohlio": {
+  "checked": 1798275019,
+  "lat": null,
+  "v": 2
+ },
+ "indore:one-asia": {
+  "checked": 1798275019,
+  "lat": null,
+  "v": 2
+ },
+ "indore:one8": {
+  "checked": 1798275019,
+  "lat": null,
+  "v": 2
+ },
+ "indore:paaji-de-kulche": {
+  "checked": 1798275019,
+  "lat": null,
+  "v": 2
+ },
+ "indore:palmira": {
+  "checked": 1798275019,
+  "lat": null,
+  "v": 2
+ },
+ "indore:pincode": {
+  "checked": 1798275019,
+  "lat": null,
+  "v": 2
+ },
+ "indore:pishori": {
+  "checked": 1798275019,
+  "lat": 22.6987248,
+  "lon": 75.8641434,
+  "osm_name": "Pishori Dhaba",
+  "osm_url": "https://www.openstreetmap.org/node/9515931021",
+  "v": 2
+ },
+ "indore:pista-house": {
+  "checked": 1798275019,
+  "lat": null,
+  "v": 2
+ },
+ "indore:pizza-don": {
+  "checked": 1798275019,
+  "lat": null,
+  "v": 2
+ },
+ "indore:radhe-radhe": {
+  "checked": 1798275019,
+  "lat": null,
+  "v": 2
+ },
+ "indore:romeo-lane": {
+  "checked": 1798275019,
+  "lat": null,
+  "v": 2
+ },
+ "indore:saju-chef-biryani": {
+  "checked": 1798275019,
+  "lat": null,
+  "v": 2
+ },
+ "indore:sawariya": {
+  "checked": 1798275019,
+  "lat": 22.7157153,
+  "lon": 75.9026025,
+  "osm_name": "Sawariya doodh bhandar",
+  "osm_url": "https://www.openstreetmap.org/way/703402657",
+  "v": 2
+ },
+ "indore:sayaji": {
+  "checked": 1798275019,
+  "lat": 22.7513292,
+  "lon": 75.8894866,
+  "osm_name": "Sayaji Hotel",
+  "osm_url": "https://www.openstreetmap.org/way/191619561",
+  "v": 2
+ },
+ "indore:shltr": {
+  "checked": 1798275019,
+  "lat": null,
+  "v": 2
+ },
+ "indore:shreemaya": {
+  "checked": 1798275019,
+  "lat": 22.7163985,
+  "lon": 75.8737202,
+  "osm_name": "Shreemaya",
+  "osm_url": "https://www.openstreetmap.org/node/3374320130",
+  "v": 2
+ },
+ "indore:shreemaya-celebration": {
+  "checked": 1798275019,
+  "lat": null,
+  "v": 2
+ },
+ "indore:shyam-sandwich": {
+  "checked": 1798275019,
+  "lat": 22.724773,
+  "lon": 75.8250408,
+  "osm_name": "Shyam Sandwich",
+  "osm_url": "https://www.openstreetmap.org/node/13914270036",
+  "v": 2
+ },
+ "indore:si-nonna": {
+  "checked": 1798275019,
+  "lat": null,
+  "v": 2
+ },
+ "indore:sraavyam-the-andhra-kitchen": {
+  "checked": 1798275019,
+  "lat": null,
+  "v": 2
+ },
+ "indore:suffa": {
+  "checked": 1798275019,
+  "lat": null,
+  "v": 2
+ },
+ "indore:tealogy-neo": {
+  "checked": 1798275019,
+  "lat": null,
+  "v": 2
+ },
+ "indore:the-dome": {
+  "checked": 1798275019,
+  "lat": null,
+  "v": 2
+ },
+ "indore:the-society": {
+  "checked": 1798275019,
+  "lat": null,
+  "v": 2
+ },
+ "indore:tinkus": {
+  "checked": 1798275019,
+  "lat": 22.7211994,
+  "lon": 75.8738022,
+  "osm_name": "Tinkus",
+  "osm_url": "https://www.openstreetmap.org/node/4114694197",
+  "v": 2
+ },
+ "indore:ubud": {
+  "checked": 1798275019,
+  "lat": null,
+  "v": 2
+ },
+ "indore:veere-di-hatti": {
+  "checked": 1798275019,
+  "lat": null,
+  "v": 2
+ },
+ "indore:yazu": {
+  "checked": 1798275019,
+  "lat": null,
+  "v": 2
+ },
+ "indore:zakir": {
+  "checked": 1798275019,
+  "lat": null,
+  "v": 2
+ },
+ "indore:zonatello-pizzeria": {
+  "checked": 1798275019,
+  "lat": null,
+  "v": 2
  },
  "jaipur:aunty-ki-bakery": {
   "checked": 1798203959,
