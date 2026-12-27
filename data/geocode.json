@@ -969,6 +969,50 @@
   "lat": 15.4702665,
   "lon": 73.8225674
  },
+ "area:guwahati:adabari": {
+  "lat": null
+ },
+ "area:guwahati:bhangagarh": {
+  "lat": null
+ },
+ "area:guwahati:christian basti": {
+  "lat": null
+ },
+ "area:guwahati:city centre": {
+  "lat": null
+ },
+ "area:guwahati:fancy": {
+  "lat": 26.1799322,
+  "lon": 91.7362163
+ },
+ "area:guwahati:ganesh guri": {
+  "lat": null
+ },
+ "area:guwahati:gs road": {
+  "lat": null
+ },
+ "area:guwahati:jayanagar": {
+  "lat": null
+ },
+ "area:guwahati:maligaon": {
+  "lat": 26.1600453,
+  "lon": 91.6958086
+ },
+ "area:guwahati:paltan bazar": {
+  "lat": 26.1794742,
+  "lon": 91.7525068
+ },
+ "area:guwahati:saraniya": {
+  "lat": null
+ },
+ "area:guwahati:ulubari": {
+  "lat": 26.175003,
+  "lon": 91.7576927
+ },
+ "area:guwahati:uzanbazar": {
+  "lat": 26.1918744,
+  "lon": 91.7556458
+ },
  "area:hyderabad:abids": {
   "lat": 17.3894783,
   "lon": 78.477182
@@ -4251,6 +4295,9 @@
  "city:goa": {
   "viewbox": "73.6756012,15.8007631,74.3361139,14.7529315"
  },
+ "city:guwahati": {
+  "viewbox": "91.5939430,26.3405978,91.9139430,26.0205978"
+ },
  "city:hyderabad": {
   "viewbox": "78.2387067,17.5608321,78.6223912,17.2916377"
  },
@@ -5749,6 +5796,257 @@
   "lon": 73.8199979,
   "osm_name": "Zantye's",
   "osm_url": "https://www.openstreetmap.org/node/4680218506",
+  "v": 2
+ },
+ "guwahati:aikya": {
+  "approx": "Paltan Bazar",
+  "checked": 1798360515,
+  "lat": 26.1794742,
+  "lon": 91.7525068,
+  "v": 2
+ },
+ "guwahati:aminia": {
+  "checked": 1798360515,
+  "lat": 26.1724115,
+  "lon": 91.7606674,
+  "osm_name": "Aminia",
+  "osm_url": "https://www.openstreetmap.org/node/11868980088",
+  "v": 2
+ },
+ "guwahati:azaads-biryani": {
+  "checked": 1798360515,
+  "lat": null,
+  "v": 2
+ },
+ "guwahati:bhargavs-biryani": {
+  "checked": 1798360515,
+  "lat": null,
+  "v": 2
+ },
+ "guwahati:bikkgane-biriyani": {
+  "checked": 1798360515,
+  "lat": null,
+  "v": 2
+ },
+ "guwahati:blr-express": {
+  "checked": 1798360515,
+  "lat": 26.1905282,
+  "lon": 91.7531738,
+  "osm_name": "BLR Express",
+  "osm_url": "https://www.openstreetmap.org/node/13511238153",
+  "v": 2
+ },
+ "guwahati:burger-tree": {
+  "checked": 1798360515,
+  "lat": null,
+  "v": 2
+ },
+ "guwahati:chennai-kitchen": {
+  "checked": 1798360515,
+  "lat": null,
+  "v": 2
+ },
+ "guwahati:city-dhaba": {
+  "checked": 1798360515,
+  "lat": null,
+  "v": 2
+ },
+ "guwahati:dockyard-by-bellevue": {
+  "checked": 1798360515,
+  "lat": null,
+  "v": 2
+ },
+ "guwahati:dosa-express": {
+  "checked": 1798360515,
+  "lat": 26.1734313,
+  "lon": 91.776969,
+  "osm_name": "DOSA EXPRESS",
+  "osm_url": "https://www.openstreetmap.org/node/13511399141",
+  "v": 2
+ },
+ "guwahati:fire-bowl": {
+  "checked": 1798360515,
+  "lat": null,
+  "v": 2
+ },
+ "guwahati:flavours-fantasy": {
+  "checked": 1798360515,
+  "lat": null,
+  "v": 2
+ },
+ "guwahati:food-exx": {
+  "checked": 1798360515,
+  "lat": 26.1599945,
+  "lon": 91.7739273,
+  "osm_name": "Food Exx",
+  "osm_url": "https://www.openstreetmap.org/node/11955646552",
+  "v": 2
+ },
+ "guwahati:govindham": {
+  "checked": 1798360515,
+  "lat": null,
+  "v": 2
+ },
+ "guwahati:j14": {
+  "checked": 1798360515,
+  "lat": 26.1773734,
+  "lon": 91.7570719,
+  "osm_name": "J14",
+  "osm_url": "https://www.openstreetmap.org/node/13509359744",
+  "v": 2
+ },
+ "guwahati:jbs": {
+  "checked": 1798360515,
+  "lat": 26.1814925,
+  "lon": 91.7365189,
+  "osm_name": "JB's",
+  "osm_url": "https://www.openstreetmap.org/node/13522423666",
+  "v": 2
+ },
+ "guwahati:kalita-spectrum": {
+  "checked": 1798360515,
+  "lat": 26.1362771,
+  "lon": 91.8024595,
+  "osm_name": "Kalita Spectrum",
+  "osm_url": "https://www.openstreetmap.org/node/13744257466",
+  "v": 2
+ },
+ "guwahati:katha-katte": {
+  "approx": "Uzanbazar",
+  "checked": 1798360515,
+  "lat": 26.1918744,
+  "lon": 91.7556458,
+  "v": 2
+ },
+ "guwahati:kerala-bhawan": {
+  "approx": "Paltan Bazar",
+  "checked": 1798360515,
+  "lat": 26.1794742,
+  "lon": 91.7525068,
+  "v": 2
+ },
+ "guwahati:khushboo": {
+  "approx": "Fancy",
+  "checked": 1798360515,
+  "lat": 26.1799322,
+  "lon": 91.7362163,
+  "v": 2
+ },
+ "guwahati:kolkata-arslan-biryani": {
+  "checked": 1798360515,
+  "lat": null,
+  "v": 2
+ },
+ "guwahati:kolkata-kitchen": {
+  "checked": 1798360515,
+  "lat": null,
+  "v": 2
+ },
+ "guwahati:loyans": {
+  "checked": 1798360515,
+  "lat": 26.1905297,
+  "lon": 91.7539376,
+  "osm_name": "Loyans bakery & confectionery",
+  "osm_url": "https://www.openstreetmap.org/node/1577848345",
+  "v": 2
+ },
+ "guwahati:mast-biryani": {
+  "checked": 1798360515,
+  "lat": 26.1375357,
+  "lon": 91.6334847,
+  "osm_name": "MAST BIRYANI",
+  "osm_url": "https://www.openstreetmap.org/node/13516832942",
+  "v": 2
+ },
+ "guwahati:mocha-cafe-and-bar": {
+  "checked": 1798360515,
+  "lat": null,
+  "v": 2
+ },
+ "guwahati:mughal-garden": {
+  "checked": 1798360515,
+  "lat": null,
+  "v": 2
+ },
+ "guwahati:novotel": {
+  "checked": 1798360515,
+  "lat": 26.1390517,
+  "lon": 91.7982042,
+  "osm_name": "NOVOTEL HOTEL",
+  "osm_url": "https://www.openstreetmap.org/node/11357559357",
+  "v": 2
+ },
+ "guwahati:qala": {
+  "checked": 1798360515,
+  "lat": null,
+  "v": 2
+ },
+ "guwahati:reboti-chaat-house": {
+  "checked": 1798360515,
+  "lat": null,
+  "v": 2
+ },
+ "guwahati:sagar-ratna": {
+  "checked": 1798360515,
+  "lat": null,
+  "v": 2
+ },
+ "guwahati:shahi-biryani": {
+  "checked": 1798360515,
+  "lat": null,
+  "v": 2
+ },
+ "guwahati:sheikh-brothers": {
+  "checked": 1798360515,
+  "lat": null,
+  "v": 2
+ },
+ "guwahati:simply-south": {
+  "checked": 1798360515,
+  "lat": 26.1846239,
+  "lon": 91.7749341,
+  "osm_name": "Simply South",
+  "osm_url": "https://www.openstreetmap.org/node/11896883250",
+  "v": 2
+ },
+ "guwahati:south-house": {
+  "checked": 1798360515,
+  "lat": null,
+  "v": 2
+ },
+ "guwahati:street-za": {
+  "checked": 1798360515,
+  "lat": 26.1845051,
+  "lon": 91.7749923,
+  "osm_name": "Street-za",
+  "osm_url": "https://www.openstreetmap.org/node/11880877922",
+  "v": 2
+ },
+ "guwahati:the-bibliophilia-cafe": {
+  "checked": 1798360515,
+  "lat": null,
+  "v": 2
+ },
+ "guwahati:woodland": {
+  "approx": "Ulubari",
+  "checked": 1798360515,
+  "lat": 26.175003,
+  "lon": 91.7576927,
+  "v": 2
+ },
+ "guwahati:y-not-food-express": {
+  "approx": "Maligaon",
+  "checked": 1798360515,
+  "lat": 26.1600453,
+  "lon": 91.6958086,
+  "v": 2
+ },
+ "guwahati:zaika": {
+  "checked": 1798360515,
+  "lat": 26.1837661,
+  "lon": 91.7460319,
+  "osm_name": "ZAIKA MURADABADI & HYDRABADI CHICKEN",
+  "osm_url": "https://www.openstreetmap.org/node/13516794548",
   "v": 2
  },
  "hyderabad:5th-avenue-bakery": {

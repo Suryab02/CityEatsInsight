@@ -1,0 +1,1294 @@
+{
+ "places": {
+  "11th-avenue-cafe": {
+   "name": "11th Avenue Cafe"
+  },
+  "45-minutes-cafe": {
+   "name": "45 Minutes Cafe"
+  },
+  "absolute-barbecues": {
+   "name": "Absolute Barbecues"
+  },
+  "aikya": {
+   "name": "Aikya"
+  },
+  "al-usman-biryani": {
+   "name": "Al Usman Biryani"
+  },
+  "amchong-tea-estate": {
+   "name": "Amchong Tea Estate"
+  },
+  "aminia": {
+   "name": "Aminia"
+  },
+  "amravati": {
+   "name": "Amravati"
+  },
+  "applam": {
+   "name": "Applam"
+  },
+  "ashirwad-kolkata-biryani": {
+   "name": "Ashirwad Kolkata Biryani"
+  },
+  "ayansh-biryani-centre": {
+   "name": "Ayansh Biryani Centre"
+  },
+  "azaads-biryani": {
+   "name": "Azaad's Biryani"
+  },
+  "baba-roll": {
+   "name": "Baba Roll"
+  },
+  "babul-hotel": {
+   "name": "Babul Hotel"
+  },
+  "backyard-shawarma": {
+   "name": "Backyard Shawarma"
+  },
+  "ballygunge": {
+   "name": "Ballygunge"
+  },
+  "barbeque-company": {
+   "name": "Barbeque Company"
+  },
+  "barbeque-nation": {
+   "name": "Barbeque Nation"
+  },
+  "behrouz-biryani": {
+   "name": "Behrouz Biryani"
+  },
+  "beyond-by-robert-junior": {
+   "name": "Beyond by Robert Junior"
+  },
+  "bharatiya-jalpan": {
+   "name": "Bharatiya Jalpan"
+  },
+  "bhargavs-biryani": {
+   "name": "Bhargav's Biryani"
+  },
+  "bikkgane": {
+   "name": "Bikkgane"
+  },
+  "bikkgane-biriyani": {
+   "name": "Bikkgane Biriyani"
+  },
+  "bipanan-khetra": {
+   "name": "Bipanan Khetra"
+  },
+  "biriyani-by-kilo": {
+   "name": "Biriyani by kilo"
+  },
+  "biriyani-center": {
+   "name": "Biriyani Center"
+  },
+  "biryani-by-kilo": {
+   "name": "Biryani By Kilo"
+  },
+  "biryani-club": {
+   "name": "Biryani Club"
+  },
+  "blr-express": {
+   "name": "BLR Express"
+  },
+  "bokshi": {
+   "name": "Bokshi"
+  },
+  "bombay-brasserie": {
+   "name": "Bombay Brasserie"
+  },
+  "bonfula": {
+   "name": "Bonfula"
+  },
+  "burger-cartel": {
+   "name": "Burger Cartel"
+  },
+  "burger-tree": {
+   "name": "Burger Tree"
+  },
+  "cafe-aera": {
+   "name": "Cafe Aera"
+  },
+  "cafe-avarika": {
+   "name": "Cafe Avarika"
+  },
+  "cafe-bellevue": {
+   "name": "Cafe Bellevue"
+  },
+  "cafe-craft": {
+   "name": "Cafe Craft"
+  },
+  "cafe-mellow": {
+   "name": "Cafe Mellow"
+  },
+  "cafe-uzan": {
+   "name": "Cafe Uzan"
+  },
+  "cafe-verona": {
+   "name": "Cafe Verona"
+  },
+  "caravan-culture": {
+   "name": "Caravan Culture"
+  },
+  "chennai-dosa": {
+   "name": "Chennai Dosa"
+  },
+  "chennai-kitchen": {
+   "name": "Chennai Kitchen"
+  },
+  "chick-n-chilli": {
+   "name": "Chick N Chilli"
+  },
+  "city-center-wala-biriani": {
+   "name": "City Center Wala Biriani"
+  },
+  "city-dhaba": {
+   "name": "City Dhaba"
+  },
+  "classic-rolls-by-debnavs": {
+   "name": "Classic Rolls by Debnav's"
+  },
+  "cotton-college-canteen": {
+   "name": "Cotton College Canteen"
+  },
+  "crustos": {
+   "name": "Crustos"
+  },
+  "delhi-darbar": {
+   "name": "Delhi Darbar"
+  },
+  "devils-burger": {
+   "name": "Devils Burger"
+  },
+  "dis-&-dat-bistro": {
+   "name": "Dis & Dat Bistro"
+  },
+  "dockyard-by-bellevue": {
+   "name": "DOCKYARD by bellevue"
+  },
+  "dosa-dot-com": {
+   "name": "Dosa Dot Com"
+  },
+  "dosa-express": {
+   "name": "Dosa Express"
+  },
+  "dosa-express-namma-chennai": {
+   "name": "Dosa Express Namma Chennai"
+  },
+  "dosa-wala": {
+   "name": "Dosa Wala"
+  },
+  "dum-safar-biriyani": {
+   "name": "Dum Safar Biriyani"
+  },
+  "dune": {
+   "name": "Dune"
+  },
+  "fat-belly": {
+   "name": "Fat Belly"
+  },
+  "fire-bowl": {
+   "name": "Fire Bowl"
+  },
+  "firin-bakery": {
+   "name": "Firin Bakery"
+  },
+  "flavours-fantasy": {
+   "name": "Flavours Fantasy"
+  },
+  "food-exx": {
+   "name": "Food Exx"
+  },
+  "foodex": {
+   "name": "Foodex"
+  },
+  "gauhati-university-canteen": {
+   "name": "Gauhati University Canteen"
+  },
+  "gogoi-pork": {
+   "name": "Gogoi Pork"
+  },
+  "govindham": {
+   "name": "Govindham"
+  },
+  "guwahati-coffee-house": {
+   "name": "Guwahati Coffee House"
+  },
+  "guwahati-heights": {
+   "name": "Guwahati Heights"
+  },
+  "hideout-cafe": {
+   "name": "Hideout Cafe"
+  },
+  "hillside-pottery": {
+   "name": "Hillside Pottery"
+  },
+  "hot-pot": {
+   "name": "Hot Pot"
+  },
+  "hummus": {
+   "name": "hummus"
+  },
+  "iit-guwahati-canteen": {
+   "name": "IIT Guwahati Canteen"
+  },
+  "j14": {
+   "name": "J14"
+  },
+  "jbs": {
+   "name": "JB's"
+  },
+  "jiva": {
+   "name": "Jiva"
+  },
+  "joloe": {
+   "name": "Joloe"
+  },
+  "kalita-spectrum": {
+   "name": "Kalita Spectrum"
+  },
+  "kalpana": {
+   "name": "Kalpana"
+  },
+  "katha-katte": {
+   "name": "Katha Katte"
+  },
+  "kerala-bhawan": {
+   "name": "Kerala Bhawan"
+  },
+  "kerala-house": {
+   "name": "Kerala House"
+  },
+  "khaddo-roshik": {
+   "name": "Khaddo Roshik"
+  },
+  "khusboo-resturant": {
+   "name": "Khusboo Resturant"
+  },
+  "khushboo": {
+   "name": "Khushboo"
+  },
+  "kolkata-arslan-biryani": {
+   "name": "Kolkata Arslan Biryani"
+  },
+  "kolkata-darbar": {
+   "name": "Kolkata Darbar"
+  },
+  "kolkata-kitchen": {
+   "name": "Kolkata Kitchen"
+  },
+  "kopili-rani-picnic-spot": {
+   "name": "Kopili Rani Picnic Spot"
+  },
+  "kraq-haus": {
+   "name": "Kraq Haus"
+  },
+  "lakhi-cabin": {
+   "name": "Lakhi Cabin"
+  },
+  "lawdamon-dosa-point": {
+   "name": "Lawdamon Dosa Point"
+  },
+  "leafdeck-cafe": {
+   "name": "Leafdeck Cafe"
+  },
+  "loyans": {
+   "name": "Loyans"
+  },
+  "madam-cafe": {
+   "name": "Madam Cafe"
+  },
+  "makhan-bhog": {
+   "name": "Makhan Bhog"
+  },
+  "malabar": {
+   "name": "Malabar"
+  },
+  "mama-dukan": {
+   "name": "Mama Dukan"
+  },
+  "mast-biriyani": {
+   "name": "Mast biriyani"
+  },
+  "mast-biryani": {
+   "name": "Mast Biryani"
+  },
+  "mayfair": {
+   "name": "Mayfair"
+  },
+  "mayfair-spring-valley": {
+   "name": "Mayfair Spring Valley"
+  },
+  "meat-club": {
+   "name": "Meat Club"
+  },
+  "meenu-amma": {
+   "name": "Meenu Amma"
+  },
+  "metro-spice": {
+   "name": "Metro Spice"
+  },
+  "metta": {
+   "name": "Metta"
+  },
+  "mocha-cafe-and-bar": {
+   "name": "Mocha Cafe and Bar"
+  },
+  "molecule": {
+   "name": "Molecule"
+  },
+  "momowala": {
+   "name": "Momowala"
+  },
+  "mudhill-pottery": {
+   "name": "Mudhill Pottery"
+  },
+  "mughal-garden": {
+   "name": "Mughal Garden"
+  },
+  "namma-chennai-dosa-express": {
+   "name": "Namma Chennai Dosa Express"
+  },
+  "nizams": {
+   "name": "Nizam's"
+  },
+  "novotel": {
+   "name": "Novotel"
+  },
+  "o-hen": {
+   "name": "O Hen"
+  },
+  "odc": {
+   "name": "ODC"
+  },
+  "odin": {
+   "name": "Odin"
+  },
+  "old-skool": {
+   "name": "Old Skool"
+  },
+  "old-town-cafe": {
+   "name": "Old Town Cafe"
+  },
+  "olios-pizza": {
+   "name": "Olio's Pizza"
+  },
+  "pakhtun-biryani": {
+   "name": "Pakhtun Biryani"
+  },
+  "pause": {
+   "name": "Pause"
+  },
+  "pirates-of-the-grill": {
+   "name": "Pirates of the Grill"
+  },
+  "qala": {
+   "name": "Qala"
+  },
+  "queen-2": {
+   "name": "Queen 2"
+  },
+  "razi-biryani": {
+   "name": "Razi Biryani"
+  },
+  "reboti-chaat-house": {
+   "name": "Reboti Chaat House"
+  },
+  "royale-de-casa": {
+   "name": "Royale de Casa"
+  },
+  "sagar-ratna": {
+   "name": "Sagar Ratna"
+  },
+  "sai-ram-tiffins": {
+   "name": "Sai Ram Tiffins"
+  },
+  "saucir": {
+   "name": "Sauci'r"
+  },
+  "shahi-biryani": {
+   "name": "Shahi Biryani"
+  },
+  "shawarma-wrap-co": {
+   "name": "Shawarma Wrap Co."
+  },
+  "sheikh-brothers": {
+   "name": "Sheikh Brothers"
+  },
+  "shree-krishnam": {
+   "name": "Shree Krishnam"
+  },
+  "simply-south": {
+   "name": "Simply South"
+  },
+  "simply-southindian": {
+   "name": "Simply Southindian"
+  },
+  "south-house": {
+   "name": "South House"
+  },
+  "starbucks": {
+   "name": "Starbucks"
+  },
+  "street-za": {
+   "name": "Street Za"
+  },
+  "sunga-&-sparta": {
+   "name": "Sunga & Sparta"
+  },
+  "sunnys-food-box": {
+   "name": "Sunny's Food Box"
+  },
+  "talukdar-chat-house": {
+   "name": "Talukdar Chat House"
+  },
+  "thalaiva-biryani": {
+   "name": "Thalaiva Biryani"
+  },
+  "the-bibliophilia-cafe": {
+   "name": "The Bibliophilia Café"
+  },
+  "the-terminal": {
+   "name": "The Terminal"
+  },
+  "tickle-buds": {
+   "name": "Tickle Buds"
+  },
+  "tipsy-tomato-pizzeria": {
+   "name": "Tipsy Tomato Pizzeria"
+  },
+  "upsouth": {
+   "name": "Upsouth"
+  },
+  "woodland": {
+   "name": "Woodland"
+  },
+  "xophura": {
+   "name": "Xophura"
+  },
+  "y-not-food-express": {
+   "name": "Y Not Food Express"
+  },
+  "yewale-amrutbhai": {
+   "name": "Yewale Amrutbhai"
+  },
+  "zaika": {
+   "name": "Zaika"
+  },
+  "zaika-moradabadi": {
+   "name": "Zaika Moradabadi"
+  },
+  "zenzo": {
+   "name": "Zenzo"
+  }
+ },
+ "raw": {
+  "11th avenue": {
+   "branch": "",
+   "place": "11th-avenue-cafe"
+  },
+  "11th avenue cafe": {
+   "branch": "Sixmile",
+   "place": "11th-avenue-cafe"
+  },
+  "45 minutes cafe": {
+   "branch": "",
+   "place": "45-minutes-cafe"
+  },
+  "abs": {
+   "branch": "",
+   "place": "absolute-barbecues"
+  },
+  "aikya": {
+   "branch": "Paltan Bazar",
+   "place": "aikya"
+  },
+  "al usman biryani": {
+   "branch": "adabari",
+   "place": "al-usman-biryani"
+  },
+  "amchong tea estate": {
+   "branch": "",
+   "place": "amchong-tea-estate"
+  },
+  "amenia": {
+   "branch": "",
+   "place": "aminia"
+  },
+  "aminia": {
+   "branch": "",
+   "place": "aminia"
+  },
+  "amravati": {
+   "branch": "Kumarpara",
+   "place": "amravati"
+  },
+  "applam": {
+   "branch": "",
+   "place": "applam"
+  },
+  "arsalan biryani": {
+   "branch": "adabari",
+   "place": "kolkata-arslan-biryani"
+  },
+  "arsalan kolkata biryani": {
+   "branch": "",
+   "place": "kolkata-arslan-biryani"
+  },
+  "ashirwad kolkata biryani": {
+   "branch": "",
+   "place": "ashirwad-kolkata-biryani"
+  },
+  "ayansh biryani centre": {
+   "branch": "Lalganesh",
+   "place": "ayansh-biryani-centre"
+  },
+  "azaads": {
+   "branch": "",
+   "place": "azaads-biryani"
+  },
+  "azaads biryani": {
+   "branch": "",
+   "place": "azaads-biryani"
+  },
+  "baba roll": {
+   "branch": "",
+   "place": "baba-roll"
+  },
+  "babul hotel": {
+   "branch": "Gandhibasti",
+   "place": "babul-hotel"
+  },
+  "backyard shawarma": {
+   "branch": "",
+   "place": "backyard-shawarma"
+  },
+  "ballygunge": {
+   "branch": "",
+   "place": "ballygunge"
+  },
+  "barbeque company": {
+   "branch": "",
+   "place": "barbeque-company"
+  },
+  "barbeque nation": {
+   "branch": "",
+   "place": "barbeque-nation"
+  },
+  "behrouz": {
+   "branch": "",
+   "place": "behrouz-biryani"
+  },
+  "beyond by robert junior": {
+   "branch": "Uzan Bazar",
+   "place": "beyond-by-robert-junior"
+  },
+  "bharatiya jalpan": {
+   "branch": "City Centre and Apollo International Hospital",
+   "place": "bharatiya-jalpan"
+  },
+  "bhargav biriyani": {
+   "branch": "",
+   "place": "bhargavs-biryani"
+  },
+  "bhargav biryani": {
+   "branch": "",
+   "place": "bhargavs-biryani"
+  },
+  "bhargavs biryani": {
+   "branch": "",
+   "place": "bhargavs-biryani"
+  },
+  "bharhav biriyani": {
+   "branch": "bhangagarh",
+   "place": "bhargavs-biryani"
+  },
+  "biblophilia cafe": {
+   "branch": "",
+   "place": "the-bibliophilia-cafe"
+  },
+  "bikgane": {
+   "branch": "",
+   "place": "bikkgane"
+  },
+  "bikkgane": {
+   "branch": "",
+   "place": "bikkgane-biriyani"
+  },
+  "bikkgane biriyani": {
+   "branch": "",
+   "place": "bikkgane-biriyani"
+  },
+  "bipanan khetra": {
+   "branch": "Sixmile",
+   "place": "bipanan-khetra"
+  },
+  "biriyani by kilo": {
+   "branch": "",
+   "place": "biryani-by-kilo"
+  },
+  "biriyani center": {
+   "branch": "Beltola Wireless",
+   "place": "biriyani-center"
+  },
+  "biryani by kilo": {
+   "branch": "",
+   "place": "biryani-by-kilo"
+  },
+  "biryani club": {
+   "branch": "",
+   "place": "biryani-club"
+  },
+  "blr": {
+   "branch": "",
+   "place": "blr-express"
+  },
+  "blr express": {
+   "branch": "",
+   "place": "blr-express"
+  },
+  "bokshi": {
+   "branch": "",
+   "place": "bokshi"
+  },
+  "bombay brasserie": {
+   "branch": "",
+   "place": "bombay-brasserie"
+  },
+  "bonfula": {
+   "branch": "",
+   "place": "bonfula"
+  },
+  "burger cartel": {
+   "branch": "",
+   "place": "burger-cartel"
+  },
+  "burger tree": {
+   "branch": "",
+   "place": "burger-tree"
+  },
+  "cafe aera": {
+   "branch": "",
+   "place": "cafe-aera"
+  },
+  "cafe avarika": {
+   "branch": "",
+   "place": "cafe-avarika"
+  },
+  "cafe bellevue": {
+   "branch": "",
+   "place": "cafe-bellevue"
+  },
+  "cafe craft": {
+   "branch": "",
+   "place": "cafe-craft"
+  },
+  "cafe mellow": {
+   "branch": "",
+   "place": "cafe-mellow"
+  },
+  "cafe uzan": {
+   "branch": "Uzan Bazar",
+   "place": "cafe-uzan"
+  },
+  "cafe verona": {
+   "branch": "",
+   "place": "cafe-verona"
+  },
+  "caravan culture": {
+   "branch": "near guwahati uni",
+   "place": "caravan-culture"
+  },
+  "chennai dosa": {
+   "branch": "Zoo Road",
+   "place": "chennai-dosa"
+  },
+  "chennai kitchen": {
+   "branch": "Christian Basti",
+   "place": "chennai-kitchen"
+  },
+  "chick n chilli": {
+   "branch": "",
+   "place": "chick-n-chilli"
+  },
+  "citi dhaba": {
+   "branch": "Bhangagarh",
+   "place": "city-dhaba"
+  },
+  "city center wala biriani": {
+   "branch": "City Center",
+   "place": "city-center-wala-biriani"
+  },
+  "city centre": {
+   "branch": "",
+   "place": null
+  },
+  "city dhaba": {
+   "branch": "",
+   "place": "city-dhaba"
+  },
+  "classic rolls by debnavs": {
+   "branch": "Uzanbazar",
+   "place": "classic-rolls-by-debnavs"
+  },
+  "cotton college canteen": {
+   "branch": "Cotton College",
+   "place": "cotton-college-canteen"
+  },
+  "crustos": {
+   "branch": "",
+   "place": "crustos"
+  },
+  "delhi darbar": {
+   "branch": "Ulubari",
+   "place": "delhi-darbar"
+  },
+  "devils burger": {
+   "branch": "",
+   "place": "devils-burger"
+  },
+  "dis&dat bistro": {
+   "branch": "",
+   "place": "dis-&-dat-bistro"
+  },
+  "dockyard": {
+   "branch": "",
+   "place": "dockyard-by-bellevue"
+  },
+  "dockyard by bellevue": {
+   "branch": "",
+   "place": "dockyard-by-bellevue"
+  },
+  "dosa express": {
+   "branch": "Zoo Road",
+   "place": "dosa-express"
+  },
+  "dosa express namma chennai": {
+   "branch": "",
+   "place": "dosa-express-namma-chennai"
+  },
+  "dosa wala": {
+   "branch": "",
+   "place": "dosa-wala"
+  },
+  "dosadotcom": {
+   "branch": "",
+   "place": "dosa-dot-com"
+  },
+  "dum safar": {
+   "branch": "",
+   "place": "dum-safar-biriyani"
+  },
+  "dum safar biriyani": {
+   "branch": "",
+   "place": "dum-safar-biriyani"
+  },
+  "dune": {
+   "branch": "",
+   "place": "dune"
+  },
+  "eleventh avenue": {
+   "branch": "Jaynagar",
+   "place": "11th-avenue-cafe"
+  },
+  "fat belly": {
+   "branch": "",
+   "place": "fat-belly"
+  },
+  "fatashil ambari": {
+   "branch": "",
+   "place": null
+  },
+  "fire bowl": {
+   "branch": "Zoo Rd and between Manipuri Basti and Paltan Bazar",
+   "place": "fire-bowl"
+  },
+  "fire bowl zaika": {
+   "branch": "Christian basti",
+   "place": "fire-bowl"
+  },
+  "firebowl": {
+   "branch": "",
+   "place": "fire-bowl"
+  },
+  "firin bakery": {
+   "branch": "sixmile panjabari link flyover",
+   "place": "firin-bakery"
+  },
+  "flavours fantasy": {
+   "branch": "",
+   "place": "flavours-fantasy"
+  },
+  "food exx": {
+   "branch": "",
+   "place": "food-exx"
+  },
+  "foodex": {
+   "branch": "",
+   "place": "food-exx"
+  },
+  "gauhati university": {
+   "branch": "Gauhati University",
+   "place": "gauhati-university-canteen"
+  },
+  "gogoi pork": {
+   "branch": "",
+   "place": "gogoi-pork"
+  },
+  "govindam": {
+   "branch": "",
+   "place": "govindham"
+  },
+  "govindham": {
+   "branch": "",
+   "place": "govindham"
+  },
+  "guwahati coffee house": {
+   "branch": "Pathar Quarry",
+   "place": "guwahati-coffee-house"
+  },
+  "guwahati heights": {
+   "branch": "",
+   "place": "guwahati-heights"
+  },
+  "hideout cafe": {
+   "branch": "",
+   "place": "hideout-cafe"
+  },
+  "hillside pottery": {
+   "branch": "",
+   "place": "hillside-pottery"
+  },
+  "hot pot": {
+   "branch": "",
+   "place": "hot-pot"
+  },
+  "hummus": {
+   "branch": "",
+   "place": null
+  },
+  "iit guwahati canteen": {
+   "branch": "IIT Guwahati",
+   "place": "iit-guwahati-canteen"
+  },
+  "j14": {
+   "branch": "",
+   "place": "j14"
+  },
+  "jbs": {
+   "branch": "",
+   "place": "jbs"
+  },
+  "jiva": {
+   "branch": "",
+   "place": "jiva"
+  },
+  "joloe": {
+   "branch": "Beltola",
+   "place": "joloe"
+  },
+  "kalita spectrm": {
+   "branch": "",
+   "place": "kalita-spectrum"
+  },
+  "kalita spectrum": {
+   "branch": "",
+   "place": "kalita-spectrum"
+  },
+  "kalpana": {
+   "branch": "panbazar",
+   "place": "kalpana"
+  },
+  "katha kathe": {
+   "branch": "",
+   "place": "katha-katte"
+  },
+  "katha katte": {
+   "branch": "Uzanbazar",
+   "place": "katha-katte"
+  },
+  "katta katthe": {
+   "branch": "",
+   "place": "katha-katte"
+  },
+  "kattha katte": {
+   "branch": "",
+   "place": "katha-katte"
+  },
+  "kattha katthe": {
+   "branch": "",
+   "place": "katha-katte"
+  },
+  "kerala bhavan": {
+   "branch": "",
+   "place": "kerala-bhawan"
+  },
+  "kerala bhawan": {
+   "branch": "Paltan Bazar",
+   "place": "kerala-bhawan"
+  },
+  "kerala house": {
+   "branch": "",
+   "place": "kerala-house"
+  },
+  "khaddo roshik": {
+   "branch": "lalganesh",
+   "place": "khaddo-roshik"
+  },
+  "khatta khatte": {
+   "branch": "",
+   "place": "katha-katte"
+  },
+  "khusboo resturant": {
+   "branch": "",
+   "place": "khusboo-resturant"
+  },
+  "khusbooo": {
+   "branch": "",
+   "place": "khushboo"
+  },
+  "khushboo": {
+   "branch": "",
+   "place": "khushboo"
+  },
+  "khushboo restaurant": {
+   "branch": "Fancy Bazaar",
+   "place": "khushboo"
+  },
+  "kolkata arslan biryani": {
+   "branch": "",
+   "place": "kolkata-arslan-biryani"
+  },
+  "kolkata biryani": {
+   "branch": "Adabari",
+   "place": "kolkata-arslan-biryani"
+  },
+  "kolkata darbar": {
+   "branch": "near Mughal Garden",
+   "place": "kolkata-darbar"
+  },
+  "kolkata kitchen": {
+   "branch": "",
+   "place": "kolkata-kitchen"
+  },
+  "kopili rani picnic spot": {
+   "branch": "azara",
+   "place": "kopili-rani-picnic-spot"
+  },
+  "kraq haus": {
+   "branch": "near RGU",
+   "place": "kraq-haus"
+  },
+  "lakhi cabin": {
+   "branch": "",
+   "place": "lakhi-cabin"
+  },
+  "lawdamon dosa point": {
+   "branch": "",
+   "place": "lawdamon-dosa-point"
+  },
+  "leafdeck cafe": {
+   "branch": "",
+   "place": "leafdeck-cafe"
+  },
+  "loyans": {
+   "branch": "Uzan Bazar",
+   "place": "loyans"
+  },
+  "madam cafe": {
+   "branch": "Uzanbazar",
+   "place": "madam-cafe"
+  },
+  "makhan bhog": {
+   "branch": "GS Road",
+   "place": "makhan-bhog"
+  },
+  "malabar": {
+   "branch": "Panbazar",
+   "place": "malabar"
+  },
+  "mama dukan": {
+   "branch": "Jayanagar",
+   "place": "mama-dukan"
+  },
+  "mast biriyani": {
+   "branch": "beltola",
+   "place": "mast-biryani"
+  },
+  "mast biryani": {
+   "branch": "Adabari",
+   "place": "mast-biryani"
+  },
+  "mayfair": {
+   "branch": "",
+   "place": "mayfair"
+  },
+  "mayfair spring valley": {
+   "branch": "",
+   "place": "mayfair-spring-valley"
+  },
+  "meat club": {
+   "branch": "Beltola",
+   "place": "meat-club"
+  },
+  "meenu amma": {
+   "branch": "B Baruah Road",
+   "place": "meenu-amma"
+  },
+  "metro spice": {
+   "branch": "",
+   "place": "metro-spice"
+  },
+  "metta": {
+   "branch": "",
+   "place": "metta"
+  },
+  "mocha cafe": {
+   "branch": "",
+   "place": "mocha-cafe-and-bar"
+  },
+  "mocha cafe and bar": {
+   "branch": "",
+   "place": "mocha-cafe-and-bar"
+  },
+  "molecule": {
+   "branch": "",
+   "place": "molecule"
+  },
+  "momowala": {
+   "branch": "masjid gali",
+   "place": "momowala"
+  },
+  "mudhill pottery": {
+   "branch": "",
+   "place": "mudhill-pottery"
+  },
+  "mughal garden": {
+   "branch": "",
+   "place": "mughal-garden"
+  },
+  "mughlai kolkata dum biryani": {
+   "branch": "",
+   "place": null
+  },
+  "namma chennai dosa express": {
+   "branch": "",
+   "place": "namma-chennai-dosa-express"
+  },
+  "nizams": {
+   "branch": "guwahati club",
+   "place": "nizams"
+  },
+  "not right": {
+   "branch": "",
+   "place": null
+  },
+  "novotel": {
+   "branch": "",
+   "place": "novotel"
+  },
+  "o hen": {
+   "branch": "",
+   "place": "o-hen"
+  },
+  "odc": {
+   "branch": "Uzan Bazar",
+   "place": "odc"
+  },
+  "odin": {
+   "branch": "",
+   "place": "odin"
+  },
+  "old skool": {
+   "branch": "",
+   "place": "old-skool"
+  },
+  "old town cafe": {
+   "branch": "",
+   "place": "old-town-cafe"
+  },
+  "olio": {
+   "branch": "",
+   "place": "olios-pizza"
+  },
+  "olios pizza": {
+   "branch": "",
+   "place": "olios-pizza"
+  },
+  "pakhtun biryani": {
+   "branch": "",
+   "place": "pakhtun-biryani"
+  },
+  "pause": {
+   "branch": "",
+   "place": "pause"
+  },
+  "pirates": {
+   "branch": "",
+   "place": "pirates-of-the-grill"
+  },
+  "pirates of the grill": {
+   "branch": "",
+   "place": "pirates-of-the-grill"
+  },
+  "qala": {
+   "branch": "GS Road",
+   "place": "qala"
+  },
+  "queen 2": {
+   "branch": "ghy club",
+   "place": "queen-2"
+  },
+  "razi biryani": {
+   "branch": "Uzaanbazaar",
+   "place": "razi-biryani"
+  },
+  "reboti chaat house": {
+   "branch": "",
+   "place": "reboti-chaat-house"
+  },
+  "reboti chat house": {
+   "branch": "",
+   "place": "reboti-chaat-house"
+  },
+  "roodraksh mall": {
+   "branch": "",
+   "place": null
+  },
+  "royale de casa": {
+   "branch": "",
+   "place": "royale-de-casa"
+  },
+  "sagar ratna": {
+   "branch": "City Centre",
+   "place": "sagar-ratna"
+  },
+  "sai ram tiffins": {
+   "branch": "Maligaon",
+   "place": "sai-ram-tiffins"
+  },
+  "saucir": {
+   "branch": "",
+   "place": "saucir"
+  },
+  "shahi biryani": {
+   "branch": "Ganesh Guri",
+   "place": "shahi-biryani"
+  },
+  "shawarma wrap co": {
+   "branch": "Maligaon",
+   "place": "shawarma-wrap-co"
+  },
+  "sheikh brothers": {
+   "branch": "",
+   "place": "sheikh-brothers"
+  },
+  "shree krishnam": {
+   "branch": "Panjabari",
+   "place": "shree-krishnam"
+  },
+  "simple south": {
+   "branch": "",
+   "place": "simply-south"
+  },
+  "simply south": {
+   "branch": "",
+   "place": "simply-south"
+  },
+  "simply southindian": {
+   "branch": "",
+   "place": "simply-southindian"
+  },
+  "south house": {
+   "branch": "Jayanagar",
+   "place": "south-house"
+  },
+  "starbucks": {
+   "branch": "",
+   "place": "starbucks"
+  },
+  "street ja": {
+   "branch": "",
+   "place": "street-za"
+  },
+  "street za": {
+   "branch": "",
+   "place": "street-za"
+  },
+  "sunga & sparta": {
+   "branch": "",
+   "place": "sunga-&-sparta"
+  },
+  "sunnys food box": {
+   "branch": "",
+   "place": "sunnys-food-box"
+  },
+  "talukdar chat house": {
+   "branch": "",
+   "place": "talukdar-chat-house"
+  },
+  "thalaiva biryani": {
+   "branch": "",
+   "place": "thalaiva-biryani"
+  },
+  "the bibliophilia cafe": {
+   "branch": "",
+   "place": "the-bibliophilia-cafe"
+  },
+  "the chennai kitchen": {
+   "branch": "",
+   "place": "chennai-kitchen"
+  },
+  "the terminal": {
+   "branch": "Paltanbazar",
+   "place": "the-terminal"
+  },
+  "tickle buds": {
+   "branch": "",
+   "place": "tickle-buds"
+  },
+  "tipsy tomato pizzeria": {
+   "branch": "",
+   "place": "tipsy-tomato-pizzeria"
+  },
+  "upsouth": {
+   "branch": "GS Road",
+   "place": "upsouth"
+  },
+  "woodland": {
+   "branch": "Ulubari",
+   "place": "woodland"
+  },
+  "xophura": {
+   "branch": "",
+   "place": "xophura"
+  },
+  "y not food express": {
+   "branch": "Maligaon",
+   "place": "y-not-food-express"
+  },
+  "yewale": {
+   "branch": "",
+   "place": "yewale-amrutbhai"
+  },
+  "ynot": {
+   "branch": "Katiadolong",
+   "place": "y-not-food-express"
+  },
+  "zaika": {
+   "branch": "Jalukbari",
+   "place": "zaika"
+  },
+  "zaika moradabadi": {
+   "branch": "",
+   "place": "zaika-moradabadi"
+  },
+  "zenzo": {
+   "branch": "",
+   "place": "zenzo"
+  },
+  "zenzo shawarma": {
+   "branch": "",
+   "place": "zenzo"
+  }
+ }
+}
