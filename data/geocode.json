@@ -1738,6 +1738,32 @@
  "area:nagpur:wardha road": {
   "lat": null
  },
+ "area:nashik:amruthdham": {
+  "lat": null
+ },
+ "area:nashik:college road": {
+  "lat": null
+ },
+ "area:nashik:govind nagar": {
+  "lat": 19.9833412,
+  "lon": 73.7793088
+ },
+ "area:nashik:jehan circle": {
+  "lat": null
+ },
+ "area:nashik:mughal garden": {
+  "lat": null
+ },
+ "area:nashik:near muslim high school": {
+  "lat": null
+ },
+ "area:nashik:pathardi": {
+  "lat": 19.9417237,
+  "lon": 73.7753498
+ },
+ "area:nashik:wadala naka nagji road": {
+  "lat": null
+ },
  "area:patna:bhagwat nagar": {
   "lat": 25.5936303,
   "lon": 85.1800402
@@ -4413,6 +4439,9 @@
  },
  "city:nagpur": {
   "viewbox": "78.9952182,21.2310022,79.1788461,21.0529736"
+ },
+ "city:nashik": {
+  "viewbox": "73.6302364,20.1712475,73.9502364,19.8512475"
  },
  "city:patna": {
   "viewbox": "85.0118412,25.6510479,85.2641902,25.5389546"
@@ -10686,6 +10715,195 @@
   "checked": 1798278678,
   "lat": 21.1365853,
   "lon": 79.0749872,
+  "v": 2
+ },
+ "nashik:al-arabian": {
+  "checked": 1798361600,
+  "lat": null,
+  "v": 2
+ },
+ "nashik:ambika": {
+  "checked": 1798361600,
+  "lat": null,
+  "v": 2
+ },
+ "nashik:bagga-sweets": {
+  "checked": 1798361600,
+  "lat": null,
+  "v": 2
+ },
+ "nashik:chirag": {
+  "checked": 1798361600,
+  "lat": 19.9692544,
+  "lon": 73.7552158,
+  "osm_name": "Chirag Biryani",
+  "osm_url": "https://www.openstreetmap.org/node/13704744206",
+  "v": 2
+ },
+ "nashik:gokul": {
+  "checked": 1798361600,
+  "lat": null,
+  "v": 2
+ },
+ "nashik:house-of-naples": {
+  "checked": 1798361600,
+  "lat": null,
+  "v": 2
+ },
+ "nashik:ibiza": {
+  "checked": 1798361600,
+  "lat": null,
+  "v": 2
+ },
+ "nashik:kayyum-caterers": {
+  "checked": 1798361600,
+  "lat": null,
+  "v": 2
+ },
+ "nashik:kokni-darbar": {
+  "checked": 1798361600,
+  "lat": null,
+  "v": 2
+ },
+ "nashik:krave": {
+  "checked": 1798361600,
+  "lat": null,
+  "v": 2
+ },
+ "nashik:larive": {
+  "checked": 1798361600,
+  "lat": null,
+  "v": 2
+ },
+ "nashik:luscious-layers": {
+  "checked": 1798361600,
+  "lat": 20.009121,
+  "lon": 73.7575453,
+  "osm_name": "Luscious Layers",
+  "osm_url": "https://www.openstreetmap.org/node/8010756531",
+  "v": 2
+ },
+ "nashik:melba": {
+  "checked": 1798361600,
+  "lat": null,
+  "v": 2
+ },
+ "nashik:mtdc-boat-club": {
+  "checked": 1798361600,
+  "lat": null,
+  "v": 2
+ },
+ "nashik:myohmy": {
+  "checked": 1798361600,
+  "lat": null,
+  "v": 2
+ },
+ "nashik:nashik-lunch-home": {
+  "checked": 1798361600,
+  "lat": 20.0104055,
+  "lon": 73.7449626,
+  "osm_name": "Nashik Lunch Home",
+  "osm_url": "https://www.openstreetmap.org/node/14067933101",
+  "v": 2
+ },
+ "nashik:next-level": {
+  "checked": 1798361600,
+  "lat": null,
+  "v": 2
+ },
+ "nashik:nipha": {
+  "checked": 1798361600,
+  "lat": null,
+  "v": 2
+ },
+ "nashik:panchayat": {
+  "checked": 1798361600,
+  "lat": null,
+  "v": 2
+ },
+ "nashik:pilgrim": {
+  "checked": 1798361600,
+  "lat": null,
+  "v": 2
+ },
+ "nashik:red-bucket-biryani": {
+  "checked": 1798361600,
+  "lat": null,
+  "v": 2
+ },
+ "nashik:riverdine": {
+  "checked": 1798361600,
+  "lat": null,
+  "v": 2
+ },
+ "nashik:samartha-juice-centres": {
+  "checked": 1798361600,
+  "lat": null,
+  "v": 2
+ },
+ "nashik:shalimar-biryani": {
+  "checked": 1798361600,
+  "lat": null,
+  "v": 2
+ },
+ "nashik:shiv-sagar": {
+  "approx": "Pathardi",
+  "checked": 1798361600,
+  "lat": 19.9417237,
+  "lon": 73.7753498,
+  "v": 2
+ },
+ "nashik:spice-route": {
+  "checked": 1798361600,
+  "lat": 20.0134297,
+  "lon": 73.7421663,
+  "osm_name": "Spice Route",
+  "osm_url": "https://www.openstreetmap.org/node/10020400470",
+  "v": 2
+ },
+ "nashik:starbucks": {
+  "checked": 1798361600,
+  "lat": null,
+  "v": 2
+ },
+ "nashik:sula-vineyards": {
+  "checked": 1798361600,
+  "lat": 20.0046995,
+  "lon": 73.6869947,
+  "osm_name": "Sula Vineyards",
+  "osm_url": "https://www.openstreetmap.org/node/650501215",
+  "v": 2
+ },
+ "nashik:swad-nx": {
+  "checked": 1798361600,
+  "lat": null,
+  "v": 2
+ },
+ "nashik:tales-n-spirits": {
+  "checked": 1798361600,
+  "lat": null,
+  "v": 2
+ },
+ "nashik:topchi": {
+  "checked": 1798361600,
+  "lat": null,
+  "v": 2
+ },
+ "nashik:treat-hotel": {
+  "approx": "Govind Nagar",
+  "checked": 1798361600,
+  "lat": 19.9833412,
+  "lon": 73.7793088,
+  "v": 2
+ },
+ "nashik:varan-puran": {
+  "checked": 1798361600,
+  "lat": null,
+  "v": 2
+ },
+ "nashik:zakis": {
+  "checked": 1798361600,
+  "lat": null,
   "v": 2
  },
  "patna:afraa": {
