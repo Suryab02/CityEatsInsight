@@ -418,12 +418,43 @@
   "lat": 23.214371,
   "lon": 77.43532
  },
+ "area:bhopal:1100 quarters": {
+  "lat": 23.2092865,
+  "lon": 77.4285445
+ },
+ "area:bhopal:6 no": {
+  "lat": 23.2267976,
+  "lon": 77.4322568
+ },
+ "area:bhopal:6 no market": {
+  "lat": 23.2598314,
+  "lon": 77.4023107
+ },
  "area:bhopal:aiims side": {
   "lat": null
  },
  "area:bhopal:arera": {
   "lat": 23.2119449,
   "lon": 77.4340057
+ },
+ "area:bhopal:aura mall": {
+  "lat": null
+ },
+ "area:bhopal:bagh mughaliya": {
+  "lat": null
+ },
+ "area:bhopal:bansal one": {
+  "lat": null
+ },
+ "area:bhopal:bawadiya kalan": {
+  "lat": 23.1836482,
+  "lon": 77.4386602
+ },
+ "area:bhopal:bharat talkies": {
+  "lat": null
+ },
+ "area:bhopal:bittan market": {
+  "lat": null
  },
  "area:bhopal:campion street": {
   "lat": null
@@ -434,13 +465,27 @@
  "area:bhopal:dairy": {
   "lat": null
  },
+ "area:bhopal:db": {
+  "lat": null
+ },
  "area:bhopal:db city mall": {
   "lat": null
+ },
+ "area:bhopal:e 1": {
+  "lat": 23.2197173,
+  "lon": 77.4320614
  },
  "area:bhopal:fast": {
   "lat": null
  },
+ "area:bhopal:hoshangabad road": {
+  "lat": 23.1876646,
+  "lon": 77.4529413
+ },
  "area:bhopal:isbt": {
+  "lat": null
+ },
+ "area:bhopal:jehan numa": {
   "lat": null
  },
  "area:bhopal:jehanuma retreat": {
@@ -452,6 +497,12 @@
  "area:bhopal:karol road": {
   "lat": null
  },
+ "area:bhopal:kerwa": {
+  "lat": null
+ },
+ "area:bhopal:kerwa dam": {
+  "lat": null
+ },
  "area:bhopal:kolar": {
   "lat": 23.1823869,
   "lon": 77.4176278
@@ -459,13 +510,27 @@
  "area:bhopal:lakeview": {
   "lat": null
  },
+ "area:bhopal:lalghati square": {
+  "lat": null
+ },
  "area:bhopal:minal": {
   "lat": 23.2743912,
   "lon": 77.4586763
  },
+ "area:bhopal:mp nagar": {
+  "lat": 23.1666795,
+  "lon": 77.4166773
+ },
  "area:bhopal:rohit nagar": {
   "lat": 23.1818071,
   "lon": 77.4324197
+ },
+ "area:bhopal:saket nagar": {
+  "lat": 23.2152945,
+  "lon": 77.4600732
+ },
+ "area:bhopal:salaiya": {
+  "lat": null
  },
  "area:bhopal:shawarma": {
   "lat": null
@@ -2390,11 +2455,38 @@
   "osm_name": "Vidyarthi Bhavan",
   "osm_url": "https://www.openstreetmap.org/node/4447135317"
  },
+ "bhopal:6-no-hawkers-market": {
+  "approx": "6 No.",
+  "checked": 1798359944,
+  "lat": 23.2267976,
+  "lon": 77.4322568,
+  "v": 2
+ },
+ "bhopal:abh": {
+  "checked": 1798359944,
+  "lat": null,
+  "v": 2
+ },
  "bhopal:amado": {
   "approx": "10 Number",
   "checked": 1798333614,
   "lat": 23.214371,
   "lon": 77.43532,
+  "v": 2
+ },
+ "bhopal:amer": {
+  "checked": 1798359944,
+  "lat": 23.1380859,
+  "lon": 77.4880018,
+  "osm_name": "Amer Greens ",
+  "osm_url": "https://www.openstreetmap.org/node/4922637614",
+  "v": 2
+ },
+ "bhopal:anand-namkeen": {
+  "approx": "Mp Nagar",
+  "checked": 1798359944,
+  "lat": 23.1666795,
+  "lon": 77.4166773,
   "v": 2
  },
  "bhopal:angaara": {
@@ -2404,9 +2496,36 @@
   "lon": 77.4176278,
   "v": 2
  },
+ "bhopal:ba-dastoor": {
+  "checked": 1798359944,
+  "lat": null,
+  "v": 2
+ },
  "bhopal:bake-n-shake": {
   "checked": 1798333614,
   "lat": null,
+  "v": 2
+ },
+ "bhopal:baljeet-kulcha": {
+  "approx": "Bawadiya Kalan",
+  "checked": 1798359944,
+  "lat": 23.1836482,
+  "lon": 77.4386602,
+  "v": 2
+ },
+ "bhopal:banne-khaa-k-breadpakode": {
+  "approx": "1100 Quarters",
+  "checked": 1798359944,
+  "lat": 23.2092865,
+  "lon": 77.4285445,
+  "v": 2
+ },
+ "bhopal:bapu-ki-kutia": {
+  "checked": 1798359944,
+  "lat": 23.2387189,
+  "lon": 77.4024992,
+  "osm_name": "Bapu Ki Kutia",
+  "osm_url": "https://www.openstreetmap.org/node/3702865866",
   "v": 2
  },
  "bhopal:baskin-robbins": {
@@ -2431,6 +2550,11 @@
   "lat": null,
   "v": 2
  },
+ "bhopal:cafechino": {
+  "checked": 1798359944,
+  "lat": null,
+  "v": 2
+ },
  "bhopal:ccd": {
   "checked": 1798333614,
   "lat": 23.2423149,
@@ -2444,6 +2568,21 @@
   "lat": null,
   "v": 2
  },
+ "bhopal:countryside-meadows": {
+  "checked": 1798359944,
+  "lat": null,
+  "v": 2
+ },
+ "bhopal:dev-panipuri": {
+  "checked": 1798359944,
+  "lat": null,
+  "v": 2
+ },
+ "bhopal:farzi": {
+  "checked": 1798359944,
+  "lat": null,
+  "v": 2
+ },
  "bhopal:gaagar": {
   "checked": 1798333614,
   "lat": null,
@@ -2451,6 +2590,21 @@
  },
  "bhopal:gagar": {
   "checked": 1798333614,
+  "lat": null,
+  "v": 2
+ },
+ "bhopal:ganesham": {
+  "checked": 1798359944,
+  "lat": null,
+  "v": 2
+ },
+ "bhopal:giant-panda": {
+  "checked": 1798359944,
+  "lat": null,
+  "v": 2
+ },
+ "bhopal:godavari-restaurant": {
+  "checked": 1798359944,
   "lat": null,
   "v": 2
  },
@@ -2470,6 +2624,14 @@
   "lon": 77.3987244,
   "osm_name": "Hakeem Hotel",
   "osm_url": "https://www.openstreetmap.org/node/13928812414",
+  "v": 2
+ },
+ "bhopal:ich": {
+  "checked": 1798359944,
+  "lat": 23.2349253,
+  "lon": 77.4016693,
+  "osm_name": "ICH Juice Corner",
+  "osm_url": "https://www.openstreetmap.org/node/13928812374",
   "v": 2
  },
  "bhopal:idli-&-more": {
@@ -2510,6 +2672,16 @@
   "lat": null,
   "v": 2
  },
+ "bhopal:jhenuma-retreat": {
+  "checked": 1798359944,
+  "lat": null,
+  "v": 2
+ },
+ "bhopal:junipere-and-moss": {
+  "checked": 1798359944,
+  "lat": null,
+  "v": 2
+ },
  "bhopal:kababiya": {
   "approx": "Rohit Nagar",
   "checked": 1798333614,
@@ -2524,6 +2696,11 @@
  },
  "bhopal:lazeez-hakeem": {
   "checked": 1798333614,
+  "lat": null,
+  "v": 2
+ },
+ "bhopal:little-italy": {
+  "checked": 1798359944,
   "lat": null,
   "v": 2
  },
@@ -2544,12 +2721,29 @@
   "lat": null,
   "v": 2
  },
+ "bhopal:meenu": {
+  "checked": 1798359944,
+  "lat": null,
+  "v": 2
+ },
+ "bhopal:meepleton": {
+  "approx": "Saket Nagar",
+  "checked": 1798359944,
+  "lat": 23.2152945,
+  "lon": 77.4600732,
+  "v": 2
+ },
  "bhopal:milan": {
   "checked": 1798333614,
   "lat": 23.2164554,
   "lon": 77.425644,
   "osm_name": "Milan",
   "osm_url": "https://www.openstreetmap.org/node/8137094017",
+  "v": 2
+ },
+ "bhopal:minto-hall": {
+  "checked": 1798359944,
+  "lat": null,
   "v": 2
  },
  "bhopal:momos-and-more": {
@@ -2572,6 +2766,14 @@
   "osm_url": "https://www.openstreetmap.org/node/13931041602",
   "v": 2
  },
+ "bhopal:noor-us-sabah": {
+  "checked": 1798359944,
+  "lat": 23.2671728,
+  "lon": 77.368264,
+  "osm_name": "Noor-us-Sabah Palace",
+  "osm_url": "https://www.openstreetmap.org/node/3688916390",
+  "v": 2
+ },
  "bhopal:oliver": {
   "approx": "10 No.",
   "checked": 1798333614,
@@ -2579,8 +2781,32 @@
   "lon": 77.4322568,
   "v": 2
  },
+ "bhopal:pirates-of-grill": {
+  "checked": 1798359944,
+  "lat": null,
+  "v": 2
+ },
+ "bhopal:poppins": {
+  "approx": "E-1",
+  "checked": 1798359944,
+  "lat": 23.2197173,
+  "lon": 77.4320614,
+  "v": 2
+ },
+ "bhopal:prasadam": {
+  "approx": "Mp Nagar",
+  "checked": 1798359944,
+  "lat": 23.1666795,
+  "lon": 77.4166773,
+  "v": 2
+ },
  "bhopal:qavalli": {
   "checked": 1798333614,
+  "lat": null,
+  "v": 2
+ },
+ "bhopal:rajasthan-mishtaan-bhandar": {
+  "checked": 1798359944,
   "lat": null,
   "v": 2
  },
@@ -2623,6 +2849,13 @@
   "lat": null,
   "v": 2
  },
+ "bhopal:shri-krishna-dairy": {
+  "approx": "6.No Market",
+  "checked": 1798359944,
+  "lat": 23.2598314,
+  "lon": 77.4023107,
+  "v": 2
+ },
  "bhopal:stay-inn": {
   "checked": 1798333614,
   "lat": null,
@@ -2653,6 +2886,13 @@
   "lat": null,
   "v": 2
  },
+ "bhopal:toneop-eats": {
+  "approx": "10 No.",
+  "checked": 1798359944,
+  "lat": 23.2267976,
+  "lon": 77.4322568,
+  "v": 2
+ },
  "bhopal:top-n-town": {
   "checked": 1798333614,
   "lat": 23.2180108,
@@ -2666,8 +2906,18 @@
   "lat": null,
   "v": 2
  },
+ "bhopal:under-the-jamun-tree": {
+  "checked": 1798359944,
+  "lat": null,
+  "v": 2
+ },
  "bhopal:veera-di-hatti": {
   "checked": 1798333614,
+  "lat": null,
+  "v": 2
+ },
+ "bhopal:veerji-malai-chaap-wale": {
+  "checked": 1798359944,
   "lat": null,
   "v": 2
  },
@@ -2677,6 +2927,18 @@
   "lon": 77.4017762,
   "osm_name": "OYO Hotel Vishnu Villas",
   "osm_url": "https://www.openstreetmap.org/node/6128501142",
+  "v": 2
+ },
+ "bhopal:vrindavan": {
+  "approx": "Hoshangabad Road",
+  "checked": 1798359944,
+  "lat": 23.1876646,
+  "lon": 77.4529413,
+  "v": 2
+ },
+ "bhopal:white-barn-cafe": {
+  "checked": 1798359944,
+  "lat": null,
   "v": 2
  },
  "bhopal:wind-and-waves": {

@@ -1,16 +1,40 @@
 {
  "places": {
+  "10-downing-street": {
+   "name": "10 Downing Street"
+  },
+  "10-no-market": {
+   "name": "10 No Market"
+  },
+  "6-no-hawkers-market": {
+   "name": "6 No Hawkers Market"
+  },
+  "aamchi-khaugali": {
+   "name": "Aamchi Khaugali"
+  },
   "abh": {
    "name": "ABH"
   },
+  "adarsh": {
+   "name": "Adarsh"
+  },
   "aditi-sweets": {
    "name": "Aditi Sweets"
+  },
+  "afghan-hotels": {
+   "name": "Afghan Hotels"
   },
   "agra-chaat-bhandar": {
    "name": "agra chaat bhandar"
   },
   "agrawal-poori-bhandar": {
    "name": "Agrawal Poori Bhandar"
+  },
+  "al-amaan": {
+   "name": "Al-Amaan"
+  },
+  "al-beik": {
+   "name": "Al Beik"
   },
   "amado": {
    "name": "Amado"
@@ -27,8 +51,17 @@
   "angaara": {
    "name": "Angaara"
   },
+  "annapurna-restaurant": {
+   "name": "Annapurna Restaurant"
+  },
+  "annys-bistro": {
+   "name": "Anny's Bistro"
+  },
   "ashoka-lake-view": {
    "name": "ashoka lake view"
+  },
+  "ba-dastoor": {
+   "name": "Ba-Dastoor"
   },
   "bajrang-sweets": {
    "name": "Bajrang Sweets"
@@ -36,17 +69,41 @@
   "bake-n-shake": {
    "name": "Bake N Shake"
   },
+  "balaji-dhaba": {
+   "name": "Balaji Dhaba"
+  },
   "balaji-seven-flavoured": {
    "name": "Balaji seven flavoured"
+  },
+  "baljeet-kulcha": {
+   "name": "Baljeet Kulcha"
   },
   "banne-khaa-k-breadpakode": {
    "name": "Banne Khaa k Breadpakode"
   },
+  "bansal-restaurants": {
+   "name": "Bansal Restaurants"
+  },
   "bapu-ki-kutia": {
    "name": "Bapu Ki Kutia"
   },
+  "barbeque-nation": {
+   "name": "Barbeque Nation"
+  },
+  "barisha": {
+   "name": "Barisha"
+  },
+  "barista": {
+   "name": "Barista"
+  },
   "baskin-robbins": {
    "name": "Baskin Robbins"
+  },
+  "behrouz-biryani": {
+   "name": "Behrouz Biryani"
+  },
+  "bella-vita": {
+   "name": "Bella Vita"
   },
   "berchha": {
    "name": "berchha"
@@ -57,11 +114,29 @@
   "bhooka-bengali": {
    "name": "Bhooka Bengali"
   },
+  "bhopal-baking-company": {
+   "name": "Bhopal Baking Company"
+  },
+  "bhopal-canteen": {
+   "name": "Bhopal Canteen"
+  },
   "biggies-burger": {
    "name": "biggies burger"
   },
+  "bismil-ki-nihari": {
+   "name": "Bismil Ki Nihari"
+  },
   "bliss-residency": {
    "name": "Bliss Residency"
+  },
+  "blu-sapphire": {
+   "name": "Blu Sapphire"
+  },
+  "boat-club": {
+   "name": "Boat Club"
+  },
+  "bombay-biryani": {
+   "name": "Bombay Biryani"
   },
   "boscos": {
    "name": "BosCos"
@@ -72,8 +147,14 @@
   "burger-headquarters": {
    "name": "burger headquarters"
   },
+  "burger-king": {
+   "name": "Burger King"
+  },
   "cafe-culture": {
    "name": "cafe culture"
+  },
+  "cafe-gauraiya": {
+   "name": "Cafe Gauraiya"
   },
   "cafe-lpk": {
    "name": "Cafe LPK"
@@ -90,6 +171,9 @@
   "cedar": {
    "name": "Cedar"
   },
+  "chaap-shop": {
+   "name": "Chaap Shop"
+  },
   "chacha-bhatija": {
    "name": "Chacha bhatija"
   },
@@ -102,14 +186,29 @@
   "chaska-momos": {
    "name": "Chaska momos"
   },
+  "chat-kulture": {
+   "name": "Chat Kulture"
+  },
   "chatar-patar": {
    "name": "Chatar patar"
+  },
+  "cherry-on-top": {
+   "name": "Cherry on Top"
   },
   "chicken-kukuduku": {
    "name": "Chicken Kukuduku"
   },
+  "chopstix-co": {
+   "name": "Chopstix.co"
+  },
+  "coffee-century": {
+   "name": "Coffee Century"
+  },
   "coffeea": {
    "name": "Coffeea"
+  },
+  "cold-brew-station": {
+   "name": "Cold Brew Station"
   },
   "cook-dooh-koo": {
    "name": "Cook dooh koo"
@@ -117,8 +216,23 @@
   "countryside-meadows": {
    "name": "Countryside Meadows"
   },
+  "courtyard": {
+   "name": "Courtyard"
+  },
+  "d-mart": {
+   "name": "D-Mart"
+  },
+  "daawat-24-7": {
+   "name": "Daawat 24*7"
+  },
+  "dastarkhan": {
+   "name": "Dastarkhan"
+  },
   "day-2-day": {
    "name": "Day 2 Day"
+  },
+  "delhi-6": {
+   "name": "Delhi 6"
   },
   "dev-panipuri": {
    "name": "Dev panipuri"
@@ -129,17 +243,38 @@
   "dilli-bite-co": {
    "name": "dilli bite co."
   },
+  "divik-aparthotel": {
+   "name": "Divik Aparthotel"
+  },
+  "dominos": {
+   "name": "Domino's"
+  },
+  "drawing-room": {
+   "name": "Drawing Room"
+  },
   "e-square": {
    "name": "e square"
   },
   "eats": {
    "name": "Eats"
   },
+  "exotic-palate": {
+   "name": "Exotic Palate"
+  },
+  "fantasy-bakery": {
+   "name": "Fantasy Bakery"
+  },
   "farzi": {
    "name": "Farzi"
   },
+  "fern-residency": {
+   "name": "Fern Residency"
+  },
   "flavoured-panipuri": {
    "name": "flavoured panipuri"
+  },
+  "fomoz": {
+   "name": "Fomo'z"
   },
   "freesia": {
    "name": "Freesia"
@@ -156,6 +291,18 @@
   "gaggar": {
    "name": "Gaggar"
   },
+  "ganesham": {
+   "name": "Ganesham"
+  },
+  "giant-panda": {
+   "name": "Giant Panda"
+  },
+  "giovanni": {
+   "name": "Giovanni"
+  },
+  "godavari-restaurant": {
+   "name": "Godavari Restaurant"
+  },
   "golden-tree": {
    "name": "Golden Tree"
   },
@@ -165,8 +312,17 @@
   "green-house-bistro": {
    "name": "Green House Bistro"
   },
+  "ground-baking-and-co": {
+   "name": "Ground Baking and Co."
+  },
+  "gul-lollipop": {
+   "name": "Gul Lollipop"
+  },
   "gupta-burger": {
    "name": "gupta burger"
+  },
+  "gwalior-gajak-and-sweets": {
+   "name": "Gwalior Gajak and Sweets"
   },
   "gyani-de-chole-bhature": {
    "name": "Gyani de Chole Bhature"
@@ -180,14 +336,26 @@
   "hakeem": {
    "name": "Hakeem"
   },
+  "hakka-noodles-and-coffee": {
+   "name": "Hakka Noodles and Coffee"
+  },
   "handcrafted": {
    "name": "Handcrafted"
   },
   "hariom-sweets": {
    "name": "Hariom sweets"
   },
+  "high-spirits": {
+   "name": "High Spirits"
+  },
+  "honeys-kitchen": {
+   "name": "Honey's Kitchen"
+  },
   "hotel-meghdoot": {
    "name": "Hotel meghdoot"
+  },
+  "house-of-delici": {
+   "name": "House of Delici"
   },
   "ich": {
    "name": "ich"
@@ -201,11 +369,23 @@
   "indorie-chaap": {
    "name": "indorie chaap"
   },
+  "infinity": {
+   "name": "Infinity"
+  },
+  "itanori": {
+   "name": "Itanori"
+  },
   "ith": {
    "name": "ITH"
   },
+  "ivory": {
+   "name": "Ivory"
+  },
   "jaffa": {
    "name": "Jaffa"
+  },
+  "jain": {
+   "name": "Jain"
   },
   "jain-rajhans-thali": {
    "name": "Jain Rajhans Thali"
@@ -225,23 +405,53 @@
   "jivana-wellness-retreat": {
    "name": "Jivana wellness retreat"
   },
+  "jumboking": {
+   "name": "Jumboking"
+  },
   "junipere-and-moss": {
    "name": "junipere and moss"
   },
   "kababiya": {
    "name": "Kababiya"
   },
+  "kalindi-hotel": {
+   "name": "Kalindi Hotel"
+  },
+  "kareems": {
+   "name": "Kareem's"
+  },
   "kd-one": {
    "name": "KD One"
+  },
+  "kebabsville": {
+   "name": "Kebabsville"
+  },
+  "kfc": {
+   "name": "KFC"
+  },
+  "khalifa": {
+   "name": "Khalifa"
   },
   "khan-sahab": {
    "name": "Khan Sahab"
   },
+  "kloud-by-khaasiyat": {
+   "name": "Kloud by Khaasiyat"
+  },
+  "krishna-dhaba": {
+   "name": "Krishna Dhaba"
+  },
   "kuber-dairy": {
    "name": "kuber dairy"
   },
+  "kundan-namkeen-centre": {
+   "name": "Kundan Namkeen Centre"
+  },
   "kundan-pani-puri": {
    "name": "Kundan pani puri"
+  },
+  "kyusine-kulture": {
+   "name": "Kyusine Kulture"
   },
   "la-kuchina": {
    "name": "La Kuchina"
@@ -255,8 +465,14 @@
   "lapinoz": {
    "name": "Lapinoz"
   },
+  "latitude": {
+   "name": "Latitude"
+  },
   "lazeez-hakeem": {
    "name": "Lazeez Hakeem"
+  },
+  "lehar-fast-food": {
+   "name": "Lehar Fast Food"
   },
   "lemon-tree": {
    "name": "Lemon Tree"
@@ -264,8 +480,14 @@
   "little-italy": {
    "name": "little Italy"
   },
+  "ma-se-momos": {
+   "name": "Ma Se Momos"
+  },
   "madras": {
    "name": "Madras"
+  },
+  "magnum": {
+   "name": "Magnum"
   },
   "mahesh": {
    "name": "Mahesh"
@@ -273,20 +495,47 @@
   "malleswaram": {
    "name": "Malleswaram"
   },
+  "malyali-cafe": {
+   "name": "Malyali Cafe"
+  },
   "mama-fruit-juice": {
    "name": "Mama Fruit Juice"
+  },
+  "mama-ji-jalebi": {
+   "name": "Mama Ji Jalebi"
   },
   "mama-juice": {
    "name": "mama juice"
   },
+  "mamaji-jalebi-wale": {
+   "name": "Mamaji Jalebi Wale"
+  },
   "manohar": {
    "name": "Manohar"
+  },
+  "mantar": {
+   "name": "Mantar"
+  },
+  "marble-arch": {
+   "name": "Marble Arch"
   },
   "marriott": {
    "name": "Marriott"
   },
+  "mcdonalds": {
+   "name": "McDonald's"
+  },
   "meenu": {
    "name": "Meenu"
+  },
+  "meenus-dosa": {
+   "name": "meenu's dosa"
+  },
+  "meepleton": {
+   "name": "Meepleton"
+  },
+  "mezbaan": {
+   "name": "Mezbaan"
   },
   "milan": {
    "name": "milan"
@@ -309,14 +558,26 @@
   "mitron-cafe": {
    "name": "Mitron Cafe"
   },
+  "molecule": {
+   "name": "Molecule"
+  },
   "momos-and-more": {
    "name": "Momos and More"
   },
   "momos-club": {
    "name": "Momos Club"
   },
+  "mr-singh-chaap": {
+   "name": "Mr. Singh Chaap"
+  },
   "mrs-pears": {
    "name": "Mrs Pears"
+  },
+  "nadra": {
+   "name": "Nadra"
+  },
+  "nafees": {
+   "name": "Nafees"
   },
   "naturals": {
    "name": "Naturals"
@@ -345,14 +606,47 @@
   "oliver": {
    "name": "Oliver"
   },
+  "one-bite": {
+   "name": "One Bite"
+  },
+  "ott": {
+   "name": "OTT"
+  },
+  "pa-se-paratha": {
+   "name": "Pa se Paratha"
+  },
   "pavitam": {
    "name": "pavitam"
   },
   "picknik-restaurant": {
    "name": "picknik restaurant"
   },
+  "pin-and-pan": {
+   "name": "Pin and Pan"
+  },
+  "pind-baluch": {
+   "name": "Pind Baluch"
+  },
+  "pirates-of-grill": {
+   "name": "Pirates of Grill"
+  },
+  "pishori": {
+   "name": "Pishori"
+  },
+  "pizza-hut": {
+   "name": "Pizza Hut"
+  },
+  "pizza-peddlers": {
+   "name": "Pizza Peddlers"
+  },
   "pizzeria": {
    "name": "Pizzeria"
+  },
+  "poppin-deli": {
+   "name": "Poppin Deli"
+  },
+  "poppins": {
+   "name": "Poppins"
   },
   "prasadam": {
    "name": "prasadam"
@@ -393,6 +687,12 @@
   "raju": {
    "name": "Raju"
   },
+  "raju-tea-point": {
+   "name": "Raju Tea Point"
+  },
+  "rangla-punjab": {
+   "name": "Rangla Punjab"
+  },
   "ranjeet": {
    "name": "Ranjeet"
   },
@@ -414,14 +714,26 @@
   "retreat": {
    "name": "Retreat"
   },
+  "rice-bowl": {
+   "name": "Rice Bowl"
+  },
+  "rits": {
+   "name": "Rits"
+  },
   "rudragiri-fast-food": {
    "name": "Rudragiri fast food"
+  },
+  "saatvik-restaurant": {
+   "name": "Saatvik Restaurant"
   },
   "sagar-gaire": {
    "name": "Sagar Gaire"
   },
   "sagar-gere": {
    "name": "Sagar Gere"
+  },
+  "sakshi-dhaba": {
+   "name": "Sakshi Dhaba"
   },
   "sankalp": {
    "name": "sankalp"
@@ -432,14 +744,29 @@
   "sardarji-amritsari-chole": {
    "name": "Sardarji Amritsari Chole"
   },
+  "saucy-momos": {
+   "name": "Saucy Momos"
+  },
+  "seoul-sip": {
+   "name": "Seoul Sip"
+  },
   "seven-flavored-panipuri": {
    "name": "Seven flavored panipuri"
   },
   "shahi-durbar": {
    "name": "Shahi Durbar"
   },
+  "shakti-dosa": {
+   "name": "Shakti Dosa"
+  },
+  "shambala": {
+   "name": "Shambala"
+  },
   "sharma": {
    "name": "Sharma"
+  },
+  "sharma-dosa": {
+   "name": "Sharma Dosa"
   },
   "sharma-vishnu": {
    "name": "Sharma Vishnu"
@@ -447,14 +774,32 @@
   "shawarma-king": {
    "name": "Shawarma King"
   },
+  "sherwoods": {
+   "name": "Sherwoods"
+  },
+  "shikha-hotel": {
+   "name": "Shikha Hotel"
+  },
+  "shivshakti-cart": {
+   "name": "Shivshakti Cart"
+  },
   "shop-in-new-market": {
    "name": "shop in new market"
   },
   "shri-krishna-dairy": {
    "name": "shri krishna dairy"
   },
+  "siddhaant-restaurant": {
+   "name": "Siddhaant Restaurant"
+  },
+  "skyhouse": {
+   "name": "Skyhouse"
+  },
   "smack": {
    "name": "smack..."
+  },
+  "spice-ring": {
+   "name": "Spice Ring"
   },
   "sreenaths": {
    "name": "Sreenath's"
@@ -465,8 +810,20 @@
   "street-five": {
    "name": "Street Five"
   },
+  "suchitam": {
+   "name": "Suchitam"
+  },
   "sukoon-prestige-palace": {
    "name": "sukoon prestige palace"
+  },
+  "surves": {
+   "name": "Surve's"
+  },
+  "swadika": {
+   "name": "Swadika"
+  },
+  "tabachii-cafe": {
+   "name": "Tabachii Cafe"
   },
   "tahura": {
    "name": "Tahura"
@@ -492,11 +849,29 @@
   "thapa-momos": {
    "name": "Thapa Momos"
   },
+  "the-belgian-waffle-co": {
+   "name": "The Belgian Waffle Co."
+  },
+  "the-bikaner-sweets": {
+   "name": "The Bikaner Sweets"
+  },
+  "the-evening-post": {
+   "name": "The Evening Post"
+  },
+  "the-ice-cream-factory": {
+   "name": "The Ice Cream Factory"
+  },
   "the-leaf-cafe": {
    "name": "The leaf cafe"
   },
+  "the-mallus": {
+   "name": "The Mallu's"
+  },
   "the-momo": {
    "name": "The Momo"
+  },
+  "the-pizza-slice": {
+   "name": "The Pizza Slice"
   },
   "the-roast-factory": {
    "name": "the roast factory"
@@ -507,8 +882,14 @@
   "the-ten": {
    "name": "The Ten"
   },
+  "the-varnam-cafe": {
+   "name": "The Varnam Cafe"
+  },
   "the-vine": {
    "name": "the vine"
+  },
+  "theobroma": {
+   "name": "Theobroma"
   },
   "tilakram": {
    "name": "tilakram"
@@ -519,6 +900,9 @@
   "top-n-town": {
    "name": "Top-N-Town"
   },
+  "turquoise": {
+   "name": "Turquoise"
+  },
   "tuscany": {
    "name": "Tuscany"
   },
@@ -528,11 +912,32 @@
   "under-the-jamun-tree": {
    "name": "Under the Jamun Tree"
   },
+  "urban-pangat": {
+   "name": "Urban Pangat"
+  },
+  "urban-truffles": {
+   "name": "Urban Truffles"
+  },
+  "ustaads": {
+   "name": "Ustaad's"
+  },
+  "vaari": {
+   "name": "Vaari"
+  },
+  "vada-pao-pit": {
+   "name": "Vada Pao Pit"
+  },
   "vdh": {
    "name": "VDH"
   },
   "veera-di-hatti": {
    "name": "veera di hatti"
+  },
+  "veerji-malai-chaap-wale": {
+   "name": "Veerji Malai Chaap Wale"
+  },
+  "veg-protein-chaap-corner": {
+   "name": "Veg Protein Chaap Corner"
   },
   "vishnu": {
    "name": "vishnu"
@@ -555,21 +960,59 @@
   "winds-and-wave": {
    "name": "Winds and wave"
   },
+  "zaiqa": {
+   "name": "Zaiqa"
+  },
   "zakishka": {
    "name": "Zakishka"
   },
   "zam-zam": {
    "name": "Zam Zam"
+  },
+  "zoku": {
+   "name": "Zoku"
   }
  },
  "raw": {
+  "10 downing street": {
+   "branch": "",
+   "place": "10-downing-street"
+  },
+  "10 no market": {
+   "branch": "10 no.",
+   "place": "10-no-market"
+  },
+  "6 no hawkers market": {
+   "branch": "6 no.",
+   "place": "6-no-hawkers-market"
+  },
+  "6 no hawkers street": {
+   "branch": "6 No.",
+   "place": "6-no-hawkers-market"
+  },
+  "6no hawkers": {
+   "branch": "",
+   "place": "6-no-hawkers-market"
+  },
+  "aamchi khaugali": {
+   "branch": "",
+   "place": "aamchi-khaugali"
+  },
   "abh": {
    "branch": "",
    "place": "abh"
   },
+  "adarsh": {
+   "branch": "new market",
+   "place": "adarsh"
+  },
   "aditi sweets": {
    "branch": "",
    "place": "aditi-sweets"
+  },
+  "afghan hotels": {
+   "branch": "",
+   "place": "afghan-hotels"
   },
   "agra chaat bhandar": {
    "branch": "",
@@ -579,12 +1022,32 @@
    "branch": "",
    "place": "agrawal-poori-bhandar"
   },
+  "al amaan": {
+   "branch": "",
+   "place": "al-amaan"
+  },
+  "al beik": {
+   "branch": "",
+   "place": "al-beik"
+  },
+  "alamaan": {
+   "branch": "",
+   "place": "al-amaan"
+  },
   "amado": {
    "branch": "",
    "place": "amado"
   },
   "amer": {
    "branch": "",
+   "place": "amer"
+  },
+  "amer bakery": {
+   "branch": "",
+   "place": "amer"
+  },
+  "amer bakery hut": {
+   "branch": "Bittan market, Idgah",
    "place": "amer"
   },
   "amritsari bhatti": {
@@ -603,33 +1066,129 @@
    "branch": "",
    "place": "angaara"
   },
+  "annapurna restaurant": {
+   "branch": "",
+   "place": "annapurna-restaurant"
+  },
+  "annys bistro": {
+   "branch": "",
+   "place": "annys-bistro"
+  },
   "ashoka lake view": {
    "branch": "",
    "place": "ashoka-lake-view"
+  },
+  "ayodhya branch": {
+   "branch": "",
+   "place": null
+  },
+  "ba dastoor": {
+   "branch": "",
+   "place": "ba-dastoor"
+  },
+  "ba dastoors": {
+   "branch": "",
+   "place": "ba-dastoor"
+  },
+  "ba dastur": {
+   "branch": "",
+   "place": "ba-dastoor"
+  },
+  "badastoor": {
+   "branch": "",
+   "place": "ba-dastoor"
+  },
+  "badastur": {
+   "branch": "Bharat talkies",
+   "place": "ba-dastoor"
   },
   "bajrang sweets": {
    "branch": "",
    "place": "bajrang-sweets"
   },
+  "bake and shake": {
+   "branch": "",
+   "place": "bake-n-shake"
+  },
   "bake n shake": {
    "branch": "",
    "place": "bake-n-shake"
+  },
+  "balaji dhaba": {
+   "branch": "bhopal indore Highway",
+   "place": "balaji-dhaba"
   },
   "balaji seven flavoured": {
    "branch": "",
    "place": "balaji-seven-flavoured"
   },
+  "baljeet amritsari kulche": {
+   "branch": "",
+   "place": "baljeet-kulcha"
+  },
+  "baljeet kulcha": {
+   "branch": "Bawadiya Kalan",
+   "place": "baljeet-kulcha"
+  },
+  "baljeet kulche chole king": {
+   "branch": "bawadiyan kalan",
+   "place": "baljeet-kulcha"
+  },
   "banne khaa k breadpakode": {
    "branch": "",
    "place": "banne-khaa-k-breadpakode"
+  },
+  "banne khan": {
+   "branch": "",
+   "place": "banne-khaa-k-breadpakode"
+  },
+  "bansal plaza": {
+   "branch": "",
+   "place": null
+  },
+  "bansal restaurants": {
+   "branch": "",
+   "place": "bansal-restaurants"
   },
   "bapu ki kutia": {
    "branch": "",
    "place": "bapu-ki-kutia"
   },
+  "bapu ki kutiya": {
+   "branch": "jawahar chowk",
+   "place": "bapu-ki-kutia"
+  },
+  "barebeque nation": {
+   "branch": "Virasa",
+   "place": "barbeque-nation"
+  },
+  "barisha": {
+   "branch": "Bittan market",
+   "place": "barisha"
+  },
+  "barista": {
+   "branch": "Bittan market",
+   "place": "barista"
+  },
   "baskin robbins": {
    "branch": "",
    "place": "baskin-robbins"
+  },
+  "behrouz biryani": {
+   "branch": "",
+   "place": "behrouz-biryani"
+  },
+  "belgian waffle": {
+   "branch": "",
+   "place": "the-belgian-waffle-co"
+  },
+  "bella vita": {
+   "branch": "",
+   "place": "bella-vita"
+  },
+  "bella vita pizzeria": {
+   "branch": "Gulmohar Colony",
+   "place": "bella-vita"
   },
   "berchha": {
    "branch": "",
@@ -643,6 +1202,10 @@
    "branch": "",
    "place": "berry-n-bliss"
   },
+  "bhel": {
+   "branch": "",
+   "place": null
+  },
   "bhooka bangali": {
    "branch": "",
    "place": "bhooka-bengali"
@@ -651,13 +1214,41 @@
    "branch": "",
    "place": "bhooka-bengali"
   },
+  "bhopal baking company": {
+   "branch": "",
+   "place": "bhopal-baking-company"
+  },
+  "bhopal canteen": {
+   "branch": "",
+   "place": "bhopal-canteen"
+  },
   "biggies burger": {
    "branch": "",
    "place": "biggies-burger"
   },
+  "bismil ki nihari": {
+   "branch": "",
+   "place": "bismil-ki-nihari"
+  },
+  "bittan market": {
+   "branch": "",
+   "place": null
+  },
   "bliss residency": {
    "branch": "",
    "place": "bliss-residency"
+  },
+  "blu sapphire": {
+   "branch": "",
+   "place": "blu-sapphire"
+  },
+  "boat club": {
+   "branch": "",
+   "place": "boat-club"
+  },
+  "bombay biryani": {
+   "branch": "",
+   "place": "bombay-biryani"
   },
   "boscos": {
    "branch": "",
@@ -671,6 +1262,10 @@
    "branch": "",
    "place": "burger-headquarters"
   },
+  "burger king": {
+   "branch": "",
+   "place": "burger-king"
+  },
   "cafe amado": {
    "branch": "",
    "place": "amado"
@@ -679,12 +1274,28 @@
    "branch": "",
    "place": "cafe-culture"
   },
+  "cafe culture house": {
+   "branch": "",
+   "place": "cafe-culture"
+  },
+  "cafe gauraiya": {
+   "branch": "Bhabdada road",
+   "place": "cafe-gauraiya"
+  },
   "cafe lpk": {
    "branch": "",
    "place": "cafe-lpk"
   },
+  "cafe sambhar": {
+   "branch": "VIP Road",
+   "place": "the-sambhar-cafe"
+  },
   "cafechino": {
    "branch": "",
+   "place": "cafechino"
+  },
+  "cafechino jehan numa": {
+   "branch": "jehan numa",
    "place": "cafechino"
   },
   "campion aunty samosas": {
@@ -698,6 +1309,10 @@
   "cedar": {
    "branch": "",
    "place": "cedar"
+  },
+  "chaap shop": {
+   "branch": "champion school",
+   "place": "chaap-shop"
   },
   "chacha bhatija": {
    "branch": "",
@@ -719,33 +1334,97 @@
    "branch": "",
    "place": "chaska-momos"
   },
+  "chat kulture": {
+   "branch": "11 No Stop",
+   "place": "chat-kulture"
+  },
   "chatar patar": {
    "branch": "",
    "place": "chatar-patar"
+  },
+  "cherry on top": {
+   "branch": "",
+   "place": "cherry-on-top"
   },
   "chicken kukuduku": {
    "branch": "",
    "place": "chicken-kukuduku"
   },
+  "chopstix co": {
+   "branch": "",
+   "place": "chopstix-co"
+  },
   "city wala sharma chaat": {
    "branch": "City Wala Chaat",
    "place": "sharma"
+  },
+  "coffee century": {
+   "branch": "",
+   "place": "coffee-century"
+  },
+  "coffee house": {
+   "branch": "GPO",
+   "place": "indian-coffee-house"
   },
   "coffeea": {
    "branch": "",
    "place": "coffeea"
   },
+  "cold brew station": {
+   "branch": "",
+   "place": "cold-brew-station"
+  },
   "cook dooh koo": {
    "branch": "",
    "place": "cook-dooh-koo"
+  },
+  "country side meadows": {
+   "branch": "",
+   "place": "countryside-meadows"
   },
   "countryside meadows": {
    "branch": "",
    "place": "countryside-meadows"
   },
+  "courtyard": {
+   "branch": "",
+   "place": "courtyard"
+  },
+  "da pizzeria": {
+   "branch": "Bittan market",
+   "place": "pizzeria"
+  },
+  "daawat 24 7": {
+   "branch": "",
+   "place": "daawat-24-7"
+  },
+  "dastarekhaan": {
+   "branch": "",
+   "place": "dastarkhan"
+  },
+  "dawat": {
+   "branch": "parwalia",
+   "place": "daawat-24-7"
+  },
   "day 2 day": {
    "branch": "",
    "place": "day-2-day"
+  },
+  "db mall": {
+   "branch": "",
+   "place": null
+  },
+  "delhi 6": {
+   "branch": "Lalghati Square",
+   "place": "delhi-6"
+  },
+  "delhi ye punjabi chole bhature": {
+   "branch": "new market",
+   "place": "delhi-6"
+  },
+  "dev adhikari ke yaha": {
+   "branch": "nehru nagar",
+   "place": "dev-panipuri"
   },
   "dev panipuri": {
    "branch": "",
@@ -759,6 +1438,18 @@
    "branch": "",
    "place": "dilli-bite-co"
   },
+  "divik aparthotel": {
+   "branch": "",
+   "place": "divik-aparthotel"
+  },
+  "dominos": {
+   "branch": "",
+   "place": "dominos"
+  },
+  "drawing room": {
+   "branch": "gulmohar",
+   "place": "drawing-room"
+  },
   "e square": {
    "branch": "",
    "place": "e-square"
@@ -767,13 +1458,33 @@
    "branch": "",
    "place": "eats"
   },
+  "exotic palate": {
+   "branch": "",
+   "place": "exotic-palate"
+  },
+  "fantasy bakery": {
+   "branch": "",
+   "place": "fantasy-bakery"
+  },
   "farzi": {
    "branch": "",
    "place": "farzi"
   },
+  "farzi cafe": {
+   "branch": "BansalOne",
+   "place": "farzi"
+  },
+  "fern residency": {
+   "branch": "",
+   "place": "fern-residency"
+  },
   "flavoured panipuri": {
    "branch": "",
    "place": "flavoured-panipuri"
+  },
+  "fomoz": {
+   "branch": "aura mall",
+   "place": "fomoz"
   },
   "freesia": {
    "branch": "",
@@ -791,6 +1502,10 @@
    "branch": "Sweets",
    "place": "gaagar"
   },
+  "gagaar": {
+   "branch": "",
+   "place": "gaagar"
+  },
   "gagar": {
    "branch": "",
    "place": "gagar"
@@ -798,6 +1513,34 @@
   "gaggar": {
    "branch": "",
    "place": "gaggar"
+  },
+  "gaire": {
+   "branch": "",
+   "place": "sagar-gaire"
+  },
+  "ganesham": {
+   "branch": "",
+   "place": "ganesham"
+  },
+  "giant panda": {
+   "branch": "",
+   "place": "giant-panda"
+  },
+  "giovanni": {
+   "branch": "",
+   "place": "giovanni"
+  },
+  "godavari": {
+   "branch": "",
+   "place": "godavari-restaurant"
+  },
+  "godavari restaurant": {
+   "branch": "",
+   "place": "godavari-restaurant"
+  },
+  "godavari south indian": {
+   "branch": "bagh mughaliya",
+   "place": "godavari-restaurant"
   },
   "golden tree": {
    "branch": "",
@@ -815,6 +1558,18 @@
    "branch": "",
    "place": "green-house-bistro"
   },
+  "ground baking and co": {
+   "branch": "",
+   "place": "ground-baking-and-co"
+  },
+  "gul lollipop": {
+   "branch": "shahpura",
+   "place": "gul-lollipop"
+  },
+  "gul lollipop corner": {
+   "branch": "shahpura",
+   "place": "gul-lollipop"
+  },
   "gupta burger": {
    "branch": "",
    "place": "gupta-burger"
@@ -822,6 +1577,10 @@
   "gupta burger corner": {
    "branch": "",
    "place": "gupta-burger"
+  },
+  "gwalior gajak and sweets": {
+   "branch": "New Market",
+   "place": "gwalior-gajak-and-sweets"
   },
   "gyani de chole bhature": {
    "branch": "",
@@ -847,17 +1606,49 @@
    "branch": "",
    "place": "hakeem"
   },
+  "hakka noodles and coffee": {
+   "branch": "",
+   "place": "hakka-noodles-and-coffee"
+  },
   "handcrafted": {
    "branch": "",
+   "place": "handcrafted"
+  },
+  "handcrafted cafe": {
+   "branch": "",
+   "place": "handcrafted"
+  },
+  "handcrafted reserv": {
+   "branch": "Resrv",
    "place": "handcrafted"
   },
   "hariom sweets": {
    "branch": "",
    "place": "hariom-sweets"
   },
+  "high spirits": {
+   "branch": "Lakeview",
+   "place": "high-spirits"
+  },
+  "honeys kitchen": {
+   "branch": "JP Hospital vicinity",
+   "place": "honeys-kitchen"
+  },
+  "hotel marriott": {
+   "branch": "",
+   "place": "marriott"
+  },
   "hotel meghdoot": {
    "branch": "",
    "place": "hotel-meghdoot"
+  },
+  "hotel ranjeet": {
+   "branch": "lake view",
+   "place": "ranjeet"
+  },
+  "house of delici": {
+   "branch": "",
+   "place": "house-of-delici"
   },
   "ich": {
    "branch": "",
@@ -865,6 +1656,10 @@
   },
   "idli & more": {
    "branch": "",
+   "place": "idli-&-more"
+  },
+  "idli & more dosa": {
+   "branch": "Chunabhatti",
    "place": "idli-&-more"
   },
   "idli and more": {
@@ -875,13 +1670,33 @@
    "branch": "",
    "place": "indian-coffee-house"
   },
+  "indian tea house": {
+   "branch": "",
+   "place": "indian-coffee-house"
+  },
   "indorie chaap": {
    "branch": "",
    "place": "indorie-chaap"
   },
+  "infinity": {
+   "branch": "",
+   "place": "infinity"
+  },
+  "itanori": {
+   "branch": "",
+   "place": "itanori"
+  },
   "ith": {
    "branch": "",
    "place": "ith"
+  },
+  "ivorry": {
+   "branch": "Bansal One",
+   "place": "ivory"
+  },
+  "ivory": {
+   "branch": "",
+   "place": "ivory"
   },
   "jaffa": {
    "branch": "",
@@ -890,6 +1705,22 @@
   "jaffa shawarma": {
    "branch": "Shawarma",
    "place": "jaffa"
+  },
+  "jahan numa retreat": {
+   "branch": "",
+   "place": "jhenuma-retreat"
+  },
+  "jahanuma": {
+   "branch": "",
+   "place": "jehan-numa"
+  },
+  "jain": {
+   "branch": "",
+   "place": "jain"
+  },
+  "jain nashta": {
+   "branch": "mp ngr",
+   "place": "jain"
   },
   "jain rajhans thali": {
    "branch": "",
@@ -905,6 +1736,10 @@
   },
   "jehan numa palace": {
    "branch": "Palace",
+   "place": "jehan-numa"
+  },
+  "jehan numah": {
+   "branch": "",
    "place": "jehan-numa"
   },
   "jehanuma": {
@@ -927,33 +1762,117 @@
    "branch": "",
    "place": "jivana-wellness-retreat"
   },
+  "juhnunee": {
+   "branch": "",
+   "place": "jehan-numa"
+  },
+  "jumboking": {
+   "branch": "",
+   "place": "jumboking"
+  },
+  "juniper": {
+   "branch": "",
+   "place": "junipere-and-moss"
+  },
+  "juniper and moss": {
+   "branch": "",
+   "place": "junipere-and-moss"
+  },
   "junipere and moss": {
    "branch": "",
    "place": "junipere-and-moss"
+  },
+  "kabaabiya": {
+   "branch": "",
+   "place": "kababiya"
   },
   "kababiya": {
    "branch": "",
    "place": "kababiya"
   },
+  "kalindi hotel": {
+   "branch": "",
+   "place": "kalindi-hotel"
+  },
+  "kamla park jaffa": {
+   "branch": "kamla park",
+   "place": "jaffa"
+  },
+  "kareems": {
+   "branch": "",
+   "place": "kareems"
+  },
   "kd one": {
    "branch": "",
    "place": "kd-one"
+  },
+  "kebabsville": {
+   "branch": "",
+   "place": "kebabsville"
+  },
+  "kfc": {
+   "branch": "",
+   "place": "kfc"
+  },
+  "khalifa": {
+   "branch": "",
+   "place": "khalifa"
   },
   "khan sahab": {
    "branch": "",
    "place": "khan-sahab"
   },
+  "khansahab": {
+   "branch": "",
+   "place": "khan-sahab"
+  },
+  "kloud by khaasiyat": {
+   "branch": "trilanga",
+   "place": "kloud-by-khaasiyat"
+  },
+  "kolar": {
+   "branch": "",
+   "place": null
+  },
+  "kolar d mart": {
+   "branch": "Kolar",
+   "place": "d-mart"
+  },
+  "krishna dairy": {
+   "branch": "6no",
+   "place": "shri-krishna-dairy"
+  },
+  "krishna dhaba": {
+   "branch": "bhopal indore Highway",
+   "place": "krishna-dhaba"
+  },
   "kuber dairy": {
    "branch": "",
    "place": "kuber-dairy"
+  },
+  "kuch bhi": {
+   "branch": "",
+   "place": null
+  },
+  "kundan namkeen centre": {
+   "branch": "",
+   "place": "kundan-namkeen-centre"
   },
   "kundan pani puri": {
    "branch": "",
    "place": "kundan-pani-puri"
   },
+  "kyusine kulture": {
+   "branch": "",
+   "place": "kyusine-kulture"
+  },
   "la kuchina": {
    "branch": "",
    "place": "la-kuchina"
+  },
+  "la pinoz": {
+   "branch": "hoshangabad road",
+   "place": "lapinoz"
   },
   "lakeview ccd": {
    "branch": "Lakeview",
@@ -971,6 +1890,10 @@
    "branch": "",
    "place": "lapinoz"
   },
+  "latitude": {
+   "branch": "",
+   "place": "latitude"
+  },
   "lazeeez hakeem": {
    "branch": "Lazeeez",
    "place": "hakeem"
@@ -978,6 +1901,10 @@
   "lazeez hakeem": {
    "branch": "",
    "place": "lazeez-hakeem"
+  },
+  "lehar fast food": {
+   "branch": "Bittan market",
+   "place": "lehar-fast-food"
   },
   "lemon tree": {
    "branch": "",
@@ -987,13 +1914,29 @@
    "branch": "",
    "place": "little-italy"
   },
+  "ma se momos": {
+   "branch": "",
+   "place": "ma-se-momos"
+  },
   "madras": {
    "branch": "",
    "place": "madras"
   },
+  "magnum": {
+   "branch": "",
+   "place": "magnum"
+  },
   "mahesh": {
    "branch": "",
    "place": "mahesh"
+  },
+  "mahohar dairy": {
+   "branch": "",
+   "place": "manohar"
+  },
+  "malleshwaram": {
+   "branch": "",
+   "place": "malleswaram"
   },
   "malleshwaram cafe": {
    "branch": "",
@@ -1003,13 +1946,25 @@
    "branch": "",
    "place": "malleswaram"
   },
+  "malyali cafe": {
+   "branch": "",
+   "place": "malyali-cafe"
+  },
   "mama fruit juice": {
    "branch": "",
    "place": "mama-fruit-juice"
   },
+  "mama ji jalebi": {
+   "branch": "",
+   "place": "mama-ji-jalebi"
+  },
   "mama juice": {
    "branch": "",
    "place": "mama-juice"
+  },
+  "mamaji jalebi wale": {
+   "branch": "Old City",
+   "place": "mamaji-jalebi-wale"
   },
   "manohar": {
    "branch": "",
@@ -1027,13 +1982,49 @@
    "branch": "",
    "place": "manohar"
   },
+  "mantar": {
+   "branch": "",
+   "place": "mantar"
+  },
+  "mantar juhnuunee": {
+   "branch": "",
+   "place": "jehan-numa"
+  },
+  "marble arch": {
+   "branch": "",
+   "place": "marble-arch"
+  },
   "marriott": {
    "branch": "",
    "place": "marriott"
   },
+  "mcd": {
+   "branch": "",
+   "place": "mcdonalds"
+  },
   "meenu": {
    "branch": "",
    "place": "meenu"
+  },
+  "meenus": {
+   "branch": "",
+   "place": "meenu"
+  },
+  "meenus dosa": {
+   "branch": "",
+   "place": "meenu"
+  },
+  "meepleton": {
+   "branch": "",
+   "place": "meepleton"
+  },
+  "meepleton board game cafe": {
+   "branch": "",
+   "place": "meepleton"
+  },
+  "mezbaan": {
+   "branch": "jahangirabad",
+   "place": "mezbaan"
   },
   "milan": {
    "branch": "",
@@ -1055,6 +2046,10 @@
    "branch": "",
    "place": "mitho-wok"
   },
+  "mitho wok street": {
+   "branch": "",
+   "place": "mitho-wok"
+  },
   "mitro": {
    "branch": "",
    "place": "mitro"
@@ -1062,6 +2057,10 @@
   "mitron cafe": {
    "branch": "",
    "place": "mitron-cafe"
+  },
+  "molecule": {
+   "branch": "",
+   "place": "molecule"
   },
   "momos and more": {
    "branch": "",
@@ -1075,9 +2074,21 @@
    "branch": "",
    "place": "momos-and-more"
   },
+  "mr singh chaap": {
+   "branch": "",
+   "place": "mr-singh-chaap"
+  },
   "mrs pears": {
    "branch": "",
    "place": "mrs-pears"
+  },
+  "nadra": {
+   "branch": "",
+   "place": "nadra"
+  },
+  "nafees": {
+   "branch": "",
+   "place": "nafees"
   },
   "naturals": {
    "branch": "",
@@ -1095,11 +2106,19 @@
    "branch": "",
    "place": "nepali-momos"
   },
+  "new market": {
+   "branch": "",
+   "place": null
+  },
   "new market chole bhature": {
    "branch": "",
    "place": "new-market-chole-bhature"
   },
   "noor us sabah": {
+   "branch": "",
+   "place": "noor-us-sabah"
+  },
+  "noor us sabha hotel": {
    "branch": "",
    "place": "noor-us-sabah"
   },
@@ -1119,9 +2138,25 @@
    "branch": "",
    "place": "oliver"
   },
+  "oliver bistro": {
+   "branch": "10 Number",
+   "place": "oliver"
+  },
   "olivers": {
    "branch": "",
    "place": "oliver"
+  },
+  "one bite": {
+   "branch": "",
+   "place": "one-bite"
+  },
+  "ott": {
+   "branch": "jabalpur",
+   "place": "ott"
+  },
+  "pa se paratha": {
+   "branch": "In front of Gammon Mall",
+   "place": "pa-se-paratha"
   },
   "pavitam": {
    "branch": "",
@@ -1131,6 +2166,34 @@
    "branch": "",
    "place": "picknik-restaurant"
   },
+  "pin and pan": {
+   "branch": "",
+   "place": "pin-and-pan"
+  },
+  "pind baluch": {
+   "branch": "",
+   "place": "pind-baluch"
+  },
+  "pirates of grill": {
+   "branch": "",
+   "place": "pirates-of-grill"
+  },
+  "pirates of grills": {
+   "branch": "",
+   "place": "pirates-of-grill"
+  },
+  "pishori": {
+   "branch": "",
+   "place": "pishori"
+  },
+  "pizza hut": {
+   "branch": "Kohefiza",
+   "place": "pizza-hut"
+  },
+  "pizza peddlers": {
+   "branch": "Govindpura",
+   "place": "pizza-peddlers"
+  },
   "pizzeria": {
    "branch": "",
    "place": "pizzeria"
@@ -1138,6 +2201,18 @@
   "pizzeria da cafe": {
    "branch": "Da",
    "place": "pizzeria"
+  },
+  "poppin": {
+   "branch": "E-1",
+   "place": "poppins"
+  },
+  "poppin deli": {
+   "branch": "E-4 E-5",
+   "place": "poppin-deli"
+  },
+  "poppins": {
+   "branch": "",
+   "place": "poppins"
   },
   "prasadam": {
    "branch": "",
@@ -1155,6 +2230,10 @@
    "branch": "",
    "place": "qavalli"
   },
+  "raddison": {
+   "branch": "",
+   "place": "radisson"
+  },
   "radisson": {
    "branch": "",
    "place": "radisson"
@@ -1163,11 +2242,19 @@
    "branch": "",
    "place": "rahul-meena-momos"
   },
+  "raj hans": {
+   "branch": "",
+   "place": "rajhans"
+  },
   "rajasthan": {
    "branch": "",
    "place": "rajasthan"
   },
   "rajasthan mishtaan bhandar": {
+   "branch": "",
+   "place": "rajasthan-mishtaan-bhandar"
+  },
+  "rajasthan misthan bhandhar": {
    "branch": "",
    "place": "rajasthan-mishtaan-bhandar"
   },
@@ -1190,6 +2277,22 @@
   "raju": {
    "branch": "",
    "place": "raju"
+  },
+  "raju tea point": {
+   "branch": "shakti nagar",
+   "place": "raju-tea-point"
+  },
+  "raju tea stall": {
+   "branch": "",
+   "place": "raju-tea-point"
+  },
+  "rangla punjab": {
+   "branch": "",
+   "place": "rangla-punjab"
+  },
+  "rani kamlapathi railway station": {
+   "branch": "",
+   "place": null
   },
   "ranjeet": {
    "branch": "",
@@ -1227,9 +2330,25 @@
    "branch": "",
    "place": "retreat"
   },
+  "rice bowl": {
+   "branch": "",
+   "place": "rice-bowl"
+  },
+  "rits": {
+   "branch": "shahpura",
+   "place": "rits"
+  },
+  "rm momos": {
+   "branch": "shahpura",
+   "place": "rahul-meena-momos"
+  },
   "rudragiri fast food": {
    "branch": "",
    "place": "rudragiri-fast-food"
+  },
+  "saatvik resturant": {
+   "branch": "new market",
+   "place": "saatvik-restaurant"
   },
   "sagar gaire": {
    "branch": "",
@@ -1239,6 +2358,10 @@
    "branch": "",
    "place": "sagar-gaire"
   },
+  "sagar gare": {
+   "branch": "mata. Mandir chauk",
+   "place": "sagar-gaire"
+  },
   "sagar garie": {
    "branch": "",
    "place": "sagar-gaire"
@@ -1246,6 +2369,18 @@
   "sagar gere": {
    "branch": "",
    "place": "sagar-gere"
+  },
+  "sage college": {
+   "branch": "",
+   "place": null
+  },
+  "sakshi dhaba": {
+   "branch": "",
+   "place": "sakshi-dhaba"
+  },
+  "sambhar cafe": {
+   "branch": "",
+   "place": "the-sambhar-cafe"
   },
   "sankalp": {
    "branch": "",
@@ -1259,19 +2394,55 @@
    "branch": "",
    "place": "sardarji-amritsari-chole"
   },
+  "saucy momos": {
+   "branch": "",
+   "place": "saucy-momos"
+  },
+  "seoul sip": {
+   "branch": "minal",
+   "place": "seoul-sip"
+  },
   "seven flavored panipuri": {
    "branch": "",
    "place": "seven-flavored-panipuri"
   },
+  "shahi darbaar": {
+   "branch": "",
+   "place": "shahi-durbar"
+  },
+  "shahi darbar": {
+   "branch": "",
+   "place": "shahi-durbar"
+  },
   "shahi durbar": {
    "branch": "",
    "place": "shahi-durbar"
+  },
+  "shahpura": {
+   "branch": "",
+   "place": null
+  },
+  "shakti dosa": {
+   "branch": "",
+   "place": "shakti-dosa"
+  },
+  "shambala": {
+   "branch": "",
+   "place": "shambala"
   },
   "sharma": {
    "branch": "",
    "place": "sharma"
   },
   "sharma & vishnu": {
+   "branch": "",
+   "place": "sharma-vishnu"
+  },
+  "sharma and vishnu": {
+   "branch": "Aashima",
+   "place": "sharma-vishnu"
+  },
+  "sharma and vishnus": {
    "branch": "",
    "place": "sharma-vishnu"
   },
@@ -1283,6 +2454,14 @@
    "branch": "Chat Bhandar",
    "place": "sharma"
   },
+  "sharma chinese": {
+   "branch": "",
+   "place": "sharma"
+  },
+  "sharma dosa": {
+   "branch": "",
+   "place": "sharma-dosa"
+  },
   "sharma hawker": {
    "branch": "Hawker",
    "place": "sharma"
@@ -1291,21 +2470,69 @@
    "branch": "",
    "place": "sharma-vishnu"
   },
+  "sharma vishnu fast food": {
+   "branch": "new market",
+   "place": "sharma-vishnu"
+  },
   "shawarma king": {
    "branch": "",
    "place": "shawarma-king"
+  },
+  "sherwood": {
+   "branch": "",
+   "place": "sherwoods"
+  },
+  "sherwoods": {
+   "branch": "Rohit Nagar",
+   "place": "sherwoods"
+  },
+  "shikha hotel": {
+   "branch": "old city",
+   "place": "shikha-hotel"
+  },
+  "shikha restaurant": {
+   "branch": "",
+   "place": "shikha-hotel"
+  },
+  "shivshakti cart": {
+   "branch": "",
+   "place": "shivshakti-cart"
   },
   "shop in new market": {
    "branch": "",
    "place": "shop-in-new-market"
   },
+  "shree prasadam": {
+   "branch": "mp nagar",
+   "place": "prasadam"
+  },
   "shri krishna dairy": {
    "branch": "",
    "place": "shri-krishna-dairy"
   },
+  "shri prasadam": {
+   "branch": "",
+   "place": "prasadam"
+  },
+  "siddhaant restaurant": {
+   "branch": "Gulmohar",
+   "place": "siddhaant-restaurant"
+  },
+  "skyhouse": {
+   "branch": "",
+   "place": "skyhouse"
+  },
   "smack": {
    "branch": "",
    "place": "smack"
+  },
+  "south india masala dosa": {
+   "branch": "",
+   "place": null
+  },
+  "spice ring": {
+   "branch": "airport road",
+   "place": "spice-ring"
   },
   "sreenaths": {
    "branch": "",
@@ -1327,9 +2554,29 @@
    "branch": "",
    "place": "street-five"
   },
+  "suchitam": {
+   "branch": "",
+   "place": "suchitam"
+  },
   "sukoon prestige palace": {
    "branch": "",
    "place": "sukoon-prestige-palace"
+  },
+  "surves": {
+   "branch": "",
+   "place": "surves"
+  },
+  "swadika": {
+   "branch": "Shakti Nagar",
+   "place": "swadika"
+  },
+  "tab coffee": {
+   "branch": "E-1",
+   "place": "tan-coffee"
+  },
+  "tabachii cafe": {
+   "branch": "",
+   "place": "tabachii-cafe"
   },
   "tahura": {
    "branch": "",
@@ -1351,6 +2598,10 @@
    "branch": "",
    "place": "tan-coffee"
   },
+  "tao jehan numa": {
+   "branch": "Tao",
+   "place": "jehan-numa"
+  },
   "taste of nepal": {
    "branch": "",
    "place": "taste-of-nepal"
@@ -1367,13 +2618,41 @@
    "branch": "",
    "place": "thapa-momos"
   },
+  "the bikaner sweets": {
+   "branch": "",
+   "place": "the-bikaner-sweets"
+  },
+  "the evening post": {
+   "branch": "10 No",
+   "place": "the-evening-post"
+  },
+  "the ice cream factory": {
+   "branch": "",
+   "place": "the-ice-cream-factory"
+  },
+  "the leaf": {
+   "branch": "",
+   "place": "the-leaf-cafe"
+  },
   "the leaf cafe": {
    "branch": "",
    "place": "the-leaf-cafe"
   },
+  "the mallus": {
+   "branch": "Bawadiya Kalan",
+   "place": "the-mallus"
+  },
   "the momo": {
    "branch": "",
    "place": "the-momo"
+  },
+  "the pirates of grill": {
+   "branch": "",
+   "place": "pirates-of-grill"
+  },
+  "the pizza slice": {
+   "branch": "10no.",
+   "place": "the-pizza-slice"
   },
   "the roast factory": {
    "branch": "",
@@ -1391,9 +2670,17 @@
    "branch": "Suites",
    "place": "the-ten"
   },
+  "the varnam cafe": {
+   "branch": "",
+   "place": "the-varnam-cafe"
+  },
   "the vine": {
    "branch": "",
    "place": "the-vine"
+  },
+  "theobroma": {
+   "branch": "",
+   "place": "theobroma"
   },
   "tilakram": {
    "branch": "",
@@ -1403,6 +2690,10 @@
    "branch": "Tone Op",
    "place": "eats"
   },
+  "tone up": {
+   "branch": "",
+   "place": "toneop-eats"
+  },
   "toneop eats": {
    "branch": "",
    "place": "toneop-eats"
@@ -1410,6 +2701,14 @@
   "top n town": {
    "branch": "",
    "place": "top-n-town"
+  },
+  "torquoiuse": {
+   "branch": "",
+   "place": "turquoise"
+  },
+  "turquoise": {
+   "branch": "",
+   "place": "turquoise"
   },
   "tuscany": {
    "branch": "",
@@ -1419,17 +2718,61 @@
    "branch": "",
    "place": "udupi"
   },
+  "uduppi": {
+   "branch": "",
+   "place": "udupi"
+  },
   "under the jamun tree": {
    "branch": "",
    "place": "under-the-jamun-tree"
+  },
+  "under the mango tree": {
+   "branch": "",
+   "place": "under-the-jamun-tree"
+  },
+  "urban pangat": {
+   "branch": "10 no. Market",
+   "place": "urban-pangat"
+  },
+  "urban truffles": {
+   "branch": "Rohit Nagar",
+   "place": "urban-truffles"
+  },
+  "ustaads": {
+   "branch": "Trilanga",
+   "place": "ustaads"
+  },
+  "vaari": {
+   "branch": "",
+   "place": "vaari"
+  },
+  "vada pao pit": {
+   "branch": "indrapuri",
+   "place": "vada-pao-pit"
   },
   "vdh": {
    "branch": "",
    "place": "vdh"
   },
+  "veer ji": {
+   "branch": "",
+   "place": "veerji-malai-chaap-wale"
+  },
+  "veer ji chaap": {
+   "branch": "Lalghati Square",
+   "place": "veerji-malai-chaap-wale"
+  },
   "veera di hatti": {
    "branch": "",
    "place": "veera-di-hatti"
+  },
+  "veerji malai chaap wale": {
+   "branch": "",
+   "place": "veerji-malai-chaap-wale"
+  },
+  "veg protein chaap corner": {
+   "branch": "",
+   "place": "veg-protein-chaap-corner"
   },
   "vishnu": {
    "branch": "",
@@ -1451,11 +2794,23 @@
    "branch": "",
    "place": "vrindavan"
   },
+  "vrindavan dhaba": {
+   "branch": "",
+   "place": "vrindavan"
+  },
+  "vrindavan dhana": {
+   "branch": "",
+   "place": "vrindavan"
+  },
   "vyanjan restaurant": {
    "branch": "",
    "place": "vyanjan-restaurant"
   },
   "white barn cafe": {
+   "branch": "",
+   "place": "white-barn-cafe"
+  },
+  "white brans": {
    "branch": "",
    "place": "white-barn-cafe"
   },
@@ -1479,6 +2834,10 @@
    "branch": "",
    "place": "wind-and-waves"
   },
+  "zaiqa": {
+   "branch": "",
+   "place": "zaiqa"
+  },
   "zakishka": {
    "branch": "",
    "place": "zakishka"
@@ -1486,6 +2845,10 @@
   "zam zam": {
    "branch": "",
    "place": "zam-zam"
+  },
+  "zoku": {
+   "branch": "",
+   "place": "zoku"
   }
  }
 }
