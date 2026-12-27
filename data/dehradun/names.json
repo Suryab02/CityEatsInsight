@@ -1,0 +1,731 @@
+{
+ "places": {
+  "5-star-janta": {
+   "name": "5 Star Janta"
+  },
+  "aangan-restaurant": {
+   "name": "Aangan Restaurant"
+  },
+  "aghama": {
+   "name": "Aghama"
+  },
+  "aghana": {
+   "name": "Aghana"
+  },
+  "ama-cafe": {
+   "name": "Ama Cafe"
+  },
+  "angeethi-by-gaurav": {
+   "name": "Angeethi by Gaurav"
+  },
+  "basque": {
+   "name": "Basque"
+  },
+  "bawarchi": {
+   "name": "Bawarchi"
+  },
+  "bhaiji-dubai-waley": {
+   "name": "Bhaiji Dubai Waley"
+  },
+  "bhura": {
+   "name": "Bhura"
+  },
+  "big-bite": {
+   "name": "Big Bite"
+  },
+  "black-pepper": {
+   "name": "Black Pepper"
+  },
+  "buddhi-daadi": {
+   "name": "Buddhi Daadi"
+  },
+  "centrio": {
+   "name": "Centrio"
+  },
+  "chilliz": {
+   "name": "Chilliz"
+  },
+  "chole-katlambe": {
+   "name": "Chole Katlambe"
+  },
+  "coco-osteria": {
+   "name": "Coco Osteria"
+  },
+  "daily-chicken-point": {
+   "name": "Daily Chicken Point"
+  },
+  "danke": {
+   "name": "Danke"
+  },
+  "dash-point": {
+   "name": "Dash Point"
+  },
+  "delhi-chicken-point": {
+   "name": "Delhi Chicken Point"
+  },
+  "dhabha-centrio": {
+   "name": "Dhabha Centrio"
+  },
+  "dharchula-momos": {
+   "name": "Dharchula Momos"
+  },
+  "dindyali-homestay-and-restaurant": {
+   "name": "Dindyali Homestay and Restaurant"
+  },
+  "dumping": {
+   "name": "Dumping"
+  },
+  "dwara": {
+   "name": "Dwara"
+  },
+  "dwarka-store": {
+   "name": "Dwarka Store"
+  },
+  "eddies": {
+   "name": "Eddies"
+  },
+  "eltham-bakery": {
+   "name": "Eltham Bakery"
+  },
+  "enso": {
+   "name": "Enso"
+  },
+  "food-nagri": {
+   "name": "Food Nagri"
+  },
+  "food-truck": {
+   "name": "Food Truck"
+  },
+  "forresta": {
+   "name": "Forresta"
+  },
+  "gangchen": {
+   "name": "Gangchen"
+  },
+  "gangchen-tibet-kitchen": {
+   "name": "Gangchen Tibet Kitchen"
+  },
+  "gaylord": {
+   "name": "Gaylord"
+  },
+  "highland": {
+   "name": "Highland"
+  },
+  "hungry-eye": {
+   "name": "Hungry Eye"
+  },
+  "hyatt": {
+   "name": "Hyatt"
+  },
+  "inamullah-building": {
+   "name": "Inamullah Building"
+  },
+  "itpb-seema-dwar-gate": {
+   "name": "ITPB Seema Dwar Gate"
+  },
+  "jaypee-residency": {
+   "name": "JayPee Residency"
+  },
+  "jhurmut-vatika": {
+   "name": "Jhurmut Vatika"
+  },
+  "joshi": {
+   "name": "Joshi"
+  },
+  "jw-marriott": {
+   "name": "JW Marriott"
+  },
+  "kafal-the-dining": {
+   "name": "Kafal The Dining"
+  },
+  "kalsung": {
+   "name": "Kalsung"
+  },
+  "koi": {
+   "name": "KOI"
+  },
+  "lauki-momo": {
+   "name": "Lauki Momo"
+  },
+  "lemon-chilli": {
+   "name": "Lemon Chilli"
+  },
+  "lou-lou": {
+   "name": "Lou Lou"
+  },
+  "lunch-box": {
+   "name": "Lunch Box"
+  },
+  "mammas-momo": {
+   "name": "Mamma's Momo"
+  },
+  "manna-dosa": {
+   "name": "Manna Dosa"
+  },
+  "mannas-kitchen": {
+   "name": "Manna's Kitchen"
+  },
+  "metok": {
+   "name": "Metok"
+  },
+  "mini-shack-chai-points": {
+   "name": "Mini Shack Chai Points"
+  },
+  "ministry-of-sounds": {
+   "name": "Ministry Of Sounds"
+  },
+  "mitho": {
+   "name": "Mitho"
+  },
+  "monsoon": {
+   "name": "Monsoon"
+  },
+  "nanu-momos": {
+   "name": "Nanu Momos"
+  },
+  "nanus-kitchen": {
+   "name": "Nanu's Kitchen"
+  },
+  "nazish-kathi-roll": {
+   "name": "Nazish Kathi Roll"
+  },
+  "olivio-cafe": {
+   "name": "Olivio Cafe"
+  },
+  "orchid": {
+   "name": "Orchid"
+  },
+  "pappu-momos": {
+   "name": "Pappu Momos"
+  },
+  "piccolo": {
+   "name": "Piccolo"
+  },
+  "prasadam": {
+   "name": "Prasadam"
+  },
+  "president": {
+   "name": "President"
+  },
+  "priya-restaurant": {
+   "name": "Priya Restaurant"
+  },
+  "rajdhani-chicken-point": {
+   "name": "Rajdhani Chicken Point"
+  },
+  "rajdhani-restaurant": {
+   "name": "Rajdhani Restaurant"
+  },
+  "river-edge-homestay": {
+   "name": "River Edge Homestay"
+  },
+  "saino-restaurant": {
+   "name": "Saino Restaurant"
+  },
+  "serre": {
+   "name": "Serre"
+  },
+  "sevenz": {
+   "name": "Sevenz"
+  },
+  "shagun-restaurant": {
+   "name": "Shagun Restaurant"
+  },
+  "slake-cafe": {
+   "name": "Slake Cafe"
+  },
+  "sosoru": {
+   "name": "Sosoru"
+  },
+  "spice-of-delhi": {
+   "name": "Spice of Delhi"
+  },
+  "storeex-24-7": {
+   "name": "Storeex 24/7"
+  },
+  "subba-momos": {
+   "name": "Subba Momos"
+  },
+  "taj": {
+   "name": "Taj"
+  },
+  "tandon": {
+   "name": "Tandon"
+  },
+  "tapri": {
+   "name": "Tapri"
+  },
+  "the-highland-bakehouse-&-pizzeria": {
+   "name": "The Highland Bakehouse & Pizzeria"
+  },
+  "tirupati-restaurant": {
+   "name": "Tirupati Restaurant"
+  },
+  "truffleghar": {
+   "name": "Truffleghar"
+  },
+  "tulsi-bhojnalaya": {
+   "name": "Tulsi Bhojnalaya"
+  },
+  "turning-point": {
+   "name": "Turning Point"
+  },
+  "wagmas-kitchen": {
+   "name": "Wagma's Kitchen"
+  },
+  "walk-in-garden": {
+   "name": "Walk in Garden"
+  },
+  "walk-in-woods": {
+   "name": "Walk in Woods"
+  },
+  "wok": {
+   "name": "Wok"
+  },
+  "yellow-hills": {
+   "name": "Yellow Hills"
+  }
+ },
+ "raw": {
+  "5 star janta": {
+   "branch": "",
+   "place": "5-star-janta"
+  },
+  "aangan restaurant": {
+   "branch": "",
+   "place": "aangan-restaurant"
+  },
+  "aghama": {
+   "branch": "Purkul",
+   "place": "aghama"
+  },
+  "aghana": {
+   "branch": "Rajpur Road",
+   "place": "aghana"
+  },
+  "ama": {
+   "branch": "",
+   "place": "ama-cafe"
+  },
+  "ama cafe": {
+   "branch": "",
+   "place": "ama-cafe"
+  },
+  "angeethi by gaurav": {
+   "branch": "",
+   "place": "angeethi-by-gaurav"
+  },
+  "basque": {
+   "branch": "Mussoorie Road",
+   "place": "basque"
+  },
+  "bawarchi": {
+   "branch": "",
+   "place": "bawarchi"
+  },
+  "bhaiji dubai waley": {
+   "branch": "Kishan Nagar",
+   "place": "bhaiji-dubai-waley"
+  },
+  "bhura": {
+   "branch": "",
+   "place": "bhura"
+  },
+  "big bite": {
+   "branch": "Bengali Kothi",
+   "place": "big-bite"
+  },
+  "black pepper": {
+   "branch": "",
+   "place": "black-pepper"
+  },
+  "buddhi daadi": {
+   "branch": "Mothorawala Road",
+   "place": "buddhi-daadi"
+  },
+  "centrio": {
+   "branch": "",
+   "place": "centrio"
+  },
+  "chilliz": {
+   "branch": "Nehru Colony",
+   "place": "chilliz"
+  },
+  "chole katlambe": {
+   "branch": "Paltan Bazaar",
+   "place": "chole-katlambe"
+  },
+  "coco osteria": {
+   "branch": "",
+   "place": "coco-osteria"
+  },
+  "daily chicken point": {
+   "branch": "",
+   "place": "daily-chicken-point"
+  },
+  "danke": {
+   "branch": "Rajpur Road",
+   "place": "danke"
+  },
+  "dash point": {
+   "branch": "Clock Tower",
+   "place": "dash-point"
+  },
+  "delhi chicken point": {
+   "branch": "Old Mussoorie",
+   "place": "delhi-chicken-point"
+  },
+  "dhabha centrio": {
+   "branch": "",
+   "place": "dhabha-centrio"
+  },
+  "dharchula momos": {
+   "branch": "Karanpur",
+   "place": "dharchula-momos"
+  },
+  "dindyali homestay and restaurent": {
+   "branch": "Thaano",
+   "place": "dindyali-homestay-and-restaurant"
+  },
+  "dumping": {
+   "branch": "Mata Mandir Rd",
+   "place": "dumping"
+  },
+  "dwara": {
+   "branch": "",
+   "place": "dwara"
+  },
+  "dwarka store": {
+   "branch": "",
+   "place": "dwarka-store"
+  },
+  "eddies": {
+   "branch": "",
+   "place": "eddies"
+  },
+  "eltham": {
+   "branch": "",
+   "place": "eltham-bakery"
+  },
+  "eltham bakery": {
+   "branch": "ISBT",
+   "place": "eltham-bakery"
+  },
+  "enso": {
+   "branch": "",
+   "place": "enso"
+  },
+  "food nagri": {
+   "branch": "Kishan Nagar",
+   "place": "food-nagri"
+  },
+  "food truck": {
+   "branch": "Ajabpur Khurd",
+   "place": "food-truck"
+  },
+  "foresta": {
+   "branch": "",
+   "place": "forresta"
+  },
+  "forresta": {
+   "branch": "",
+   "place": "forresta"
+  },
+  "gangchen": {
+   "branch": "",
+   "place": "gangchen"
+  },
+  "gangchen tibet kitchen": {
+   "branch": "Buddha Temple",
+   "place": "gangchen-tibet-kitchen"
+  },
+  "gaylord": {
+   "branch": "",
+   "place": "gaylord"
+  },
+  "highland": {
+   "branch": "",
+   "place": "highland"
+  },
+  "hungry eye": {
+   "branch": "Garhi Cantt",
+   "place": "hungry-eye"
+  },
+  "hyatt": {
+   "branch": "",
+   "place": "hyatt"
+  },
+  "inamullah building": {
+   "branch": "",
+   "place": "inamullah-building"
+  },
+  "itpb seema dwar gate": {
+   "branch": "Seema Dwar",
+   "place": "itpb-seema-dwar-gate"
+  },
+  "jaypee residency mussourie": {
+   "branch": "Mussoorie",
+   "place": "jaypee-residency"
+  },
+  "jhurmut vatika": {
+   "branch": "Thano Road",
+   "place": "jhurmut-vatika"
+  },
+  "joshi": {
+   "branch": "CMI Hospital",
+   "place": "joshi"
+  },
+  "jw marriott": {
+   "branch": "",
+   "place": "jw-marriott"
+  },
+  "kafal the dinning": {
+   "branch": "Narender Nagar",
+   "place": "kafal-the-dining"
+  },
+  "kalsung": {
+   "branch": "",
+   "place": "kalsung"
+  },
+  "koi": {
+   "branch": "",
+   "place": "koi"
+  },
+  "lauki momo": {
+   "branch": "Raipur",
+   "place": "lauki-momo"
+  },
+  "lemon chili": {
+   "branch": "Rajpur Road",
+   "place": "lemon-chilli"
+  },
+  "lemon chilli": {
+   "branch": "Rajpur Road",
+   "place": "lemon-chilli"
+  },
+  "lou lou": {
+   "branch": "",
+   "place": "lou-lou"
+  },
+  "lunch box": {
+   "branch": "",
+   "place": "lunch-box"
+  },
+  "mamas momo": {
+   "branch": "",
+   "place": "mammas-momo"
+  },
+  "mammas momo": {
+   "branch": "Seema Dwar",
+   "place": "mammas-momo"
+  },
+  "manna dosa": {
+   "branch": "Ballupur",
+   "place": "manna-dosa"
+  },
+  "mannas kitchen": {
+   "branch": "",
+   "place": "mannas-kitchen"
+  },
+  "metok": {
+   "branch": "",
+   "place": "metok"
+  },
+  "mini shack chai points": {
+   "branch": "Maldevta",
+   "place": "mini-shack-chai-points"
+  },
+  "ministry of sounds": {
+   "branch": "",
+   "place": "ministry-of-sounds"
+  },
+  "mitho": {
+   "branch": "",
+   "place": "mitho"
+  },
+  "monsoon": {
+   "branch": "",
+   "place": "monsoon"
+  },
+  "nanu": {
+   "branch": "",
+   "place": "nanu-momos"
+  },
+  "nanu bhaiya": {
+   "branch": "",
+   "place": "nanu-momos"
+  },
+  "nanu momo": {
+   "branch": "Rajpur Road",
+   "place": "nanu-momos"
+  },
+  "nanus kitchen": {
+   "branch": "",
+   "place": "nanus-kitchen"
+  },
+  "nazish": {
+   "branch": "",
+   "place": "nazish-kathi-roll"
+  },
+  "nazish kathi roll": {
+   "branch": "",
+   "place": "nazish-kathi-roll"
+  },
+  "olivio cafe": {
+   "branch": "Garhi Cantt",
+   "place": "olivio-cafe"
+  },
+  "orchid": {
+   "branch": "Rajpur",
+   "place": "orchid"
+  },
+  "orchird": {
+   "branch": "",
+   "place": "orchid"
+  },
+  "pappu momos shop": {
+   "branch": "Old Nehru Colony",
+   "place": "pappu-momos"
+  },
+  "papu momo": {
+   "branch": "",
+   "place": "pappu-momos"
+  },
+  "papu momos": {
+   "branch": "Nehru Colony",
+   "place": "pappu-momos"
+  },
+  "piccolo": {
+   "branch": "",
+   "place": "piccolo"
+  },
+  "prasadam": {
+   "branch": "",
+   "place": "prasadam"
+  },
+  "president": {
+   "branch": "",
+   "place": "president"
+  },
+  "priya restaurant": {
+   "branch": "IMA Blood Bank",
+   "place": "priya-restaurant"
+  },
+  "rajdhani chicken point": {
+   "branch": "St Judes School",
+   "place": "rajdhani-chicken-point"
+  },
+  "rajdhani resturent": {
+   "branch": "Seema Dwar",
+   "place": "rajdhani-restaurant"
+  },
+  "river edge homestay": {
+   "branch": "",
+   "place": "river-edge-homestay"
+  },
+  "saino": {
+   "branch": "Clement Town",
+   "place": "saino-restaurant"
+  },
+  "saino resturant": {
+   "branch": "Mohabbewala",
+   "place": "saino-restaurant"
+  },
+  "serre": {
+   "branch": "",
+   "place": "serre"
+  },
+  "sevenz": {
+   "branch": "Bhatta Fall",
+   "place": "sevenz"
+  },
+  "shagun restaurant": {
+   "branch": "Bangali Kothi",
+   "place": "shagun-restaurant"
+  },
+  "shagun resturant": {
+   "branch": "Bengali Kothi",
+   "place": "shagun-restaurant"
+  },
+  "slake cafe": {
+   "branch": "Rajpur Road",
+   "place": "slake-cafe"
+  },
+  "sosoru": {
+   "branch": "",
+   "place": "sosoru"
+  },
+  "spice of delhi": {
+   "branch": "",
+   "place": "spice-of-delhi"
+  },
+  "storeex 24 7": {
+   "branch": "",
+   "place": "storeex-24-7"
+  },
+  "subba momos": {
+   "branch": "",
+   "place": "subba-momos"
+  },
+  "taj": {
+   "branch": "",
+   "place": "taj"
+  },
+  "tandon": {
+   "branch": "",
+   "place": "tandon"
+  },
+  "tapri": {
+   "branch": "",
+   "place": "tapri"
+  },
+  "the highland bakehouse & pizzeria": {
+   "branch": "Rajpur Road",
+   "place": "the-highland-bakehouse-&-pizzeria"
+  },
+  "the highland bakehouse pizzeria": {
+   "branch": "Rajpur",
+   "place": "the-highland-bakehouse-&-pizzeria"
+  },
+  "tirupati restuarant": {
+   "branch": "Astley Hall",
+   "place": "tirupati-restaurant"
+  },
+  "truffleghar": {
+   "branch": "Bima Vihar",
+   "place": "truffleghar"
+  },
+  "tulsi": {
+   "branch": "Ladpur",
+   "place": "tulsi-bhojnalaya"
+  },
+  "tulsi bhojnalaya": {
+   "branch": "",
+   "place": "tulsi-bhojnalaya"
+  },
+  "turning point": {
+   "branch": "",
+   "place": "turning-point"
+  },
+  "wagmas kitchen": {
+   "branch": "",
+   "place": "wagmas-kitchen"
+  },
+  "walk in garden": {
+   "branch": "",
+   "place": "walk-in-garden"
+  },
+  "walk in woods": {
+   "branch": "",
+   "place": "walk-in-woods"
+  },
+  "wok": {
+   "branch": "Kaulagarh",
+   "place": "wok"
+  },
+  "yellow hills": {
+   "branch": "Kargi",
+   "place": "yellow-hills"
+  }
+ }
+}

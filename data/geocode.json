@@ -823,6 +823,38 @@
   "lat": 11.011709,
   "lon": 77.0213881
  },
+ "area:dehradun:bengali kothi": {
+  "lat": null
+ },
+ "area:dehradun:dharampur": {
+  "lat": null
+ },
+ "area:dehradun:isbt": {
+  "lat": null
+ },
+ "area:dehradun:kargi": {
+  "lat": null
+ },
+ "area:dehradun:ladpur": {
+  "lat": null
+ },
+ "area:dehradun:mohabbewala": {
+  "lat": 30.2709721,
+  "lon": 77.9826459
+ },
+ "area:dehradun:nehru colony": {
+  "lat": null
+ },
+ "area:dehradun:old mussoorie": {
+  "lat": null
+ },
+ "area:dehradun:rajpur": {
+  "lat": 30.3819398,
+  "lon": 78.0887349
+ },
+ "area:dehradun:rajpur road": {
+  "lat": null
+ },
  "area:delhi:connaught place": {
   "lat": 28.6317695,
   "lon": 77.2193804
@@ -4210,6 +4242,9 @@
  "city:coimbatore": {
   "viewbox": "76.8028425,11.1618115,77.1228425,10.8418115"
  },
+ "city:dehradun": {
+  "viewbox": "77.8836813,30.4855646,78.2036813,30.1655646"
+ },
  "city:delhi": {
   "viewbox": "76.8388351,28.8834464,77.3453379,28.4046285"
  },
@@ -4769,6 +4804,116 @@
  },
  "coimbatore:yukira": {
   "checked": 1798277586,
+  "lat": null,
+  "v": 2
+ },
+ "dehradun:ama-cafe": {
+  "checked": 1798360170,
+  "lat": 30.34685,
+  "lon": 78.0625597,
+  "osm_name": "Kalsang Ama Cafe",
+  "osm_url": "https://www.openstreetmap.org/node/4209258115",
+  "v": 2
+ },
+ "dehradun:bawarchi": {
+  "checked": 1798360170,
+  "lat": null,
+  "v": 2
+ },
+ "dehradun:black-pepper": {
+  "checked": 1798360170,
+  "lat": null,
+  "v": 2
+ },
+ "dehradun:coco-osteria": {
+  "checked": 1798360170,
+  "lat": null,
+  "v": 2
+ },
+ "dehradun:delhi-chicken-point": {
+  "checked": 1798360170,
+  "lat": null,
+  "v": 2
+ },
+ "dehradun:forresta": {
+  "checked": 1798360170,
+  "lat": null,
+  "v": 2
+ },
+ "dehradun:lemon-chilli": {
+  "checked": 1798360170,
+  "lat": null,
+  "v": 2
+ },
+ "dehradun:nanu-momos": {
+  "checked": 1798360170,
+  "lat": null,
+  "v": 2
+ },
+ "dehradun:nazish-kathi-roll": {
+  "checked": 1798360170,
+  "lat": null,
+  "v": 2
+ },
+ "dehradun:orchid": {
+  "approx": "Rajpur",
+  "checked": 1798360170,
+  "lat": 30.3819398,
+  "lon": 78.0887349,
+  "v": 2
+ },
+ "dehradun:pappu-momos": {
+  "checked": 1798360170,
+  "lat": null,
+  "v": 2
+ },
+ "dehradun:piccolo": {
+  "checked": 1798360170,
+  "lat": 30.3635338,
+  "lon": 78.0687431,
+  "osm_name": "Cafe de Piccolo",
+  "osm_url": "https://www.openstreetmap.org/node/10734850746",
+  "v": 2
+ },
+ "dehradun:president": {
+  "checked": 1798360170,
+  "lat": 30.328058,
+  "lon": 78.0461357,
+  "osm_name": "Hotel President",
+  "osm_url": "https://www.openstreetmap.org/node/6276854373",
+  "v": 2
+ },
+ "dehradun:saino-restaurant": {
+  "approx": "Mohabbewala",
+  "checked": 1798360170,
+  "lat": 30.2709721,
+  "lon": 77.9826459,
+  "v": 2
+ },
+ "dehradun:shagun-restaurant": {
+  "checked": 1798360170,
+  "lat": null,
+  "v": 2
+ },
+ "dehradun:the-highland-bakehouse-&-pizzeria": {
+  "approx": "Rajpur",
+  "checked": 1798360170,
+  "lat": 30.3819398,
+  "lon": 78.0887349,
+  "v": 2
+ },
+ "dehradun:tulsi-bhojnalaya": {
+  "checked": 1798360170,
+  "lat": null,
+  "v": 2
+ },
+ "dehradun:walk-in-woods": {
+  "checked": 1798360170,
+  "lat": null,
+  "v": 2
+ },
+ "dehradun:yellow-hills": {
+  "checked": 1798360170,
   "lat": null,
   "v": 2
  },
