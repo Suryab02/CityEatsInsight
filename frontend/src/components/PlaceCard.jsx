@@ -29,16 +29,16 @@ export default function PlaceCard({ place, open, onToggle, delay = 0 }) {
         <Plate rank={place.rank} positive={place.positive} mixed={place.mixed} negative={place.negative} breathe={place.rank === 1} />
         <span className="min-w-0 block">
           <span className="flex flex-wrap items-center gap-x-3 gap-y-1">
-            <span className="serif text-2xl md:text-[1.75rem] font-semibold leading-tight">{place.name}</span>
+            <span className="serif text-[1.375rem] sm:text-2xl md:text-[1.75rem] font-semibold leading-tight">{place.name}</span>
             <Trend trend={place.trend} />
           </span>
           {meta.length > 0 && <span className="block text-sm muted mt-1">{meta.join(" · ")}</span>}
           {place.dishes.length > 0 && (
-            <span className="block mt-2.5">
+            <span className="block mt-1.5 sm:mt-2.5">
               Known for {place.dishes.slice(0, 3).map((d) => d.name).join(", ")}
             </span>
           )}
-          <span className="block text-sm muted mt-2 num">
+          <span className="block text-sm muted mt-1 sm:mt-2 num">
             {place.positive} of {plural(place.people, "person", "people")} positive · {plural(place.threads, "thread")}
           </span>
         </span>
@@ -50,7 +50,7 @@ export default function PlaceCard({ place, open, onToggle, delay = 0 }) {
       </button>
 
       {open && (
-        <div id={panelId} className="px-5 pb-6 md:pl-[114px] grid gap-5 rise">
+        <div id={panelId} className="px-4 sm:px-5 pb-6 md:pl-[114px] grid gap-5 rise">
           {place.quotes.map((q) => (
             <Quote key={q.url} quote={q} />
           ))}
