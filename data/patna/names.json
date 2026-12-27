@@ -1,0 +1,1019 @@
+{
+ "places": {
+  "0612": {
+   "name": "0612"
+  },
+  "a-one-muradabadi": {
+   "name": "A one muradabadi"
+  },
+  "afraa": {
+   "name": "Afraa"
+  },
+  "alba": {
+   "name": "Alba"
+  },
+  "amrapali-cafe": {
+   "name": "Amrapali cafe"
+  },
+  "amritsari-haveli": {
+   "name": "Amritsari haveli"
+  },
+  "amul-truck": {
+   "name": "Amul Truck"
+  },
+  "ankur": {
+   "name": "Ankur"
+  },
+  "arshalan-biryani": {
+   "name": "Arshalan biryani"
+  },
+  "bakingo": {
+   "name": "Bakingo"
+  },
+  "bamboo-biryani": {
+   "name": "Bamboo Biryani"
+  },
+  "banjaara": {
+   "name": "Banjaara"
+  },
+  "bansi-vihar": {
+   "name": "Bansi Vihar"
+  },
+  "barbeque-nation": {
+   "name": "Barbeque Nation"
+  },
+  "barista": {
+   "name": "Barista"
+  },
+  "barkaas": {
+   "name": "Barkaas"
+  },
+  "basant-vihar": {
+   "name": "Basant Vihar"
+  },
+  "behrouz": {
+   "name": "Behrouz"
+  },
+  "belgium-waffle-co": {
+   "name": "Belgium Waffle Co."
+  },
+  "bikkgane-biryani": {
+   "name": "Bikkgane Biryani"
+  },
+  "biryani-blues": {
+   "name": "Biryani Blues"
+  },
+  "biryani-boat": {
+   "name": "Biryani Boat"
+  },
+  "biryani-by-kilo": {
+   "name": "Biryani By Kilo"
+  },
+  "biryani-mahal": {
+   "name": "Biryani Mahal"
+  },
+  "biryani-mall": {
+   "name": "Biryani Mall"
+  },
+  "biryani-tales": {
+   "name": "Biryani tales"
+  },
+  "bonkers-cafe": {
+   "name": "Bonkers cafe"
+  },
+  "brewmn": {
+   "name": "Brewmn"
+  },
+  "briyani-by-kilo": {
+   "name": "Briyani by kilo"
+  },
+  "caelum": {
+   "name": "Caelum"
+  },
+  "cafe-buddy-espresso": {
+   "name": "Cafe Buddy Espresso"
+  },
+  "cafe-hideout": {
+   "name": "Cafe Hideout"
+  },
+  "cafe-the-cartel": {
+   "name": "Cafe The Cartel"
+  },
+  "cakeloo": {
+   "name": "Cakeloo"
+  },
+  "caramel-crumbles": {
+   "name": "caramel crumbles"
+  },
+  "changu-mangu-restaurant": {
+   "name": "Changu mangu restaurant"
+  },
+  "chatkara": {
+   "name": "Chatkara"
+  },
+  "chaurasiya-ji-litti": {
+   "name": "Chaurasiya Ji Litti"
+  },
+  "chelvies-cafe": {
+   "name": "Chelvies Café"
+  },
+  "chevis": {
+   "name": "chevis"
+  },
+  "chocolina-cart": {
+   "name": "Chocolina Cart"
+  },
+  "clay-and-us": {
+   "name": "clay and us"
+  },
+  "coffee-house": {
+   "name": "Coffee House"
+  },
+  "crispy-bites": {
+   "name": "Crispy Bites"
+  },
+  "dauji": {
+   "name": "Dauji"
+  },
+  "ddos-cafe": {
+   "name": "DDoS Café"
+  },
+  "delhi-chaap-corner": {
+   "name": "Delhi Chaap Corner"
+  },
+  "dk-litti": {
+   "name": "DK Litti"
+  },
+  "downtown": {
+   "name": "Downtown"
+  },
+  "dream-shakes": {
+   "name": "Dream Shakes"
+  },
+  "dumsafar": {
+   "name": "dumsafar"
+  },
+  "fiesta": {
+   "name": "Fiesta"
+  },
+  "fifth-avenue": {
+   "name": "Fifth Avenue"
+  },
+  "gargee-grand": {
+   "name": "Gargee Grand"
+  },
+  "goodluck-kolkata": {
+   "name": "Goodluck Kolkata"
+  },
+  "gopi-krishna-litti": {
+   "name": "Gopi Krishna Litti"
+  },
+  "grind-house": {
+   "name": "grind house"
+  },
+  "harilals": {
+   "name": "Harilal's"
+  },
+  "hello-cafe": {
+   "name": "Hello Cafe"
+  },
+  "hunter-biryani": {
+   "name": "Hunter Biryani"
+  },
+  "indian-summer-cafe": {
+   "name": "Indian Summer Cafe"
+  },
+  "infinity-cafe": {
+   "name": "Infinity Cafe"
+  },
+  "kabab-corner": {
+   "name": "kabab corner"
+  },
+  "kachori-king-thela": {
+   "name": "Kachori King Thela"
+  },
+  "kaffa-house": {
+   "name": "Kaffa House"
+  },
+  "kake-da-hotel": {
+   "name": "Kake Da Hotel"
+  },
+  "karims": {
+   "name": "Karim's"
+  },
+  "khansama": {
+   "name": "Khansama"
+  },
+  "kolkata-biryani": {
+   "name": "kolkata biryani"
+  },
+  "komiscko": {
+   "name": "komiscko"
+  },
+  "kraft-coffee": {
+   "name": "Kraft Coffee"
+  },
+  "kumar-biryani-park": {
+   "name": "Kumar biryani park"
+  },
+  "lakub-h-chicken-centre": {
+   "name": "Lakub H Chicken centre"
+  },
+  "lavou-bakery": {
+   "name": "Lavou Bakery"
+  },
+  "lbw": {
+   "name": "Lbw"
+  },
+  "level-up-gaming-lounge": {
+   "name": "Level Up Gaming Lounge"
+  },
+  "lighthouse-cafe": {
+   "name": "Lighthouse Cafe"
+  },
+  "mahavir-tilkut": {
+   "name": "Mahavir tilkut"
+  },
+  "malatya": {
+   "name": "Malatya"
+  },
+  "miel-&-creme": {
+   "name": "Miel & Creme"
+  },
+  "miel-&-polenta": {
+   "name": "Miel & Polenta"
+  },
+  "monginis": {
+   "name": "Monginis"
+  },
+  "motu-seth": {
+   "name": "Motu Seth"
+  },
+  "munna-chawak": {
+   "name": "Munna Chawak"
+  },
+  "munna-hotel": {
+   "name": "Munna Hotel"
+  },
+  "nasta-corner": {
+   "name": "Nasta Corner"
+  },
+  "nirvana": {
+   "name": "Nirvana"
+  },
+  "pacific": {
+   "name": "Pacific"
+  },
+  "paneer-and-snacks-corner": {
+   "name": "Paneer and Snacks Corner"
+  },
+  "paparika": {
+   "name": "paparika"
+  },
+  "pind-baluchi": {
+   "name": "Pind Baluchi"
+  },
+  "pirates-of-grill": {
+   "name": "Pirates of Grill"
+  },
+  "pista-house": {
+   "name": "Pista House"
+  },
+  "pour-tous": {
+   "name": "Pour Tous"
+  },
+  "pramod-laddu-bhandar": {
+   "name": "Pramod Laddu Bhandar"
+  },
+  "rahul-momos": {
+   "name": "Rahul Momos"
+  },
+  "raj-rasoi": {
+   "name": "Raj rasoi"
+  },
+  "rajdhani": {
+   "name": "Rajdhani"
+  },
+  "rajdhani-paan": {
+   "name": "Rajdhani Paan"
+  },
+  "rare-window": {
+   "name": "Rare Window"
+  },
+  "romeo-lane": {
+   "name": "romeo lane"
+  },
+  "sadabahar-nashta": {
+   "name": "Sadabahar Nashta"
+  },
+  "samosa-king": {
+   "name": "Samosa king"
+  },
+  "sanju-namkeen-and-mishthan-bhandar": {
+   "name": "Sanju Namkeen and Mishthan Bhandar"
+  },
+  "santushti": {
+   "name": "Santushti"
+  },
+  "sardar-bakshh": {
+   "name": "sardar bakshh"
+  },
+  "sardar-ji-baksh": {
+   "name": "Sardar Ji Baksh"
+  },
+  "sardarbhaks": {
+   "name": "sardarbhaks"
+  },
+  "sawra": {
+   "name": "Sawra"
+  },
+  "shama-dhaba": {
+   "name": "shama dhaba"
+  },
+  "shama-dhabha": {
+   "name": "Shama dhabha"
+  },
+  "shree-chaat-corner": {
+   "name": "Shree Chaat Corner"
+  },
+  "starbucks": {
+   "name": "Starbucks"
+  },
+  "taj": {
+   "name": "Taj"
+  },
+  "taju-bullet-mechanic-shop": {
+   "name": "taju bullet mechanic shop"
+  },
+  "tan": {
+   "name": "Tan"
+  },
+  "thalaiva-biryani": {
+   "name": "Thalaiva Biryani"
+  },
+  "the-delhi-story": {
+   "name": "The Delhi Story"
+  },
+  "the-glass-box": {
+   "name": "The Glass Box"
+  },
+  "timezone": {
+   "name": "timezone"
+  },
+  "true-kebabs": {
+   "name": "True kebabs"
+  },
+  "veer-ji": {
+   "name": "Veer Ji"
+  },
+  "waffle-treats": {
+   "name": "Waffle Treats"
+  }
+ },
+ "raw": {
+  "0612": {
+   "branch": "kankarbagh",
+   "place": "0612"
+  },
+  "a one muradabadi": {
+   "branch": "",
+   "place": "a-one-muradabadi"
+  },
+  "afra": {
+   "branch": "",
+   "place": "afraa"
+  },
+  "afraa": {
+   "branch": "",
+   "place": "afraa"
+  },
+  "alba": {
+   "branch": "",
+   "place": "alba"
+  },
+  "amprapali cafe": {
+   "branch": "",
+   "place": "amrapali-cafe"
+  },
+  "amrapali cafe": {
+   "branch": "",
+   "place": "amrapali-cafe"
+  },
+  "amritsari haveli": {
+   "branch": "",
+   "place": "amritsari-haveli"
+  },
+  "amul truck": {
+   "branch": "Maurya Lok",
+   "place": "amul-truck"
+  },
+  "ankur": {
+   "branch": "",
+   "place": "ankur"
+  },
+  "arshalan biryani": {
+   "branch": "",
+   "place": "arshalan-biryani"
+  },
+  "bakingo": {
+   "branch": "",
+   "place": "bakingo"
+  },
+  "bamboo biryani": {
+   "branch": "",
+   "place": "bamboo-biryani"
+  },
+  "bamboo biryani outlet": {
+   "branch": "",
+   "place": "bamboo-biryani"
+  },
+  "banjaara": {
+   "branch": "Maurya lok",
+   "place": "banjaara"
+  },
+  "banjara": {
+   "branch": "S k puri",
+   "place": "banjaara"
+  },
+  "bansi vihar": {
+   "branch": "",
+   "place": "bansi-vihar"
+  },
+  "barbeque nation": {
+   "branch": "",
+   "place": "barbeque-nation"
+  },
+  "barista": {
+   "branch": "",
+   "place": "barista"
+  },
+  "barkaas": {
+   "branch": "",
+   "place": "barkaas"
+  },
+  "basant vihar": {
+   "branch": "",
+   "place": "basant-vihar"
+  },
+  "behrouz": {
+   "branch": "",
+   "place": "behrouz"
+  },
+  "belgium waffles": {
+   "branch": "",
+   "place": "belgium-waffle-co"
+  },
+  "bikkgane": {
+   "branch": "",
+   "place": "bikkgane-biryani"
+  },
+  "bikkigane": {
+   "branch": "",
+   "place": "bikkgane-biryani"
+  },
+  "biryani blues": {
+   "branch": "",
+   "place": "biryani-blues"
+  },
+  "biryani boat": {
+   "branch": "",
+   "place": "biryani-boat"
+  },
+  "biryani by kilo": {
+   "branch": "",
+   "place": "biryani-by-kilo"
+  },
+  "biryani mahal": {
+   "branch": "",
+   "place": "biryani-mahal"
+  },
+  "biryani mall": {
+   "branch": "",
+   "place": "biryani-mall"
+  },
+  "biryani tales": {
+   "branch": "",
+   "place": "biryani-tales"
+  },
+  "bonkers cafe": {
+   "branch": "",
+   "place": "bonkers-cafe"
+  },
+  "brewmn": {
+   "branch": "Kankarbagh",
+   "place": "brewmn"
+  },
+  "brewmn coffee": {
+   "branch": "Coffee",
+   "place": "brewmn"
+  },
+  "brewn": {
+   "branch": "",
+   "place": "brewmn"
+  },
+  "briyani by kilo": {
+   "branch": "",
+   "place": "briyani-by-kilo"
+  },
+  "caelum": {
+   "branch": "",
+   "place": "caelum"
+  },
+  "cafe buddy": {
+   "branch": "",
+   "place": "cafe-buddy-espresso"
+  },
+  "cafe buddy espresso": {
+   "branch": "SK Puri",
+   "place": "cafe-buddy-espresso"
+  },
+  "cafe budy espresso": {
+   "branch": "",
+   "place": "cafe-buddy-espresso"
+  },
+  "cafe hideout": {
+   "branch": "",
+   "place": "cafe-hideout"
+  },
+  "cafe infinity": {
+   "branch": "",
+   "place": "infinity-cafe"
+  },
+  "cafe the cartel": {
+   "branch": "",
+   "place": "cafe-the-cartel"
+  },
+  "cakeloo": {
+   "branch": "",
+   "place": "cakeloo"
+  },
+  "caramel crumbles": {
+   "branch": "",
+   "place": "caramel-crumbles"
+  },
+  "changu mangu restaurant": {
+   "branch": "",
+   "place": "changu-mangu-restaurant"
+  },
+  "chatkara": {
+   "branch": "ashiyana more",
+   "place": "chatkara"
+  },
+  "chaurasiya ji litti": {
+   "branch": "Station side",
+   "place": "chaurasiya-ji-litti"
+  },
+  "chelvies": {
+   "branch": "",
+   "place": "chelvies-cafe"
+  },
+  "chelvies cafe": {
+   "branch": "",
+   "place": "chelvies-cafe"
+  },
+  "chelvis": {
+   "branch": "",
+   "place": "chelvies-cafe"
+  },
+  "chevis": {
+   "branch": "",
+   "place": "chevis"
+  },
+  "chocolina cart": {
+   "branch": "behind Patliputra sports complex",
+   "place": "chocolina-cart"
+  },
+  "clay and us": {
+   "branch": "",
+   "place": "clay-and-us"
+  },
+  "coffee house": {
+   "branch": "top of Arthsila",
+   "place": "coffee-house"
+  },
+  "craft coffee": {
+   "branch": "",
+   "place": "kraft-coffee"
+  },
+  "cryspy bites": {
+   "branch": "Maurya Lok",
+   "place": "crispy-bites"
+  },
+  "dauji": {
+   "branch": "",
+   "place": "dauji"
+  },
+  "dauji samosa": {
+   "branch": "kankarbagh",
+   "place": "dauji"
+  },
+  "ddos cafe": {
+   "branch": "",
+   "place": "ddos-cafe"
+  },
+  "delhi chaap corner": {
+   "branch": "",
+   "place": "delhi-chaap-corner"
+  },
+  "delhi story": {
+   "branch": "",
+   "place": "the-delhi-story"
+  },
+  "dk litti": {
+   "branch": "Maurya Lok",
+   "place": "dk-litti"
+  },
+  "downtown": {
+   "branch": "kankarbagh",
+   "place": "downtown"
+  },
+  "dream shakes": {
+   "branch": "",
+   "place": "dream-shakes"
+  },
+  "dreams shakes": {
+   "branch": "",
+   "place": "dream-shakes"
+  },
+  "dumsafar": {
+   "branch": "",
+   "place": "dumsafar"
+  },
+  "fiesta": {
+   "branch": "",
+   "place": "fiesta"
+  },
+  "fifth avenue": {
+   "branch": "",
+   "place": "fifth-avenue"
+  },
+  "gargee grand": {
+   "branch": "Exhibition road",
+   "place": "gargee-grand"
+  },
+  "goodluck kolkata": {
+   "branch": "",
+   "place": "goodluck-kolkata"
+  },
+  "gopi krishna litti": {
+   "branch": "Station side",
+   "place": "gopi-krishna-litti"
+  },
+  "grind house": {
+   "branch": "",
+   "place": "grind-house"
+  },
+  "harilal": {
+   "branch": "",
+   "place": "harilals"
+  },
+  "hello cafe": {
+   "branch": "boring road",
+   "place": "hello-cafe"
+  },
+  "hunter biryani": {
+   "branch": "",
+   "place": "hunter-biryani"
+  },
+  "indian summer cafe": {
+   "branch": "",
+   "place": "indian-summer-cafe"
+  },
+  "infinity cafe": {
+   "branch": "",
+   "place": "infinity-cafe"
+  },
+  "kabab corner": {
+   "branch": "",
+   "place": "kabab-corner"
+  },
+  "kachori king thela": {
+   "branch": "Rukanpura",
+   "place": "kachori-king-thela"
+  },
+  "kaffa": {
+   "branch": "",
+   "place": "kaffa-house"
+  },
+  "kaffa house": {
+   "branch": "",
+   "place": "kaffa-house"
+  },
+  "kake da hotel": {
+   "branch": "Danapur, Saguna",
+   "place": "kake-da-hotel"
+  },
+  "karim": {
+   "branch": "",
+   "place": "karims"
+  },
+  "karims": {
+   "branch": "",
+   "place": "karims"
+  },
+  "khanasama": {
+   "branch": "Patliputra golambar",
+   "place": "khansama"
+  },
+  "khansama": {
+   "branch": "",
+   "place": "khansama"
+  },
+  "kolkata biryani": {
+   "branch": "",
+   "place": "kolkata-biryani"
+  },
+  "komiscko": {
+   "branch": "",
+   "place": "komiscko"
+  },
+  "kraft coffee": {
+   "branch": "",
+   "place": "kraft-coffee"
+  },
+  "kumar biryani park": {
+   "branch": "",
+   "place": "kumar-biryani-park"
+  },
+  "lakub h chicken centre": {
+   "branch": "",
+   "place": "lakub-h-chicken-centre"
+  },
+  "lavou": {
+   "branch": "",
+   "place": "lavou-bakery"
+  },
+  "lavou bakery": {
+   "branch": "Boring road",
+   "place": "lavou-bakery"
+  },
+  "lbw": {
+   "branch": "",
+   "place": "lbw"
+  },
+  "level up gaming lounge": {
+   "branch": "gola road",
+   "place": "level-up-gaming-lounge"
+  },
+  "lighhouse cafe": {
+   "branch": "",
+   "place": "lighthouse-cafe"
+  },
+  "lighthouse cafe": {
+   "branch": "",
+   "place": "lighthouse-cafe"
+  },
+  "machuatoli kolkata biryani": {
+   "branch": "Machuatoli",
+   "place": "kolkata-biryani"
+  },
+  "mahavir tilkut": {
+   "branch": "",
+   "place": "mahavir-tilkut"
+  },
+  "malatya": {
+   "branch": "",
+   "place": "malatya"
+  },
+  "miel & creme": {
+   "branch": "SriKrishnapuri",
+   "place": "miel-&-creme"
+  },
+  "miel & polenta": {
+   "branch": "Patliputra Colony",
+   "place": "miel-&-polenta"
+  },
+  "monginis": {
+   "branch": "",
+   "place": "monginis"
+  },
+  "motu seth": {
+   "branch": "",
+   "place": "motu-seth"
+  },
+  "munna chawak": {
+   "branch": "rajendra Nagar",
+   "place": "munna-chawak"
+  },
+  "munna hotel": {
+   "branch": "Sinha Eye Care",
+   "place": "munna-hotel"
+  },
+  "nasta corner": {
+   "branch": "SP Verma road",
+   "place": "nasta-corner"
+  },
+  "nirvana": {
+   "branch": "",
+   "place": "nirvana"
+  },
+  "nit": {
+   "branch": "",
+   "place": null
+  },
+  "pacific": {
+   "branch": "",
+   "place": "pacific"
+  },
+  "paneer and snacks corner": {
+   "branch": "Vishal Mega Mart",
+   "place": "paneer-and-snacks-corner"
+  },
+  "paparika": {
+   "branch": "",
+   "place": "paparika"
+  },
+  "pind baluchi": {
+   "branch": "",
+   "place": "pind-baluchi"
+  },
+  "pirates of grill": {
+   "branch": "",
+   "place": "pirates-of-grill"
+  },
+  "pista house": {
+   "branch": "",
+   "place": "pista-house"
+  },
+  "pog": {
+   "branch": "",
+   "place": "pirates-of-grill"
+  },
+  "pour tous": {
+   "branch": "",
+   "place": "pour-tous"
+  },
+  "pourtous": {
+   "branch": "",
+   "place": "pour-tous"
+  },
+  "pramod": {
+   "branch": "saguna more",
+   "place": "pramod-laddu-bhandar"
+  },
+  "pramod laddu bhandar": {
+   "branch": "",
+   "place": "pramod-laddu-bhandar"
+  },
+  "rahul momos": {
+   "branch": "Maurya Lok",
+   "place": "rahul-momos"
+  },
+  "raj rasoi": {
+   "branch": "",
+   "place": "raj-rasoi"
+  },
+  "rajdhani": {
+   "branch": "Maurya Lok",
+   "place": "rajdhani"
+  },
+  "rajdhani paan": {
+   "branch": "Maurya Lok",
+   "place": "rajdhani-paan"
+  },
+  "rare window": {
+   "branch": "",
+   "place": "rare-window"
+  },
+  "romeo lane": {
+   "branch": "",
+   "place": "romeo-lane"
+  },
+  "romeolane": {
+   "branch": "",
+   "place": "romeo-lane"
+  },
+  "sadabahar nashta": {
+   "branch": "jagdeo path phulwari road",
+   "place": "sadabahar-nashta"
+  },
+  "samosa king": {
+   "branch": "",
+   "place": "samosa-king"
+  },
+  "sanju namkeen and mishthan bhandar": {
+   "branch": "",
+   "place": "sanju-namkeen-and-mishthan-bhandar"
+  },
+  "santushti": {
+   "branch": "",
+   "place": "santushti"
+  },
+  "saradar ji": {
+   "branch": "",
+   "place": "sardar-ji-baksh"
+  },
+  "sardar baksh": {
+   "branch": "",
+   "place": "sardar-ji-baksh"
+  },
+  "sardar bakshh": {
+   "branch": "",
+   "place": "sardar-bakshh"
+  },
+  "sardar ji baksh": {
+   "branch": "",
+   "place": "sardar-ji-baksh"
+  },
+  "sardarbhaks": {
+   "branch": "",
+   "place": "sardarbhaks"
+  },
+  "sardarji baksh": {
+   "branch": "Patliputra",
+   "place": "sardar-ji-baksh"
+  },
+  "sardarji cafe": {
+   "branch": "",
+   "place": "sardar-ji-baksh"
+  },
+  "sawra": {
+   "branch": "",
+   "place": "sawra"
+  },
+  "sbj": {
+   "branch": "",
+   "place": "sardar-ji-baksh"
+  },
+  "shama dhaba": {
+   "branch": "",
+   "place": "shama-dhaba"
+  },
+  "shama dhabha": {
+   "branch": "",
+   "place": "shama-dhabha"
+  },
+  "shree chaat corner": {
+   "branch": "Maurya Lok",
+   "place": "shree-chaat-corner"
+  },
+  "sjb": {
+   "branch": "",
+   "place": "sardar-ji-baksh"
+  },
+  "sjbs": {
+   "branch": "",
+   "place": "sardar-ji-baksh"
+  },
+  "starbucks": {
+   "branch": "Patliputra",
+   "place": "starbucks"
+  },
+  "taj": {
+   "branch": "",
+   "place": "taj"
+  },
+  "taju bullet mechanic shop": {
+   "branch": "",
+   "place": "taju-bullet-mechanic-shop"
+  },
+  "tan": {
+   "branch": "",
+   "place": "tan"
+  },
+  "tan coffee": {
+   "branch": "Coffee",
+   "place": "tan"
+  },
+  "thalaiva biryani": {
+   "branch": "",
+   "place": "thalaiva-biryani"
+  },
+  "the bamboo biryani": {
+   "branch": "",
+   "place": "bamboo-biryani"
+  },
+  "the delhi story": {
+   "branch": "Citycentre",
+   "place": "the-delhi-story"
+  },
+  "the glass box": {
+   "branch": "",
+   "place": "the-glass-box"
+  },
+  "timezone": {
+   "branch": "",
+   "place": "timezone"
+  },
+  "tps college patna": {
+   "branch": "",
+   "place": null
+  },
+  "true kebab": {
+   "branch": "",
+   "place": "true-kebabs"
+  },
+  "true kebabs": {
+   "branch": "",
+   "place": "true-kebabs"
+  },
+  "veer ji": {
+   "branch": "",
+   "place": "veer-ji"
+  },
+  "waffle treats": {
+   "branch": "Maurya Lok",
+   "place": "waffle-treats"
+  }
+ }
+}
