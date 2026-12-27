@@ -142,7 +142,7 @@ export default function TopPlaces() {
             </button>
           </p>
         ) : (
-          <ol className="grid gap-4 p-0 m-0 list-none">
+          <ol className="grid gap-3 sm:gap-4 p-0 m-0 list-none">
             {places.map((p, i) => (
               <PlaceCard key={p.id} place={p} delay={Math.min(i, 8) * 40} open={openId === p.id} onToggle={() => setOpenId(openId === p.id ? null : p.id)} />
             ))}

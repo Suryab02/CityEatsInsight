@@ -43,11 +43,11 @@ export default function Home() {
 
   return (
     <main>
-      <section className="pt-10 pb-14 md:pt-16 md:pb-20 grid gap-8 md:grid-cols-12 items-end">
+      <section className="pt-6 pb-10 md:pt-16 md:pb-20 grid gap-5 md:gap-8 md:grid-cols-12 items-end">
         <h1 className="display md:col-span-8">
           Where locals <em>say</em> to eat.
         </h1>
-        <p className="md:col-span-4 text-lg">
+        <p className="md:col-span-4 m-0 md:text-lg">
           Biryani joints, messes, cafes and street stalls, ranked by what people in each city's subreddit actually
           recommend, with their comments to back it up.
         </p>
@@ -80,7 +80,7 @@ export default function Home() {
         </div>
 
         {states.length > 1 && (
-          <div className="chip-row flex gap-2 md:flex-wrap mb-8" role="group" aria-label="Filter by state">
+          <div className="chip-row flex gap-2 md:flex-wrap mb-5 md:mb-8" role="group" aria-label="Filter by state">
             <button className="chip" aria-pressed={!state} onClick={() => set("state", "")}>
               All states
             </button>
@@ -110,7 +110,7 @@ export default function Home() {
         <div className="grid gap-12">
           {/* biggest cities first; the state is on each card and the chips above filter by it */}
           {ranked.length > 0 && (
-            <ul className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3 2xl:grid-cols-4">
+            <ul className="grid grid-cols-1 gap-3 sm:gap-5 sm:grid-cols-2 lg:grid-cols-3 2xl:grid-cols-4">
               {ranked.map((c, i) => (
                 <li key={c.slug} className="rise" style={{ animationDelay: `${Math.min(i, 8) * 50}ms` }}>
                   <CityCard city={c} />
@@ -141,14 +141,18 @@ export default function Home() {
 
 function CityCard({ city: c }) {
   return (
-    <Link to={`/city/${c.slug}`} className="card card-link flex flex-col p-6 h-full" style={{ textDecoration: "none" }}>
-      <div className="flex items-baseline justify-between gap-4">
-        <span className="serif text-[2.125rem] font-semibold leading-none">{c.name}</span>
+    <Link to={`/city/${c.slug}`} className="card card-link flex flex-col p-5 sm:p-6 h-full" style={{ textDecoration: "none" }}>
+      <div className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
+        <span
+          className={`serif ${c.name.length > 14 ? "text-[1.375rem] sm:text-[1.75rem]" : "text-[1.75rem] sm:text-[2.125rem]"} font-semibold leading-none`}
+        >
+          {c.name}
+        </span>
         <span className="text-sm muted num whitespace-nowrap">{plural(c.places, "place")}</span>
       </div>
       {c.state && c.state !== c.name && <p className="text-sm muted mt-1 mb-0">{c.state}</p>}
       {c.top?.length > 0 && (
-        <ol className="mt-5 grid gap-1.5">
+        <ol className="mt-3 sm:mt-5 grid gap-1">
           {c.top.map((name, j) => (
             <li key={name} className="flex gap-3">
               <span className="serif num" style={{ color: "var(--terracotta)" }}>{j + 1}</span>
@@ -158,13 +162,13 @@ function CityCard({ city: c }) {
         </ol>
       )}
       {c.dishes?.length > 0 && (
-        <div className="mt-5 flex flex-wrap gap-1.5">
+        <div className="mt-5 hidden sm:flex flex-wrap gap-1.5">
           {c.dishes.map((d) => (
             <span key={d} className="badge soft">{d}</span>
           ))}
         </div>
       )}
-      <p className="mt-auto pt-5 text-xs muted mb-0">
+      <p className="mt-auto pt-3 sm:pt-5 text-xs muted mb-0">
         {plural(c.people, "person", "people")} · updated {formatDate(c.generated_at)}
       </p>
     </Link>
