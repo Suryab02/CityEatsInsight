@@ -820,6 +820,10 @@
  "area:bhopal:vip road": {
   "lat": null
  },
+ "area:bhubaneswar:acharya vihar": {
+  "lat": 20.2955903,
+  "lon": 85.8295307
+ },
  "area:bhubaneswar:chandrashekharpur": {
   "lat": null
  },
@@ -832,7 +836,19 @@
  "area:bhubaneswar:desi": {
   "lat": null
  },
+ "area:bhubaneswar:district centre": {
+  "lat": null
+ },
+ "area:bhubaneswar:dlf cybercity": {
+  "lat": null
+ },
  "area:bhubaneswar:infocity square": {
+  "lat": null
+ },
+ "area:bhubaneswar:irc village": {
+  "lat": null
+ },
+ "area:bhubaneswar:iter": {
   "lat": null
  },
  "area:bhubaneswar:jagamara": {
@@ -841,13 +857,26 @@
  "area:bhubaneswar:kalpana square": {
   "lat": null
  },
+ "area:bhubaneswar:kharavela nagar": {
+  "lat": null
+ },
  "area:bhubaneswar:kiit road": {
   "lat": null
  },
  "area:bhubaneswar:laxmi sagar": {
   "lat": null
  },
+ "area:bhubaneswar:nayapalli": {
+  "lat": 20.2831912,
+  "lon": 85.8186698
+ },
+ "area:bhubaneswar:near infocity": {
+  "lat": null
+ },
  "area:bhubaneswar:near iskcon": {
+  "lat": null
+ },
+ "area:bhubaneswar:near tech mahindra": {
   "lat": null
  },
  "area:bhubaneswar:neeladri vihar": {
@@ -860,11 +889,28 @@
   "lat": 20.3604502,
   "lon": 85.8247661
  },
+ "area:bhubaneswar:raghunathpur": {
+  "lat": null
+ },
  "area:bhubaneswar:ravi talkies": {
+  "lat": null
+ },
+ "area:bhubaneswar:saheed nagar": {
   "lat": null
  },
  "area:bhubaneswar:sahid nagar": {
   "lat": null
+ },
+ "area:bhubaneswar:satya nagar": {
+  "lat": 20.2752608,
+  "lon": 85.8531761
+ },
+ "area:bhubaneswar:stuart school": {
+  "lat": null
+ },
+ "area:bhubaneswar:unit 4": {
+  "lat": 20.2788178,
+  "lon": 85.8302852
  },
  "area:bhubaneswar:unit4": {
   "lat": null
@@ -3991,6 +4037,29 @@
   "lat": null,
   "v": 2
  },
+ "bhubaneswar:aloha": {
+  "checked": 1798474747,
+  "lat": null,
+  "v": 2
+ },
+ "bhubaneswar:arabikaas": {
+  "checked": 1798474747,
+  "lat": null,
+  "v": 2
+ },
+ "bhubaneswar:art-of-biryani": {
+  "checked": 1798474747,
+  "lat": null,
+  "v": 2
+ },
+ "bhubaneswar:asia-seven": {
+  "checked": 1798474747,
+  "lat": 20.2407371,
+  "lon": 85.7577542,
+  "osm_name": "Asia Seven",
+  "osm_url": "https://www.openstreetmap.org/way/1328356297",
+  "v": 2
+ },
  "bhubaneswar:asian-delicacy": {
   "checked": 1798287841,
   "lat": null,
@@ -4001,8 +4070,23 @@
   "lat": null,
   "v": 2
  },
+ "bhubaneswar:babu-biryani": {
+  "checked": 1798474747,
+  "lat": null,
+  "v": 2
+ },
+ "bhubaneswar:bapi-bhai-dahibara": {
+  "checked": 1798474747,
+  "lat": null,
+  "v": 2
+ },
  "bhubaneswar:basil": {
   "checked": 1798287841,
+  "lat": null,
+  "v": 2
+ },
+ "bhubaneswar:bengaluru-cafe": {
+  "checked": 1798474747,
   "lat": null,
   "v": 2
  },
@@ -4016,13 +4100,31 @@
   "lat": null,
   "v": 2
  },
+ "bhubaneswar:biryani-bonkers": {
+  "checked": 1798474747,
+  "lat": null,
+  "v": 2
+ },
  "bhubaneswar:biryani-box": {
   "checked": 1798287841,
   "lat": null,
   "v": 2
  },
+ "bhubaneswar:burger-king": {
+  "checked": 1798474747,
+  "lat": 20.256441,
+  "lon": 85.8392656,
+  "osm_name": "Burger King",
+  "osm_url": "https://www.openstreetmap.org/node/12260534585",
+  "v": 2
+ },
  "bhubaneswar:cabana": {
   "checked": 1798287841,
+  "lat": null,
+  "v": 2
+ },
+ "bhubaneswar:chalo-calcutta": {
+  "checked": 1798474747,
   "lat": null,
   "v": 2
  },
@@ -4052,6 +4154,13 @@
  "bhubaneswar:dfc": {
   "checked": 1798287841,
   "lat": null,
+  "v": 2
+ },
+ "bhubaneswar:donne-biryani": {
+  "approx": "Acharya Vihar",
+  "checked": 1798474747,
+  "lat": 20.2955903,
+  "lon": 85.8295307,
   "v": 2
  },
  "bhubaneswar:dum-ladidh": {
@@ -4175,6 +4284,11 @@
   "lat": null,
   "v": 2
  },
+ "bhubaneswar:mughlai-roast": {
+  "checked": 1798474747,
+  "lat": null,
+  "v": 2
+ },
  "bhubaneswar:mutton-chulha-chauki": {
   "checked": 1798287841,
   "lat": null,
@@ -4185,9 +4299,23 @@
   "lat": null,
   "v": 2
  },
+ "bhubaneswar:naturals-icecream": {
+  "approx": "Nayapalli",
+  "checked": 1798474747,
+  "lat": 20.2831912,
+  "lon": 85.8186698,
+  "v": 2
+ },
  "bhubaneswar:nawabs-biryani": {
   "checked": 1798287841,
   "lat": null,
+  "v": 2
+ },
+ "bhubaneswar:new-delhi-sweets": {
+  "approx": "Nayapalli",
+  "checked": 1798474747,
+  "lat": 20.2831912,
+  "lon": 85.8186698,
   "v": 2
  },
  "bhubaneswar:nimantran": {
@@ -4218,8 +4346,25 @@
   "lat": null,
   "v": 2
  },
+ "bhubaneswar:pahadi-momos": {
+  "checked": 1798474747,
+  "lat": null,
+  "v": 2
+ },
+ "bhubaneswar:paradise-fastfood": {
+  "approx": "Satya Nagar",
+  "checked": 1798474747,
+  "lat": 20.2752608,
+  "lon": 85.8531761,
+  "v": 2
+ },
  "bhubaneswar:postcard": {
   "checked": 1798287841,
+  "lat": null,
+  "v": 2
+ },
+ "bhubaneswar:raj-bhog": {
+  "checked": 1798474747,
   "lat": null,
   "v": 2
  },
@@ -4228,14 +4373,36 @@
   "lat": null,
   "v": 2
  },
+ "bhubaneswar:royal-biryani": {
+  "checked": 1798474747,
+  "lat": null,
+  "v": 2
+ },
  "bhubaneswar:sabooz": {
   "checked": 1798287841,
+  "lat": null,
+  "v": 2
+ },
+ "bhubaneswar:sahoo-biryani": {
+  "checked": 1798474747,
+  "lat": null,
+  "v": 2
+ },
+ "bhubaneswar:sai-smruti": {
+  "checked": 1798474747,
   "lat": null,
   "v": 2
  },
  "bhubaneswar:sips": {
   "checked": 1798287841,
   "lat": null,
+  "v": 2
+ },
+ "bhubaneswar:sizzler": {
+  "approx": "Unit 4",
+  "checked": 1798474747,
+  "lat": 20.2788178,
+  "lon": 85.8302852,
   "v": 2
  },
  "bhubaneswar:smrutishree": {
@@ -4248,8 +4415,21 @@
   "lat": null,
   "v": 2
  },
+ "bhubaneswar:tandooriwala": {
+  "checked": 1798474747,
+  "lat": 20.3428924,
+  "lon": 85.8198035,
+  "osm_name": "Tandooriwala",
+  "osm_url": "https://www.openstreetmap.org/way/1531408317",
+  "v": 2
+ },
  "bhubaneswar:te-amo": {
   "checked": 1798287841,
+  "lat": null,
+  "v": 2
+ },
+ "bhubaneswar:the-brick-and-clay": {
+  "checked": 1798474747,
   "lat": null,
   "v": 2
  },
