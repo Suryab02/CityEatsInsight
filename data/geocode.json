@@ -1569,6 +1569,9 @@
  "area:kochi:biriyani": {
   "lat": null
  },
+ "area:kochi:edapally": {
+  "lat": null
+ },
  "area:kochi:fort kochi": {
   "lat": 9.967569,
   "lon": 76.2421901
@@ -1586,6 +1589,12 @@
   "lat": 9.9931326,
   "lon": 76.2924851
  },
+ "area:kochi:marine drive": {
+  "lat": null
+ },
+ "area:kochi:mattanchery": {
+  "lat": null
+ },
  "area:kochi:mg road": {
   "lat": null
  },
@@ -1600,6 +1609,12 @@
   "lon": 76.2943869
  },
  "area:kochi:st benedict road": {
+  "lat": null
+ },
+ "area:kochi:tripunithura eroor": {
+  "lat": null
+ },
+ "area:kochi:vytilla": {
   "lat": null
  },
  "area:kolkata:baghajatin": {
@@ -8580,12 +8595,41 @@
   "osm_name": "Alakapuri",
   "osm_url": "https://www.openstreetmap.org/node/7503498235"
  },
+ "kochi:anns": {
+  "checked": 1798470605,
+  "lat": 9.9674029,
+  "lon": 76.2996956,
+  "osm_name": "Anns",
+  "osm_url": "https://www.openstreetmap.org/node/7518209870",
+  "v": 2
+ },
+ "kochi:arabian-palace": {
+  "checked": 1798470605,
+  "lat": 9.9969946,
+  "lon": 76.3521129,
+  "osm_name": "Arabian Palace Infopark",
+  "osm_url": "https://www.openstreetmap.org/way/1223047935",
+  "v": 2
+ },
+ "kochi:aryaas": {
+  "checked": 1798470605,
+  "lat": 9.9993739,
+  "lon": 76.3595786,
+  "osm_name": "Aryaas Regent",
+  "osm_url": "https://www.openstreetmap.org/way/1223303008",
+  "v": 2
+ },
  "kochi:avenue-regent": {
   "checked": 1798204682,
   "lat": 9.966796,
   "lon": 76.2866774,
   "osm_name": "The Avenue Regent",
   "osm_url": "https://www.openstreetmap.org/way/798009406",
+  "v": 2
+ },
+ "kochi:b-for-biriyani": {
+  "checked": 1798470605,
+  "lat": null,
   "v": 2
  },
  "kochi:bar-repeat": {
@@ -8605,9 +8649,33 @@
   "osm_name": "Big Mouth",
   "osm_url": "https://www.openstreetmap.org/node/11519304759"
  },
+ "kochi:biriyani-hut": {
+  "checked": 1798470605,
+  "lat": 9.9645301,
+  "lon": 76.2456901,
+  "osm_name": "Al Falah Biriyani Hut",
+  "osm_url": "https://www.openstreetmap.org/node/8444251046",
+  "v": 2
+ },
+ "kochi:biriyani-souq": {
+  "checked": 1798470605,
+  "lat": 9.9957172,
+  "lon": 76.3523817,
+  "osm_name": "Biriyani Souq",
+  "osm_url": "https://www.openstreetmap.org/node/13326221733",
+  "v": 2
+ },
  "kochi:biriyani-store": {
   "checked": 1798204682,
   "lat": null,
+  "v": 2
+ },
+ "kochi:breadworld": {
+  "checked": 1798470605,
+  "lat": 10.0278825,
+  "lon": 76.3372963,
+  "osm_name": "Host- breadworld",
+  "osm_url": "https://www.openstreetmap.org/node/9898175617",
   "v": 2
  },
  "kochi:brindhavan": {
@@ -8645,6 +8713,22 @@
   "osm_name": "Cafficana",
   "osm_url": "https://www.openstreetmap.org/way/1344507465"
  },
+ "kochi:cake-hut": {
+  "checked": 1798470605,
+  "lat": 9.9488309,
+  "lon": 76.3321159,
+  "osm_name": "Cake Hut",
+  "osm_url": "https://www.openstreetmap.org/node/7518481569",
+  "v": 2
+ },
+ "kochi:casino": {
+  "checked": 1798470605,
+  "lat": 9.96169,
+  "lon": 76.2694155,
+  "osm_name": "Casino Hotel",
+  "osm_url": "https://www.openstreetmap.org/way/1190786118",
+  "v": 2
+ },
  "kochi:ceylon-bake-house": {
   "checked": 1798199532,
   "lat": 9.9766717,
@@ -8674,6 +8758,14 @@
   "lat": null,
   "v": 2
  },
+ "kochi:chopstix": {
+  "checked": 1798470605,
+  "lat": 10.0251294,
+  "lon": 76.3383487,
+  "osm_name": "Chopstix",
+  "osm_url": "https://www.openstreetmap.org/node/13065643301",
+  "v": 2
+ },
  "kochi:cocoa-tree": {
   "checked": 1798199525,
   "lat": 9.9738455,
@@ -8687,6 +8779,14 @@
   "lon": 76.2994385,
   "osm_name": "'Coz Coffee",
   "osm_url": "https://www.openstreetmap.org/way/1351758983"
+ },
+ "kochi:cusat-restaurant": {
+  "checked": 1798470605,
+  "lat": 10.0421878,
+  "lon": 76.3285667,
+  "osm_name": "CUSAT Restaurant",
+  "osm_url": "https://www.openstreetmap.org/way/381277790",
+  "v": 2
  },
  "kochi:david-hall": {
   "approx": "Fort Kochi",
@@ -8783,9 +8883,32 @@
   "checked": 1798199481,
   "lat": null
  },
+ "kochi:hotel-sona": {
+  "checked": 1798470605,
+  "lat": 9.9957538,
+  "lon": 76.3527915,
+  "osm_name": "Hotel Sona Homely Food",
+  "osm_url": "https://www.openstreetmap.org/node/13950004572",
+  "v": 2
+ },
  "kochi:ideli": {
   "checked": 1798204682,
   "lat": null,
+  "v": 2
+ },
+ "kochi:indira-canteen": {
+  "approx": "Kaloor",
+  "checked": 1798470605,
+  "lat": 9.9931326,
+  "lon": 76.2924851,
+  "v": 2
+ },
+ "kochi:jaya-bakery": {
+  "checked": 1798470605,
+  "lat": 9.9124937,
+  "lon": 76.2925034,
+  "osm_name": "Jaya Bakery",
+  "osm_url": "https://www.openstreetmap.org/way/798461515",
   "v": 2
  },
  "kochi:karthiyani": {
@@ -8832,6 +8955,32 @@
   "osm_name": "Little Soi",
   "osm_url": "https://www.openstreetmap.org/node/12016445419"
  },
+ "kochi:loaded": {
+  "checked": 1798470605,
+  "lat": 9.9361007,
+  "lon": 76.2722219,
+  "osm_name": "Loaded",
+  "osm_url": "https://www.openstreetmap.org/node/11260336127",
+  "v": 2
+ },
+ "kochi:lulu": {
+  "checked": 1798470605,
+  "lat": null,
+  "v": 2
+ },
+ "kochi:lulu-mall": {
+  "checked": 1798470605,
+  "lat": null,
+  "v": 2
+ },
+ "kochi:madhurya": {
+  "checked": 1798470605,
+  "lat": 10.1097714,
+  "lon": 76.2029733,
+  "osm_name": "Madhurya Bakery",
+  "osm_url": "https://www.openstreetmap.org/way/923061935",
+  "v": 2
+ },
  "kochi:malaya": {
   "checked": 1798204682,
   "lat": null,
@@ -8856,8 +9005,42 @@
   "lat": null,
   "v": 2
  },
+ "kochi:milano": {
+  "checked": 1798470605,
+  "lat": 9.961832,
+  "lon": 76.2886924,
+  "osm_name": "Milano Ice Cream",
+  "osm_url": "https://www.openstreetmap.org/way/1217283149",
+  "v": 2
+ },
+ "kochi:mra": {
+  "checked": 1798470605,
+  "lat": 10.0249274,
+  "lon": 76.3072683,
+  "osm_name": "MRA Bakery and Restaurant",
+  "osm_url": "https://www.openstreetmap.org/way/799418647",
+  "v": 2
+ },
+ "kochi:mrinal": {
+  "checked": 1798470605,
+  "lat": null,
+  "v": 2
+ },
+ "kochi:navya": {
+  "checked": 1798470605,
+  "lat": 9.9731212,
+  "lon": 76.3076082,
+  "osm_name": "Navya Bake Shop",
+  "osm_url": "https://www.openstreetmap.org/node/12055326145",
+  "v": 2
+ },
  "kochi:nooriya": {
   "checked": 1798204682,
+  "lat": null,
+  "v": 2
+ },
+ "kochi:old-town-bake-house": {
+  "checked": 1798470605,
   "lat": null,
   "v": 2
  },
@@ -8867,6 +9050,22 @@
   "lon": 76.336955,
   "osm_name": "Palaaram Restaurant",
   "osm_url": "https://www.openstreetmap.org/node/8016563666"
+ },
+ "kochi:pandaris": {
+  "checked": 1798470605,
+  "lat": 9.9810864,
+  "lon": 76.2869823,
+  "osm_name": "pandari's biriyani",
+  "osm_url": "https://www.openstreetmap.org/way/802859878",
+  "v": 2
+ },
+ "kochi:pandhal": {
+  "checked": 1798470605,
+  "lat": 9.9628199,
+  "lon": 76.2957718,
+  "osm_name": "Pandhal Cake Shop",
+  "osm_url": "https://www.openstreetmap.org/node/11241221124",
+  "v": 2
  },
  "kochi:papputtys-valsa-cafe": {
   "checked": 1798199555,
@@ -8887,8 +9086,29 @@
   "lat": null,
   "v": 2
  },
+ "kochi:pauls-creamery": {
+  "checked": 1798470605,
+  "lat": 10.0033576,
+  "lon": 76.3468165,
+  "osm_name": "Paul's Creamery",
+  "osm_url": "https://www.openstreetmap.org/node/13391623826",
+  "v": 2
+ },
+ "kochi:pitaworks": {
+  "checked": 1798470605,
+  "lat": 10.0142466,
+  "lon": 76.3339119,
+  "osm_name": "pitaworks",
+  "osm_url": "https://www.openstreetmap.org/node/11347248275",
+  "v": 2
+ },
  "kochi:porkeato": {
   "checked": 1798204682,
+  "lat": null,
+  "v": 2
+ },
+ "kochi:rahmania": {
+  "checked": 1798470605,
   "lat": null,
   "v": 2
  },
@@ -8913,12 +9133,25 @@
   "lon": 76.2943869,
   "v": 2
  },
+ "kochi:reddys-kitchen": {
+  "checked": 1798470605,
+  "lat": null,
+  "v": 2
+ },
  "kochi:renai": {
   "checked": 1798199544,
   "lat": 10.0053678,
   "lon": 76.3057104,
   "osm_name": "The Renai Cochin",
   "osm_url": "https://www.openstreetmap.org/way/799588200"
+ },
+ "kochi:samridhi": {
+  "checked": 1798470605,
+  "lat": 9.9687613,
+  "lon": 76.2447524,
+  "osm_name": "Samridhi@kochi",
+  "osm_url": "https://www.openstreetmap.org/node/13428613664",
+  "v": 2
  },
  "kochi:sanjoe-restaurant": {
   "checked": 1798204682,
@@ -8940,12 +9173,25 @@
   "osm_name": "Seagull",
   "osm_url": "https://www.openstreetmap.org/node/11052460664"
  },
+ "kochi:siddiq-biriyani-factory": {
+  "checked": 1798470605,
+  "lat": 10.0163647,
+  "lon": 76.3523744,
+  "osm_name": "Siddiq Biriyani Factory",
+  "osm_url": "https://www.openstreetmap.org/node/13964435801",
+  "v": 2
+ },
  "kochi:suburban": {
   "checked": 1798199530,
   "lat": 10.0082662,
   "lon": 76.3034483,
   "osm_name": "Suburban",
   "osm_url": "https://www.openstreetmap.org/way/799585109"
+ },
+ "kochi:supreme-bakers": {
+  "checked": 1798470605,
+  "lat": null,
+  "v": 2
  },
  "kochi:tandoor": {
   "checked": 1798199533,
@@ -8964,6 +9210,22 @@
  "kochi:tbj": {
   "checked": 1798204682,
   "lat": null,
+  "v": 2
+ },
+ "kochi:the-burger-junction": {
+  "checked": 1798470605,
+  "lat": 10.0117123,
+  "lon": 76.3417964,
+  "osm_name": "The Burger Junction, Kakkanad",
+  "osm_url": "https://www.openstreetmap.org/node/13351835110",
+  "v": 2
+ },
+ "kochi:the-oven": {
+  "checked": 1798470605,
+  "lat": 9.9790096,
+  "lon": 76.2766599,
+  "osm_name": "The Oven",
+  "osm_url": "https://www.openstreetmap.org/node/6948352790",
   "v": 2
  },
  "kochi:vella-kanthari": {
@@ -8991,6 +9253,14 @@
   "lon": 76.2854532,
   "osm_name": "Woodlands",
   "osm_url": "https://www.openstreetmap.org/way/1190531989",
+  "v": 2
+ },
+ "kochi:zera-noya": {
+  "checked": 1798470605,
+  "lat": 9.9887373,
+  "lon": 76.2840122,
+  "osm_name": "Zera Noya",
+  "osm_url": "https://www.openstreetmap.org/node/12423522691",
   "v": 2
  },
  "kolkata:6-ballygunge-place": {
