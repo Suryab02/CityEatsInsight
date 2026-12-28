@@ -1050,6 +1050,9 @@
  "area:hyderabad:himayathnagar": {
   "lat": null
  },
+ "area:hyderabad:himayatnagar": {
+  "lat": null
+ },
  "area:hyderabad:hitech city": {
   "lat": null
  },
@@ -1059,6 +1062,10 @@
  "area:hyderabad:hitex": {
   "lat": 17.4657067,
   "lon": 78.3782959
+ },
+ "area:hyderabad:hyderguda": {
+  "lat": 17.4012791,
+  "lon": 78.4804894
  },
  "area:hyderabad:jubilee hills": {
   "lat": 17.4308362,
@@ -1087,6 +1094,10 @@
  "area:hyderabad:madhapur": {
   "lat": 17.4408924,
   "lon": 78.3916304
+ },
+ "area:hyderabad:mehdipatnam": {
+  "lat": 17.3942627,
+  "lon": 78.4342514
  },
  "area:hyderabad:rgia": {
   "lat": null
@@ -6167,6 +6178,14 @@
   "osm_url": "https://www.openstreetmap.org/node/13516794548",
   "v": 2
  },
+ "hyderabad:4-seasons": {
+  "checked": 1798422150,
+  "lat": 17.4580493,
+  "lon": 78.3716287,
+  "osm_name": "4 Seasons",
+  "osm_url": "https://www.openstreetmap.org/node/1042239866",
+  "v": 2
+ },
  "hyderabad:5th-avenue-bakery": {
   "checked": 1798189984,
   "lat": 17.4875191,
@@ -6235,6 +6254,14 @@
   "osm_url": "https://www.openstreetmap.org/way/357354905",
   "v": 2
  },
+ "hyderabad:astoria": {
+  "checked": 1798422150,
+  "lat": 17.4064861,
+  "lon": 78.4969807,
+  "osm_name": "Astoria",
+  "osm_url": "https://www.openstreetmap.org/node/675646783",
+  "v": 2
+ },
  "hyderabad:bawarchi": {
   "checked": 1798190002,
   "lat": 17.4412995,
@@ -6263,6 +6290,14 @@
   "lon": 78.3814049,
   "v": 2
  },
+ "hyderabad:cafe-bahar": {
+  "checked": 1798422150,
+  "lat": 17.4414545,
+  "lon": 78.4476425,
+  "osm_name": "Cafe Bahar",
+  "osm_url": "https://www.openstreetmap.org/node/4526392729",
+  "v": 2
+ },
  "hyderabad:celeste": {
   "checked": 1798204173,
   "lat": null,
@@ -6275,12 +6310,25 @@
   "osm_name": "Chaitanya Food Court",
   "osm_url": "https://www.openstreetmap.org/way/332095970"
  },
+ "hyderabad:chives": {
+  "checked": 1798422150,
+  "lat": null,
+  "v": 2
+ },
  "hyderabad:chutneys": {
   "checked": 1798189926,
   "lat": 17.4963463,
   "lon": 78.3968413,
   "osm_name": "Chutneys",
   "osm_url": "https://www.openstreetmap.org/way/331633267"
+ },
+ "hyderabad:concu": {
+  "checked": 1798422150,
+  "lat": 17.4184332,
+  "lon": 78.3641661,
+  "osm_name": "Conçu",
+  "osm_url": "https://www.openstreetmap.org/way/1235253343",
+  "v": 2
  },
  "hyderabad:cream-centre": {
   "approx": "Knowledge City",
@@ -6289,9 +6337,40 @@
   "lon": 78.3814049,
   "v": 2
  },
+ "hyderabad:dadus": {
+  "checked": 1798422150,
+  "lat": 17.4469512,
+  "lon": 78.3638725,
+  "osm_name": "Dadu's",
+  "osm_url": "https://www.openstreetmap.org/node/9803882493",
+  "v": 2
+ },
+ "hyderabad:exotica": {
+  "checked": 1798422150,
+  "lat": 17.441927,
+  "lon": 78.440567,
+  "osm_name": "Cake Exotica",
+  "osm_url": "https://www.openstreetmap.org/node/6822126542",
+  "v": 2
+ },
+ "hyderabad:film-nagar-club": {
+  "approx": "Film Nagar",
+  "checked": 1798422150,
+  "lat": 17.4140574,
+  "lon": 78.4105031,
+  "v": 2
+ },
  "hyderabad:gaurangs-kitchen": {
   "checked": 1798204173,
   "lat": null,
+  "v": 2
+ },
+ "hyderabad:glass-onion": {
+  "checked": 1798422150,
+  "lat": 17.4320377,
+  "lon": 78.3544805,
+  "osm_name": "The Glass Onion",
+  "osm_url": "https://www.openstreetmap.org/way/412935840",
   "v": 2
  },
  "hyderabad:grand-hotel": {
@@ -6362,6 +6441,14 @@
   "lon": 78.3519638,
   "v": 2
  },
+ "hyderabad:itc-kohenur": {
+  "checked": 1798422150,
+  "lat": 17.432179,
+  "lon": 78.3849981,
+  "osm_name": "ITC Kohenur",
+  "osm_url": "https://www.openstreetmap.org/node/7097251734",
+  "v": 2
+ },
  "hyderabad:itlu": {
   "approx": "Jubilee Hills",
   "checked": 1798204173,
@@ -6403,9 +6490,22 @@
   "lat": null,
   "v": 2
  },
+ "hyderabad:katha": {
+  "checked": 1798422150,
+  "lat": null,
+  "v": 2
+ },
  "hyderabad:ko-ko-kai": {
   "checked": 1798204173,
   "lat": null,
+  "v": 2
+ },
+ "hyderabad:krishnapatnam": {
+  "checked": 1798422150,
+  "lat": 17.4299418,
+  "lon": 78.4113051,
+  "osm_name": "Krishnapatnam",
+  "osm_url": "https://www.openstreetmap.org/node/10790483073",
   "v": 2
  },
  "hyderabad:little-italy": {
@@ -6422,11 +6522,40 @@
   "osm_name": "Madhushala",
   "osm_url": "https://www.openstreetmap.org/way/340235296"
  },
+ "hyderabad:makobrew": {
+  "approx": "Hyderguda",
+  "checked": 1798422150,
+  "lat": 17.4012791,
+  "lon": 78.4804894,
+  "v": 2
+ },
+ "hyderabad:maks-kitchen": {
+  "approx": "Mehdipatnam",
+  "checked": 1798422150,
+  "lat": 17.3942627,
+  "lon": 78.4342514,
+  "v": 2
+ },
+ "hyderabad:manam": {
+  "approx": "Banjara Hills",
+  "checked": 1798422150,
+  "lat": 17.4177464,
+  "lon": 78.4399014,
+  "v": 2
+ },
  "hyderabad:masala-republic": {
   "approx": "Gachibowli",
   "checked": 1798204173,
   "lat": 17.4436222,
   "lon": 78.3519638,
+  "v": 2
+ },
+ "hyderabad:meridian": {
+  "checked": 1798422150,
+  "lat": 17.4274254,
+  "lon": 78.4522893,
+  "osm_name": "Meridian Restuarant",
+  "osm_url": "https://www.openstreetmap.org/node/10279582852",
   "v": 2
  },
  "hyderabad:midori": {
@@ -6521,6 +6650,11 @@
   "osm_name": "Ohris",
   "osm_url": "https://www.openstreetmap.org/node/2352108916"
  },
+ "hyderabad:olive-bistro": {
+  "checked": 1798422150,
+  "lat": null,
+  "v": 2
+ },
  "hyderabad:oye-kake": {
   "approx": "Sattva Knowledge City",
   "checked": 1798204173,
@@ -6552,6 +6686,14 @@
   "lat": null,
   "v": 2
  },
+ "hyderabad:peshawar": {
+  "checked": 1798422150,
+  "lat": 17.402817,
+  "lon": 78.4615197,
+  "osm_name": "Peshawar",
+  "osm_url": "https://www.openstreetmap.org/node/6187870086",
+  "v": 2
+ },
  "hyderabad:pista-house": {
   "checked": 1798189863,
   "lat": 17.356383,
@@ -6564,6 +6706,14 @@
   "checked": 1798204173,
   "lat": 17.4408924,
   "lon": 78.3916304,
+  "v": 2
+ },
+ "hyderabad:raghavendra-tiffins": {
+  "checked": 1798422150,
+  "lat": 17.3992124,
+  "lon": 78.512253,
+  "osm_name": "RAGHAVENDRA TIFFINS",
+  "osm_url": "https://www.openstreetmap.org/way/331355959",
   "v": 2
  },
  "hyderabad:rameshwaram-cafe": {
@@ -6580,6 +6730,21 @@
   "osm_name": "Rayalaseema Ruchulu",
   "osm_url": "https://www.openstreetmap.org/node/5970759667"
  },
+ "hyderabad:roastery-coffee-house": {
+  "approx": "Banjara Hills",
+  "checked": 1798422150,
+  "lat": 17.4177464,
+  "lon": 78.4399014,
+  "v": 2
+ },
+ "hyderabad:santosh-dhaba": {
+  "checked": 1798422150,
+  "lat": 17.4410918,
+  "lon": 78.3605047,
+  "osm_name": "Santosh dhaba",
+  "osm_url": "https://www.openstreetmap.org/node/5405056315",
+  "v": 2
+ },
  "hyderabad:sarvi": {
   "checked": 1798189886,
   "lat": 17.4129094,
@@ -6592,6 +6757,14 @@
   "checked": 1798204173,
   "lat": 17.4177464,
   "lon": 78.4399014,
+  "v": 2
+ },
+ "hyderabad:shah-ghouse": {
+  "checked": 1798422150,
+  "lat": 17.4266793,
+  "lon": 78.3764491,
+  "osm_name": "Shah Ghouse",
+  "osm_url": "https://www.openstreetmap.org/node/7248877413",
   "v": 2
  },
  "hyderabad:shoyu": {
@@ -6656,11 +6829,38 @@
   "osm_url": "https://www.openstreetmap.org/node/636456841",
   "v": 2
  },
+ "hyderabad:tattva": {
+  "approx": "Begumpet",
+  "checked": 1798422150,
+  "lat": 17.446195,
+  "lon": 78.463016,
+  "v": 2
+ },
  "hyderabad:tatva": {
   "approx": "Banjara Hills",
   "checked": 1798204173,
   "lat": 17.4177464,
   "lon": 78.4399014,
+  "v": 2
+ },
+ "hyderabad:telangana-spice-kitchen": {
+  "checked": 1798422150,
+  "lat": 17.428695,
+  "lon": 78.4197433,
+  "osm_name": "Telangana Spice Kitchen Bar&Grill",
+  "osm_url": "https://www.openstreetmap.org/way/356458936",
+  "v": 2
+ },
+ "hyderabad:telusa": {
+  "approx": "Kokapet",
+  "checked": 1798422150,
+  "lat": 17.3996472,
+  "lon": 78.351242,
+  "v": 2
+ },
+ "hyderabad:tre-forni": {
+  "checked": 1798422150,
+  "lat": null,
   "v": 2
  },
  "hyderabad:true-black": {
