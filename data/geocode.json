@@ -1117,6 +1117,10 @@
  "area:coimbatore:hopes": {
   "lat": null
  },
+ "area:coimbatore:kalapatti": {
+  "lat": 11.0787684,
+  "lon": 77.0370419
+ },
  "area:coimbatore:kotaimedu": {
   "lat": null
  },
@@ -1143,7 +1147,14 @@
  "area:coimbatore:race course": {
   "lat": null
  },
+ "area:coimbatore:racecourse": {
+  "lat": 11.0010786,
+  "lon": 76.9775574
+ },
  "area:coimbatore:railway station": {
+  "lat": null
+ },
+ "area:coimbatore:ramnagar": {
   "lat": null
  },
  "area:coimbatore:rs puram": {
@@ -1159,6 +1170,12 @@
   "lon": 76.9447875
  },
  "area:coimbatore:saravanampatti": {
+  "lat": null
+ },
+ "area:coimbatore:sitra": {
+  "lat": null
+ },
+ "area:coimbatore:sungam": {
   "lat": null
  },
  "area:coimbatore:ukkadam": {
@@ -5523,6 +5540,14 @@
   "osm_url": "https://www.openstreetmap.org/node/1472619294",
   "v": 2
  },
+ "coimbatore:annapurna": {
+  "checked": 1798472881,
+  "lat": 10.9566067,
+  "lon": 76.9726023,
+  "osm_name": "Annapurna Sundarapuram",
+  "osm_url": "https://www.openstreetmap.org/way/773124939",
+  "v": 2
+ },
  "coimbatore:arya-bhavan": {
   "checked": 1798277586,
   "lat": null,
@@ -5550,6 +5575,11 @@
   "osm_url": "https://www.openstreetmap.org/way/1248293783",
   "v": 2
  },
+ "coimbatore:bangalore-juicy": {
+  "checked": 1798472881,
+  "lat": null,
+  "v": 2
+ },
  "coimbatore:bawarchi-biriyani": {
   "checked": 1798277586,
   "lat": null,
@@ -5575,6 +5605,13 @@
  "coimbatore:broadway-coimbatore": {
   "checked": 1798277586,
   "lat": null,
+  "v": 2
+ },
+ "coimbatore:burger-tree": {
+  "approx": "Rs Puram",
+  "checked": 1798472881,
+  "lat": 11.0080177,
+  "lon": 76.9501661,
   "v": 2
  },
  "coimbatore:cake-bee": {
@@ -5616,6 +5653,18 @@
   "lon": 76.9501661,
   "v": 2
  },
+ "coimbatore:coz-cafe": {
+  "checked": 1798472881,
+  "lat": null,
+  "v": 2
+ },
+ "coimbatore:cr-briyani": {
+  "approx": "Ukkadam",
+  "checked": 1798472881,
+  "lat": 10.9913011,
+  "lon": 76.9628106,
+  "v": 2
+ },
  "coimbatore:cream-centre": {
   "checked": 1798277586,
   "lat": null,
@@ -5623,6 +5672,11 @@
  },
  "coimbatore:curry-factory": {
   "checked": 1798277586,
+  "lat": null,
+  "v": 2
+ },
+ "coimbatore:delhiwala": {
+  "checked": 1798472881,
   "lat": null,
   "v": 2
  },
@@ -5788,6 +5842,11 @@
   "lat": null,
   "v": 2
  },
+ "coimbatore:radio-room": {
+  "checked": 1798472881,
+  "lat": null,
+  "v": 2
+ },
  "coimbatore:rajapalayam-anandas": {
   "checked": 1798277586,
   "lat": null,
@@ -5829,6 +5888,13 @@
   "osm_url": "https://www.openstreetmap.org/way/1159615300",
   "v": 2
  },
+ "coimbatore:richy-rich": {
+  "approx": "Racecourse",
+  "checked": 1798472881,
+  "lat": 11.0010786,
+  "lon": 76.9775574,
+  "v": 2
+ },
  "coimbatore:shanthi-social-services-canteen": {
   "checked": 1798277586,
   "lat": 10.9685778,
@@ -5847,6 +5913,13 @@
   "checked": 1798277586,
   "lat": 11.0080177,
   "lon": 76.9501661,
+  "v": 2
+ },
+ "coimbatore:sita-paani": {
+  "approx": "Gandhipuram",
+  "checked": 1798472881,
+  "lat": 11.0182714,
+  "lon": 76.9677744,
   "v": 2
  },
  "coimbatore:social-kitchen": {
@@ -5877,6 +5950,13 @@
   "lat": null,
   "v": 2
  },
+ "coimbatore:sticksy": {
+  "approx": "Racecourse",
+  "checked": 1798472881,
+  "lat": 11.0010786,
+  "lon": 76.9775574,
+  "v": 2
+ },
  "coimbatore:street-arabiya": {
   "approx": "Saibaba Colony",
   "checked": 1798277586,
@@ -5890,6 +5970,11 @@
   "lon": 76.9681587,
   "osm_name": "Subbu Mess",
   "osm_url": "https://www.openstreetmap.org/node/832795022",
+  "v": 2
+ },
+ "coimbatore:terminal-2": {
+  "checked": 1798472881,
+  "lat": null,
   "v": 2
  },
  "coimbatore:thambiannan": {
@@ -5961,6 +6046,13 @@
   "checked": 1798277586,
   "lat": 11.024334,
   "lon": 76.9447875,
+  "v": 2
+ },
+ "coimbatore:warehouse": {
+  "approx": "Kalapatti",
+  "checked": 1798472881,
+  "lat": 11.0787684,
+  "lon": 77.0370419,
   "v": 2
  },
  "coimbatore:yari": {
