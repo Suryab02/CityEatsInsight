@@ -689,12 +689,19 @@
   "lat": 12.9996907,
   "lon": 80.2682259
  },
+ "area:chennai:cathedral road": {
+  "lat": null
+ },
  "area:chennai:ecr": {
   "lat": null
  },
  "area:chennai:egmore": {
   "lat": 13.0728321,
   "lon": 80.2576906
+ },
+ "area:chennai:karapakkam": {
+  "lat": 12.9177529,
+  "lon": 80.2306568
  },
  "area:chennai:keelkattalai": {
   "lat": 12.9548473,
@@ -721,12 +728,23 @@
  "area:chennai:mahabalipuram": {
   "lat": null
  },
+ "area:chennai:mogappair": {
+  "lat": 13.0835142,
+  "lon": 80.1840779
+ },
  "area:chennai:near srm": {
+  "lat": null
+ },
+ "area:chennai:nehru park": {
   "lat": null
  },
  "area:chennai:nungambakkam": {
   "lat": 13.0620626,
   "lon": 80.240487
+ },
+ "area:chennai:padi": {
+  "lat": 13.1035851,
+  "lon": 80.1920425
  },
  "area:chennai:pallavaram": {
   "lat": 12.9654669,
@@ -745,6 +763,10 @@
  "area:chennai:sowcarpet": {
   "lat": 13.0884967,
   "lon": 80.2783092
+ },
+ "area:chennai:t nagar": {
+  "lat": 13.0369491,
+  "lon": 80.2317896
  },
  "area:chennai:teynampet": {
   "lat": null
@@ -4028,11 +4050,24 @@
   "lon": 80.2692766,
   "v": 2
  },
+ "chennai:akshayam": {
+  "checked": 1798422677,
+  "lat": 12.9733479,
+  "lon": 80.2195129,
+  "osm_name": "Sree Akshayam",
+  "osm_url": "https://www.openstreetmap.org/node/7652395379",
+  "v": 2
+ },
  "chennai:amadora": {
   "approx": "Nungambakkam",
   "checked": 1798204963,
   "lat": 13.0620626,
   "lon": 80.240487,
+  "v": 2
+ },
+ "chennai:amaravathi": {
+  "checked": 1798422677,
+  "lat": null,
   "v": 2
  },
  "chennai:ambur-canteen": {
@@ -4051,6 +4086,19 @@
   "lon": 80.280063,
   "osm_name": "Amul",
   "osm_url": "https://www.openstreetmap.org/node/10933382920",
+  "v": 2
+ },
+ "chennai:babal-da-punjabi-dabha": {
+  "checked": 1798422677,
+  "lat": null,
+  "v": 2
+ },
+ "chennai:barbecue-nation": {
+  "checked": 1798422677,
+  "lat": 13.0454388,
+  "lon": 80.2331563,
+  "osm_name": "Barbecue Nation",
+  "osm_url": "https://www.openstreetmap.org/node/353206130",
   "v": 2
  },
  "chennai:bask": {
@@ -4186,6 +4234,14 @@
   "lon": 80.2576906,
   "v": 2
  },
+ "chennai:food-nirvana": {
+  "checked": 1798422677,
+  "lat": 13.0268229,
+  "lon": 80.2582073,
+  "osm_name": "food nirvana",
+  "osm_url": "https://www.openstreetmap.org/node/4832843522",
+  "v": 2
+ },
  "chennai:geetham": {
   "checked": 1798194605,
   "lat": 13.0702667,
@@ -4217,6 +4273,14 @@
   "lon": 80.1451178,
   "v": 2
  },
+ "chennai:hilton": {
+  "checked": 1798422677,
+  "lat": 13.0167643,
+  "lon": 80.2047775,
+  "osm_name": "Hilton Chennai",
+  "osm_url": "https://www.openstreetmap.org/way/32551266",
+  "v": 2
+ },
  "chennai:hotel-guru": {
   "checked": 1798204963,
   "lat": null,
@@ -4235,6 +4299,14 @@
   "checked": 1798204963,
   "lat": 13.0715193,
   "lon": 80.1998093,
+  "v": 2
+ },
+ "chennai:hotel-runs": {
+  "checked": 1798422677,
+  "lat": 13.00636,
+  "lon": 80.2548775,
+  "osm_name": "Hotel Runs",
+  "osm_url": "https://www.openstreetmap.org/node/473397850",
   "v": 2
  },
  "chennai:hyatt-regency": {
@@ -4275,6 +4347,28 @@
  "chennai:kup": {
   "checked": 1798204963,
   "lat": null,
+  "v": 2
+ },
+ "chennai:legend-saravana": {
+  "approx": "Padi",
+  "checked": 1798422677,
+  "lat": 13.1035851,
+  "lon": 80.1920425,
+  "v": 2
+ },
+ "chennai:little-italy": {
+  "checked": 1798422677,
+  "lat": 12.9963828,
+  "lon": 80.2684474,
+  "osm_name": "Little Italy",
+  "osm_url": "https://www.openstreetmap.org/node/9488493356",
+  "v": 2
+ },
+ "chennai:madras-machans": {
+  "approx": "Karapakkam",
+  "checked": 1798422677,
+  "lat": 12.9177529,
+  "lon": 80.2306568,
   "v": 2
  },
  "chennai:maison-indulgence": {
@@ -4319,6 +4413,14 @@
   "lat": null,
   "v": 2
  },
+ "chennai:murugan-idly-shop": {
+  "checked": 1798422677,
+  "lat": 12.9956088,
+  "lon": 80.2702331,
+  "osm_name": "Murugan Idly Shop",
+  "osm_url": "https://www.openstreetmap.org/node/4369751391",
+  "v": 2
+ },
  "chennai:nandhana-palace": {
   "checked": 1798194568,
   "lat": 12.9830986,
@@ -4357,6 +4459,36 @@
   "checked": 1798204963,
   "lat": 12.9772611,
   "lon": 80.2209183,
+  "v": 2
+ },
+ "chennai:pakwan": {
+  "approx": "T Nagar",
+  "checked": 1798422677,
+  "lat": 13.0369491,
+  "lon": 80.2317896,
+  "v": 2
+ },
+ "chennai:palmshore": {
+  "checked": 1798422677,
+  "lat": 13.0695817,
+  "lon": 80.2572161,
+  "osm_name": "Palmshore",
+  "osm_url": "https://www.openstreetmap.org/node/5744866570",
+  "v": 2
+ },
+ "chennai:paradise-biryani": {
+  "approx": "Mogappair",
+  "checked": 1798422677,
+  "lat": 13.0835142,
+  "lon": 80.1840779,
+  "v": 2
+ },
+ "chennai:pattukottai-kamatchi-mess": {
+  "checked": 1798422677,
+  "lat": 12.9897729,
+  "lon": 80.218606,
+  "osm_name": "New Pattukottai Kamatchi Mess",
+  "osm_url": "https://www.openstreetmap.org/node/14063677766",
   "v": 2
  },
  "chennai:perambur-srinivasa": {
@@ -4416,6 +4548,11 @@
   "lon": 80.1852685,
   "v": 2
  },
+ "chennai:rayars-mess": {
+  "checked": 1798422677,
+  "lat": null,
+  "v": 2
+ },
  "chennai:sandys-kitchen": {
   "approx": "Nungambakkam",
   "checked": 1798204963,
@@ -4429,6 +4566,11 @@
   "lon": 80.2246466,
   "osm_name": "Sangeetha Veg Restaurant - Aminjikkarai",
   "osm_url": "https://www.openstreetmap.org/node/4270297092"
+ },
+ "chennai:savya-rasa": {
+  "checked": 1798422677,
+  "lat": null,
+  "v": 2
  },
  "chennai:shareif-bhai": {
   "checked": 1798204963,
@@ -4533,6 +4675,13 @@
   "lon": 80.225507,
   "osm_name": "Zaitoon",
   "osm_url": "https://www.openstreetmap.org/node/3961459333"
+ },
+ "chennai:zaitoon-signature": {
+  "approx": "Nungambakkam",
+  "checked": 1798422677,
+  "lat": 13.0620626,
+  "lon": 80.240487,
+  "v": 2
  },
  "city:ahmedabad": {
   "viewbox": "72.4200568,23.1815374,72.7400568,22.8615374"
