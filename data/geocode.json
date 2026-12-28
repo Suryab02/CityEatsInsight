@@ -1719,6 +1719,10 @@
  "area:lucknow:akbari gate": {
   "lat": null
  },
+ "area:lucknow:aliganj": {
+  "lat": 26.90515,
+  "lon": 80.9479913
+ },
  "area:lucknow:aminabad": {
   "lat": 26.8487,
   "lon": 80.927
@@ -1766,6 +1770,10 @@
  "area:lucknow:indra nagar": {
   "lat": null
  },
+ "area:lucknow:kapoorthala": {
+  "lat": 26.8827007,
+  "lon": 80.9459876
+ },
  "area:lucknow:kapurthala": {
   "lat": null
  },
@@ -1797,6 +1805,9 @@
  "area:lucknow:near lulu": {
   "lat": null
  },
+ "area:lucknow:near nehru bal vatika": {
+  "lat": null
+ },
  "area:lucknow:pallasio": {
   "lat": null
  },
@@ -1806,7 +1817,13 @@
  "area:lucknow:phoenix palassio": {
   "lat": null
  },
+ "area:lucknow:sapru marg": {
+  "lat": null
+ },
  "area:lucknow:trilokinath marg lalbagh": {
+  "lat": null
+ },
+ "area:lucknow:tulsi theater": {
   "lat": null
  },
  "area:lucknow:vibhuti khand": {
@@ -9830,6 +9847,29 @@
   "lat": null,
   "v": 2
  },
+ "lucknow:arabecue-biryani": {
+  "approx": "Aliganj",
+  "checked": 1798471366,
+  "lat": 26.90515,
+  "lon": 80.9479913,
+  "v": 2
+ },
+ "lucknow:azrak": {
+  "checked": 1798471366,
+  "lat": 26.8341962,
+  "lon": 80.9481621,
+  "osm_name": "Azrak",
+  "osm_url": "https://www.openstreetmap.org/way/1376958814",
+  "v": 2
+ },
+ "lucknow:barkaas": {
+  "checked": 1798471366,
+  "lat": 26.8529871,
+  "lon": 80.998791,
+  "osm_name": "Barkaas",
+  "osm_url": "https://www.openstreetmap.org/node/12748201969",
+  "v": 2
+ },
  "lucknow:baske": {
   "approx": "Gomti Nagar",
   "checked": 1798274244,
@@ -9839,6 +9879,11 @@
  },
  "lucknow:big-grill": {
   "checked": 1798274244,
+  "lat": null,
+  "v": 2
+ },
+ "lucknow:bikkgane-biryani": {
+  "checked": 1798471366,
   "lat": null,
   "v": 2
  },
@@ -9890,9 +9935,27 @@
   "lat": null,
   "v": 2
  },
+ "lucknow:chacoco": {
+  "checked": 1798471366,
+  "lat": null,
+  "v": 2
+ },
  "lucknow:chahat": {
   "checked": 1798274244,
   "lat": null,
+  "v": 2
+ },
+ "lucknow:changos": {
+  "checked": 1798471366,
+  "lat": null,
+  "v": 2
+ },
+ "lucknow:cherry-tree": {
+  "checked": 1798471366,
+  "lat": 26.8516664,
+  "lon": 80.9415761,
+  "osm_name": "Café Cherry Tree",
+  "osm_url": "https://www.openstreetmap.org/node/6012504085",
   "v": 2
  },
  "lucknow:chihiro": {
@@ -9905,11 +9968,35 @@
   "lat": null,
   "v": 2
  },
+ "lucknow:chung-fa": {
+  "checked": 1798471366,
+  "lat": 26.8745852,
+  "lon": 80.9577707,
+  "osm_name": "Chung Fa",
+  "osm_url": "https://www.openstreetmap.org/node/13390486416",
+  "v": 2
+ },
+ "lucknow:curry-leaf": {
+  "checked": 1798471366,
+  "lat": 26.8474472,
+  "lon": 80.9455297,
+  "osm_name": "Curry Leaf",
+  "osm_url": "https://www.openstreetmap.org/node/13045341758",
+  "v": 2
+ },
  "lucknow:daal-mein-kuch-kaala": {
   "approx": "Hazratganj",
   "checked": 1798274244,
   "lat": 26.8475285,
   "lon": 80.9432003,
+  "v": 2
+ },
+ "lucknow:dabbu": {
+  "checked": 1798471366,
+  "lat": 26.8661823,
+  "lon": 80.9094774,
+  "osm_name": "New Dabbu Veg",
+  "osm_url": "https://www.openstreetmap.org/node/14312483957",
   "v": 2
  },
  "lucknow:dastarkhwan": {
@@ -9925,6 +10012,21 @@
   "checked": 1798274244,
   "lat": 26.8971991,
   "lon": 80.9579448,
+  "v": 2
+ },
+ "lucknow:deva-food-mart": {
+  "checked": 1798471366,
+  "lat": 26.8825362,
+  "lon": 80.9465924,
+  "osm_name": "Deva Food Mart",
+  "osm_url": "https://www.openstreetmap.org/node/13421220246",
+  "v": 2
+ },
+ "lucknow:deva-kebab-paratha": {
+  "approx": "Kapoorthala",
+  "checked": 1798471366,
+  "lat": 26.8827007,
+  "lon": 80.9459876,
   "v": 2
  },
  "lucknow:district-one": {
@@ -9959,6 +10061,13 @@
   "lat": null,
   "v": 2
  },
+ "lucknow:fosho": {
+  "approx": "Hazratganj",
+  "checked": 1798471366,
+  "lat": 26.8475285,
+  "lon": 80.9432003,
+  "v": 2
+ },
  "lucknow:gol-darwaja-malai-makhhan": {
   "approx": "Chowk",
   "checked": 1798274244,
@@ -9969,6 +10078,13 @@
  "lucknow:golden-fritter": {
   "checked": 1798274244,
   "lat": null,
+  "v": 2
+ },
+ "lucknow:golden-paradise-resort-banquets-and-lawns": {
+  "approx": "Gomti Nagar",
+  "checked": 1798471366,
+  "lat": 26.8528761,
+  "lon": 80.9988505,
   "v": 2
  },
  "lucknow:hajis": {
@@ -10035,6 +10151,11 @@
   "checked": 1798274244,
   "lat": 26.8475285,
   "lon": 80.9432003,
+  "v": 2
+ },
+ "lucknow:kokkam": {
+  "checked": 1798471366,
+  "lat": null,
   "v": 2
  },
  "lucknow:lalla-biryani": {
@@ -10125,6 +10246,16 @@
   "lat": null,
   "v": 2
  },
+ "lucknow:palates": {
+  "checked": 1798471366,
+  "lat": null,
+  "v": 2
+ },
+ "lucknow:peddlers": {
+  "checked": 1798471366,
+  "lat": null,
+  "v": 2
+ },
  "lucknow:pista-house": {
   "checked": 1798274244,
   "lat": null,
@@ -10136,6 +10267,13 @@
   "lon": 80.9090131,
   "osm_name": "Prakash Ki Mashoor Kulfi",
   "osm_url": "https://www.openstreetmap.org/node/13712007122",
+  "v": 2
+ },
+ "lucknow:radheylal-parampara": {
+  "approx": "Hazratganj",
+  "checked": 1798471366,
+  "lat": 26.8475285,
+  "lon": 80.9432003,
   "v": 2
  },
  "lucknow:raheem": {
@@ -10158,6 +10296,11 @@
   "checked": 1798274244,
   "lat": 26.8475285,
   "lon": 80.9432003,
+  "v": 2
+ },
+ "lucknow:red-dragon": {
+  "checked": 1798471366,
+  "lat": null,
   "v": 2
  },
  "lucknow:renaissance": {
@@ -10209,6 +10352,11 @@
   "osm_url": "https://www.openstreetmap.org/node/6005194985",
   "v": 2
  },
+ "lucknow:sardar-ji-baksh": {
+  "checked": 1798471366,
+  "lat": null,
+  "v": 2
+ },
  "lucknow:sassy-canteen": {
   "checked": 1798274244,
   "lat": 26.8653078,
@@ -10220,6 +10368,14 @@
  "lucknow:shahid-biryani": {
   "checked": 1798274244,
   "lat": null,
+  "v": 2
+ },
+ "lucknow:sharma-chai": {
+  "checked": 1798471366,
+  "lat": 26.8477535,
+  "lon": 80.9406863,
+  "osm_name": "Sharma ji ki Chai",
+  "osm_url": "https://www.openstreetmap.org/node/12748201976",
   "v": 2
  },
  "lucknow:shree-rajbhog": {
@@ -10240,6 +10396,14 @@
  "lucknow:sidewalk": {
   "checked": 1798274244,
   "lat": null,
+  "v": 2
+ },
+ "lucknow:sundar-bakery": {
+  "checked": 1798471366,
+  "lat": 26.8741415,
+  "lon": 80.9818207,
+  "osm_name": "Sundar Bakery",
+  "osm_url": "https://www.openstreetmap.org/way/1135873167",
   "v": 2
  },
  "lucknow:taj-palace": {
@@ -10263,6 +10427,11 @@
   "lon": 80.9930267,
   "osm_name": "Panorama Terrace",
   "osm_url": "https://www.openstreetmap.org/node/13359215287",
+  "v": 2
+ },
+ "lucknow:thamrai": {
+  "checked": 1798471366,
+  "lat": null,
   "v": 2
  },
  "lucknow:the-fresh-factory": {
@@ -10291,6 +10460,11 @@
   "lon": 80.8899,
   "v": 2
  },
+ "lucknow:tulsi": {
+  "checked": 1798471366,
+  "lat": null,
+  "v": 2
+ },
  "lucknow:tunday-kababi": {
   "checked": 1798274244,
   "lat": 26.8617911,
@@ -10316,6 +10490,13 @@
  "lucknow:wendys": {
   "checked": 1798274244,
   "lat": null,
+  "v": 2
+ },
+ "lucknow:zao": {
+  "approx": "Vibhuti Khand",
+  "checked": 1798471366,
+  "lat": 26.8673163,
+  "lon": 81.0038063,
   "v": 2
  },
  "madurai:12-mani-biriyani": {
