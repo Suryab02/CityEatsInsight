@@ -1281,6 +1281,10 @@
  "area:delhi:vegas mall": {
   "lat": null
  },
+ "area:goa:altinho": {
+  "lat": 15.4878853,
+  "lon": 73.8262582
+ },
  "area:goa:assagao": {
   "lat": 15.5981002,
   "lon": 73.7721529
@@ -1292,6 +1296,10 @@
  "area:goa:mapusa": {
   "lat": null
  },
+ "area:goa:margao": {
+  "lat": 15.272923,
+  "lon": 73.9583159
+ },
  "area:goa:miramar": {
   "lat": 15.4827569,
   "lon": 73.8093495
@@ -1299,6 +1307,9 @@
  "area:goa:navelim": {
   "lat": 15.2565946,
   "lon": 73.9664212
+ },
+ "area:goa:near don bosco": {
+  "lat": null
  },
  "area:goa:north goa": {
   "lat": null
@@ -1313,6 +1324,10 @@
  "area:goa:saligao": {
   "lat": 15.5462074,
   "lon": 73.7891386
+ },
+ "area:goa:sangolda": {
+  "lat": 15.5454334,
+  "lon": 73.8114185
  },
  "area:goa:siolim": {
   "lat": 15.6270222,
@@ -6719,6 +6734,13 @@
   "osm_url": "https://www.openstreetmap.org/node/13064706469",
   "v": 2
  },
+ "goa:ali-home-cafe": {
+  "approx": "Porvorim",
+  "checked": 1798472559,
+  "lat": 15.5251356,
+  "lon": 73.828272,
+  "v": 2
+ },
  "goa:anantashram": {
   "checked": 1798276168,
   "lat": 15.398416,
@@ -6741,6 +6763,14 @@
   "lon": 73.8248028,
   "osm_name": "Aunty Maria",
   "osm_url": "https://www.openstreetmap.org/node/4077117122",
+  "v": 2
+ },
+ "goa:babaji": {
+  "checked": 1798472559,
+  "lat": 15.6296696,
+  "lon": 73.7655752,
+  "osm_name": "babaji",
+  "osm_url": "https://www.openstreetmap.org/node/6124833087",
   "v": 2
  },
  "goa:bakers-street": {
@@ -6794,6 +6824,13 @@
   "osm_url": "https://www.openstreetmap.org/node/12416524785",
   "v": 2
  },
+ "goa:breaking-bread": {
+  "approx": "Sangolda",
+  "checked": 1798472559,
+  "lat": 15.5454334,
+  "lon": 73.8114185,
+  "v": 2
+ },
  "goa:cafe-bhonsle": {
   "checked": 1798276168,
   "lat": 15.5343954,
@@ -6802,12 +6839,45 @@
   "osm_url": "https://www.openstreetmap.org/node/7085453085",
   "v": 2
  },
+ "goa:cafe-st-francis-xavier": {
+  "checked": 1798472559,
+  "lat": null,
+  "v": 2
+ },
+ "goa:cafe-tatos": {
+  "checked": 1798472559,
+  "lat": 15.4937137,
+  "lon": 73.8358411,
+  "osm_name": "Tato's",
+  "osm_url": "https://www.openstreetmap.org/node/4075492681",
+  "v": 2
+ },
+ "goa:cantina-bodega": {
+  "approx": "Altinho",
+  "checked": 1798472559,
+  "lat": 15.4878853,
+  "lon": 73.8262582,
+  "v": 2
+ },
+ "goa:casanoni": {
+  "checked": 1798472559,
+  "lat": null,
+  "v": 2
+ },
  "goa:cavatina": {
   "checked": 1798276168,
   "lat": 15.243052,
   "lon": 73.929855,
   "osm_name": "Cavatina Cuchina",
   "osm_url": "https://www.openstreetmap.org/node/4107837420",
+  "v": 2
+ },
+ "goa:cheeky-chilli-restaurant": {
+  "checked": 1798472559,
+  "lat": 15.0125192,
+  "lon": 74.023715,
+  "osm_name": "Cheeky Chilli",
+  "osm_url": "https://www.openstreetmap.org/node/5503255724",
   "v": 2
  },
  "goa:coffee-cove": {
@@ -6878,6 +6948,11 @@
   "lon": 73.7646182,
   "v": 2
  },
+ "goa:mars-supermarket": {
+  "checked": 1798472559,
+  "lat": null,
+  "v": 2
+ },
  "goa:martins-corner": {
   "checked": 1798276168,
   "lat": 15.3037967,
@@ -6906,6 +6981,22 @@
   "checked": 1798276168,
   "lat": 15.5251356,
   "lon": 73.828272,
+  "v": 2
+ },
+ "goa:mothers-kitchen": {
+  "checked": 1798472559,
+  "lat": 15.7232608,
+  "lon": 73.7195029,
+  "osm_name": "Mother's kitchen",
+  "osm_url": "https://www.openstreetmap.org/node/6315442185",
+  "v": 2
+ },
+ "goa:navtara": {
+  "checked": 1798472559,
+  "lat": 15.626521,
+  "lon": 73.7654716,
+  "osm_name": "Navtara",
+  "osm_url": "https://www.openstreetmap.org/node/4740906625",
   "v": 2
  },
  "goa:niyaaz": {
@@ -6949,6 +7040,16 @@
   "lat": null,
   "v": 2
  },
+ "goa:poie-re": {
+  "checked": 1798472559,
+  "lat": null,
+  "v": 2
+ },
+ "goa:praca-prazeres": {
+  "checked": 1798472559,
+  "lat": null,
+  "v": 2
+ },
  "goa:reis-corner": {
   "checked": 1798276168,
   "lat": 15.587485,
@@ -6962,6 +7063,11 @@
   "lat": null,
   "v": 2
  },
+ "goa:sartaj": {
+  "checked": 1798472559,
+  "lat": null,
+  "v": 2
+ },
  "goa:shagun": {
   "checked": 1798276168,
   "lat": 15.270406,
@@ -6970,11 +7076,23 @@
   "osm_url": "https://www.openstreetmap.org/node/4247812092",
   "v": 2
  },
+ "goa:snows-bakery": {
+  "approx": "Margao",
+  "checked": 1798472559,
+  "lat": 15.272923,
+  "lon": 73.9583159,
+  "v": 2
+ },
  "goa:soups-&-troops": {
   "approx": "Siolim",
   "checked": 1798276168,
   "lat": 15.6270222,
   "lon": 73.7656851,
+  "v": 2
+ },
+ "goa:st-joseph-bakery": {
+  "checked": 1798472559,
+  "lat": null,
   "v": 2
  },
  "goa:sukha": {
