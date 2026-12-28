@@ -869,10 +869,34 @@
  "area:bhubaneswar:unit4": {
   "lat": null
  },
+ "area:chandigarh:22": {
+  "lat": null
+ },
+ "area:chandigarh:26": {
+  "lat": null
+ },
+ "area:chandigarh:35": {
+  "lat": null
+ },
+ "area:chandigarh:37": {
+  "lat": null
+ },
+ "area:chandigarh:3b2": {
+  "lat": null
+ },
+ "area:chandigarh:8 chd": {
+  "lat": null
+ },
+ "area:chandigarh:centric": {
+  "lat": null
+ },
  "area:chandigarh:elante": {
   "lat": null
  },
  "area:chandigarh:industrial area": {
+  "lat": null
+ },
+ "area:chandigarh:leisure valley": {
   "lat": null
  },
  "area:chandigarh:nayagaon": {
@@ -881,16 +905,31 @@
  "area:chandigarh:panchkula": {
   "lat": null
  },
+ "area:chandigarh:panjab university": {
+  "lat": null
+ },
+ "area:chandigarh:phase 10 mohali": {
+  "lat": null
+ },
+ "area:chandigarh:pkl": {
+  "lat": null
+ },
  "area:chandigarh:pu": {
   "lat": null
  },
  "area:chandigarh:sec 10": {
   "lat": null
  },
+ "area:chandigarh:sec 22": {
+  "lat": null
+ },
  "area:chandigarh:sec 26": {
   "lat": null
  },
  "area:chandigarh:sec 35": {
+  "lat": null
+ },
+ "area:chandigarh:sec 8": {
   "lat": null
  },
  "area:chandigarh:sec26": {
@@ -900,6 +939,9 @@
   "lat": null
  },
  "area:chandigarh:sector 21": {
+  "lat": null
+ },
+ "area:chandigarh:sector 22": {
   "lat": null
  },
  "area:chandigarh:sector 23": {
@@ -921,6 +963,12 @@
   "lat": null
  },
  "area:chandigarh:sector 36": {
+  "lat": null
+ },
+ "area:chandigarh:sector 43": {
+  "lat": null
+ },
+ "area:chandigarh:sector 64": {
   "lat": null
  },
  "area:chandigarh:sector 7": {
@@ -4112,6 +4160,21 @@
   "lat": null,
   "v": 2
  },
+ "chandigarh:au-four": {
+  "checked": 1798472193,
+  "lat": null,
+  "v": 2
+ },
+ "chandigarh:baba-chicken": {
+  "checked": 1798472193,
+  "lat": null,
+  "v": 2
+ },
+ "chandigarh:baba-dairy": {
+  "checked": 1798472193,
+  "lat": null,
+  "v": 2
+ },
  "chandigarh:back-to-source": {
   "checked": 1798275732,
   "lat": 30.74305,
@@ -4151,6 +4214,11 @@
   "lat": null,
   "v": 2
  },
+ "chandigarh:brooklyn-central": {
+  "checked": 1798472193,
+  "lat": null,
+  "v": 2
+ },
  "chandigarh:brothers-kulcha": {
   "checked": 1798275732,
   "lat": null,
@@ -4158,6 +4226,11 @@
  },
  "chandigarh:buns-bistro": {
   "checked": 1798275732,
+  "lat": null,
+  "v": 2
+ },
+ "chandigarh:burgerama": {
+  "checked": 1798472193,
   "lat": null,
   "v": 2
  },
@@ -4178,6 +4251,11 @@
  },
  "chandigarh:casa-bella": {
   "checked": 1798275732,
+  "lat": null,
+  "v": 2
+ },
+ "chandigarh:castle-grill": {
+  "checked": 1798472193,
   "lat": null,
   "v": 2
  },
@@ -4223,6 +4301,11 @@
  },
  "chandigarh:dakhin": {
   "checked": 1798275732,
+  "lat": null,
+  "v": 2
+ },
+ "chandigarh:dakshin-cafe": {
+  "checked": 1798472193,
   "lat": null,
   "v": 2
  },
@@ -4282,6 +4365,16 @@
   "osm_url": "https://www.openstreetmap.org/node/5849007685",
   "v": 2
  },
+ "chandigarh:hyatt": {
+  "checked": 1798472193,
+  "lat": null,
+  "v": 2
+ },
+ "chandigarh:ikk-punjab": {
+  "checked": 1798472193,
+  "lat": null,
+  "v": 2
+ },
  "chandigarh:indian-coffee-house": {
   "checked": 1798275732,
   "lat": 30.7402243,
@@ -4316,6 +4409,19 @@
   "lat": null,
   "v": 2
  },
+ "chandigarh:karthik": {
+  "checked": 1798472193,
+  "lat": 30.6388455,
+  "lon": 76.8171083,
+  "osm_name": "Avin Karthik",
+  "osm_url": "https://www.openstreetmap.org/node/12593726993",
+  "v": 2
+ },
+ "chandigarh:kausali-broiler": {
+  "checked": 1798472193,
+  "lat": null,
+  "v": 2
+ },
  "chandigarh:khao-aur-khane-do": {
   "checked": 1798275732,
   "lat": 30.724649,
@@ -4324,8 +4430,18 @@
   "osm_url": "https://www.openstreetmap.org/node/14305985852",
   "v": 2
  },
+ "chandigarh:khirki-wale-chhole-bhaturay": {
+  "checked": 1798472193,
+  "lat": null,
+  "v": 2
+ },
  "chandigarh:krishna-chaat-bhandar": {
   "checked": 1798275732,
+  "lat": null,
+  "v": 2
+ },
+ "chandigarh:kylin": {
+  "checked": 1798472193,
   "lat": null,
   "v": 2
  },
@@ -4342,8 +4458,38 @@
   "lat": null,
   "v": 2
  },
+ "chandigarh:little-idly": {
+  "checked": 1798472193,
+  "lat": null,
+  "v": 2
+ },
  "chandigarh:lodhi-bhawan": {
   "checked": 1798275732,
+  "lat": null,
+  "v": 2
+ },
+ "chandigarh:lykke": {
+  "checked": 1798472193,
+  "lat": null,
+  "v": 2
+ },
+ "chandigarh:malleshwaram": {
+  "checked": 1798472193,
+  "lat": null,
+  "v": 2
+ },
+ "chandigarh:meliaa": {
+  "checked": 1798472193,
+  "lat": null,
+  "v": 2
+ },
+ "chandigarh:moti-mahal": {
+  "checked": 1798472193,
+  "lat": null,
+  "v": 2
+ },
+ "chandigarh:nagpal": {
+  "checked": 1798472193,
   "lat": null,
   "v": 2
  },
@@ -4362,6 +4508,11 @@
   "lat": null,
   "v": 2
  },
+ "chandigarh:noorani": {
+  "checked": 1798472193,
+  "lat": null,
+  "v": 2
+ },
  "chandigarh:nugget-nation": {
   "checked": 1798275732,
   "lat": null,
@@ -4377,12 +4528,27 @@
   "lat": null,
   "v": 2
  },
+ "chandigarh:olive": {
+  "checked": 1798472193,
+  "lat": null,
+  "v": 2
+ },
  "chandigarh:ovenfresh": {
   "checked": 1798275732,
   "lat": 30.7217436,
   "lon": 76.760465,
   "osm_name": "Ovenfresh",
   "osm_url": "https://www.openstreetmap.org/node/6798001185",
+  "v": 2
+ },
+ "chandigarh:pandit-g": {
+  "checked": 1798472193,
+  "lat": null,
+  "v": 2
+ },
+ "chandigarh:pashtun": {
+  "checked": 1798472193,
+  "lat": null,
   "v": 2
  },
  "chandigarh:pheasant": {
@@ -4408,6 +4574,24 @@
   "lat": null,
   "v": 2
  },
+ "chandigarh:sagar-ratna": {
+  "checked": 1798472193,
+  "lat": 30.7377054,
+  "lon": 76.7832317,
+  "osm_name": "Sagar Ratna",
+  "osm_url": "https://www.openstreetmap.org/node/5863235598",
+  "v": 2
+ },
+ "chandigarh:sago": {
+  "checked": 1798472193,
+  "lat": null,
+  "v": 2
+ },
+ "chandigarh:shaffa": {
+  "checked": 1798472193,
+  "lat": null,
+  "v": 2
+ },
  "chandigarh:shama-dhaba": {
   "checked": 1798275732,
   "lat": null,
@@ -4426,8 +4610,31 @@
   "lat": null,
   "v": 2
  },
+ "chandigarh:softy-corner": {
+  "checked": 1798472193,
+  "lat": 30.7342768,
+  "lon": 76.7699207,
+  "osm_name": "Softy Corner",
+  "osm_url": "https://www.openstreetmap.org/node/12596993165",
+  "v": 2
+ },
  "chandigarh:sran-desi-ghee-meat": {
   "checked": 1798275732,
+  "lat": null,
+  "v": 2
+ },
+ "chandigarh:stu-c": {
+  "checked": 1798472193,
+  "lat": null,
+  "v": 2
+ },
+ "chandigarh:sultry-noodle": {
+  "checked": 1798472193,
+  "lat": null,
+  "v": 2
+ },
+ "chandigarh:sundarams": {
+  "checked": 1798472193,
   "lat": null,
   "v": 2
  },
@@ -4464,14 +4671,32 @@
   "lat": null,
   "v": 2
  },
+ "chandigarh:tirupathi-cafe": {
+  "checked": 1798472193,
+  "lat": null,
+  "v": 2
+ },
  "chandigarh:toshib": {
   "checked": 1798275732,
+  "lat": null,
+  "v": 2
+ },
+ "chandigarh:tubu": {
+  "checked": 1798472193,
   "lat": null,
   "v": 2
  },
  "chandigarh:victoria-cafe": {
   "checked": 1798275732,
   "lat": null,
+  "v": 2
+ },
+ "chandigarh:virgin-courtyard": {
+  "checked": 1798472193,
+  "lat": 30.7347573,
+  "lon": 76.7974349,
+  "osm_name": "Virgin Courtyard",
+  "osm_url": "https://www.openstreetmap.org/node/4214699191",
   "v": 2
  },
  "chandigarh:wah-ji-wah": {
