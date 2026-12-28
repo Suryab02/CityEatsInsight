@@ -395,6 +395,10 @@
   "lat": 12.9292731,
   "lon": 77.5824229
  },
+ "area:bangalore:jp nagar": {
+  "lat": 12.9096941,
+  "lon": 77.5866067
+ },
  "area:bangalore:koramangala": {
   "lat": 12.9357366,
   "lon": 77.624081
@@ -406,6 +410,9 @@
  "area:bangalore:ulsoor": {
   "lat": 12.9778793,
   "lon": 77.6246697
+ },
+ "area:bangalore:vijayanagar": {
+  "lat": null
  },
  "area:bhopal:10 no": {
   "lat": 23.2267976,
@@ -2112,6 +2119,14 @@
  "area:vizag:yendada junction": {
   "lat": null
  },
+ "bangalore:1947": {
+  "checked": 1798422409,
+  "lat": 12.9277143,
+  "lon": 77.5861502,
+  "osm_name": "1947",
+  "osm_url": "https://www.openstreetmap.org/node/1474091077",
+  "v": 2
+ },
  "bangalore:a2b": {
   "checked": 1798193560,
   "lat": 12.9244351,
@@ -2139,6 +2154,14 @@
   "lon": 77.5715823,
   "osm_name": "Al Bek",
   "osm_url": "https://www.openstreetmap.org/node/3971246020"
+ },
+ "bangalore:al-daaz": {
+  "checked": 1798422409,
+  "lat": 12.9208117,
+  "lon": 77.65142,
+  "osm_name": "Al-Daaz",
+  "osm_url": "https://www.openstreetmap.org/way/655022868",
+  "v": 2
  },
  "bangalore:aligarh-house": {
   "checked": 1798193568,
@@ -2259,6 +2282,14 @@
   "osm_name": "By2Coffee",
   "osm_url": "https://www.openstreetmap.org/node/11212197325"
  },
+ "bangalore:cable-car": {
+  "checked": 1798422409,
+  "lat": 12.9168408,
+  "lon": 77.5851479,
+  "osm_name": "Cable Car Restaurant",
+  "osm_url": "https://www.openstreetmap.org/node/1614268617",
+  "v": 2
+ },
  "bangalore:chalukya-samrat": {
   "checked": 1798193544,
   "lat": 12.988547,
@@ -2301,6 +2332,13 @@
   "osm_name": "Dindigul Thalappakatti",
   "osm_url": "https://www.openstreetmap.org/node/9230655289"
  },
+ "bangalore:dolphins-bar-and-kitchen": {
+  "approx": "Jp Nagar",
+  "checked": 1798422409,
+  "lat": 12.9096941,
+  "lon": 77.5866067,
+  "v": 2
+ },
  "bangalore:empire-restaurant": {
   "checked": 1798193541,
   "lat": 12.8831068,
@@ -2332,12 +2370,25 @@
   "lat": null,
   "v": 2
  },
+ "bangalore:higher-taste": {
+  "checked": 1798422409,
+  "lat": null,
+  "v": 2
+ },
  "bangalore:hot-coffee": {
   "checked": 1798204595,
   "lat": 13.006493,
   "lon": 77.5484629,
   "osm_name": "Hot Coffee",
   "osm_url": "https://www.openstreetmap.org/node/7087593322",
+  "v": 2
+ },
+ "bangalore:hotel-dwaraka": {
+  "checked": 1798422409,
+  "lat": 12.9803129,
+  "lon": 77.5751582,
+  "osm_name": "Hotel Dwaraka",
+  "osm_url": "https://www.openstreetmap.org/node/12764582624",
   "v": 2
  },
  "bangalore:hotel-navayuga": {
@@ -2359,6 +2410,14 @@
   "osm_name": "Indira Canteen",
   "osm_url": "https://www.openstreetmap.org/way/1347515205"
  },
+ "bangalore:iyer-idly": {
+  "checked": 1798422409,
+  "lat": 12.9724119,
+  "lon": 77.6800338,
+  "osm_name": "Iyer Idly",
+  "osm_url": "https://www.openstreetmap.org/node/7178929299",
+  "v": 2
+ },
  "bangalore:jethros": {
   "checked": 1798204595,
   "lat": null,
@@ -2370,6 +2429,14 @@
   "lon": 77.520671,
   "osm_name": "Kaapi Katte",
   "osm_url": "https://www.openstreetmap.org/node/4210670194"
+ },
+ "bangalore:kailash-parbat": {
+  "checked": 1798422409,
+  "lat": 13.0078663,
+  "lon": 77.5799668,
+  "osm_name": "Kailash Parbat",
+  "osm_url": "https://www.openstreetmap.org/node/10572417835",
+  "v": 2
  },
  "bangalore:kritunga": {
   "checked": 1798193590,
@@ -2402,6 +2469,14 @@
  "bangalore:maruthi-dosa-camp": {
   "checked": 1798204595,
   "lat": null,
+  "v": 2
+ },
+ "bangalore:mayuri": {
+  "checked": 1798422409,
+  "lat": 12.9128491,
+  "lon": 77.585578,
+  "osm_name": "Mayuri",
+  "osm_url": "https://www.openstreetmap.org/node/13158114701",
   "v": 2
  },
  "bangalore:meghana-foods": {
@@ -2439,6 +2514,14 @@
   "osm_name": "Nandhana Palace",
   "osm_url": "https://www.openstreetmap.org/node/4444328401"
  },
+ "bangalore:nandini": {
+  "checked": 1798422409,
+  "lat": 12.9565725,
+  "lon": 77.7030559,
+  "osm_name": "Nandini",
+  "osm_url": "https://www.openstreetmap.org/way/1152477163",
+  "v": 2
+ },
  "bangalore:nandini-deluxe": {
   "checked": 1798204595,
   "lat": null,
@@ -2470,12 +2553,25 @@
   "lon": 77.624081,
   "v": 2
  },
+ "bangalore:ngt": {
+  "checked": 1798422409,
+  "lat": null,
+  "v": 2
+ },
  "bangalore:original-burger-co": {
   "checked": 1798193559,
   "lat": 13.0216922,
   "lon": 77.6400017,
   "osm_name": "Original Burger Co.",
   "osm_url": "https://www.openstreetmap.org/node/12862846441"
+ },
+ "bangalore:paradise": {
+  "checked": 1798422409,
+  "lat": 12.9578019,
+  "lon": 77.7454789,
+  "osm_name": "Paradise",
+  "osm_url": "https://www.openstreetmap.org/node/9862517210",
+  "v": 2
  },
  "bangalore:paragon": {
   "checked": 1798193551,
@@ -2511,6 +2607,14 @@
   "osm_url": "https://www.openstreetmap.org/node/2531808714",
   "v": 2
  },
+ "bangalore:raghavendra-fast-food": {
+  "checked": 1798422409,
+  "lat": 13.0287243,
+  "lon": 77.5613902,
+  "osm_name": "Sri Raghavendra Vaibhava",
+  "osm_url": "https://www.openstreetmap.org/node/11445452518",
+  "v": 2
+ },
  "bangalore:ragigudda-temple": {
   "approx": "Jayanagar",
   "checked": 1798204595,
@@ -2542,6 +2646,14 @@
   "lat": null,
   "v": 2
  },
+ "bangalore:sattvam": {
+  "checked": 1798422409,
+  "lat": 12.9203915,
+  "lon": 77.5835422,
+  "osm_name": "Sattvam",
+  "osm_url": "https://www.openstreetmap.org/node/14208324424",
+  "v": 2
+ },
  "bangalore:savory": {
   "approx": "Frazer Town",
   "checked": 1798204595,
@@ -2554,6 +2666,11 @@
   "checked": 1798204595,
   "lat": 12.9697837,
   "lon": 77.5756901,
+  "v": 2
+ },
+ "bangalore:shanmuga-biriyani": {
+  "checked": 1798422409,
+  "lat": null,
   "v": 2
  },
  "bangalore:sharief-bhai": {
@@ -2630,12 +2747,44 @@
   "lat": null,
   "v": 2
  },
+ "bangalore:toit": {
+  "checked": 1798422409,
+  "lat": 12.9794113,
+  "lon": 77.6406278,
+  "osm_name": "Toit",
+  "osm_url": "https://www.openstreetmap.org/node/1923665125",
+  "v": 2
+ },
+ "bangalore:truffles": {
+  "checked": 1798422409,
+  "lat": 13.0216067,
+  "lon": 77.6397736,
+  "osm_name": "Truffles",
+  "osm_url": "https://www.openstreetmap.org/node/5486846121",
+  "v": 2
+ },
  "bangalore:udupi-krishna-bhavan": {
   "checked": 1798193596,
   "lat": 12.9716342,
   "lon": 77.5741018,
   "osm_name": "Udupi Sri Krishna Bhavan",
   "osm_url": "https://www.openstreetmap.org/node/6419145385"
+ },
+ "bangalore:upahara-darshini": {
+  "checked": 1798422409,
+  "lat": 12.9330581,
+  "lon": 77.584422,
+  "osm_name": "Upahara Darshini",
+  "osm_url": "https://www.openstreetmap.org/node/595409635",
+  "v": 2
+ },
+ "bangalore:veena-stores": {
+  "checked": 1798422409,
+  "lat": 13.0056696,
+  "lon": 77.5692888,
+  "osm_name": "Veena Stores",
+  "osm_url": "https://www.openstreetmap.org/node/5008973980",
+  "v": 2
  },
  "bangalore:venus": {
   "checked": 1798193547,
