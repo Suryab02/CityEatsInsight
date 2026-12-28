@@ -1296,6 +1296,12 @@
   "lat": 22.4838805,
   "lon": 88.3754447
  },
+ "area:kolkata:barrackpore": {
+  "lat": null
+ },
+ "area:kolkata:bb ganguly strt": {
+  "lat": null
+ },
  "area:kolkata:cc1": {
   "lat": null
  },
@@ -1342,6 +1348,10 @@
   "lat": 22.5057435,
   "lon": 88.3567177
  },
+ "area:kolkata:mg road": {
+  "lat": 22.6001891,
+  "lon": 88.4061743
+ },
  "area:kolkata:new market": {
   "lat": 22.5601523,
   "lon": 88.3529557
@@ -1360,6 +1370,9 @@
   "lat": null
  },
  "area:kolkata:raghunathpur": {
+  "lat": null
+ },
+ "area:kolkata:ramrajatala": {
   "lat": null
  },
  "area:kolkata:salt lake": {
@@ -8349,6 +8362,11 @@
   "osm_name": "Arsalan",
   "osm_url": "https://www.openstreetmap.org/node/4937969021"
  },
+ "kolkata:baig-sahab": {
+  "checked": 1798424333,
+  "lat": null,
+  "v": 2
+ },
  "kolkata:balaram-mullick-radharaman-mullick": {
   "checked": 1798197348,
   "lat": 22.5522399,
@@ -8402,9 +8420,30 @@
   "lat": null,
   "v": 2
  },
+ "kolkata:biryani-inc": {
+  "checked": 1798424333,
+  "lat": null,
+  "v": 2
+ },
+ "kolkata:blue-tokai": {
+  "checked": 1798424333,
+  "lat": 22.5271206,
+  "lon": 88.3535925,
+  "osm_name": "Blue Tokai;Bahrisons Bookstore",
+  "osm_url": "https://www.openstreetmap.org/node/14213339601",
+  "v": 2
+ },
  "kolkata:burma-burma": {
   "checked": 1798204778,
   "lat": null,
+  "v": 2
+ },
+ "kolkata:chilis": {
+  "checked": 1798424333,
+  "lat": 22.5146191,
+  "lon": 88.3930966,
+  "osm_name": "Chili's",
+  "osm_url": "https://www.openstreetmap.org/node/8011950460",
   "v": 2
  },
  "kolkata:chimichanga": {
@@ -8429,6 +8468,11 @@
   "lat": null,
   "v": 2
  },
+ "kolkata:dada-boudi": {
+  "checked": 1798424333,
+  "lat": null,
+  "v": 2
+ },
  "kolkata:dawat-e-hind": {
   "approx": "Park Circus",
   "checked": 1798204778,
@@ -8442,6 +8486,13 @@
   "lon": 88.3890676,
   "osm_name": "Dough As You Like",
   "osm_url": "https://www.openstreetmap.org/node/13290284991"
+ },
+ "kolkata:elahi": {
+  "approx": "Park Circus",
+  "checked": 1798424333,
+  "lat": 22.5378855,
+  "lon": 88.368246,
+  "v": 2
  },
  "kolkata:fabbrica": {
   "checked": 1798197323,
@@ -8460,12 +8511,34 @@
   "lat": null,
   "v": 2
  },
+ "kolkata:goutam-kaku": {
+  "checked": 1798424333,
+  "lat": null,
+  "v": 2
+ },
+ "kolkata:guddu-biriyani": {
+  "checked": 1798424333,
+  "lat": null,
+  "v": 2
+ },
+ "kolkata:gupta": {
+  "approx": "Mg Road",
+  "checked": 1798424333,
+  "lat": 22.6001891,
+  "lon": 88.4061743,
+  "v": 2
+ },
  "kolkata:haji-saheb": {
   "checked": 1798197273,
   "lat": 22.4997456,
   "lon": 88.3173187,
   "osm_name": "Haji Saheb",
   "osm_url": "https://www.openstreetmap.org/node/4147768799"
+ },
+ "kolkata:haldiram": {
+  "checked": 1798424333,
+  "lat": null,
+  "v": 2
  },
  "kolkata:hanglaatherium": {
   "approx": "Lake Gardens",
@@ -8538,6 +8611,11 @@
   "checked": 1798204778,
   "lat": 22.5369072,
   "lon": 88.350945,
+  "v": 2
+ },
+ "kolkata:mezzuna": {
+  "checked": 1798424333,
+  "lat": null,
   "v": 2
  },
  "kolkata:mio-amore": {
@@ -8637,6 +8715,14 @@
   "osm_name": "Punjabee Rasoi",
   "osm_url": "https://www.openstreetmap.org/node/13299331901"
  },
+ "kolkata:rajs-spanish-cafe": {
+  "checked": 1798424333,
+  "lat": 22.5580743,
+  "lon": 88.3541457,
+  "osm_name": "Raj's Spanish Cafe",
+  "osm_url": "https://www.openstreetmap.org/node/4766298584",
+  "v": 2
+ },
  "kolkata:rinki": {
   "checked": 1798204778,
   "lat": null,
@@ -8660,6 +8746,14 @@
  "kolkata:saffron-tree": {
   "checked": 1798204778,
   "lat": null,
+  "v": 2
+ },
+ "kolkata:saima-restaurant": {
+  "checked": 1798424333,
+  "lat": 22.5412729,
+  "lon": 88.347365,
+  "osm_name": "Saima Restaurant",
+  "osm_url": "https://www.openstreetmap.org/node/4176886189",
   "v": 2
  },
  "kolkata:saldanha-bakery": {
@@ -8726,6 +8820,11 @@
   "lat": null,
   "v": 2
  },
+ "kolkata:sufi-palace": {
+  "checked": 1798424333,
+  "lat": null,
+  "v": 2
+ },
  "kolkata:tamarind": {
   "checked": 1798204778,
   "lat": null,
@@ -8745,6 +8844,11 @@
  },
  "kolkata:tibetan-delight": {
   "checked": 1798204778,
+  "lat": null,
+  "v": 2
+ },
+ "kolkata:toofani-biryani": {
+  "checked": 1798424333,
   "lat": null,
   "v": 2
  },
