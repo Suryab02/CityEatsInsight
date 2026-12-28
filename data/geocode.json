@@ -2627,6 +2627,12 @@
  "area:vadodara:akota": {
   "lat": null
  },
+ "area:vadodara:alembic": {
+  "lat": null
+ },
+ "area:vadodara:alembic city": {
+  "lat": null
+ },
  "area:vadodara:alembic city campus": {
   "lat": null
  },
@@ -2642,6 +2648,9 @@
   "lat": null
  },
  "area:vadodara:dhanyavi": {
+  "lat": null
+ },
+ "area:vadodara:ellorapark": {
   "lat": null
  },
  "area:vadodara:fatehgunj": {
@@ -2663,10 +2672,25 @@
  "area:vadodara:jetalpur": {
   "lat": null
  },
+ "area:vadodara:karelibaug": {
+  "lat": null
+ },
+ "area:vadodara:kothi 4 rasta": {
+  "lat": null
+ },
  "area:vadodara:makarpura": {
   "lat": null
  },
+ "area:vadodara:natubhai": {
+  "lat": null
+ },
  "area:vadodara:near gaylord muskaban": {
+  "lat": null
+ },
+ "area:vadodara:near gipcl circle": {
+  "lat": null
+ },
+ "area:vadodara:nizampura": {
   "lat": null
  },
  "area:vadodara:op road": {
@@ -2676,8 +2700,22 @@
  "area:vadodara:race course road": {
   "lat": null
  },
+ "area:vadodara:raopura": {
+  "lat": 22.3035352,
+  "lon": 73.2034862
+ },
+ "area:vadodara:sama": {
+  "lat": null
+ },
  "area:vadodara:sama savli road": {
   "lat": null
+ },
+ "area:vadodara:sarabhai campus": {
+  "lat": null
+ },
+ "area:vadodara:sardar estate": {
+  "lat": 22.3098933,
+  "lon": 73.2364998
  },
  "area:vadodara:sevasi": {
   "lat": null
@@ -2688,6 +2726,9 @@
  "area:vadodara:tandalja": {
   "lat": 22.2867702,
   "lon": 73.1499454
+ },
+ "area:vadodara:tulsidham char rasta": {
+  "lat": null
  },
  "area:vijayawada:1town": {
   "lat": null
@@ -15643,6 +15684,23 @@
   "lat": null,
   "v": 2
  },
+ "vadodara:22-parallel": {
+  "checked": 1798474227,
+  "lat": null,
+  "v": 2
+ },
+ "vadodara:al-haadi": {
+  "approx": "Tandalja",
+  "checked": 1798474227,
+  "lat": 22.2867702,
+  "lon": 73.1499454,
+  "v": 2
+ },
+ "vadodara:alembic-city": {
+  "checked": 1798474227,
+  "lat": null,
+  "v": 2
+ },
  "vadodara:aticha-cafe-&-diner": {
   "checked": 1798279873,
   "lat": null,
@@ -15710,8 +15768,18 @@
   "lat": null,
   "v": 2
  },
+ "vadodara:champaran": {
+  "checked": 1798474227,
+  "lat": null,
+  "v": 2
+ },
  "vadodara:charmant-cafe": {
   "checked": 1798279873,
+  "lat": null,
+  "v": 2
+ },
+ "vadodara:chung-fa": {
+  "checked": 1798474227,
   "lat": null,
   "v": 2
  },
@@ -15735,6 +15803,11 @@
   "checked": 1798279873,
   "lat": 22.296681,
   "lon": 73.2535718,
+  "v": 2
+ },
+ "vadodara:dosbros": {
+  "checked": 1798474227,
+  "lat": null,
   "v": 2
  },
  "vadodara:ellora-milk-center": {
@@ -15769,6 +15842,19 @@
   "osm_url": "https://www.openstreetmap.org/node/3320465231",
   "v": 2
  },
+ "vadodara:food-hut": {
+  "checked": 1798474227,
+  "lat": 22.3223807,
+  "lon": 73.1652118,
+  "osm_name": "Pizza Hut",
+  "osm_url": "https://www.openstreetmap.org/node/14005944272",
+  "v": 2
+ },
+ "vadodara:frank-chinese": {
+  "checked": 1798474227,
+  "lat": null,
+  "v": 2
+ },
  "vadodara:gazra-cafe": {
   "checked": 1798279873,
   "lat": null,
@@ -15789,6 +15875,16 @@
   "lat": null,
   "v": 2
  },
+ "vadodara:gustos-pizzeria": {
+  "checked": 1798474227,
+  "lat": null,
+  "v": 2
+ },
+ "vadodara:hotel-kalyani": {
+  "checked": 1798474227,
+  "lat": null,
+  "v": 2
+ },
  "vadodara:hotel-sudha": {
   "checked": 1798279873,
   "lat": null,
@@ -15796,6 +15892,11 @@
  },
  "vadodara:house-of-makhni": {
   "checked": 1798279873,
+  "lat": null,
+  "v": 2
+ },
+ "vadodara:hyatt": {
+  "checked": 1798474227,
   "lat": null,
   "v": 2
  },
@@ -15809,9 +15910,31 @@
   "lat": null,
   "v": 2
  },
+ "vadodara:jassi-de-parathe": {
+  "checked": 1798474227,
+  "lat": null,
+  "v": 2
+ },
+ "vadodara:jeet-food-corner": {
+  "checked": 1798474227,
+  "lat": null,
+  "v": 2
+ },
+ "vadodara:kaffa-coffee-roasters": {
+  "checked": 1798474227,
+  "lat": null,
+  "v": 2
+ },
  "vadodara:kareems": {
   "checked": 1798279873,
   "lat": null,
+  "v": 2
+ },
+ "vadodara:kathadiyawadi-khadki": {
+  "approx": "Raopura",
+  "checked": 1798474227,
+  "lat": 22.3035352,
+  "lon": 73.2034862,
   "v": 2
  },
  "vadodara:kerala-kitchenz": {
@@ -15856,8 +15979,28 @@
   "lat": null,
   "v": 2
  },
+ "vadodara:madhur-bhoj": {
+  "checked": 1798474227,
+  "lat": null,
+  "v": 2
+ },
  "vadodara:mahakali-sev-usal": {
   "checked": 1798279873,
+  "lat": null,
+  "v": 2
+ },
+ "vadodara:malayalee-kada": {
+  "checked": 1798474227,
+  "lat": null,
+  "v": 2
+ },
+ "vadodara:mandarin-asian-kitchen": {
+  "checked": 1798474227,
+  "lat": null,
+  "v": 2
+ },
+ "vadodara:manmohan-samosa": {
+  "checked": 1798474227,
   "lat": null,
   "v": 2
  },
@@ -15888,6 +16031,18 @@
  },
  "vadodara:nanking": {
   "checked": 1798279873,
+  "lat": null,
+  "v": 2
+ },
+ "vadodara:nizam": {
+  "approx": "Sardar Estate",
+  "checked": 1798474227,
+  "lat": 22.3098933,
+  "lon": 73.2364998,
+  "v": 2
+ },
+ "vadodara:noboru": {
+  "checked": 1798474227,
   "lat": null,
   "v": 2
  },
@@ -15950,6 +16105,14 @@
   "lat": null,
   "v": 2
  },
+ "vadodara:regal": {
+  "checked": 1798474227,
+  "lat": 22.4418683,
+  "lon": 73.1995224,
+  "osm_name": "Tansha Regal by Mango Hotel",
+  "osm_url": "https://www.openstreetmap.org/relation/7834561",
+  "v": 2
+ },
  "vadodara:royal-kasbah": {
   "checked": 1798279873,
   "lat": null,
@@ -15962,6 +16125,11 @@
  },
  "vadodara:sayaji": {
   "checked": 1798279873,
+  "lat": null,
+  "v": 2
+ },
+ "vadodara:seven-herbs": {
+  "checked": 1798474227,
   "lat": null,
   "v": 2
  },
@@ -15981,6 +16149,21 @@
   "lon": 73.1659009,
   "osm_name": "Spice Kraft",
   "osm_url": "https://www.openstreetmap.org/node/8932000241",
+  "v": 2
+ },
+ "vadodara:stellar-kitchen": {
+  "checked": 1798474227,
+  "lat": null,
+  "v": 2
+ },
+ "vadodara:surya-palace": {
+  "checked": 1798474227,
+  "lat": null,
+  "v": 2
+ },
+ "vadodara:swagat-corner": {
+  "checked": 1798474227,
+  "lat": null,
   "v": 2
  },
  "vadodara:table-at-splatter": {
@@ -16050,6 +16233,16 @@
  },
  "vadodara:vibes-the-bistro": {
   "checked": 1798279873,
+  "lat": null,
+  "v": 2
+ },
+ "vadodara:welcome-hotel": {
+  "checked": 1798474227,
+  "lat": null,
+  "v": 2
+ },
+ "vadodara:wok-&-roll": {
+  "checked": 1798474227,
   "lat": null,
   "v": 2
  },
