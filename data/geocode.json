@@ -2218,6 +2218,13 @@
  "area:nagpur:civil lines": {
   "lat": null
  },
+ "area:nagpur:dharampeth": {
+  "lat": 21.1409684,
+  "lon": 79.0624344
+ },
+ "area:nagpur:gaddigodam": {
+  "lat": null
+ },
  "area:nagpur:ganeshpeth": {
   "lat": null
  },
@@ -2242,7 +2249,16 @@
  "area:nagpur:lokmat building": {
   "lat": null
  },
+ "area:nagpur:mangalmurti square": {
+  "lat": null
+ },
  "area:nagpur:manish nagar": {
+  "lat": null
+ },
+ "area:nagpur:mount road": {
+  "lat": null
+ },
+ "area:nagpur:ngp": {
   "lat": null
  },
  "area:nagpur:opposite old vca": {
@@ -2265,7 +2281,13 @@
   "lat": 21.1365853,
   "lon": 79.0749872
  },
+ "area:nagpur:rtps colony surendra nagar": {
+  "lat": null
+ },
  "area:nagpur:sadar": {
+  "lat": null
+ },
+ "area:nagpur:shankar nagar": {
   "lat": null
  },
  "area:nagpur:sitabuldi": {
@@ -2278,6 +2300,12 @@
   "lat": null
  },
  "area:nagpur:wardha road": {
+  "lat": null
+ },
+ "area:nagpur:yashodhara mankapur": {
+  "lat": null
+ },
+ "area:nagpur:yashwant stadium": {
   "lat": null
  },
  "area:nashik:amruthdham": {
@@ -12980,6 +13008,19 @@
   "lat": null,
   "v": 2
  },
+ "nagpur:al-rahman": {
+  "checked": 1798473170,
+  "lat": null,
+  "v": 2
+ },
+ "nagpur:amaira": {
+  "checked": 1798473170,
+  "lat": 21.1513513,
+  "lon": 79.0636399,
+  "osm_name": "Amaira Atharvam",
+  "osm_url": "https://www.openstreetmap.org/node/13395339996",
+  "v": 2
+ },
  "nagpur:arabian-taj": {
   "checked": 1798278678,
   "lat": null,
@@ -12991,6 +13032,11 @@
   "lon": 79.0798458,
   "osm_name": "Ashoka",
   "osm_url": "https://www.openstreetmap.org/node/3201698568",
+  "v": 2
+ },
+ "nagpur:asli-coffee": {
+  "checked": 1798473170,
+  "lat": null,
   "v": 2
  },
  "nagpur:babbus": {
@@ -13024,6 +13070,11 @@
   "lat": null,
   "v": 2
  },
+ "nagpur:biryani-city": {
+  "checked": 1798473170,
+  "lat": null,
+  "v": 2
+ },
  "nagpur:biryani-inc": {
   "checked": 1798278678,
   "lat": null,
@@ -13054,6 +13105,13 @@
   "lat": null,
   "v": 2
  },
+ "nagpur:cakes-and-cookies": {
+  "approx": "Ramdaspeth",
+  "checked": 1798473170,
+  "lat": 21.1365853,
+  "lon": 79.0749872,
+  "v": 2
+ },
  "nagpur:checkers": {
   "checked": 1798278678,
   "lat": null,
@@ -13074,6 +13132,11 @@
   "lat": null,
   "v": 2
  },
+ "nagpur:collective-coffee-house": {
+  "checked": 1798473170,
+  "lat": null,
+  "v": 2
+ },
  "nagpur:corridor-7": {
   "checked": 1798278678,
   "lat": null,
@@ -13081,6 +13144,11 @@
  },
  "nagpur:coso": {
   "checked": 1798278678,
+  "lat": null,
+  "v": 2
+ },
+ "nagpur:dastarkhwan": {
+  "checked": 1798473170,
   "lat": null,
   "v": 2
  },
@@ -13099,6 +13167,11 @@
   "lat": null,
   "v": 2
  },
+ "nagpur:fuel-headquarters": {
+  "checked": 1798473170,
+  "lat": null,
+  "v": 2
+ },
  "nagpur:ganesh-sagar": {
   "checked": 1798278678,
   "lat": 21.1386604,
@@ -13110,6 +13183,18 @@
  "nagpur:ganza": {
   "checked": 1798278678,
   "lat": null,
+  "v": 2
+ },
+ "nagpur:garva-biryani": {
+  "checked": 1798473170,
+  "lat": null,
+  "v": 2
+ },
+ "nagpur:gayatri-bhojnalaya": {
+  "approx": "Dharampeth",
+  "checked": 1798473170,
+  "lat": 21.1409684,
+  "lon": 79.0624344,
   "v": 2
  },
  "nagpur:ghugre-vada-pav": {
@@ -13153,6 +13238,11 @@
   "lat": null,
   "v": 2
  },
+ "nagpur:indian-cafe": {
+  "checked": 1798473170,
+  "lat": null,
+  "v": 2
+ },
  "nagpur:jagdish-saoji": {
   "checked": 1798278678,
   "lat": null,
@@ -13165,6 +13255,11 @@
  },
  "nagpur:juna-auntys": {
   "checked": 1798278678,
+  "lat": null,
+  "v": 2
+ },
+ "nagpur:kareems": {
+  "checked": 1798473170,
   "lat": null,
   "v": 2
  },
@@ -13193,6 +13288,11 @@
   "lat": null,
   "v": 2
  },
+ "nagpur:little-italy": {
+  "checked": 1798473170,
+  "lat": null,
+  "v": 2
+ },
  "nagpur:lush-house": {
   "checked": 1798278678,
   "lat": null,
@@ -13210,6 +13310,11 @@
  },
  "nagpur:mauli-vada-pav": {
   "checked": 1798278678,
+  "lat": null,
+  "v": 2
+ },
+ "nagpur:mishaello": {
+  "checked": 1798473170,
   "lat": null,
   "v": 2
  },
@@ -13256,6 +13361,11 @@
   "lat": null,
   "v": 2
  },
+ "nagpur:plated-by-jog": {
+  "checked": 1798473170,
+  "lat": null,
+  "v": 2
+ },
  "nagpur:radisson-blu": {
   "checked": 1798278678,
   "lat": 21.1060113,
@@ -13291,6 +13401,14 @@
   "lat": null,
   "v": 2
  },
+ "nagpur:shabana": {
+  "checked": 1798473170,
+  "lat": 21.1700641,
+  "lon": 79.0797865,
+  "osm_name": "Shabana bakery",
+  "osm_url": "https://www.openstreetmap.org/node/4598364246",
+  "v": 2
+ },
  "nagpur:shankar-saoji": {
   "checked": 1798278678,
   "lat": null,
@@ -13298,6 +13416,11 @@
  },
  "nagpur:shree-heera-sweets": {
   "checked": 1798278678,
+  "lat": null,
+  "v": 2
+ },
+ "nagpur:shreenath-pavbhaji": {
+  "checked": 1798473170,
   "lat": null,
   "v": 2
  },
@@ -13351,6 +13474,19 @@
   "lat": null,
   "v": 2
  },
+ "nagpur:the-roast-cafe": {
+  "checked": 1798473170,
+  "lat": null,
+  "v": 2
+ },
+ "nagpur:tuli-international": {
+  "checked": 1798473170,
+  "lat": 21.1580016,
+  "lon": 79.0800685,
+  "osm_name": "Tuli International",
+  "osm_url": "https://www.openstreetmap.org/way/280422563",
+  "v": 2
+ },
  "nagpur:turkish-house": {
   "checked": 1798278678,
   "lat": null,
@@ -13364,8 +13500,35 @@
   "osm_url": "https://www.openstreetmap.org/way/963672509",
   "v": 2
  },
+ "nagpur:varhadi-vyanjan": {
+  "approx": "Pratap Nagar",
+  "checked": 1798473170,
+  "lat": 21.1137148,
+  "lon": 79.0567838,
+  "v": 2
+ },
+ "nagpur:variety-foods": {
+  "checked": 1798473170,
+  "lat": null,
+  "v": 2
+ },
+ "nagpur:veeraswami": {
+  "checked": 1798473170,
+  "lat": null,
+  "v": 2
+ },
+ "nagpur:veggietude": {
+  "checked": 1798473170,
+  "lat": null,
+  "v": 2
+ },
  "nagpur:yakhani": {
   "checked": 1798278678,
+  "lat": null,
+  "v": 2
+ },
+ "nagpur:yamazaki": {
+  "checked": 1798473170,
   "lat": null,
   "v": 2
  },
