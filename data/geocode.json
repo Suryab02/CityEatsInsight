@@ -2448,10 +2448,35 @@
  "area:surat:adajan": {
   "lat": null
  },
+ "area:surat:adajan patia": {
+  "lat": null
+ },
+ "area:surat:bardoli": {
+  "lat": null
+ },
+ "area:surat:begampura": {
+  "lat": null
+ },
+ "area:surat:behind the railway station": {
+  "lat": null
+ },
+ "area:surat:besides indoor stadium": {
+  "lat": null
+ },
  "area:surat:dimple row house": {
   "lat": null
  },
+ "area:surat:dumas": {
+  "lat": 21.0878845,
+  "lon": 72.712561
+ },
+ "area:surat:gaurav path": {
+  "lat": null
+ },
  "area:surat:gopipura": {
+  "lat": null
+ },
+ "area:surat:ibc": {
   "lat": null
  },
  "area:surat:jade blue circle": {
@@ -2460,10 +2485,28 @@
  "area:surat:katargam": {
   "lat": null
  },
+ "area:surat:khaudhra gali": {
+  "lat": null
+ },
  "area:surat:nanpura": {
   "lat": null
  },
+ "area:surat:near athwagate": {
+  "lat": null
+ },
  "area:surat:opposite gokulam dairy": {
+  "lat": null
+ },
+ "area:surat:opposite rajhans cinema": {
+  "lat": null
+ },
+ "area:surat:pal": {
+  "lat": null
+ },
+ "area:surat:pal adajan": {
+  "lat": null
+ },
+ "area:surat:pal area": {
   "lat": null
  },
  "area:surat:pal road": {
@@ -2475,7 +2518,16 @@
  "area:surat:piplod": {
   "lat": null
  },
+ "area:surat:prime arcade": {
+  "lat": null
+ },
  "area:surat:rander": {
+  "lat": null
+ },
+ "area:surat:sns atria": {
+  "lat": null
+ },
+ "area:surat:the park": {
   "lat": null
  },
  "area:surat:timaliwad": {
@@ -2485,6 +2537,15 @@
   "lat": null
  },
  "area:surat:vesu": {
+  "lat": null
+ },
+ "area:surat:vivianna": {
+  "lat": null
+ },
+ "area:surat:vr mall": {
+  "lat": null
+ },
+ "area:surat:zampa bazaar": {
   "lat": null
  },
  "area:trivandrum:aristo junction": {
@@ -14643,6 +14704,16 @@
   "lat": null,
   "v": 2
  },
+ "surat:albela-coco": {
+  "checked": 1798473508,
+  "lat": null,
+  "v": 2
+ },
+ "surat:anytime-at-ks": {
+  "checked": 1798473508,
+  "lat": null,
+  "v": 2
+ },
  "surat:avami": {
   "checked": 1798279273,
   "lat": null,
@@ -14650,6 +14721,31 @@
  },
  "surat:banana-patra": {
   "checked": 1798279273,
+  "lat": null,
+  "v": 2
+ },
+ "surat:benne-by-kp": {
+  "checked": 1798473508,
+  "lat": null,
+  "v": 2
+ },
+ "surat:bhai-bhai-omelette": {
+  "checked": 1798473508,
+  "lat": null,
+  "v": 2
+ },
+ "surat:bherunath": {
+  "checked": 1798473508,
+  "lat": null,
+  "v": 2
+ },
+ "surat:big-daddy": {
+  "checked": 1798473508,
+  "lat": null,
+  "v": 2
+ },
+ "surat:bollywood-biryani-centre": {
+  "checked": 1798473508,
   "lat": null,
   "v": 2
  },
@@ -14673,6 +14769,21 @@
   "lat": null,
   "v": 2
  },
+ "surat:chandan": {
+  "checked": 1798473508,
+  "lat": null,
+  "v": 2
+ },
+ "surat:chota-miya": {
+  "checked": 1798473508,
+  "lat": null,
+  "v": 2
+ },
+ "surat:crunch": {
+  "checked": 1798473508,
+  "lat": null,
+  "v": 2
+ },
  "surat:cucina-marinara": {
   "checked": 1798279273,
   "lat": null,
@@ -14693,13 +14804,56 @@
   "lat": null,
   "v": 2
  },
+ "surat:flames": {
+  "approx": "Dumas",
+  "checked": 1798473508,
+  "lat": 21.0878845,
+  "lon": 72.712561,
+  "v": 2
+ },
+ "surat:frico": {
+  "checked": 1798473508,
+  "lat": null,
+  "v": 2
+ },
  "surat:ganesh-aloopuri": {
   "checked": 1798279273,
   "lat": null,
   "v": 2
  },
+ "surat:ganesh-omelette": {
+  "checked": 1798473508,
+  "lat": null,
+  "v": 2
+ },
+ "surat:geetha": {
+  "checked": 1798473508,
+  "lat": 21.1519309,
+  "lon": 72.7740064,
+  "osm_name": "Geetha Restaurant",
+  "osm_url": "https://www.openstreetmap.org/way/1552229634",
+  "v": 2
+ },
+ "surat:gokulam": {
+  "checked": 1798473508,
+  "lat": 21.1788591,
+  "lon": 72.8108678,
+  "osm_name": "Gokulam Dairy",
+  "osm_url": "https://www.openstreetmap.org/node/2805132405",
+  "v": 2
+ },
  "surat:goswami-panipuri": {
   "checked": 1798279273,
+  "lat": null,
+  "v": 2
+ },
+ "surat:greenes": {
+  "checked": 1798473508,
+  "lat": null,
+  "v": 2
+ },
+ "surat:gurung-momos": {
+  "checked": 1798473508,
   "lat": null,
   "v": 2
  },
@@ -14713,6 +14867,11 @@
   "lat": null,
   "v": 2
  },
+ "surat:jai-bhole": {
+  "checked": 1798473508,
+  "lat": null,
+  "v": 2
+ },
  "surat:jalaram-locho": {
   "checked": 1798279273,
   "lat": null,
@@ -14723,8 +14882,18 @@
   "lat": null,
   "v": 2
  },
+ "surat:jesus-bobby": {
+  "checked": 1798473508,
+  "lat": null,
+  "v": 2
+ },
  "surat:kailash-parbat": {
   "checked": 1798279273,
+  "lat": null,
+  "v": 2
+ },
+ "surat:kalras-kitchen": {
+  "checked": 1798473508,
   "lat": null,
   "v": 2
  },
@@ -14743,6 +14912,11 @@
   "lat": null,
   "v": 2
  },
+ "surat:krishna-prasad": {
+  "checked": 1798473508,
+  "lat": null,
+  "v": 2
+ },
  "surat:ks-charcoal": {
   "checked": 1798279273,
   "lat": null,
@@ -14753,9 +14927,22 @@
   "lat": null,
   "v": 2
  },
+ "surat:lijjat": {
+  "checked": 1798473508,
+  "lat": null,
+  "v": 2
+ },
  "surat:litmus-brasserie": {
   "checked": 1798279273,
   "lat": null,
+  "v": 2
+ },
+ "surat:mahalaxmi": {
+  "checked": 1798473508,
+  "lat": 21.2240848,
+  "lon": 72.8067742,
+  "osm_name": "Mahalaxmi Juice And Fast Food Corner",
+  "osm_url": "https://www.openstreetmap.org/node/14227032488",
   "v": 2
  },
  "surat:meraki": {
@@ -14765,6 +14952,11 @@
  },
  "surat:mirch-masala": {
   "checked": 1798279273,
+  "lat": null,
+  "v": 2
+ },
+ "surat:paatil": {
+  "checked": 1798473508,
   "lat": null,
   "v": 2
  },
@@ -14783,6 +14975,31 @@
   "lat": null,
   "v": 2
  },
+ "surat:podi-cafe": {
+  "checked": 1798473508,
+  "lat": null,
+  "v": 2
+ },
+ "surat:ps-delicacies": {
+  "checked": 1798473508,
+  "lat": null,
+  "v": 2
+ },
+ "surat:raja": {
+  "checked": 1798473508,
+  "lat": null,
+  "v": 2
+ },
+ "surat:raja-dairy": {
+  "checked": 1798473508,
+  "lat": null,
+  "v": 2
+ },
+ "surat:sai": {
+  "checked": 1798473508,
+  "lat": null,
+  "v": 2
+ },
  "surat:sainath-dosa": {
   "checked": 1798279273,
   "lat": null,
@@ -14798,13 +15015,68 @@
   "lat": null,
   "v": 2
  },
+ "surat:shawarma-delight": {
+  "checked": 1798473508,
+  "lat": null,
+  "v": 2
+ },
+ "surat:shree-laksshmi-restaurant": {
+  "checked": 1798473508,
+  "lat": null,
+  "v": 2
+ },
+ "surat:shree-sainath-snacks": {
+  "checked": 1798473508,
+  "lat": null,
+  "v": 2
+ },
+ "surat:shreeji-locho": {
+  "checked": 1798473508,
+  "lat": null,
+  "v": 2
+ },
  "surat:si-nonnas": {
   "checked": 1798279273,
   "lat": null,
   "v": 2
  },
+ "surat:simply-madras": {
+  "checked": 1798473508,
+  "lat": null,
+  "v": 2
+ },
+ "surat:spice-petals": {
+  "checked": 1798473508,
+  "lat": null,
+  "v": 2
+ },
+ "surat:stories-of-south": {
+  "checked": 1798473508,
+  "lat": null,
+  "v": 2
+ },
+ "surat:syndicate-samosa": {
+  "checked": 1798473508,
+  "lat": null,
+  "v": 2
+ },
+ "surat:tea-post": {
+  "checked": 1798473508,
+  "lat": null,
+  "v": 2
+ },
  "surat:thalaiva": {
   "checked": 1798279273,
+  "lat": null,
+  "v": 2
+ },
+ "surat:the-dough-pizzeria": {
+  "checked": 1798473508,
+  "lat": null,
+  "v": 2
+ },
+ "surat:the-jineshwaram-cafe": {
+  "checked": 1798473508,
   "lat": null,
   "v": 2
  },
