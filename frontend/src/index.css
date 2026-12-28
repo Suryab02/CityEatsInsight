@@ -26,6 +26,7 @@ body {
   color: var(--ink);
   font-family: var(--sans);
   line-height: 1.5;
+  overflow-x: clip; /* safety net: nothing may widen the page on phones */
 }
 /* paper grain, ~2% */
 body::before {
@@ -48,6 +49,8 @@ a { color: inherit; }
   font-family: var(--serif); font-weight: 600; letter-spacing: -0.02em; line-height: 0.98;
   font-size: clamp(40px, 8vw, 104px); margin: 0;
 }
+/* long names (Thiruvananthapuram) shrink with the screen so they never run off a phone */
+.display-long { font-size: clamp(26px, 8vw, 104px); overflow-wrap: break-word; }
 .display em { font-style: italic; font-weight: 400; color: var(--terracotta); }
 
 .card {
@@ -61,8 +64,10 @@ a { color: inherit; }
   border: 1px solid var(--oat); background: transparent; color: var(--ink); padding: 6px 14px;
   transition: background 300ms var(--ease), color 300ms var(--ease), border-color 300ms var(--ease);
 }
-.chip { white-space: nowrap; flex: none; }
-.chip-row { min-width: 0; } /* inside a grid it would otherwise stretch to the full width of its chips */
+.chip { white-space: nowrap; flex: none; position: relative; }
+/* position: relative keeps absolutely placed children (screen-reader labels) inside the scrolling row;
+   without it they stretch the page and phones zoom the whole site out */
+.chip-row { min-width: 0; position: relative; } /* inside a grid it would otherwise stretch to the full width of its chips */
 /* phones: filters sit on one line that scrolls sideways instead of filling the screen */
 @media (max-width: 767px) {
   .chip-row { overflow-x: auto; scrollbar-width: none; margin-left: -20px; margin-right: -20px; padding: 2px 20px;

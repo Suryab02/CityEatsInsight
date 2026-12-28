@@ -27,7 +27,7 @@ export default function CityLayout() {
   return (
     <main>
       <section className="pt-2 pb-6 md:pt-12 md:pb-10">
-        <h1 className="display">{data.name}</h1>
+        <h1 className={`display ${data.name.length > 12 ? "display-long" : ""}`}>{data.name}</h1>
         <p className="mt-3 md:mt-6 mb-0 max-w-2xl md:text-lg">
           What <span className="num">{formatCount(data.stats.people)}</span> people in {subs} recommend, from{" "}
           <span className="num">{formatCount(data.stats.threads)}</span> threads and{" "}
