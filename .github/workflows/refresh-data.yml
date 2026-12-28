@@ -64,18 +64,27 @@ jobs:
           git config user.email "41898+github-actions[bot]@users.noreply.github.com"
           list="$CITIES"
           if [ -z "$list" ]; then
-            # daily: refresh every built city, and build at most NEW_PER_RUN new ones (first),
-            # so new cities never use up the free AI quota the refreshes need
-            list=$(python -c "from pathlib import Path; from pipeline.cities import CITIES
-          built = [c for c in CITIES if Path(f'frontend/public/data/{c}.json').exists()]
-          new = [c for c in CITIES if c not in built][:$NEW_PER_RUN]
+            # daily: at most NEW_PER_RUN new cities, then the built ones, least recently updated
+            # first. The free AI quota covers about 10 cities a day, so the run stops when it is
+            # used up and the cities it did not reach go first tomorrow.
+            list=$(python -c "import json; from pathlib import Path; from pipeline.cities import CITIES
+          f = lambda c: Path(f'frontend/public/data/{c}.json')
+          built = sorted((c for c in CITIES if f(c).exists()), key=lambda c: json.loads(f(c).read_text()).get('generated_at', 0))
+          new = [c for c in CITIES if not f(c).exists()][:$NEW_PER_RUN]
           print(' '.join(new + built))")
           fi
-          failed=""
+          failed=""; done_n=0; left=""
           for city in $list; do
+            if [ -n "$quota" ]; then left="$left $city"; continue; fi
             echo "::group::$city"
             # a cap per city, so one stuck city cannot use up the whole run
-            timeout --kill-after=1m 45m python -u -m pipeline.run $MODE "$city" || failed="$failed $city"
+            if timeout --kill-after=1m 45m python -u -m pipeline.run $MODE "$city" 2>&1 | tee /tmp/city.log; [ "${PIPESTATUS[0]}" = 0 ]; then
+              done_n=$((done_n + 1))
+            elif grep -q "429 RESOURCE_EXHAUSTED" /tmp/city.log; then
+              quota=1; left="$left $city"  # the free daily AI quota is used up: not this city's fault
+            else
+              failed="$failed $city"
+            fi
             git add data frontend/public/data
             if ! git diff --cached --quiet; then
               git commit -q -m "Refresh $city rankings"
@@ -83,6 +92,9 @@ jobs:
             fi
             echo "::endgroup::"
           done
+          if [ -n "$quota" ]; then
+            echo "::notice title=Free AI quota used up::Updated $done_n cities. Waiting for the next run:$left"
+          fi
           if [ -n "$failed" ]; then echo "::error title=Cities failed::$failed"; exit 1; fi
 
       - if: always()
