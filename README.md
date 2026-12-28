@@ -33,7 +33,7 @@ Reddit ─► collect (new threads/comments only) ─► extract (AI) ─► dat
 
 **Site** (`frontend/`): React + Vite + Tailwind. It has top places with search, category and price filters, rankings by dish, and a map. Visitors never trigger Reddit or AI calls.
 
-A daily GitHub Action (`.github/workflows/refresh-data.yml`, 14:47 IST, just after the free Gemini quota resets) updates every city and commits `data/` and the site files. If a city fails, it keeps its previous files.
+A daily GitHub Action (`.github/workflows/refresh-data.yml`, 14:47 IST, just after the free Gemini quota resets) updates the cities updated longest ago first, until the free quota (about 10 cities a day) is used up, so each city is refreshed every few days, and commits `data/` and the site files. If a city fails, it keeps its previous files.
 
 ## Run it
 
