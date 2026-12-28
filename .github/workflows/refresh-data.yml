@@ -2,7 +2,9 @@ name: Refresh city rankings
 
 on:
   schedule:
-    - cron: "37 21 * * *" # daily, 03:07 IST
+    # daily at 14:47 IST, after Gemini's free quota resets (midnight Pacific = 13:30 IST),
+    # so the refresh always starts with the whole day's allowance
+    - cron: "17 9 * * *"
   workflow_dispatch:
     inputs:
       cities:

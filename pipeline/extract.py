@@ -168,9 +168,11 @@ CACHE_ROOT = Path(__file__).resolve().parent / ".cache"
 
 # ---- spending limit ------------------------------------------------------------
 # With billing on, AI_BUDGET_INR caps what one workflow run may spend. Every reply's real
-# token counts are priced (on the high side) and added to a file shared by the run's
+# token counts are priced and added to a file shared by the run's
 # per-city processes; once the total reaches the limit, no further request is sent.
-USD_PER_M_TOKENS = {"lite": (0.30, 2.50), "other": (1.00, 8.00)}  # (input, output), deliberately high
+# (input, output) USD per million tokens: Google's listed flash-lite price, and a high guess for
+# other models; the rupee rate is rounded up, so the estimate errs slightly high
+USD_PER_M_TOKENS = {"lite": (0.30, 2.50), "other": (1.00, 8.00)}
 INR_PER_USD = 95  # rounded up
 
 
