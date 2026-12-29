@@ -21,7 +21,7 @@ import time
 from collections import Counter, defaultdict
 from urllib.parse import quote_plus
 
-from .text import fold, is_packaged_brand, tidy_name
+from .text import fold, is_not_an_eatery, tidy_name
 
 HALF_LIFE_DAYS = 365
 TRENDING_DAYS = 30
@@ -188,7 +188,7 @@ def resolve(mentions: list[dict], names: dict, dish_map: dict) -> dict[str, list
     grouped = defaultdict(list)
     for m in mentions:
         a = names["raw"].get(fold(m["place"]))
-        if not a or not a.get("place") or is_packaged_brand(names["places"].get(a["place"], {}).get("name", "")):
+        if not a or not a.get("place") or is_not_an_eatery(names["places"].get(a["place"], {}).get("name", "")):
             continue
         families = sorted({dish_map.get(fold(d), fold(d)) for d in m["dishes"]} - {""})
         grouped[a["place"]].append({**m, "branch": a.get("branch", ""), "dish_families": families})

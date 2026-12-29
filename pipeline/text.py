@@ -40,6 +40,17 @@ def is_packaged_brand(name: str) -> bool:
     return f in PACKAGED_BRANDS
 
 
+# Venues people meet at, not places that serve the food: "Lulu Mall", "PVR", "Inox Cinemas".
+CINEMA_CHAINS = {"pvr", "inox", "cinepolis", "carnival", "pvr inox"}
+VENUE_TAILS = (" mall", " cinema", " cinemas", " multiplex")
+
+
+def is_not_an_eatery(name: str) -> bool:
+    """Packaged brands and malls or cinemas, which people name but which aren't restaurants."""
+    f = fold(name)
+    return is_packaged_brand(name) or f in CINEMA_CHAINS or f.endswith(VENUE_TAILS)
+
+
 def fold(text: str) -> str:
     """Lowercase, strip accents and punctuation, collapse spaces: 'Café Niloufer!' -> 'cafe niloufer'."""
     text = unicodedata.normalize("NFKD", text)

@@ -14,7 +14,7 @@ import time
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
-from .text import NOT_PLACES, appears_in, fold, is_packaged_brand, is_verbatim, sentence_with
+from .text import NOT_PLACES, appears_in, fold, is_not_an_eatery, is_verbatim, sentence_with
 
 PROMPT_VERSION = "v2"
 CHUNK_CHARS = 36_000   # comments per AI request; bigger = fewer requests, which keeps us inside the free daily limit
@@ -341,7 +341,7 @@ def _clean(raw: dict, thread: dict, chunk: list[dict]) -> list[dict]:
     for m in raw.get("mentions", []) or []:
         c = by_id.get(str(m.get("comment_id", "")).strip("[] "))
         place = " ".join(str(m.get("place", "")).split())
-        if not c or not (2 <= len(place) <= 60) or (fold(place) in NOT_PLACES or is_packaged_brand(place)):
+        if not c or not (2 <= len(place) <= 60) or (fold(place) in NOT_PLACES or is_not_an_eatery(place)):
             continue
         if not appears_in(place, c["body"]):
             continue  # the comment never names it: don't trust it
