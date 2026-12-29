@@ -1061,6 +1061,9 @@
  "area:chandigarh:sector 9 chandigarh": {
   "lat": null
  },
+ "area:chennai:adyar": {
+  "lat": null
+ },
  "area:chennai:alwarpet": {
   "lat": 13.0338602,
   "lon": 80.2545491
@@ -1090,6 +1093,13 @@
  "area:chennai:egmore": {
   "lat": 13.0728321,
   "lon": 80.2576906
+ },
+ "area:chennai:guindy": {
+  "lat": 13.0087095,
+  "lon": 80.2203646
+ },
+ "area:chennai:itc": {
+  "lat": null
  },
  "area:chennai:karapakkam": {
   "lat": 12.9177529,
@@ -5638,6 +5648,11 @@
   "osm_name": "Adyar Ananda Bhavan",
   "osm_url": "https://www.openstreetmap.org/way/188162844"
  },
+ "chennai:aeseo": {
+  "checked": 1798569513,
+  "lat": null,
+  "v": 2
+ },
  "chennai:akbar": {
   "approx": "Periamet",
   "checked": 1798204963,
@@ -5683,6 +5698,11 @@
   "osm_url": "https://www.openstreetmap.org/node/10933382920",
   "v": 2
  },
+ "chennai:avartana": {
+  "checked": 1798569513,
+  "lat": null,
+  "v": 2
+ },
  "chennai:babal-da-punjabi-dabha": {
   "checked": 1798422677,
   "lat": null,
@@ -5711,6 +5731,11 @@
   "checked": 1798204963,
   "lat": 13.0338602,
   "lon": 80.2545491,
+  "v": 2
+ },
+ "chennai:beyond-loaf": {
+  "checked": 1798569513,
+  "lat": null,
   "v": 2
  },
  "chennai:bhai-kadai": {
@@ -5822,6 +5847,11 @@
   "lat": null,
   "v": 2
  },
+ "chennai:fishermans-cove": {
+  "checked": 1798569513,
+  "lat": null,
+  "v": 2
+ },
  "chennai:flower-drum": {
   "approx": "Egmore",
   "checked": 1798204963,
@@ -5835,6 +5865,14 @@
   "lon": 80.2582073,
   "osm_name": "food nirvana",
   "osm_url": "https://www.openstreetmap.org/node/4832843522",
+  "v": 2
+ },
+ "chennai:gangotree": {
+  "checked": 1798569513,
+  "lat": 13.0471789,
+  "lon": 80.2546452,
+  "osm_name": "Gangotree",
+  "osm_url": "https://www.openstreetmap.org/node/1990726883",
   "v": 2
  },
  "chennai:geetham": {
@@ -5866,6 +5904,11 @@
   "checked": 1798204963,
   "lat": 12.9654669,
   "lon": 80.1451178,
+  "v": 2
+ },
+ "chennai:hamsa": {
+  "checked": 1798569513,
+  "lat": null,
   "v": 2
  },
  "chennai:hilton": {
@@ -5939,9 +5982,29 @@
   "lon": 80.2783092,
   "v": 2
  },
+ "chennai:kathipara-urban-square": {
+  "checked": 1798569513,
+  "lat": 13.0069496,
+  "lon": 80.2032791,
+  "osm_name": "iD Urban Square",
+  "osm_url": "https://www.openstreetmap.org/node/14197039887",
+  "v": 2
+ },
+ "chennai:kepa-chekka-khandari": {
+  "checked": 1798569513,
+  "lat": null,
+  "v": 2
+ },
  "chennai:kup": {
   "checked": 1798204963,
   "lat": null,
+  "v": 2
+ },
+ "chennai:le-meridien": {
+  "approx": "Guindy",
+  "checked": 1798569513,
+  "lat": 13.0087095,
+  "lon": 80.2203646,
   "v": 2
  },
  "chennai:legend-saravana": {
@@ -5957,6 +6020,11 @@
   "lon": 80.2684474,
   "osm_name": "Little Italy",
   "osm_url": "https://www.openstreetmap.org/node/9488493356",
+  "v": 2
+ },
+ "chennai:macaw": {
+  "checked": 1798569513,
+  "lat": null,
   "v": 2
  },
  "chennai:madras-machans": {
@@ -6162,9 +6230,25 @@
   "osm_name": "Sangeetha Veg Restaurant - Aminjikkarai",
   "osm_url": "https://www.openstreetmap.org/node/4270297092"
  },
+ "chennai:saravana-bhavan": {
+  "checked": 1798569513,
+  "lat": 13.0512441,
+  "lon": 80.2138041,
+  "osm_name": "Saravana Bhavan",
+  "osm_url": "https://www.openstreetmap.org/way/217753805",
+  "v": 2
+ },
  "chennai:savya-rasa": {
   "checked": 1798422677,
   "lat": null,
+  "v": 2
+ },
+ "chennai:sea-shell": {
+  "checked": 1798569513,
+  "lat": 13.0574642,
+  "lon": 80.2551093,
+  "osm_name": "Sea Shell",
+  "osm_url": "https://www.openstreetmap.org/node/471989141",
   "v": 2
  },
  "chennai:shareif-bhai": {
@@ -6219,6 +6303,11 @@
   "lat": null,
   "v": 2
  },
+ "chennai:surf-turf": {
+  "checked": 1798569513,
+  "lat": null,
+  "v": 2
+ },
  "chennai:the-high-joint": {
   "checked": 1798194687,
   "lat": 13.0256804,
@@ -6250,6 +6339,11 @@
   "lat": null,
   "v": 2
  },
+ "chennai:woodlands": {
+  "checked": 1798569513,
+  "lat": null,
+  "v": 2
+ },
  "chennai:writers-cafe": {
   "checked": 1798194580,
   "lat": 13.0542899,
@@ -6276,6 +6370,11 @@
   "checked": 1798422677,
   "lat": 13.0620626,
   "lon": 80.240487,
+  "v": 2
+ },
+ "chennai:zhouyu": {
+  "checked": 1798569513,
+  "lat": null,
   "v": 2
  },
  "city:ahmedabad": {
