@@ -37,7 +37,7 @@ export default function PlaceCard({ place, open, onToggle, delay = 0, distance }
   const meta = [away, place.category !== "Other" && place.category, place.area && titleCase(place.area), place.price].filter(Boolean);
 
   return (
-    <li id={place.id} className="card rise" style={{ animationDelay: `${delay}ms`, scrollMarginTop: 24 }}>
+    <li id={place.id} className="card rise" style={{ animationDelay: `${delay}ms`, scrollMarginTop: 76 }}>
       <button className="row-btn" aria-expanded={open} aria-controls={panelId} onClick={onToggle}>
         <Plate rank={place.rank} positive={place.positive} mixed={place.mixed} negative={place.negative} breathe={place.rank === 1} />
         <span className="min-w-0 block">

@@ -20,7 +20,7 @@ function NotFound() {
 export default function App() {
   return (
     <div className="wrap">
-      <header className="flex items-center justify-between py-6">
+      <header className="flex items-center justify-between py-4 md:py-6">
         <Link to="/" className="serif text-2xl font-semibold" style={{ textDecoration: "none" }}>
           CityEatsInsight
         </Link>

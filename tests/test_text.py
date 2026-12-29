@@ -11,3 +11,9 @@ def test_tidy_name_fixes_casing_and_drops_the_city():
     assert tidy_name("HotBox") == "HotBox"
     assert tidy_name("Hotel Kochi", [], city) == "Hotel Kochi"  # nothing left to name it
     assert tidy_name("saravana bhavan", ["Saravana Bhavan", "saravana bhavan"]) == "Saravana Bhavan"
+
+
+def test_packaged_brands_are_not_places():
+    from pipeline.text import is_packaged_brand
+    assert is_packaged_brand("Amul") and is_packaged_brand("Arun Ice Creams") and is_packaged_brand("Kwality Walls")
+    assert not is_packaged_brand("Paradise") and not is_packaged_brand("Amul Dosa Corner")

@@ -106,7 +106,7 @@ export default function TopPlaces() {
   return (
     <div className="grid gap-10 lg:grid-cols-12">
       <section className="lg:col-span-8 min-w-0">
-        <div className="grid gap-4 mb-6">
+        <div className="grid gap-3 sm:gap-4 mb-5 sm:mb-6">
           {data.periods && (
             <div className="grid gap-2">
               <div className="seg" role="group" aria-label="Time period">
@@ -116,7 +116,7 @@ export default function TopPlaces() {
                   </button>
                 ))}
               </div>
-              <p className="text-sm muted m-0">
+              <p className="text-xs sm:text-sm muted m-0">
                 {period ? (
                   <>
                     Top {plural(period.places.length, "place")} from what{" "}
@@ -176,7 +176,7 @@ export default function TopPlaces() {
               </button>
             ))}
           </div>
-          <p className="text-xs muted flex flex-wrap items-center gap-x-4 gap-y-1">
+          <p className="text-xs muted hidden sm:flex flex-wrap items-center gap-x-4 gap-y-1">
             <span>Plate rim shows how people felt:</span>
             <span className="inline-flex items-center gap-1.5"><i className="inline-block w-2.5 h-2.5 rounded-full" style={{ background: "var(--moss)" }} /> recommend</span>
             <span className="inline-flex items-center gap-1.5"><i className="inline-block w-2.5 h-2.5 rounded-full" style={{ background: "var(--ochre)" }} /> mixed</span>
