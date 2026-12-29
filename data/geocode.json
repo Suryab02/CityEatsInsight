@@ -15375,6 +15375,11 @@
   "lat": null,
   "v": 3
  },
+ "mangalore:palki": {
+  "checked": 1798577648,
+  "lat": null,
+  "v": 3
+ },
  "mangalore:palmgrove": {
   "checked": 1798574600,
   "lat": null,
@@ -15395,10 +15400,10 @@
  },
  "mangalore:rajkamal-kankanady-veg-restaurant": {
   "approx": "Kankanady",
-  "checked": 1798288887,
+  "checked": 1798577648,
   "lat": 12.8646481,
   "lon": 74.8600033,
-  "v": 2
+  "v": 3
  },
  "mangalore:royal-darbar": {
   "checked": 1798574600,
