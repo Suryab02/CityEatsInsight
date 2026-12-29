@@ -1,9 +1,9 @@
 import { useEffect, useMemo, useState } from "react";
 import { useOutletContext, useSearchParams } from "react-router-dom";
-import { Search } from "lucide-react";
+import { LocateFixed, Search } from "lucide-react";
 import PlaceCard from "../components/PlaceCard";
 import Quote from "../components/Quote";
-import { plural } from "../data";
+import { distanceKm, formatKm, plural, titleCase } from "../data";
 
 const PRICES = ["₹", "₹₹", "₹₹₹"];
 // "" is all time; the rest are rankings built only from comments in that window
@@ -52,10 +52,42 @@ export default function TopPlaces() {
     setParams(next, { replace: true });
   };
 
-  const places = useMemo(
-    () => pool.filter((p) => (!category || p.category === category) && (!price || p.price === price) && matches(p, q)),
-    [pool, category, price, q]
-  );
+  const area = params.get("area") || "";
+  const [here, setHere] = useState(null); // {lat, lon} once the person shares their location
+  const [locating, setLocating] = useState(""); // "", "asking" or an error message
+
+  const places = useMemo(() => {
+    const list = pool.filter(
+      (p) => (!category || p.category === category) && (!price || p.price === price) && (!area || titleCase(p.area || "") === area) && matches(p, q)
+    );
+    if (!here) return list;
+    const withKm = list.map((p) => ({ p, km: p.location ? distanceKm(here, p.location) : null }));
+    // nearest first; places without a map pin keep their rank order at the end
+    return withKm.sort((a, b) => (a.km ?? Infinity) - (b.km ?? Infinity)).map(({ p, km }) => ({ ...p, km }));
+  }, [pool, category, price, area, q, here]);
+
+  // neighbourhoods with at least two ranked places, most places first
+  const areas = useMemo(() => {
+    const count = {};
+    for (const p of data.places) if (p.area) count[titleCase(p.area)] = (count[titleCase(p.area)] || 0) + 1;
+    return Object.keys(count).filter((a) => count[a] > 1).sort((a, b) => count[b] - count[a] || a.localeCompare(b)).slice(0, 40);
+  }, [data]);
+
+  const nearMe = () => {
+    if (here) return setHere(null);
+    if (!navigator.geolocation) return setLocating("This browser can't share your location.");
+    setLocating("asking");
+    navigator.geolocation.getCurrentPosition(
+      (pos) => {
+        setHere({ lat: pos.coords.latitude, lon: pos.coords.longitude });
+        setLocating("");
+      },
+      (err) => setLocating(err.code === 1 ? "Location is blocked. Allow it for this site in your browser settings to sort by distance." : "Couldn't find your location. Try again."),
+      { enableHighAccuracy: false, timeout: 15000, maximumAge: 300000 }
+    );
+  };
+  const nearest = here ? places.find((p) => p.km != null) : null;
+  const unpinned = here ? places.filter((p) => p.km == null).length : 0;
   const byId = useMemo(() => Object.fromEntries(data.places.map((p) => [p.id, p])), [data]);
   const pricesPresent = PRICES.filter((p) => data.places.some((x) => x.price === p));
 
@@ -107,8 +139,30 @@ export default function TopPlaces() {
               onChange={(e) => setParam("q", e.target.value)}
             />
           </label>
+          <div className="flex flex-wrap gap-2.5 items-center">
+            <button className="out-btn" aria-pressed={!!here} onClick={nearMe} disabled={locating === "asking"}>
+              <LocateFixed size={16} aria-hidden /> {locating === "asking" ? "Finding you…" : here ? "Nearest first" : "Near me"}
+            </button>
+            {areas.length > 0 && (
+              <select className="out-btn select" aria-label="Area" value={area} onChange={(e) => setParam("area", e.target.value)}>
+                <option value="">All areas</option>
+                {areas.map((a) => (
+                  <option key={a} value={a}>{a}</option>
+                ))}
+              </select>
+            )}
+          </div>
+          {locating && locating !== "asking" && <p className="text-sm m-0" role="status">{locating}</p>}
+          {nearest && (
+            <p className="text-sm muted m-0" role="status">
+              {nearest.km > 40
+                ? `You're about ${formatKm(nearest.km)} from the closest place here, so this is just the nearest first.`
+                : "Sorted by distance from you, as the crow flies."}
+              {unpinned > 0 && ` ${plural(unpinned, "place")} without a map pin ${unpinned === 1 ? "is" : "are"} listed after.`}
+            </p>
+          )}
           <div className="chip-row flex gap-2 md:flex-wrap" role="group" aria-label="Filters">
-            <button className="chip" aria-pressed={!category && !price} onClick={clearFilters}>
+            <button className="chip" aria-pressed={!category && !price && !area} onClick={clearFilters}>
               All
             </button>
             {data.categories.map((c) => (
@@ -144,7 +198,7 @@ export default function TopPlaces() {
         ) : (
           <ol className="grid gap-3 sm:gap-4 p-0 m-0 list-none">
             {places.map((p, i) => (
-              <PlaceCard key={p.id} place={p} delay={Math.min(i, 8) * 40} open={openId === p.id} onToggle={() => setOpenId(openId === p.id ? null : p.id)} />
+              <PlaceCard key={p.id} place={p} distance={p.km} delay={Math.min(i, 8) * 40} open={openId === p.id} onToggle={() => setOpenId(openId === p.id ? null : p.id)} />
             ))}
           </ol>
         )}

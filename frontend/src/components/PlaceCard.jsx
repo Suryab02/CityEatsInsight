@@ -1,7 +1,7 @@
 import { ChevronDown, MapPin, TrendingDown, TrendingUp, UtensilsCrossed } from "lucide-react";
 import Plate from "./Plate";
 import Quote from "./Quote";
-import { plural, safeUrl, titleCase } from "../data";
+import { formatKm, plural, safeUrl, titleCase } from "../data";
 
 export function Trend({ trend }) {
   if (trend === "worse")
@@ -31,9 +31,10 @@ function zomatoUrl(place) {
   return `https://www.google.com/search?q=${encodeURIComponent(`zomato ${words}`)}`;
 }
 
-export default function PlaceCard({ place, open, onToggle, delay = 0 }) {
+export default function PlaceCard({ place, open, onToggle, delay = 0, distance }) {
   const panelId = `panel-${place.id}`;
-  const meta = [place.category !== "Other" && place.category, place.area && titleCase(place.area), place.price].filter(Boolean);
+  const away = distance != null && `${place.location?.approx ? "About " : ""}${formatKm(distance)} away`;
+  const meta = [away, place.category !== "Other" && place.category, place.area && titleCase(place.area), place.price].filter(Boolean);
 
   return (
     <li id={place.id} className="card rise" style={{ animationDelay: `${delay}ms`, scrollMarginTop: 24 }}>
