@@ -1,6 +1,6 @@
 {
-  "name": "CityEatsInsight: where locals say to eat",
-  "short_name": "CityEats",
+  "name": "Upvoted Eats: where locals say to eat",
+  "short_name": "Upvoted Eats",
   "description": "Restaurants, messes and cafes in Indian cities, ranked by what people on Reddit recommend.",
   "start_url": "/",
   "scope": "/",

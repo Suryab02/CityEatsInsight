@@ -14,8 +14,7 @@ function cityPreviews() {
     name: "city-previews",
     apply: "build",
     closeBundle() {
-      const site = process.env.SITE_URL || (process.env.VERCEL_PROJECT_PRODUCTION_URL
-        ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}` : "https://city-eats-insight.vercel.app");
+      const site = process.env.SITE_URL || "https://upvoted-eats.vercel.app";
       const dist = "dist";
       const base = readFileSync(join(dist, "index.html"), "utf8").replaceAll("%SITE%", site);
       writeFileSync(join(dist, "index.html"), base);
@@ -36,7 +35,7 @@ function cityPreviews() {
         const views = { "": "Best food", dishes: "Best dishes", map: "Food map" };
         for (const [path, what] of Object.entries(views)) {
           const url = `${site}/city/${c.slug}${path ? `/${path}` : ""}`;
-          const title = `${what} in ${c.name}, as locals say | CityEatsInsight`;
+          const title = `${what} in ${c.name}, as locals say | Upvoted Eats`;
           const top = (c.top || []).slice(0, 3).join(", ");
           const desc = `${top ? `Top picks: ${top}. ` : ""}What ${c.people.toLocaleString("en-IN")} people on Reddit recommend in ${c.name}, with their comments to back it up.`;
           const html = base

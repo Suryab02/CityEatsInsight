@@ -39,7 +39,7 @@ AREA_TYPES = {"suburb", "neighbourhood", "quarter", "residential", "road", "squa
 def http_get(params: dict) -> list:
     url = ENDPOINT + "?" + urllib.parse.urlencode(params)
     req = urllib.request.Request(url, headers={
-        "User-Agent": os.getenv("NOMINATIM_USER_AGENT") or "CityEatsInsight/2.0",
+        "User-Agent": os.getenv("NOMINATIM_USER_AGENT") or "UpvotedEats/2.0",
         "Accept-Language": "en",
     })
     with urllib.request.urlopen(req, timeout=20) as r:
