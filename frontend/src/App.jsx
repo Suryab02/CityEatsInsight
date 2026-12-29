@@ -22,7 +22,7 @@ export default function App() {
     <div className="wrap">
       <header className="flex items-center justify-between py-4 md:py-6">
         <Link to="/" className="serif text-2xl font-semibold" style={{ textDecoration: "none" }}>
-          CityEatsInsight
+          Upvoted Eats
         </Link>
       </header>
       {/* reserve a screen of height so the footer doesn't jump when a page's data arrives */}

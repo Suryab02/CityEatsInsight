@@ -41,7 +41,7 @@ class PrawSource:
         self.reddit = praw.Reddit(
             client_id=os.environ["REDDIT_CLIENT_ID"],
             client_secret=os.environ["REDDIT_CLIENT_SECRET"],
-            user_agent=os.getenv("USER_AGENT") or "CityEatsInsight/2.0",
+            user_agent=os.getenv("USER_AGENT") or "UpvotedEats/2.0",
             check_for_async=False,
         )
 

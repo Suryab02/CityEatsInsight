@@ -1,4 +1,4 @@
-# CityEatsInsight
+# Upvoted Eats
 
 **Where locals say to eat.** Restaurants, messes, cafes and street stalls in Indian cities, ranked by what people in each city's subreddit actually recommend. Every opinion links back to its comment.
 

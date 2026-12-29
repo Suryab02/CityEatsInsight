@@ -13,9 +13,9 @@ export default function CityLayout() {
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
   useEffect(() => {
-    if (data) document.title = `Best food in ${data.name}, as locals say | CityEatsInsight`;
+    if (data) document.title = `Best food in ${data.name}, as locals say | Upvoted Eats`;
     return () => {
-      document.title = "CityEatsInsight: where locals say to eat";
+      document.title = "Upvoted Eats: where locals say to eat";
     };
   }, [data]);
 
