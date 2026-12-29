@@ -2962,7 +2962,13 @@
   "lat": 19.1309837,
   "lon": 72.8187345
  },
+ "area:mysore:agrahara": {
+  "lat": null
+ },
  "area:mysore:agrahara circle": {
+  "lat": null
+ },
+ "area:mysore:aishwarya petrol station junction": {
   "lat": null
  },
  "area:mysore:bannimantap": {
@@ -2974,7 +2980,16 @@
  "area:mysore:chamarajapura": {
   "lat": null
  },
+ "area:mysore:chamundi hills": {
+  "lat": null
+ },
+ "area:mysore:city center": {
+  "lat": null
+ },
  "area:mysore:devaraja market complex": {
+  "lat": null
+ },
+ "area:mysore:gandhi square": {
   "lat": null
  },
  "area:mysore:gokulam": {
@@ -2985,10 +3000,19 @@
   "lat": 12.3244138,
   "lon": 76.6246076
  },
+ "area:mysore:green hotel": {
+  "lat": null
+ },
+ "area:mysore:high tension double road": {
+  "lat": null
+ },
  "area:mysore:hunsur road": {
   "lat": null
  },
  "area:mysore:infosys hebbal industrial area": {
+  "lat": null
+ },
+ "area:mysore:jc college": {
   "lat": null
  },
  "area:mysore:kd road": {
@@ -3011,6 +3035,9 @@
  "area:mysore:maruthi temple": {
   "lat": null
  },
+ "area:mysore:mysore highway": {
+  "lat": null
+ },
  "area:mysore:near drm hospital": {
   "lat": null
  },
@@ -3031,6 +3058,9 @@
   "lat": null
  },
  "area:mysore:vijaynagar": {
+  "lat": null
+ },
+ "area:mysore:vontikoppal": {
   "lat": null
  },
  "area:mysore:vv mohalla": {
@@ -15502,46 +15532,46 @@
   "v": 2
  },
  "mysore:aaina": {
-  "checked": 1798288351,
+  "checked": 1798574402,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "mysore:aigiri": {
   "approx": "Saraswathipuram",
-  "checked": 1798288351,
+  "checked": 1798574402,
   "lat": 12.2984766,
   "lon": 76.6284048,
-  "v": 2
+  "v": 3
  },
  "mysore:amrutha-veg": {
-  "checked": 1798475234,
+  "checked": 1798574402,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "mysore:annavilasam": {
-  "checked": 1798288351,
+  "checked": 1798574402,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "mysore:apsara": {
   "approx": "Gokulam",
-  "checked": 1798288351,
+  "checked": 1798574402,
   "lat": 12.3260989,
   "lon": 76.628297,
-  "v": 2
+  "v": 3
  },
  "mysore:bopys": {
-  "checked": 1798288351,
+  "checked": 1798574402,
   "lat": 12.3242351,
   "lon": 76.610908,
   "osm_name": "Bopy's Restaurant Bar and Pub",
   "osm_url": "https://www.openstreetmap.org/node/12640794102",
-  "v": 2
+  "v": 3
  },
  "mysore:cafe-de-aroma": {
-  "checked": 1798288351,
+  "checked": 1798574402,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "mysore:casino-park": {
   "checked": 1798288351,
@@ -15549,19 +15579,19 @@
   "v": 2
  },
  "mysore:chamundeshwari": {
-  "checked": 1798475234,
+  "checked": 1798574402,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "mysore:chef-brothers": {
-  "checked": 1798288351,
+  "checked": 1798574402,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "mysore:chinese-corner": {
-  "checked": 1798288351,
+  "checked": 1798574402,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "mysore:chinese-wok": {
   "checked": 1798288351,
@@ -15574,46 +15604,46 @@
   "v": 2
  },
  "mysore:cucina-fresca": {
-  "checked": 1798288351,
+  "checked": 1798574402,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "mysore:dasaprakash": {
-  "checked": 1798288351,
+  "checked": 1798574402,
   "lat": 12.3266933,
   "lon": 76.6401915,
   "osm_name": "Hotel Dasaprakash Paradise",
   "osm_url": "https://www.openstreetmap.org/way/315927373",
-  "v": 2
+  "v": 3
  },
  "mysore:downtown": {
-  "checked": 1798288351,
+  "checked": 1798574402,
   "lat": 12.3237475,
   "lon": 76.625937,
   "osm_name": "The Downtown",
   "osm_url": "https://www.openstreetmap.org/node/1798113999",
-  "v": 2
+  "v": 3
  },
  "mysore:empire": {
-  "checked": 1798288351,
+  "checked": 1798574402,
   "lat": 12.3238854,
   "lon": 76.6277921,
   "osm_name": "Empire",
   "osm_url": "https://www.openstreetmap.org/node/1798369492",
-  "v": 2
+  "v": 3
  },
  "mysore:folki": {
-  "checked": 1798475234,
+  "checked": 1798574402,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "mysore:frosting": {
-  "checked": 1798288351,
+  "checked": 1798574402,
   "lat": 12.3226893,
   "lon": 76.6350406,
   "osm_name": "Frosting",
   "osm_url": "https://www.openstreetmap.org/node/5080844258",
-  "v": 2
+  "v": 3
  },
  "mysore:fryd": {
   "checked": 1798288351,
@@ -15621,17 +15651,17 @@
   "v": 2
  },
  "mysore:furangi-sutra": {
-  "checked": 1798475234,
+  "checked": 1798574402,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "mysore:glens": {
-  "checked": 1798475234,
+  "checked": 1798574402,
   "lat": 12.3317009,
   "lon": 76.6247118,
   "osm_name": "Glens Bakehouse",
   "osm_url": "https://www.openstreetmap.org/node/8714701635",
-  "v": 2
+  "v": 3
  },
  "mysore:golden-quill": {
   "checked": 1798288351,
@@ -15639,84 +15669,84 @@
   "v": 2
  },
  "mysore:golden-riveria": {
-  "checked": 1798475234,
+  "checked": 1798574402,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "mysore:good-flippin-burgers": {
-  "checked": 1798288351,
+  "checked": 1798574402,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "mysore:green-days": {
-  "checked": 1798288351,
+  "checked": 1798574402,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "mysore:grubs": {
-  "checked": 1798475234,
+  "checked": 1798574402,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "mysore:gtr": {
-  "checked": 1798475234,
+  "checked": 1798574402,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "mysore:gufha": {
-  "checked": 1798288351,
+  "checked": 1798574402,
   "lat": 12.3110043,
   "lon": 76.6594241,
   "osm_name": "Gufha",
   "osm_url": "https://www.openstreetmap.org/node/7174452685",
-  "v": 2
+  "v": 3
  },
  "mysore:guru-sweets": {
-  "checked": 1798288351,
+  "checked": 1798574402,
   "lat": 12.3098171,
   "lon": 76.6525944,
   "osm_name": "Guru Sweets",
   "osm_url": "https://www.openstreetmap.org/node/3390735337",
-  "v": 2
+  "v": 3
  },
  "mysore:halli-hatti": {
-  "checked": 1798288351,
+  "checked": 1798574402,
   "lat": 12.299034,
   "lon": 76.686205,
   "osm_name": "Halli Hatti",
   "osm_url": "https://www.openstreetmap.org/node/9572149517",
-  "v": 2
+  "v": 3
  },
  "mysore:hanumanthu": {
-  "checked": 1798475234,
-  "lat": 12.3180148,
-  "lon": 76.6525783,
-  "osm_name": "Hotel Hanumanthu Original 1930",
-  "osm_url": "https://www.openstreetmap.org/node/6117496107",
-  "v": 2
+  "checked": 1798574402,
+  "lat": 12.3180112,
+  "lon": 76.6525938,
+  "osm_name": "Hanumanthu Biryani Original 1930",
+  "osm_url": "https://www.openstreetmap.org/node/6117489129",
+  "v": 3
  },
  "mysore:hills-special-momos": {
-  "checked": 1798288351,
+  "checked": 1798574402,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "mysore:hithie": {
-  "checked": 1798288351,
+  "checked": 1798574402,
   "lat": 12.327802,
   "lon": 76.6123716,
   "osm_name": "Hithie - The Gourmet Dining",
   "osm_url": "https://www.openstreetmap.org/node/12625168257",
-  "v": 2
+  "v": 3
  },
  "mysore:hotel-vaibhav": {
-  "checked": 1798475234,
+  "checked": 1798574402,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "mysore:hyderabadi-biryani-house": {
-  "checked": 1798288351,
+  "checked": 1798574402,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "mysore:ideal": {
   "checked": 1798288351,
@@ -15724,14 +15754,14 @@
   "v": 2
  },
  "mysore:indian-curry-house": {
-  "checked": 1798288351,
+  "checked": 1798574402,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "mysore:jalpaan": {
-  "checked": 1798475234,
+  "checked": 1798574402,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "mysore:jewel-rock": {
   "checked": 1798288351,
@@ -15746,16 +15776,16 @@
   "v": 2
  },
  "mysore:juicy": {
-  "checked": 1798475234,
+  "checked": 1798574402,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "mysore:kafe-biryani-corner": {
   "approx": "Kuvempunagar",
-  "checked": 1798288351,
+  "checked": 1798574402,
   "lat": 12.2861426,
   "lon": 76.6256919,
-  "v": 2
+  "v": 3
  },
  "mysore:kailash-pav-bhaji": {
   "checked": 1798288351,
@@ -15764,67 +15794,67 @@
  },
  "mysore:khana-khazana": {
   "approx": "Kuvempunagar",
-  "checked": 1798288351,
+  "checked": 1798574402,
   "lat": 12.2861426,
   "lon": 76.6256919,
-  "v": 2
+  "v": 3
  },
  "mysore:kings-coffee-co": {
-  "checked": 1798475234,
+  "checked": 1798574402,
   "lat": 12.3320048,
   "lon": 76.6531389,
   "osm_name": "King's Coffee Co.",
   "osm_url": "https://www.openstreetmap.org/way/521447628",
-  "v": 2
+  "v": 3
  },
  "mysore:kudla-fish-land": {
-  "checked": 1798288351,
+  "checked": 1798574402,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "mysore:lakshman-mess": {
-  "checked": 1798288351,
+  "checked": 1798574402,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "mysore:leaven": {
-  "checked": 1798475234,
+  "checked": 1798574402,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "mysore:local-friendly-bakery": {
-  "checked": 1798288351,
+  "checked": 1798574402,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "mysore:mahesh-prasad": {
-  "checked": 1798288351,
+  "checked": 1798574402,
   "lat": 12.2955488,
   "lon": 76.6411661,
   "osm_name": "Hotel Mahesh Prasad",
   "osm_url": "https://www.openstreetmap.org/node/540928640",
-  "v": 2
+  "v": 3
  },
  "mysore:malgudi-cafe": {
-  "checked": 1798475234,
+  "checked": 1798574402,
   "lat": 12.3223098,
   "lon": 76.6174566,
   "osm_name": "The Malgudi Coffee Shop Mysore",
   "osm_url": "https://www.openstreetmap.org/node/14507440368",
-  "v": 2
+  "v": 3
  },
  "mysore:maratha-mess": {
-  "checked": 1798475234,
+  "checked": 1798574402,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "mysore:metropole": {
-  "checked": 1798288351,
+  "checked": 1798574402,
   "lat": 12.3114826,
   "lon": 76.6440802,
   "osm_name": "Metropole",
   "osm_url": "https://www.openstreetmap.org/node/540645461",
-  "v": 2
+  "v": 3
  },
  "mysore:mezzaluna": {
   "checked": 1798288351,
@@ -15840,9 +15870,9 @@
   "v": 2
  },
  "mysore:mughal-darbar": {
-  "checked": 1798288351,
+  "checked": 1798574402,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "mysore:mukund": {
   "checked": 1798288351,
@@ -15850,71 +15880,71 @@
   "v": 2
  },
  "mysore:myka-cafe": {
-  "checked": 1798475234,
+  "checked": 1798574402,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "mysore:mylari": {
-  "checked": 1798288351,
+  "checked": 1798574402,
   "lat": 12.3069782,
   "lon": 76.6090272,
   "osm_name": "Hotel Mylari (Bogadi) - Vegetarian Restaurant",
   "osm_url": "https://www.openstreetmap.org/node/8188056190",
-  "v": 2
+  "v": 3
  },
  "mysore:mysore-refreshment": {
-  "checked": 1798475234,
+  "checked": 1798574402,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "mysore:nalpak": {
-  "checked": 1798288351,
+  "checked": 1798574402,
   "lat": 12.2990973,
   "lon": 76.6263508,
   "osm_name": "Hotel Nalpak",
   "osm_url": "https://www.openstreetmap.org/node/3067770822",
-  "v": 2
+  "v": 3
  },
  "mysore:nandini": {
-  "checked": 1798288351,
+  "checked": 1798574402,
   "lat": 12.2759041,
   "lon": 76.6230853,
   "osm_name": "Nandini Milk Parlour",
   "osm_url": "https://www.openstreetmap.org/node/8991839291",
-  "v": 2
+  "v": 3
  },
  "mysore:neon-castle": {
-  "checked": 1798475234,
+  "checked": 1798574402,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "mysore:nestaa-cafe": {
-  "checked": 1798475234,
+  "checked": 1798574402,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "mysore:nilgiris": {
-  "checked": 1798288351,
+  "checked": 1798574402,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "mysore:oyster-bay": {
-  "checked": 1798475234,
+  "checked": 1798574402,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "mysore:pataka": {
-  "checked": 1798475234,
+  "checked": 1798574402,
   "lat": 12.3228282,
   "lon": 76.6346329,
   "osm_name": "Pataka",
   "osm_url": "https://www.openstreetmap.org/node/5080844260",
-  "v": 2
+  "v": 3
  },
  "mysore:pattabi-bakery": {
-  "checked": 1798475234,
+  "checked": 1798574402,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "mysore:pegs-n-kegs": {
   "checked": 1798288351,
@@ -15922,37 +15952,37 @@
   "v": 2
  },
  "mysore:pelican-pub": {
-  "checked": 1798288351,
+  "checked": 1798574402,
   "lat": 12.3178359,
   "lon": 76.6251578,
   "osm_name": "Pelican Pub",
   "osm_url": "https://www.openstreetmap.org/node/1645770927",
-  "v": 2
+  "v": 3
  },
  "mysore:phalamrutha": {
   "approx": "Lansdowne Building",
-  "checked": 1798288351,
+  "checked": 1798574402,
   "lat": 12.3074004,
   "lon": 76.6524239,
-  "v": 2
+  "v": 3
  },
  "mysore:planet-x": {
-  "checked": 1798288351,
+  "checked": 1798574402,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "mysore:polar-bear": {
-  "checked": 1798288351,
+  "checked": 1798574402,
   "lat": 12.3225134,
   "lon": 76.6225131,
   "osm_name": "Polar Bear ice cream",
   "osm_url": "https://www.openstreetmap.org/node/3519942770",
-  "v": 2
+  "v": 3
  },
  "mysore:poojari-fish-land": {
-  "checked": 1798475234,
+  "checked": 1798574402,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "mysore:prabhat-bakery": {
   "checked": 1798288351,
@@ -15960,9 +15990,9 @@
   "v": 2
  },
  "mysore:prasanna-soda-factory": {
-  "checked": 1798288351,
+  "checked": 1798574402,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "mysore:radisson-blu": {
   "checked": 1798288351,
@@ -15973,33 +16003,33 @@
   "v": 2
  },
  "mysore:ramya": {
-  "checked": 1798288351,
+  "checked": 1798574402,
   "lat": 12.2630462,
   "lon": 76.644197,
   "osm_name": "Ramya Vegetarian Hotel",
   "osm_url": "https://www.openstreetmap.org/node/8188057177",
-  "v": 2
+  "v": 3
  },
  "mysore:rasoi-magic": {
-  "checked": 1798288351,
+  "checked": 1798574402,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "mysore:roys": {
-  "checked": 1798475234,
+  "checked": 1798574402,
   "lat": 12.3295396,
   "lon": 76.6301706,
   "osm_name": "Roy's Cafe",
   "osm_url": "https://www.openstreetmap.org/node/12640790501",
-  "v": 2
+  "v": 3
  },
  "mysore:rrr": {
-  "checked": 1798288351,
-  "lat": 12.3110944,
-  "lon": 76.6550151,
-  "osm_name": "RRR Hotel",
-  "osm_url": "https://www.openstreetmap.org/node/1153301916",
-  "v": 2
+  "checked": 1798574402,
+  "lat": 12.3086026,
+  "lon": 76.6587377,
+  "osm_name": "Hotel RRR",
+  "osm_url": "https://www.openstreetmap.org/node/1065137570",
+  "v": 3
  },
  "mysore:saarangi": {
   "checked": 1798288351,
@@ -16007,22 +16037,22 @@
   "v": 2
  },
  "mysore:sahibs-pizza-kitchen": {
-  "checked": 1798475234,
+  "checked": 1798574402,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "mysore:sandhyas-house": {
-  "checked": 1798475234,
+  "checked": 1798574402,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "mysore:sapa": {
-  "checked": 1798288351,
+  "checked": 1798574402,
   "lat": 12.3281106,
   "lon": 76.6316238,
   "osm_name": "SAPA Bakery",
   "osm_url": "https://www.openstreetmap.org/node/12347844063",
-  "v": 2
+  "v": 3
  },
  "mysore:shanghai": {
   "checked": 1798288351,
@@ -16030,29 +16060,29 @@
   "v": 2
  },
  "mysore:shariff-bhays": {
-  "checked": 1798475234,
+  "checked": 1798574402,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "mysore:shreedevi": {
-  "checked": 1798475234,
+  "checked": 1798574402,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "mysore:supriya": {
-  "checked": 1798475234,
+  "checked": 1798574402,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "mysore:sutra-bistro": {
-  "checked": 1798475234,
+  "checked": 1798574402,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "mysore:tegu-mess": {
-  "checked": 1798288351,
+  "checked": 1798574402,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "mysore:the-bonsai-cafe": {
   "checked": 1798288351,
@@ -16061,31 +16091,31 @@
  },
  "mysore:the-noodle-theory": {
   "approx": "Gokulam Main Road",
-  "checked": 1798475234,
+  "checked": 1798574402,
   "lat": 12.3244138,
   "lon": 76.6246076,
-  "v": 2
+  "v": 3
  },
  "mysore:the-organic-cafe-&-bakehouse": {
-  "checked": 1798288351,
+  "checked": 1798574402,
   "lat": 12.332402,
   "lon": 76.6284805,
   "osm_name": "The Organic Café and Bakehouse",
   "osm_url": "https://www.openstreetmap.org/node/13375254944",
-  "v": 2
+  "v": 3
  },
  "mysore:third-wave": {
-  "checked": 1798475234,
+  "checked": 1798574402,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "mysore:tks-iyengar": {
-  "checked": 1798475234,
+  "checked": 1798574402,
   "lat": 12.3275323,
   "lon": 76.6320407,
   "osm_name": "TKS Iyengar's",
   "osm_url": "https://www.openstreetmap.org/node/12019223285",
-  "v": 2
+  "v": 3
  },
  "mysore:us-pizza": {
   "checked": 1798288351,
@@ -16093,12 +16123,12 @@
   "v": 2
  },
  "mysore:white-teak": {
-  "checked": 1798288351,
+  "checked": 1798574402,
   "lat": 12.3281604,
   "lon": 76.6284806,
   "osm_name": "White Teak Coffee Roasters",
   "osm_url": "https://www.openstreetmap.org/node/9847968117",
-  "v": 2
+  "v": 3
  },
  "nagpur:al-lazeez": {
   "checked": 1798278678,
