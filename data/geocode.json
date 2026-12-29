@@ -1390,6 +1390,9 @@
  "area:dehradun:vasant vihar": {
   "lat": null
  },
+ "area:delhi:atul groove lane janpath": {
+  "lat": null
+ },
  "area:delhi:chandni chownk": {
   "lat": null
  },
@@ -1400,10 +1403,26 @@
  "area:delhi:cp": {
   "lat": null
  },
+ "area:delhi:cp inner circle": {
+  "lat": null
+ },
  "area:delhi:cr park": {
   "lat": null
  },
+ "area:delhi:dilli haat ina": {
+  "lat": null
+ },
  "area:delhi:dwarka": {
+  "lat": null
+ },
+ "area:delhi:gk": {
+  "lat": null
+ },
+ "area:delhi:hauz khas": {
+  "lat": 28.5536023,
+  "lon": 77.1948144
+ },
+ "area:delhi:hudson lane": {
   "lat": null
  },
  "area:delhi:humayunpur": {
@@ -1413,12 +1432,33 @@
  "area:delhi:jama masjid": {
   "lat": null
  },
+ "area:delhi:jamia milia islamia": {
+  "lat": 28.5594429,
+  "lon": 77.2879235
+ },
+ "area:delhi:janpath": {
+  "lat": null
+ },
+ "area:delhi:kalkaji": {
+  "lat": null
+ },
+ "area:delhi:kamla nagar": {
+  "lat": 28.6814541,
+  "lon": 77.202928
+ },
  "area:delhi:karol bagh": {
+  "lat": null
+ },
+ "area:delhi:ke chole bhature": {
   "lat": null
  },
  "area:delhi:lajpat nagar": {
   "lat": 28.5660924,
   "lon": 77.2432851
+ },
+ "area:delhi:lajpat nagar 4": {
+  "lat": 28.5690711,
+  "lon": 77.2487337
  },
  "area:delhi:lodhi colony": {
   "lat": null
@@ -1426,21 +1466,50 @@
  "area:delhi:lodhi road": {
   "lat": null
  },
+ "area:delhi:lodi colony": {
+  "lat": null
+ },
  "area:delhi:majnu ka tila": {
   "lat": 28.6986766,
   "lon": 77.2260118
+ },
+ "area:delhi:malviya nagar": {
+  "lat": null
+ },
+ "area:delhi:mandi house": {
+  "lat": null
+ },
+ "area:delhi:meherauli": {
+  "lat": null
  },
  "area:delhi:moti bagh": {
   "lat": 28.5819215,
   "lon": 77.1727967
  },
+ "area:delhi:nsp": {
+  "lat": null
+ },
  "area:delhi:old delhi": {
   "lat": null
+ },
+ "area:delhi:paharganj": {
+  "lat": 28.6414989,
+  "lon": 77.2140607
  },
  "area:delhi:pandara road": {
   "lat": null
  },
+ "area:delhi:panscheel": {
+  "lat": null
+ },
  "area:delhi:priya market": {
+  "lat": null
+ },
+ "area:delhi:rajiv chowk": {
+  "lat": 28.6317695,
+  "lon": 77.2193804
+ },
+ "area:delhi:rajouri garden": {
   "lat": null
  },
  "area:delhi:rk puram": {
@@ -1453,15 +1522,24 @@
  "area:delhi:safdarjung enclave": {
   "lat": null
  },
+ "area:delhi:sarojini nagar": {
+  "lat": null
+ },
  "area:delhi:sector 14": {
   "lat": 28.7120488,
   "lon": 77.1328861
+ },
+ "area:delhi:select city walk": {
+  "lat": null
  },
  "area:delhi:shaheen bagh": {
   "lat": 28.5466419,
   "lon": 77.3008128
  },
  "area:delhi:the chanakya": {
+  "lat": null
+ },
+ "area:delhi:thyagraj marg area": {
   "lat": null
  },
  "area:delhi:tilak nagar": {
@@ -7507,115 +7585,124 @@
   "v": 2
  },
  "delhi:al-jawahar": {
-  "checked": 1798204341,
+  "checked": 1798570271,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "delhi:al-kauser": {
-  "checked": 1798204341,
+  "checked": 1798570271,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "delhi:amar-jyoti": {
-  "checked": 1798191674,
+  "checked": 1798570271,
   "lat": 28.5763005,
   "lon": 77.1966229,
   "osm_name": "Amar Jyoti Restaurant",
-  "osm_url": "https://www.openstreetmap.org/node/14321473359"
+  "osm_url": "https://www.openstreetmap.org/node/14321473359",
+  "v": 3
  },
  "delhi:amar-shonar-bangla": {
-  "checked": 1798204341,
+  "checked": 1798570271,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "delhi:anand-restaurant": {
-  "checked": 1798191577,
+  "checked": 1798570271,
   "lat": 28.7237666,
   "lon": 77.1275505,
   "osm_name": "Anand Sagar",
-  "osm_url": "https://www.openstreetmap.org/node/12754622530"
+  "osm_url": "https://www.openstreetmap.org/node/12754622530",
+  "v": 3
  },
  "delhi:andhra-bhavan-canteen": {
-  "checked": 1798191555,
+  "checked": 1798570271,
   "lat": 28.6169212,
   "lon": 77.225998,
   "osm_name": "Andhra Bhawan Canteen",
-  "osm_url": "https://www.openstreetmap.org/node/1966254717"
+  "osm_url": "https://www.openstreetmap.org/node/1966254717",
+  "v": 3
  },
  "delhi:arsalan": {
-  "checked": 1798191654,
+  "checked": 1798570271,
   "lat": 28.6475443,
   "lon": 77.1201646,
   "osm_name": "Arsalan Restaurant & Caterer",
-  "osm_url": "https://www.openstreetmap.org/node/12822647401"
+  "osm_url": "https://www.openstreetmap.org/node/12822647401",
+  "v": 3
  },
  "delhi:bakingo": {
-  "checked": 1798423227,
+  "checked": 1798570271,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "delhi:bercos": {
-  "checked": 1798191590,
-  "lat": 28.4807655,
-  "lon": 77.0804714,
-  "osm_name": "Bercos",
-  "osm_url": "https://www.openstreetmap.org/node/13890652491"
+  "approx": "Connaught Place",
+  "checked": 1798570271,
+  "lat": 28.6317695,
+  "lon": 77.2193804,
+  "v": 3
  },
  "delhi:bhansaghar": {
-  "checked": 1798191630,
+  "checked": 1798570271,
   "lat": 28.5613234,
   "lon": 77.192936,
   "osm_name": "Bhansaghar",
-  "osm_url": "https://www.openstreetmap.org/node/13815023326"
+  "osm_url": "https://www.openstreetmap.org/node/13815023326",
+  "v": 3
  },
  "delhi:bhappe-da-hotel": {
-  "checked": 1798204341,
+  "checked": 1798570271,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "delhi:big-yellow-door": {
-  "checked": 1798191695,
+  "checked": 1798570271,
   "lat": 28.5877769,
   "lon": 77.1673736,
   "osm_name": "Big Yellow Door",
-  "osm_url": "https://www.openstreetmap.org/node/6760297386"
+  "osm_url": "https://www.openstreetmap.org/node/6760297386",
+  "v": 3
  },
  "delhi:bikkgane-biryani": {
-  "checked": 1798191605,
-  "lat": 28.5701323,
-  "lon": 77.3242052,
+  "checked": 1798570271,
+  "lat": 28.6315312,
+  "lon": 77.2161571,
   "osm_name": "Bikkgane Biryani",
-  "osm_url": "https://www.openstreetmap.org/node/13028308334"
+  "osm_url": "https://www.openstreetmap.org/node/11449298392",
+  "v": 3
  },
  "delhi:bille-di-hatti": {
-  "checked": 1798423227,
+  "checked": 1798570271,
   "lat": 28.6814322,
   "lon": 77.201769,
   "osm_name": "Bille Di Hatti",
   "osm_url": "https://www.openstreetmap.org/node/13644931667",
-  "v": 2
+  "v": 3
  },
  "delhi:biryani-by-kilo": {
-  "checked": 1798423227,
+  "checked": 1798570271,
   "lat": 28.6444705,
   "lon": 77.1784617,
   "osm_name": "Biryani by Kilo",
   "osm_url": "https://www.openstreetmap.org/node/14397972399",
-  "v": 2
+  "v": 3
  },
  "delhi:burma-burma": {
-  "checked": 1798191691,
+  "checked": 1798570271,
   "lat": 28.528554,
   "lon": 77.2197605,
   "osm_name": "Burma Burma",
-  "osm_url": "https://www.openstreetmap.org/node/7114741289"
+  "osm_url": "https://www.openstreetmap.org/node/7114741289",
+  "v": 3
  },
  "delhi:cafe-amudham": {
-  "checked": 1798191599,
+  "checked": 1798570271,
   "lat": 28.5565777,
   "lon": 77.2061812,
   "osm_name": "Cafe Amudham",
-  "osm_url": "https://www.openstreetmap.org/node/13142521152"
+  "osm_url": "https://www.openstreetmap.org/node/13142521152",
+  "v": 3
  },
  "delhi:cafe-de-milano": {
   "checked": 1798204341,
@@ -7637,11 +7724,12 @@
   "osm_url": "https://www.openstreetmap.org/node/13930429515"
  },
  "delhi:carnatic-cafe": {
-  "checked": 1798191606,
-  "lat": 28.5840349,
-  "lon": 77.2267153,
+  "checked": 1798570271,
+  "lat": 28.5336703,
+  "lon": 77.2423029,
   "osm_name": "Carnatic Cafe",
-  "osm_url": "https://www.openstreetmap.org/node/10981742165"
+  "osm_url": "https://www.openstreetmap.org/node/7041570585",
+  "v": 3
  },
  "delhi:cecilias": {
   "checked": 1798191701,
@@ -7658,108 +7746,127 @@
   "v": 2
  },
  "delhi:chache-di-hatti": {
-  "checked": 1798423227,
+  "checked": 1798570271,
   "lat": 28.6823173,
   "lon": 77.2060242,
   "osm_name": "Chache di Hatti",
   "osm_url": "https://www.openstreetmap.org/node/5222984422",
-  "v": 2
+  "v": 3
  },
  "delhi:changezi-chicken": {
-  "checked": 1798204341,
+  "checked": 1798570271,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "delhi:cheesecake-and-co": {
-  "checked": 1798423227,
+  "checked": 1798570271,
   "lat": 28.5942937,
   "lon": 77.0474989,
   "osm_name": "Cheesecake and Co.",
   "osm_url": "https://www.openstreetmap.org/node/13227568055",
-  "v": 2
+  "v": 3
  },
  "delhi:chidambarams-new-seva-restaurant": {
-  "checked": 1798204341,
+  "checked": 1798570271,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "delhi:chillis": {
-  "checked": 1798204341,
+  "checked": 1798570271,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "delhi:creme-castle": {
-  "checked": 1798204341,
+  "checked": 1798570271,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "delhi:daryaganj": {
-  "checked": 1798191690,
+  "checked": 1798570271,
   "lat": 28.6301065,
   "lon": 77.2174139,
   "osm_name": "Daryaganj",
-  "osm_url": "https://www.openstreetmap.org/node/9212682337"
+  "osm_url": "https://www.openstreetmap.org/node/9212682337",
+  "v": 3
+ },
+ "delhi:dilli-haat": {
+  "checked": 1798570271,
+  "lat": null,
+  "v": 3
  },
  "delhi:dolma-aunty-momos": {
-  "checked": 1798191676,
+  "checked": 1798570271,
   "lat": 28.5692074,
   "lon": 77.2406106,
   "osm_name": "Dolma Aunty Momos",
-  "osm_url": "https://www.openstreetmap.org/node/6160193122"
+  "osm_url": "https://www.openstreetmap.org/node/6160193122",
+  "v": 3
  },
  "delhi:evoo": {
-  "checked": 1798191610,
+  "checked": 1798570271,
   "lat": 28.5333765,
   "lon": 77.206089,
   "osm_name": "EVOO Eatery & Pizzeria",
-  "osm_url": "https://www.openstreetmap.org/node/6269340657"
+  "osm_url": "https://www.openstreetmap.org/node/6269340657",
+  "v": 3
+ },
+ "delhi:galaxy-pizza": {
+  "checked": 1798570271,
+  "lat": 28.4251813,
+  "lon": 77.0683341,
+  "osm_name": "Galaxy Pizza",
+  "osm_url": "https://www.openstreetmap.org/node/13722799054",
+  "v": 3
  },
  "delhi:gokulam": {
-  "checked": 1798191631,
+  "checked": 1798570271,
   "lat": 28.6289157,
   "lon": 77.2197583,
   "osm_name": "Gokulam",
-  "osm_url": "https://www.openstreetmap.org/node/11795527561"
+  "osm_url": "https://www.openstreetmap.org/node/11795527561",
+  "v": 3
  },
  "delhi:gopal-ji": {
-  "checked": 1798423227,
+  "checked": 1798570271,
   "lat": 28.6326142,
   "lon": 77.2062373,
   "osm_name": "Gopal Ji Foods",
   "osm_url": "https://www.openstreetmap.org/node/12896531743",
-  "v": 2
+  "v": 3
  },
  "delhi:gulati": {
-  "checked": 1798191562,
+  "checked": 1798570271,
   "lat": 28.6078499,
   "lon": 77.2300673,
   "osm_name": "Gulati",
-  "osm_url": "https://www.openstreetmap.org/node/4628544689"
+  "osm_url": "https://www.openstreetmap.org/node/4628544689",
+  "v": 3
  },
  "delhi:haldirams": {
-  "checked": 1798191682,
-  "lat": 28.5763095,
-  "lon": 77.1950418,
+  "checked": 1798570271,
+  "lat": 28.5471599,
+  "lon": 77.2515239,
   "osm_name": "Haldiram's",
-  "osm_url": "https://www.openstreetmap.org/node/12026250905"
+  "osm_url": "https://www.openstreetmap.org/node/13808242851",
+  "v": 3
  },
  "delhi:havemore": {
-  "checked": 1798204341,
+  "checked": 1798570271,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "delhi:ikk-punjab": {
-  "checked": 1798204341,
+  "checked": 1798570271,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "delhi:indus-flavour": {
-  "checked": 1798423227,
+  "checked": 1798570271,
   "lat": 28.6353,
   "lon": 77.2207415,
   "osm_name": "Indus Flavour",
   "osm_url": "https://www.openstreetmap.org/node/13387065426",
-  "v": 2
+  "v": 3
  },
  "delhi:jain-chawal-wala": {
   "approx": "Connaught Place",
@@ -7776,44 +7883,48 @@
   "v": 2
  },
  "delhi:kake-da-hotel": {
-  "checked": 1798191569,
+  "checked": 1798570271,
   "lat": 28.5419842,
   "lon": 77.1555393,
   "osm_name": "Kake Da Hotel",
-  "osm_url": "https://www.openstreetmap.org/node/14046155143"
+  "osm_url": "https://www.openstreetmap.org/node/14046155143",
+  "v": 3
  },
  "delhi:kalsang": {
-  "checked": 1798191571,
+  "checked": 1798570271,
   "lat": 28.6335284,
   "lon": 77.222573,
   "osm_name": "Kalsang",
-  "osm_url": "https://www.openstreetmap.org/node/13462006001"
+  "osm_url": "https://www.openstreetmap.org/node/13462006001",
+  "v": 3
  },
  "delhi:kareems": {
-  "checked": 1798423227,
+  "checked": 1798570271,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "delhi:karims": {
-  "checked": 1798191561,
+  "checked": 1798570271,
   "lat": 28.6494286,
   "lon": 77.2337411,
   "osm_name": "Karim's",
-  "osm_url": "https://www.openstreetmap.org/node/2106101596"
+  "osm_url": "https://www.openstreetmap.org/node/2106101596",
+  "v": 3
  },
  "delhi:karnataka-food-centre": {
   "approx": "Moti Bagh",
-  "checked": 1798204341,
+  "checked": 1798570271,
   "lat": 28.5819215,
   "lon": 77.1727967,
-  "v": 2
+  "v": 3
  },
  "delhi:khidmat": {
-  "checked": 1798191621,
+  "checked": 1798570271,
   "lat": 28.5418736,
   "lon": 77.2546185,
   "osm_name": "Khidmat",
-  "osm_url": "https://www.openstreetmap.org/node/6459196255"
+  "osm_url": "https://www.openstreetmap.org/node/6459196255",
+  "v": 3
  },
  "delhi:kuttys": {
   "checked": 1798191693,
@@ -7823,26 +7934,27 @@
   "osm_url": "https://www.openstreetmap.org/node/12066219414"
  },
  "delhi:kwality": {
-  "checked": 1798191570,
+  "checked": 1798570271,
   "lat": 28.6299114,
   "lon": 77.2172701,
   "osm_name": "Kwality",
-  "osm_url": "https://www.openstreetmap.org/node/4783668221"
+  "osm_url": "https://www.openstreetmap.org/node/4783668221",
+  "v": 3
  },
  "delhi:leos-pizzeria": {
-  "checked": 1798204341,
+  "checked": 1798570271,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "delhi:lha-kitchen": {
-  "checked": 1798204341,
+  "checked": 1798570271,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "delhi:maa-taara": {
-  "checked": 1798204341,
+  "checked": 1798570271,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "delhi:mayfair": {
   "approx": "Sector 14",
@@ -7853,10 +7965,10 @@
  },
  "delhi:mazar": {
   "approx": "Lajpat Nagar",
-  "checked": 1798423227,
+  "checked": 1798570271,
   "lat": 28.5660924,
   "lon": 77.2432851,
-  "v": 2
+  "v": 3
  },
  "delhi:mila-mamas-kitchen": {
   "approx": "Humayunpur",
@@ -7866,11 +7978,12 @@
   "v": 2
  },
  "delhi:minar": {
-  "checked": 1798191626,
+  "checked": 1798570271,
   "lat": 28.6345679,
   "lon": 77.2219125,
   "osm_name": "Minar",
-  "osm_url": "https://www.openstreetmap.org/node/7044903485"
+  "osm_url": "https://www.openstreetmap.org/node/7044903485",
+  "v": 3
  },
  "delhi:mkt": {
   "checked": 1798204341,
@@ -7878,54 +7991,58 @@
   "v": 2
  },
  "delhi:moti-mahal": {
-  "checked": 1798423227,
+  "checked": 1798570271,
   "lat": 28.635255,
   "lon": 77.2208232,
   "osm_name": "Moti Mahal",
   "osm_url": "https://www.openstreetmap.org/node/13387065425",
-  "v": 2
+  "v": 3
  },
  "delhi:mysore-cafe": {
-  "checked": 1798191652,
+  "checked": 1798570271,
   "lat": 28.6082276,
   "lon": 77.2016137,
   "osm_name": "Mysore Cafe",
-  "osm_url": "https://www.openstreetmap.org/node/14061159602"
+  "osm_url": "https://www.openstreetmap.org/node/14061159602",
+  "v": 3
  },
  "delhi:nagaland-food-stall": {
-  "checked": 1798191689,
+  "checked": 1798570271,
   "lat": 28.5730494,
   "lon": 77.2064099,
   "osm_name": "Nagaland Food Stall",
-  "osm_url": "https://www.openstreetmap.org/node/13647468443"
+  "osm_url": "https://www.openstreetmap.org/node/13647468443",
+  "v": 3
  },
  "delhi:nagalands-kitchen": {
   "checked": 1798191551,
   "lat": null
  },
  "delhi:nagpal": {
-  "checked": 1798423227,
+  "checked": 1798570271,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "delhi:naivedyam": {
-  "checked": 1798191597,
+  "checked": 1798570271,
   "lat": 28.5549841,
   "lon": 77.1949926,
   "osm_name": "Naivedyam",
-  "osm_url": "https://www.openstreetmap.org/node/4460440889"
+  "osm_url": "https://www.openstreetmap.org/node/4460440889",
+  "v": 3
  },
  "delhi:natraj-tikki-wale": {
-  "checked": 1798423227,
+  "checked": 1798570271,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "delhi:nazeer": {
-  "checked": 1798191658,
-  "lat": 28.6367447,
-  "lon": 77.2860242,
+  "checked": 1798570271,
+  "lat": 28.626092,
+  "lon": 77.2856785,
   "osm_name": "Nazeer Foods",
-  "osm_url": "https://www.openstreetmap.org/node/12066219413"
+  "osm_url": "https://www.openstreetmap.org/node/11817968227",
+  "v": 3
  },
  "delhi:nizams": {
   "checked": 1798204341,
@@ -7933,11 +8050,12 @@
   "v": 2
  },
  "delhi:oh-calcutta": {
-  "checked": 1798191608,
+  "checked": 1798570271,
   "lat": 28.5371779,
   "lon": 77.2386352,
   "osm_name": "Oh! Calcutta",
-  "osm_url": "https://www.openstreetmap.org/node/13190034717"
+  "osm_url": "https://www.openstreetmap.org/node/13190034717",
+  "v": 3
  },
  "delhi:padmanabham": {
   "checked": 1798191664,
@@ -7947,48 +8065,51 @@
   "osm_url": "https://www.openstreetmap.org/node/14384519653"
  },
  "delhi:pindi": {
-  "checked": 1798191596,
+  "checked": 1798570271,
   "lat": 28.6078554,
   "lon": 77.2296194,
   "osm_name": "Pindi restaurant Delhi",
-  "osm_url": "https://www.openstreetmap.org/node/5109833022"
+  "osm_url": "https://www.openstreetmap.org/node/5109833022",
+  "v": 3
  },
  "delhi:pink-box": {
-  "checked": 1798191604,
+  "checked": 1798570271,
   "lat": 28.5513398,
   "lon": 77.2045768,
   "osm_name": "Pink Box",
-  "osm_url": "https://www.openstreetmap.org/node/6255913552"
+  "osm_url": "https://www.openstreetmap.org/node/6255913552",
+  "v": 3
  },
  "delhi:popeyes": {
-  "checked": 1798191618,
+  "checked": 1798570271,
   "lat": 28.6332914,
   "lon": 77.2194246,
   "osm_name": "Popeyes",
-  "osm_url": "https://www.openstreetmap.org/node/12592571431"
+  "osm_url": "https://www.openstreetmap.org/node/12592571431",
+  "v": 3
  },
  "delhi:qureshis": {
-  "checked": 1798204341,
+  "checked": 1798570271,
   "lat": 28.5819297,
   "lon": 77.2270288,
   "osm_name": "Qureshi's Dastarkhwan",
   "osm_url": "https://www.openstreetmap.org/node/14486152631",
-  "v": 2
+  "v": 3
  },
  "delhi:radhe-shyam": {
-  "checked": 1798423227,
+  "checked": 1798570271,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "delhi:rajinder-da-dhaba": {
-  "checked": 1798204341,
+  "checked": 1798570271,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "delhi:remys": {
-  "checked": 1798204341,
+  "checked": 1798570271,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "delhi:rigo-restaurant": {
   "checked": 1798191685,
@@ -7997,33 +8118,49 @@
   "osm_name": "Rigo Restaurant",
   "osm_url": "https://www.openstreetmap.org/node/14349219733"
  },
+ "delhi:roastery-coffee-house": {
+  "checked": 1798570271,
+  "lat": null,
+  "v": 3
+ },
  "delhi:sagar-ratna": {
-  "checked": 1798191635,
-  "lat": 28.5369219,
-  "lon": 77.2118299,
+  "checked": 1798570271,
+  "lat": 28.6270528,
+  "lon": 77.219748,
   "osm_name": "Sagar Ratna",
-  "osm_url": "https://www.openstreetmap.org/node/560417307"
+  "osm_url": "https://www.openstreetmap.org/way/1475265592",
+  "v": 3
  },
  "delhi:sandoz": {
-  "checked": 1798191581,
+  "checked": 1798570271,
   "lat": 28.6344467,
   "lon": 77.2220056,
   "osm_name": "Sandoz",
-  "osm_url": "https://www.openstreetmap.org/node/7041400209"
+  "osm_url": "https://www.openstreetmap.org/node/7041400209",
+  "v": 3
  },
  "delhi:shagun": {
-  "checked": 1798191584,
+  "checked": 1798570271,
   "lat": 28.6934092,
   "lon": 77.2046451,
   "osm_name": "Shagun Restaurant",
-  "osm_url": "https://www.openstreetmap.org/node/14107314071"
+  "osm_url": "https://www.openstreetmap.org/node/14107314071",
+  "v": 3
+ },
+ "delhi:sita-ram-diwan-chand": {
+  "approx": "Paharganj",
+  "checked": 1798570271,
+  "lat": 28.6414989,
+  "lon": 77.2140607,
+  "v": 3
  },
  "delhi:social": {
-  "checked": 1798191580,
+  "checked": 1798570271,
   "lat": 28.5407693,
   "lon": 77.155132,
   "osm_name": "Social",
-  "osm_url": "https://www.openstreetmap.org/node/14046155246"
+  "osm_url": "https://www.openstreetmap.org/node/14046155246",
+  "v": 3
  },
  "delhi:sopa-kitchen": {
   "checked": 1798191698,
@@ -8047,23 +8184,25 @@
   "osm_url": "https://www.openstreetmap.org/node/13293400537"
  },
  "delhi:tamil-nadu-bhawan": {
-  "checked": 1798423227,
+  "checked": 1798570271,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "delhi:thalairaj": {
-  "checked": 1798191556,
+  "checked": 1798570271,
   "lat": 28.5552036,
   "lon": 77.2432534,
   "osm_name": "Thalairaj Biryani",
-  "osm_url": "https://www.openstreetmap.org/node/12334507511"
+  "osm_url": "https://www.openstreetmap.org/node/12334507511",
+  "v": 3
  },
  "delhi:the-big-chill-cafe": {
-  "checked": 1798191559,
+  "checked": 1798570271,
   "lat": 28.5997717,
   "lon": 77.2261395,
   "osm_name": "The Big Chill",
-  "osm_url": "https://www.openstreetmap.org/node/10982334987"
+  "osm_url": "https://www.openstreetmap.org/node/10982334987",
+  "v": 3
  },
  "delhi:the-big-chill-cakery": {
   "checked": 1798191673,
@@ -8073,38 +8212,41 @@
   "osm_url": "https://www.openstreetmap.org/way/1547846263"
  },
  "delhi:tonino": {
-  "checked": 1798191602,
+  "checked": 1798570271,
   "lat": 28.5037519,
   "lon": 77.1707995,
   "osm_name": "Tonino",
-  "osm_url": "https://www.openstreetmap.org/node/14495199694"
+  "osm_url": "https://www.openstreetmap.org/node/14495199694",
+  "v": 3
  },
  "delhi:triveni-cafe": {
-  "checked": 1798423227,
+  "checked": 1798570271,
   "lat": 28.627319,
   "lon": 77.2326929,
   "osm_name": "Triveni Terrace Cafe",
   "osm_url": "https://www.openstreetmap.org/node/6224257207",
-  "v": 2
+  "v": 3
  },
  "delhi:uncover": {
-  "checked": 1798204341,
+  "checked": 1798570271,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "delhi:united-coffee-house": {
-  "checked": 1798191624,
+  "checked": 1798570271,
   "lat": 28.5514607,
   "lon": 77.251537,
   "osm_name": "United Coffee House",
-  "osm_url": "https://www.openstreetmap.org/node/6403528199"
+  "osm_url": "https://www.openstreetmap.org/node/6403528199",
+  "v": 3
  },
  "delhi:wengers": {
-  "checked": 1798191566,
+  "checked": 1798570271,
   "lat": 28.6333804,
   "lon": 77.21807,
   "osm_name": "Wenger's",
-  "osm_url": "https://www.openstreetmap.org/node/4709852091"
+  "osm_url": "https://www.openstreetmap.org/node/4709852091",
+  "v": 3
  },
  "delhi:wongdhen-restaurant": {
   "approx": "Majnu Ka Tila",
@@ -8114,25 +8256,26 @@
   "v": 2
  },
  "delhi:yeti-himalayan-kitchen": {
-  "checked": 1798191634,
-  "lat": 28.5536129,
-  "lon": 77.1942284,
-  "osm_name": "Lama Kitchen Himalayan Cook House",
-  "osm_url": "https://www.openstreetmap.org/node/2422518839"
+  "approx": "Connaught Place",
+  "checked": 1798570271,
+  "lat": 28.6317695,
+  "lon": 77.2193804,
+  "v": 3
  },
  "delhi:yo-tibet": {
   "approx": "Safdarjung",
-  "checked": 1798204341,
+  "checked": 1798570271,
   "lat": 28.5929662,
   "lon": 77.210903,
-  "v": 2
+  "v": 3
  },
  "delhi:zahra": {
-  "checked": 1798191646,
+  "checked": 1798570271,
   "lat": 28.5623329,
   "lon": 77.288547,
   "osm_name": "Zahra Restaurant",
-  "osm_url": "https://www.openstreetmap.org/node/11241329895"
+  "osm_url": "https://www.openstreetmap.org/node/11241329895",
+  "v": 3
  },
  "goa:affo": {
   "checked": 1798276168,
