@@ -1701,6 +1701,10 @@
   "lat": 17.3942627,
   "lon": 78.4342514
  },
+ "area:hyderabad:nagole": {
+  "lat": 17.3775306,
+  "lon": 78.5601231
+ },
  "area:hyderabad:rgia": {
   "lat": null
  },
@@ -8931,6 +8935,13 @@
   "osm_name": "Anand Tiffins",
   "osm_url": "https://www.openstreetmap.org/node/6390338960"
  },
+ "hyderabad:antera": {
+  "approx": "Nagole",
+  "checked": 1798568798,
+  "lat": 17.3775306,
+  "lon": 78.5601231,
+  "v": 2
+ },
  "hyderabad:apsara": {
   "checked": 1798204173,
   "lat": 17.3894012,
@@ -8953,6 +8964,13 @@
   "lon": 78.4969807,
   "osm_name": "Astoria",
   "osm_url": "https://www.openstreetmap.org/node/675646783",
+  "v": 2
+ },
+ "hyderabad:basavakalyan-empire": {
+  "approx": "Banjara Hills",
+  "checked": 1798568798,
+  "lat": 17.4177464,
+  "lon": 78.4399014,
   "v": 2
  },
  "hyderabad:bawarchi": {
@@ -9578,6 +9596,13 @@
   "checked": 1798204173,
   "lat": 17.4010906,
   "lon": 78.4758795,
+  "v": 2
+ },
+ "hyderabad:vivaha-bhojanambu": {
+  "approx": "Jubilee Hills",
+  "checked": 1798568798,
+  "lat": 17.4308362,
+  "lon": 78.4102882,
   "v": 2
  },
  "hyderabad:zam-zam": {
