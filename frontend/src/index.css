@@ -109,6 +109,21 @@ a { color: inherit; }
 .plain-btn { all: unset; cursor: pointer; }
 .plain-btn:focus-visible, .row-btn:focus-visible { outline: 2px solid var(--terracotta); outline-offset: 4px; border-radius: 16px; }
 
+.out-btn {
+  display: inline-flex; align-items: center; gap: 7px;
+  min-height: 42px; padding: 9px 16px; border-radius: 999px;
+  font-size: 0.9rem; font-weight: 600; text-decoration: none;
+  color: var(--ink); background: transparent; border: 1.5px solid var(--oat);
+  transition: background 200ms var(--ease), transform 200ms var(--ease);
+}
+.out-btn:hover { background: var(--oat); }
+.out-btn:active { transform: scale(0.97); }
+.out-btn:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+.out-btn.maps { background: var(--ink); color: var(--sand); border-color: var(--ink); }
+.out-btn.maps:hover { background: #46392a; }
+.out-btn.zomato { border-color: var(--terracotta); color: var(--ember); }
+.out-btn.zomato:hover { background: var(--terracotta); color: var(--sand); }
+
 .badge {
   display: inline-flex; align-items: center; gap: 4px; font-size: 12px; font-weight: 600;
   border-radius: 999px; padding: 3px 10px;

@@ -1,4 +1,4 @@
-import { ChevronDown, MapPin, TrendingDown, TrendingUp } from "lucide-react";
+import { ChevronDown, MapPin, TrendingDown, TrendingUp, UtensilsCrossed } from "lucide-react";
 import Plate from "./Plate";
 import Quote from "./Quote";
 import { plural, safeUrl, titleCase } from "../data";
@@ -17,6 +17,18 @@ export function Trend({ trend }) {
       </span>
     );
   return null;
+}
+
+// Zomato has no public search link to rely on, so ask Google for the place's Zomato page,
+// using the same "name area city" words as the Maps link.
+function zomatoUrl(place) {
+  let words = place.name;
+  try {
+    words = new URL(place.maps_url).searchParams.get("query") || words;
+  } catch {
+    // keep the name
+  }
+  return `https://www.google.com/search?q=${encodeURIComponent(`zomato ${words}`)}`;
 }
 
 export default function PlaceCard({ place, open, onToggle, delay = 0 }) {
@@ -68,17 +80,24 @@ export default function PlaceCard({ place, open, onToggle, delay = 0 }) {
             </div>
           )}
 
-          <div className="flex flex-wrap gap-x-6 gap-y-2 text-sm">
-            <a className="link inline-flex items-center gap-1" href={safeUrl(place.maps_url)} target="_blank" rel="noopener noreferrer">
-              <MapPin size={14} aria-hidden /> Open in Google Maps
+          <div className="flex flex-wrap gap-2.5">
+            <a className="out-btn maps" href={safeUrl(place.maps_url)} target="_blank" rel="noopener noreferrer">
+              <MapPin size={16} aria-hidden /> Google Maps
             </a>
-            {place.location?.osm && (
-              <a className="link" href={safeUrl(place.location.osm)} target="_blank" rel="noopener noreferrer">
-                OpenStreetMap
-              </a>
-            )}
-            {place.aliases.length > 0 && <span className="muted">Also written as {place.aliases.join(", ")}</span>}
+            <a className="out-btn zomato" href={zomatoUrl(place)} target="_blank" rel="noopener noreferrer">
+              <UtensilsCrossed size={16} aria-hidden /> Zomato
+            </a>
           </div>
+          {(place.location?.osm || place.aliases.length > 0) && (
+            <p className="flex flex-wrap gap-x-5 gap-y-1 text-sm muted -mt-2">
+              {place.location?.osm && (
+                <a className="link" href={safeUrl(place.location.osm)} target="_blank" rel="noopener noreferrer">
+                  OpenStreetMap
+                </a>
+              )}
+              {place.aliases.length > 0 && <span>Also written as {place.aliases.join(", ")}</span>}
+            </p>
+          )}
         </div>
       )}
     </li>
