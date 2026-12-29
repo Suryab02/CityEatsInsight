@@ -2830,19 +2830,34 @@
  "area:vijayawada:1town": {
   "lat": null
  },
+ "area:vijayawada:autonagar": {
+  "lat": null
+ },
  "area:vijayawada:benz circle": {
+  "lat": null
+ },
+ "area:vijayawada:besant road": {
   "lat": null
  },
  "area:vijayawada:besant road & moghalrajapuram": {
   "lat": null
  },
+ "area:vijayawada:eluru road and beseng road intersection": {
+  "lat": null
+ },
  "area:vijayawada:gandhinagar": {
+  "lat": null
+ },
+ "area:vijayawada:gazetted officers colony": {
   "lat": null
  },
  "area:vijayawada:gurunanak colony": {
   "lat": null
  },
  "area:vijayawada:mangalgiri vijayawada": {
+  "lat": null
+ },
+ "area:vijayawada:mg road": {
   "lat": null
  },
  "area:vijayawada:patamata": {
@@ -2860,6 +2875,9 @@
   "lat": null
  },
  "area:vijayawada:satyanarayanapuram": {
+  "lat": null
+ },
+ "area:vijayawada:tadepalli": {
   "lat": null
  },
  "area:vijayawada:thadepalli": {
@@ -16964,6 +16982,11 @@
   "lat": null,
   "v": 2
  },
+ "vijayawada:anjaneya-vilas": {
+  "checked": 1798565567,
+  "lat": null,
+  "v": 2
+ },
  "vijayawada:aromas": {
   "checked": 1798290173,
   "lat": 16.5002716,
@@ -16979,8 +17002,34 @@
   "lon": 80.68948,
   "v": 2
  },
+ "vijayawada:basil-pizzeria": {
+  "checked": 1798565567,
+  "lat": null,
+  "v": 2
+ },
+ "vijayawada:baskin-robbins": {
+  "checked": 1798565567,
+  "lat": 16.5032777,
+  "lon": 80.6480852,
+  "osm_name": "Baskin-Robbins",
+  "osm_url": "https://www.openstreetmap.org/node/11618920791",
+  "v": 2
+ },
+ "vijayawada:bengaluru-bhavan": {
+  "checked": 1798565567,
+  "lat": 16.5037645,
+  "lon": 80.6489104,
+  "osm_name": "Bengaluru Bhavan",
+  "osm_url": "https://www.openstreetmap.org/node/12189104970",
+  "v": 2
+ },
  "vijayawada:besta": {
   "checked": 1798290173,
+  "lat": null,
+  "v": 2
+ },
+ "vijayawada:big-guys": {
+  "checked": 1798565567,
   "lat": null,
   "v": 2
  },
@@ -16994,8 +17043,49 @@
   "lat": null,
   "v": 2
  },
+ "vijayawada:bread-basket": {
+  "checked": 1798565567,
+  "lat": null,
+  "v": 2
+ },
  "vijayawada:brunit": {
   "checked": 1798290173,
+  "lat": null,
+  "v": 2
+ },
+ "vijayawada:cafe-ice-magic": {
+  "checked": 1798565567,
+  "lat": 16.4971071,
+  "lon": 80.6579389,
+  "osm_name": "Ice Magic",
+  "osm_url": "https://www.openstreetmap.org/node/11586072866",
+  "v": 2
+ },
+ "vijayawada:chand": {
+  "checked": 1798565567,
+  "lat": null,
+  "v": 2
+ },
+ "vijayawada:crab": {
+  "checked": 1798565567,
+  "lat": null,
+  "v": 2
+ },
+ "vijayawada:cream-stone": {
+  "checked": 1798565567,
+  "lat": 16.5038241,
+  "lon": 80.6364932,
+  "osm_name": "Cream Stone",
+  "osm_url": "https://www.openstreetmap.org/node/11586112591",
+  "v": 2
+ },
+ "vijayawada:delhi-highway": {
+  "checked": 1798565567,
+  "lat": null,
+  "v": 2
+ },
+ "vijayawada:dumont": {
+  "checked": 1798565567,
   "lat": null,
   "v": 2
  },
@@ -17025,9 +17115,56 @@
   "osm_url": "https://www.openstreetmap.org/way/342928286",
   "v": 2
  },
+ "vijayawada:gelafe-haus": {
+  "checked": 1798565567,
+  "lat": null,
+  "v": 2
+ },
+ "vijayawada:golden-pavilion": {
+  "checked": 1798565567,
+  "lat": null,
+  "v": 2
+ },
+ "vijayawada:green-bucket": {
+  "checked": 1798565567,
+  "lat": 16.514101,
+  "lon": 80.6291182,
+  "osm_name": "Green Bucket Biryani",
+  "osm_url": "https://www.openstreetmap.org/node/12409370159",
+  "v": 2
+ },
+ "vijayawada:grills-&-rolls": {
+  "checked": 1798565567,
+  "lat": null,
+  "v": 2
+ },
  "vijayawada:hotel-indraprastha": {
   "checked": 1798290173,
   "lat": null,
+  "v": 2
+ },
+ "vijayawada:hotel-sri-sai": {
+  "checked": 1798565567,
+  "lat": 16.4860551,
+  "lon": 80.5771379,
+  "osm_name": "Sri sai krishna tea and tiffins",
+  "osm_url": "https://www.openstreetmap.org/node/12690401671",
+  "v": 2
+ },
+ "vijayawada:ibaco": {
+  "checked": 1798565567,
+  "lat": 16.5035475,
+  "lon": 80.6653938,
+  "osm_name": "Ibaco",
+  "osm_url": "https://www.openstreetmap.org/node/12875511562",
+  "v": 2
+ },
+ "vijayawada:iron-hill": {
+  "checked": 1798565567,
+  "lat": 16.5050638,
+  "lon": 80.6444874,
+  "osm_name": "Iron Hill",
+  "osm_url": "https://www.openstreetmap.org/node/12988957790",
   "v": 2
  },
  "vijayawada:ismail-biryani": {
@@ -17037,6 +17174,16 @@
  },
  "vijayawada:jamindar-haus": {
   "checked": 1798290173,
+  "lat": null,
+  "v": 2
+ },
+ "vijayawada:june-bakery": {
+  "checked": 1798565567,
+  "lat": null,
+  "v": 2
+ },
+ "vijayawada:kailash-parbat": {
+  "checked": 1798565567,
   "lat": null,
   "v": 2
  },
@@ -17050,6 +17197,14 @@
   "lat": null,
   "v": 2
  },
+ "vijayawada:khaleel-bhai": {
+  "checked": 1798565567,
+  "lat": 16.5576643,
+  "lon": 80.5672878,
+  "osm_name": "Khaleel Bhai Family Restaurant",
+  "osm_url": "https://www.openstreetmap.org/node/12439001142",
+  "v": 2
+ },
  "vijayawada:kodikura-pappuchaaru": {
   "checked": 1798290173,
   "lat": null,
@@ -17058,6 +17213,29 @@
  "vijayawada:kyodo": {
   "checked": 1798290173,
   "lat": null,
+  "v": 2
+ },
+ "vijayawada:leon": {
+  "checked": 1798565567,
+  "lat": null,
+  "v": 2
+ },
+ "vijayawada:local-narrative": {
+  "checked": 1798565567,
+  "lat": null,
+  "v": 2
+ },
+ "vijayawada:mayuri-telugu-ruchulu": {
+  "checked": 1798565567,
+  "lat": null,
+  "v": 2
+ },
+ "vijayawada:milap-restaurant": {
+  "checked": 1798565567,
+  "lat": 16.4993411,
+  "lon": 80.6739093,
+  "osm_name": "Hotel New Milap",
+  "osm_url": "https://www.openstreetmap.org/node/12991257191",
   "v": 2
  },
  "vijayawada:mtr": {
@@ -17091,8 +17269,33 @@
   "osm_url": "https://www.openstreetmap.org/way/403215873",
   "v": 2
  },
+ "vijayawada:organic-creamery": {
+  "checked": 1798565567,
+  "lat": null,
+  "v": 2
+ },
  "vijayawada:our-place": {
   "checked": 1798290173,
+  "lat": null,
+  "v": 2
+ },
+ "vijayawada:paradise-biryani": {
+  "checked": 1798565567,
+  "lat": null,
+  "v": 2
+ },
+ "vijayawada:polar-bear": {
+  "checked": 1798565567,
+  "lat": null,
+  "v": 2
+ },
+ "vijayawada:ramaiah-mess": {
+  "checked": 1798565567,
+  "lat": null,
+  "v": 2
+ },
+ "vijayawada:ramaswamy-military-hotel": {
+  "checked": 1798565567,
   "lat": null,
   "v": 2
  },
@@ -17107,6 +17310,19 @@
   "lon": 80.6461647,
   "osm_name": "Rasoie",
   "osm_url": "https://www.openstreetmap.org/node/4446645573",
+  "v": 2
+ },
+ "vijayawada:ravindra-cool-drinks": {
+  "checked": 1798565567,
+  "lat": null,
+  "v": 2
+ },
+ "vijayawada:rr-durbar": {
+  "checked": 1798565567,
+  "lat": 16.5054916,
+  "lon": 80.6444278,
+  "osm_name": "RR Durbar",
+  "osm_url": "https://www.openstreetmap.org/node/4446653455",
   "v": 2
  },
  "vijayawada:rusted-spoon": {
@@ -17127,6 +17343,11 @@
   "lat": null,
   "v": 2
  },
+ "vijayawada:serenade": {
+  "checked": 1798565567,
+  "lat": null,
+  "v": 2
+ },
  "vijayawada:silver-dum-biryani": {
   "checked": 1798290173,
   "lat": null,
@@ -17134,6 +17355,19 @@
  },
  "vijayawada:soul-of-south": {
   "checked": 1798290173,
+  "lat": null,
+  "v": 2
+ },
+ "vijayawada:southern-spice": {
+  "checked": 1798565567,
+  "lat": 16.5031158,
+  "lon": 80.6466932,
+  "osm_name": "Southern Spice",
+  "osm_url": "https://www.openstreetmap.org/node/4446684665",
+  "v": 2
+ },
+ "vijayawada:sri-kanaka-durga-tiffin-centre": {
+  "checked": 1798565567,
   "lat": null,
   "v": 2
  },
@@ -17150,6 +17384,19 @@
   "lat": null,
   "v": 2
  },
+ "vijayawada:starbucks": {
+  "checked": 1798565567,
+  "lat": 16.5045836,
+  "lon": 80.6633623,
+  "osm_name": "Starbucks",
+  "osm_url": "https://www.openstreetmap.org/node/12875547906",
+  "v": 2
+ },
+ "vijayawada:swaghruha": {
+  "checked": 1798565567,
+  "lat": null,
+  "v": 2
+ },
  "vijayawada:swagramam-thali": {
   "checked": 1798290173,
   "lat": null,
@@ -17163,8 +17410,21 @@
   "osm_url": "https://www.openstreetmap.org/way/342934426",
   "v": 2
  },
+ "vijayawada:sweet-way": {
+  "checked": 1798565567,
+  "lat": 16.5105366,
+  "lon": 80.6665557,
+  "osm_name": "Cherry's Sweet way",
+  "osm_url": "https://www.openstreetmap.org/way/403044985",
+  "v": 2
+ },
  "vijayawada:thrayam": {
   "checked": 1798290173,
+  "lat": null,
+  "v": 2
+ },
+ "vijayawada:thyme-and-whisk": {
+  "checked": 1798565567,
   "lat": null,
   "v": 2
  },
@@ -17204,6 +17464,13 @@
  "vijayawada:vindhu-bhojanam": {
   "checked": 1798290173,
   "lat": null,
+  "v": 2
+ },
+ "vijayawada:wing-kong": {
+  "approx": "Patamata",
+  "checked": 1798565567,
+  "lat": 16.4948783,
+  "lon": 80.662537,
   "v": 2
  },
  "vijayawada:zaara": {
