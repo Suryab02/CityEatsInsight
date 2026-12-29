@@ -2408,6 +2408,10 @@
   "lat": 19.1187195,
   "lon": 72.9073476
  },
+ "area:mumbai:shivaji park": {
+  "lat": 19.0287453,
+  "lon": 72.8391613
+ },
  "area:mumbai:st regis": {
   "lat": null
  },
@@ -13866,6 +13870,14 @@
   "osm_name": "Anand Bhavan",
   "osm_url": "https://www.openstreetmap.org/node/6451269285"
  },
+ "mumbai:aram": {
+  "checked": 1798569824,
+  "lat": 18.9394811,
+  "lon": 72.8344769,
+  "osm_name": "Aram",
+  "osm_url": "https://www.openstreetmap.org/node/14102676042",
+  "v": 2
+ },
  "mumbai:arya-bhavan": {
   "checked": 1798205133,
   "lat": null,
@@ -13881,6 +13893,14 @@
  "mumbai:avatara": {
   "checked": 1798205133,
   "lat": null,
+  "v": 2
+ },
+ "mumbai:b-merwan": {
+  "checked": 1798569824,
+  "lat": 18.9624601,
+  "lon": 72.8161901,
+  "osm_name": "B Merwan & Co Bakers",
+  "osm_url": "https://www.openstreetmap.org/way/48804708",
   "v": 2
  },
  "mumbai:balaji-bar": {
@@ -13917,6 +13937,14 @@
   "lon": 72.8259691,
   "v": 2
  },
+ "mumbai:benne": {
+  "checked": 1798569824,
+  "lat": 19.1162366,
+  "lon": 72.8321513,
+  "osm_name": "Benne",
+  "osm_url": "https://www.openstreetmap.org/node/13458734807",
+  "v": 2
+ },
  "mumbai:blondie": {
   "approx": "Bandra West",
   "checked": 1798205133,
@@ -13930,6 +13958,14 @@
   "lon": 72.8308365,
   "osm_name": "Bokka Coffee",
   "osm_url": "https://www.openstreetmap.org/node/13335658515"
+ },
+ "mumbai:bombay-sweet-shop": {
+  "checked": 1798569824,
+  "lat": 19.059474,
+  "lon": 72.8290595,
+  "osm_name": "Bombay Sweet Shop",
+  "osm_url": "https://www.openstreetmap.org/node/12716963185",
+  "v": 2
  },
  "mumbai:boojee": {
   "checked": 1798195961,
@@ -13987,6 +14023,14 @@
   "lon": 72.8298692,
   "osm_name": "Candies",
   "osm_url": "https://www.openstreetmap.org/node/5246971908"
+ },
+ "mumbai:coppetto": {
+  "checked": 1798569824,
+  "lat": 19.1067247,
+  "lon": 72.826326,
+  "osm_name": "Coppetto",
+  "osm_url": "https://www.openstreetmap.org/node/12848913178",
+  "v": 2
  },
  "mumbai:delhi-darbar": {
   "checked": 1798422981,
@@ -14070,11 +14114,26 @@
   "osm_name": "Gustoso",
   "osm_url": "https://www.openstreetmap.org/node/12679813301"
  },
+ "mumbai:gypsy": {
+  "approx": "Shivaji Park",
+  "checked": 1798569824,
+  "lat": 19.0287453,
+  "lon": 72.8391613,
+  "v": 2
+ },
  "mumbai:hardev-kripa": {
   "approx": "Chembur",
   "checked": 1798205133,
   "lat": 19.054818,
   "lon": 72.8979713,
+  "v": 2
+ },
+ "mumbai:hotel-deluxe": {
+  "checked": 1798569824,
+  "lat": 19.1373163,
+  "lon": 72.8231538,
+  "osm_name": "Deluxe Comfort",
+  "osm_url": "https://www.openstreetmap.org/node/9141434908",
   "v": 2
  },
  "mumbai:indian-accent": {
@@ -14109,6 +14168,14 @@
   "lon": 72.7976688,
   "osm_name": "Jai Hind",
   "osm_url": "https://www.openstreetmap.org/node/459667350",
+  "v": 2
+ },
+ "mumbai:janata": {
+  "checked": 1798569824,
+  "lat": 19.0615891,
+  "lon": 72.9165905,
+  "osm_name": "Janata Timber Market",
+  "osm_url": "https://www.openstreetmap.org/way/626348893",
   "v": 2
  },
  "mumbai:jehangir-art-gallery": {
@@ -14203,6 +14270,13 @@
   "osm_name": "mani's",
   "osm_url": "https://www.openstreetmap.org/node/12531357692"
  },
+ "mumbai:masala-library": {
+  "approx": "Bkc",
+  "checked": 1798569824,
+  "lat": 19.0592671,
+  "lon": 72.861326,
+  "v": 2
+ },
  "mumbai:masque": {
   "checked": 1798195891,
   "lat": 18.9898156,
@@ -14249,6 +14323,14 @@
   "lon": 72.8319248,
   "osm_name": "Nandan Coffee",
   "osm_url": "https://www.openstreetmap.org/node/12848348712",
+  "v": 2
+ },
+ "mumbai:natural-ice-cream": {
+  "checked": 1798569824,
+  "lat": 18.9345879,
+  "lon": 72.8241026,
+  "osm_name": "Natural Ice Cream",
+  "osm_url": "https://www.openstreetmap.org/node/1973436454",
   "v": 2
  },
  "mumbai:o-pedro": {
@@ -14323,6 +14405,14 @@
   "osm_name": "Prakash",
   "osm_url": "https://www.openstreetmap.org/node/13506627021"
  },
+ "mumbai:prithvi-cafe": {
+  "checked": 1798569824,
+  "lat": 19.1062094,
+  "lon": 72.8257203,
+  "osm_name": "Prithvi Café",
+  "osm_url": "https://www.openstreetmap.org/node/2391804809",
+  "v": 2
+ },
  "mumbai:project-hum": {
   "checked": 1798195951,
   "lat": 19.061648,
@@ -14343,6 +14433,14 @@
  "mumbai:sahib-room": {
   "checked": 1798205133,
   "lat": null,
+  "v": 2
+ },
+ "mumbai:sarvi": {
+  "checked": 1798569824,
+  "lat": 18.9667686,
+  "lon": 72.8291706,
+  "osm_name": "Sarvi Restaurant",
+  "osm_url": "https://www.openstreetmap.org/node/714973133",
   "v": 2
  },
  "mumbai:seefah": {
@@ -14373,6 +14471,14 @@
   "lon": 72.8187345,
   "v": 2
  },
+ "mumbai:shiv-sagar": {
+  "checked": 1798569824,
+  "lat": 18.9335078,
+  "lon": 72.8258961,
+  "osm_name": "Shiv Sagar",
+  "osm_url": "https://www.openstreetmap.org/node/10695142870",
+  "v": 2
+ },
  "mumbai:si-nonnas": {
   "checked": 1798195967,
   "lat": 19.0028605,
@@ -14385,12 +14491,36 @@
   "lat": null,
   "v": 2
  },
+ "mumbai:soam": {
+  "checked": 1798569824,
+  "lat": 18.9574682,
+  "lon": 72.8089759,
+  "osm_name": "Soam Restaurant",
+  "osm_url": "https://www.openstreetmap.org/node/6494986078",
+  "v": 2
+ },
  "mumbai:starbucks": {
   "checked": 1798195915,
   "lat": 19.1006024,
   "lon": 72.8275259,
   "osm_name": "Starbucks",
   "osm_url": "https://www.openstreetmap.org/node/2718678717"
+ },
+ "mumbai:status": {
+  "checked": 1798569824,
+  "lat": 18.9244785,
+  "lon": 72.8214702,
+  "osm_name": "Status",
+  "osm_url": "https://www.openstreetmap.org/node/4756724223",
+  "v": 2
+ },
+ "mumbai:subko": {
+  "checked": 1798569824,
+  "lat": 18.9184945,
+  "lon": 72.8278142,
+  "osm_name": "The Cacao Mill by Subko",
+  "osm_url": "https://www.openstreetmap.org/way/1344478892",
+  "v": 2
  },
  "mumbai:swati-snacks": {
   "checked": 1798195922,
@@ -14468,6 +14598,14 @@
   "checked": 1798205133,
   "lat": 19.0592671,
   "lon": 72.861326,
+  "v": 2
+ },
+ "mumbai:trishna": {
+  "checked": 1798569824,
+  "lat": 18.9286576,
+  "lon": 72.8323932,
+  "osm_name": "Trishna",
+  "osm_url": "https://www.openstreetmap.org/node/858938542",
   "v": 2
  },
  "mumbai:udaan-cafe": {
