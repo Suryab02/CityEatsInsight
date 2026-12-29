@@ -2045,7 +2045,14 @@
   "lat": 17.3894783,
   "lon": 78.477182
  },
+ "area:hyderabad:ameerpet": {
+  "lat": 17.4375012,
+  "lon": 78.4482505
+ },
  "area:hyderabad:atrium mall": {
+  "lat": null
+ },
+ "area:hyderabad:b hills": {
   "lat": null
  },
  "area:hyderabad:banjara hills": {
@@ -2059,6 +2066,9 @@
  "area:hyderabad:begumpet": {
   "lat": 17.446195,
   "lon": 78.463016
+ },
+ "area:hyderabad:birla mandir": {
+  "lat": null
  },
  "area:hyderabad:chaderghat": {
   "lat": 17.3820325,
@@ -2075,10 +2085,16 @@
   "lat": 17.4436222,
   "lon": 78.3519638
  },
+ "area:hyderabad:hi tech city": {
+  "lat": null
+ },
  "area:hyderabad:himayathnagar": {
   "lat": null
  },
  "area:hyderabad:himayatnagar": {
+  "lat": null
+ },
+ "area:hyderabad:hitech and banjara": {
   "lat": null
  },
  "area:hyderabad:hitech city": {
@@ -2095,6 +2111,9 @@
   "lat": 17.4012791,
   "lon": 78.4804894
  },
+ "area:hyderabad:jiva": {
+  "lat": null
+ },
  "area:hyderabad:jubilee hills": {
   "lat": 17.4308362,
   "lon": 78.4102882
@@ -2106,6 +2125,10 @@
  "area:hyderabad:khairatabad": {
   "lat": 17.4117706,
   "lon": 78.4622003
+ },
+ "area:hyderabad:khajaguda": {
+  "lat": 17.4172202,
+  "lon": 78.3656108
  },
  "area:hyderabad:knowledge city": {
   "lat": 17.4337929,
@@ -2119,9 +2142,21 @@
   "lat": 17.4587912,
   "lon": 78.3730556
  },
+ "area:hyderabad:kukatpally": {
+  "lat": 17.4930841,
+  "lon": 78.4054408
+ },
  "area:hyderabad:madhapur": {
   "lat": 17.4408924,
   "lon": 78.3916304
+ },
+ "area:hyderabad:malakpet": {
+  "lat": 17.3736706,
+  "lon": 78.4996484
+ },
+ "area:hyderabad:masab tank": {
+  "lat": 17.4029622,
+  "lon": 78.450754
  },
  "area:hyderabad:mehdipatnam": {
   "lat": 17.3942627,
@@ -2131,12 +2166,36 @@
   "lat": 17.3775306,
   "lon": 78.5601231
  },
+ "area:hyderabad:nanakramguda": {
+  "lat": 17.4217796,
+  "lon": 78.3379784
+ },
+ "area:hyderabad:numaish": {
+  "lat": null
+ },
+ "area:hyderabad:panjagutta": {
+  "lat": 17.4254245,
+  "lon": 78.4517519
+ },
+ "area:hyderabad:punjagutta": {
+  "lat": null
+ },
  "area:hyderabad:rgia": {
+  "lat": null
+ },
+ "area:hyderabad:rtc x roads": {
   "lat": null
  },
  "area:hyderabad:sattva knowledge city": {
   "lat": 17.4337929,
   "lon": 78.3814049
+ },
+ "area:hyderabad:satvaa building": {
+  "lat": null
+ },
+ "area:hyderabad:srinagar colony": {
+  "lat": 17.431231,
+  "lon": 78.4337951
  },
  "area:hyderabad:tolichowki": {
   "lat": 17.4002904,
@@ -10311,15 +10370,15 @@
  },
  "hyderabad:al-taza": {
   "approx": "Kondapur",
-  "checked": 1798204173,
+  "checked": 1798576531,
   "lat": 17.4587912,
   "lon": 78.3730556,
-  "v": 2
+  "v": 3
  },
  "hyderabad:ala-liberty": {
-  "checked": 1798204173,
+  "checked": 1798576531,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "hyderabad:amritsar-haveli": {
   "approx": "Abids",
@@ -10329,9 +10388,9 @@
   "v": 2
  },
  "hyderabad:amritsari-angan": {
-  "checked": 1798204173,
+  "checked": 1798576531,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "hyderabad:amul": {
   "checked": 1798189924,
@@ -10349,10 +10408,10 @@
  },
  "hyderabad:antera": {
   "approx": "Nagole",
-  "checked": 1798568798,
+  "checked": 1798576531,
   "lat": 17.3775306,
   "lon": 78.5601231,
-  "v": 2
+  "v": 3
  },
  "hyderabad:apsara": {
   "checked": 1798204173,
@@ -10371,33 +10430,35 @@
   "v": 2
  },
  "hyderabad:astoria": {
-  "checked": 1798422150,
+  "checked": 1798576531,
   "lat": 17.4064861,
   "lon": 78.4969807,
   "osm_name": "Astoria",
   "osm_url": "https://www.openstreetmap.org/node/675646783",
-  "v": 2
+  "v": 3
  },
  "hyderabad:basavakalyan-empire": {
   "approx": "Banjara Hills",
-  "checked": 1798568798,
+  "checked": 1798576531,
   "lat": 17.4177464,
   "lon": 78.4399014,
-  "v": 2
+  "v": 3
  },
  "hyderabad:bawarchi": {
-  "checked": 1798190002,
+  "checked": 1798576531,
   "lat": 17.4412995,
   "lon": 78.3592889,
   "osm_name": "Bawarchi",
-  "osm_url": "https://www.openstreetmap.org/way/466872240"
+  "osm_url": "https://www.openstreetmap.org/way/466872240",
+  "v": 3
  },
  "hyderabad:bikanervala": {
-  "checked": 1798189900,
+  "checked": 1798576531,
   "lat": 17.410736,
   "lon": 78.4497929,
   "osm_name": "Bikanervala",
-  "osm_url": "https://www.openstreetmap.org/node/704475632"
+  "osm_url": "https://www.openstreetmap.org/node/704475632",
+  "v": 3
  },
  "hyderabad:blue-tokai": {
   "checked": 1798189953,
@@ -10408,18 +10469,18 @@
  },
  "hyderabad:burma-burma": {
   "approx": "Knowledge City",
-  "checked": 1798204173,
+  "checked": 1798576531,
   "lat": 17.4337929,
   "lon": 78.3814049,
-  "v": 2
+  "v": 3
  },
  "hyderabad:cafe-bahar": {
-  "checked": 1798422150,
-  "lat": 17.4414545,
-  "lon": 78.4476425,
+  "checked": 1798576531,
+  "lat": 17.399719,
+  "lon": 78.4785769,
   "osm_name": "Cafe Bahar",
-  "osm_url": "https://www.openstreetmap.org/node/4526392729",
-  "v": 2
+  "osm_url": "https://www.openstreetmap.org/node/1932925761",
+  "v": 3
  },
  "hyderabad:celeste": {
   "checked": 1798204173,
@@ -10427,95 +10488,100 @@
   "v": 2
  },
  "hyderabad:chaitanya-food-court": {
-  "checked": 1798189955,
+  "checked": 1798576531,
   "lat": 17.485156,
   "lon": 78.3905902,
   "osm_name": "Chaitanya Food Court",
-  "osm_url": "https://www.openstreetmap.org/way/332095970"
+  "osm_url": "https://www.openstreetmap.org/way/332095970",
+  "v": 3
  },
  "hyderabad:chives": {
-  "checked": 1798422150,
+  "checked": 1798576531,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "hyderabad:chutneys": {
-  "checked": 1798189926,
+  "checked": 1798576531,
   "lat": 17.4963463,
   "lon": 78.3968413,
   "osm_name": "Chutneys",
-  "osm_url": "https://www.openstreetmap.org/way/331633267"
+  "osm_url": "https://www.openstreetmap.org/way/331633267",
+  "v": 3
  },
  "hyderabad:concu": {
-  "checked": 1798422150,
-  "lat": 17.4184332,
-  "lon": 78.3641661,
+  "checked": 1798576531,
+  "lat": 17.4223998,
+  "lon": 78.4340276,
   "osm_name": "Conçu",
-  "osm_url": "https://www.openstreetmap.org/way/1235253343",
-  "v": 2
+  "osm_url": "https://www.openstreetmap.org/node/14144416901",
+  "v": 3
  },
  "hyderabad:cream-centre": {
   "approx": "Knowledge City",
-  "checked": 1798204173,
+  "checked": 1798576531,
   "lat": 17.4337929,
   "lon": 78.3814049,
-  "v": 2
+  "v": 3
  },
  "hyderabad:dadus": {
-  "checked": 1798422150,
+  "checked": 1798576531,
   "lat": 17.4469512,
   "lon": 78.3638725,
   "osm_name": "Dadu's",
   "osm_url": "https://www.openstreetmap.org/node/9803882493",
-  "v": 2
+  "v": 3
  },
  "hyderabad:exotica": {
-  "checked": 1798422150,
+  "checked": 1798576531,
   "lat": 17.441927,
   "lon": 78.440567,
   "osm_name": "Cake Exotica",
   "osm_url": "https://www.openstreetmap.org/node/6822126542",
-  "v": 2
+  "v": 3
  },
  "hyderabad:film-nagar-club": {
   "approx": "Film Nagar",
-  "checked": 1798422150,
+  "checked": 1798576531,
   "lat": 17.4140574,
   "lon": 78.4105031,
-  "v": 2
+  "v": 3
  },
  "hyderabad:gaurangs-kitchen": {
-  "checked": 1798204173,
-  "lat": null,
-  "v": 2
+  "approx": "Jubilee Hills",
+  "checked": 1798576531,
+  "lat": 17.4308362,
+  "lon": 78.4102882,
+  "v": 3
  },
  "hyderabad:glass-onion": {
-  "checked": 1798422150,
+  "checked": 1798576531,
   "lat": 17.4320377,
   "lon": 78.3544805,
   "osm_name": "The Glass Onion",
   "osm_url": "https://www.openstreetmap.org/way/412935840",
-  "v": 2
+  "v": 3
  },
  "hyderabad:grand-hotel": {
-  "checked": 1798189892,
-  "lat": 17.4767264,
-  "lon": 78.5639573,
-  "osm_name": "Hotel Swagath grand",
-  "osm_url": "https://www.openstreetmap.org/node/12538926485"
+  "checked": 1798576531,
+  "lat": 17.4172114,
+  "lon": 78.4556832,
+  "osm_name": "NKM's Grand Hotel",
+  "osm_url": "https://www.openstreetmap.org/way/356534946",
+  "v": 3
  },
  "hyderabad:green-park": {
   "approx": "Begumpet",
-  "checked": 1798204173,
+  "checked": 1798576531,
   "lat": 17.446195,
   "lon": 78.463016,
-  "v": 2
+  "v": 3
  },
  "hyderabad:gudgudee": {
   "approx": "Madhapur",
-  "checked": 1798204173,
+  "checked": 1798576531,
   "lat": 17.4408924,
   "lon": 78.3916304,
-  "v": 2
+  "v": 3
  },
  "hyderabad:hanok": {
   "approx": "Film Nagar",
@@ -10533,10 +10599,10 @@
  },
  "hyderabad:hillstar": {
   "approx": "Khairatabad",
-  "checked": 1798204173,
+  "checked": 1798576531,
   "lat": 17.4117706,
   "lon": 78.4622003,
-  "v": 2
+  "v": 3
  },
  "hyderabad:huber-&-holly": {
   "checked": 1798204173,
@@ -10551,45 +10617,47 @@
   "osm_url": "https://www.openstreetmap.org/node/6651444886"
  },
  "hyderabad:iguru": {
-  "checked": 1798189950,
+  "checked": 1798576531,
   "lat": 17.4181368,
   "lon": 78.3752194,
   "osm_name": "IGURU",
-  "osm_url": "https://www.openstreetmap.org/node/13123278412"
+  "osm_url": "https://www.openstreetmap.org/node/13123278412",
+  "v": 3
  },
  "hyderabad:ishtaa": {
   "approx": "Gachibowli",
-  "checked": 1798204173,
+  "checked": 1798576531,
   "lat": 17.4436222,
   "lon": 78.3519638,
-  "v": 2
+  "v": 3
  },
  "hyderabad:itc-kohenur": {
-  "checked": 1798422150,
+  "checked": 1798576531,
   "lat": 17.432179,
   "lon": 78.3849981,
   "osm_name": "ITC Kohenur",
   "osm_url": "https://www.openstreetmap.org/node/7097251734",
-  "v": 2
+  "v": 3
  },
  "hyderabad:itlu": {
   "approx": "Jubilee Hills",
-  "checked": 1798204173,
+  "checked": 1798576531,
   "lat": 17.4308362,
   "lon": 78.4102882,
-  "v": 2
+  "v": 3
  },
  "hyderabad:izumi": {
-  "checked": 1798204173,
+  "checked": 1798576531,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "hyderabad:kakatiya-mess": {
-  "checked": 1798189889,
-  "lat": 17.4333993,
-  "lon": 78.4471765,
-  "osm_name": "Kakatiya Mess- Take Away",
-  "osm_url": "https://www.openstreetmap.org/node/10280159809"
+  "checked": 1798576531,
+  "lat": 17.4335498,
+  "lon": 78.4468549,
+  "osm_name": "Kakatiya Mess",
+  "osm_url": "https://www.openstreetmap.org/node/10279582853",
+  "v": 3
  },
  "hyderabad:kake-di-hatti": {
   "checked": 1798204173,
@@ -10597,11 +10665,12 @@
   "v": 2
  },
  "hyderabad:kamat": {
-  "checked": 1798189885,
+  "checked": 1798576531,
   "lat": 17.4042686,
   "lon": 78.4673927,
   "osm_name": "Hotel Kamat",
-  "osm_url": "https://www.openstreetmap.org/way/627094419"
+  "osm_url": "https://www.openstreetmap.org/way/627094419",
+  "v": 3
  },
  "hyderabad:kami": {
   "checked": 1798204173,
@@ -10609,34 +10678,34 @@
   "v": 2
  },
  "hyderabad:kapoors-cafe": {
-  "checked": 1798204173,
+  "checked": 1798576531,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "hyderabad:katha": {
-  "checked": 1798422150,
+  "checked": 1798576531,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "hyderabad:ko-ko-kai": {
-  "checked": 1798204173,
+  "checked": 1798576531,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "hyderabad:krishnapatnam": {
-  "checked": 1798422150,
+  "checked": 1798576531,
   "lat": 17.4299418,
   "lon": 78.4113051,
   "osm_name": "Krishnapatnam",
   "osm_url": "https://www.openstreetmap.org/node/10790483073",
-  "v": 2
+  "v": 3
  },
  "hyderabad:little-italy": {
-  "checked": 1798190003,
-  "lat": 17.4160322,
-  "lon": 78.4168158,
-  "osm_name": "Little Italy",
-  "osm_url": "https://www.openstreetmap.org/node/3638711628"
+  "approx": "Kokapet",
+  "checked": 1798576531,
+  "lat": 17.3996472,
+  "lon": 78.351242,
+  "v": 3
  },
  "hyderabad:madhushala": {
   "checked": 1798189990,
@@ -10647,24 +10716,24 @@
  },
  "hyderabad:makobrew": {
   "approx": "Hyderguda",
-  "checked": 1798422150,
+  "checked": 1798576531,
   "lat": 17.4012791,
   "lon": 78.4804894,
-  "v": 2
+  "v": 3
  },
  "hyderabad:maks-kitchen": {
   "approx": "Mehdipatnam",
-  "checked": 1798422150,
+  "checked": 1798576531,
   "lat": 17.3942627,
   "lon": 78.4342514,
-  "v": 2
+  "v": 3
  },
  "hyderabad:manam": {
   "approx": "Banjara Hills",
-  "checked": 1798422150,
+  "checked": 1798576531,
   "lat": 17.4177464,
   "lon": 78.4399014,
-  "v": 2
+  "v": 3
  },
  "hyderabad:masala-republic": {
   "approx": "Gachibowli",
@@ -10674,43 +10743,47 @@
   "v": 2
  },
  "hyderabad:meridian": {
-  "checked": 1798422150,
+  "checked": 1798576531,
   "lat": 17.4274254,
   "lon": 78.4522893,
   "osm_name": "Meridian Restuarant",
   "osm_url": "https://www.openstreetmap.org/node/10279582852",
-  "v": 2
+  "v": 3
  },
  "hyderabad:midori": {
-  "checked": 1798204173,
+  "checked": 1798576531,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "hyderabad:milano-ice-cream": {
-  "checked": 1798189994,
+  "checked": 1798576531,
   "lat": 17.426585,
   "lon": 78.4072634,
   "osm_name": "Milano Ice cream, Jublee Hills",
-  "osm_url": "https://www.openstreetmap.org/node/14143947801"
+  "osm_url": "https://www.openstreetmap.org/node/14143947801",
+  "v": 3
  },
  "hyderabad:minerva": {
-  "checked": 1798189918,
-  "lat": 17.4013136,
-  "lon": 78.4853821,
-  "osm_name": "Minerva Coffee House",
-  "osm_url": "https://www.openstreetmap.org/node/613410619"
+  "checked": 1798576531,
+  "lat": 17.4594714,
+  "lon": 78.3659499,
+  "osm_name": "Minerva",
+  "osm_url": "https://www.openstreetmap.org/node/3554603085",
+  "v": 3
  },
  "hyderabad:mireil": {
   "approx": "Jubilee Hills",
-  "checked": 1798204173,
+  "checked": 1798576531,
   "lat": 17.4308362,
   "lon": 78.4102882,
-  "v": 2
+  "v": 3
  },
  "hyderabad:naanis": {
-  "checked": 1798204173,
-  "lat": null,
-  "v": 2
+  "approx": "Gachibowli",
+  "checked": 1798576531,
+  "lat": 17.4436222,
+  "lon": 78.3519638,
+  "v": 3
  },
  "hyderabad:naintara": {
   "checked": 1798204173,
@@ -10718,11 +10791,12 @@
   "v": 2
  },
  "hyderabad:nanking": {
-  "checked": 1798189906,
+  "checked": 1798576531,
   "lat": 17.4421971,
   "lon": 78.4903362,
   "osm_name": "Nanking",
-  "osm_url": "https://www.openstreetmap.org/node/889676523"
+  "osm_url": "https://www.openstreetmap.org/node/889676523",
+  "v": 3
  },
  "hyderabad:nattu-kitchen-and-bar": {
   "approx": "Madhapur",
@@ -10732,63 +10806,68 @@
   "v": 2
  },
  "hyderabad:naturals": {
-  "checked": 1798189896,
+  "checked": 1798576531,
   "lat": 17.438569,
   "lon": 78.3992127,
   "osm_name": "Naturals",
-  "osm_url": "https://www.openstreetmap.org/node/5215853462"
+  "osm_url": "https://www.openstreetmap.org/node/5215853462",
+  "v": 3
  },
  "hyderabad:nawabs": {
-  "checked": 1798189869,
-  "lat": 17.5428942,
-  "lon": 78.4921156,
-  "osm_name": "nawabs dine",
-  "osm_url": "https://www.openstreetmap.org/node/7244059226"
+  "approx": "Gachibowli",
+  "checked": 1798576531,
+  "lat": 17.4436222,
+  "lon": 78.3519638,
+  "v": 3
  },
  "hyderabad:niagra": {
   "approx": "Chaderghat",
-  "checked": 1798204173,
+  "checked": 1798576531,
   "lat": 17.3820325,
   "lon": 78.4925338,
-  "v": 2
+  "v": 3
  },
  "hyderabad:niloufer": {
-  "checked": 1798189883,
+  "checked": 1798576531,
   "lat": 17.4342994,
   "lon": 78.3770261,
   "osm_name": "Niloufer",
-  "osm_url": "https://www.openstreetmap.org/node/13906515288"
+  "osm_url": "https://www.openstreetmap.org/node/13906515288",
+  "v": 3
  },
  "hyderabad:nove": {
   "approx": "Kokapet",
-  "checked": 1798204173,
+  "checked": 1798576531,
   "lat": 17.3996472,
   "lon": 78.351242,
-  "v": 2
+  "v": 3
  },
  "hyderabad:ohris": {
-  "checked": 1798189915,
+  "checked": 1798576531,
   "lat": 17.4083441,
   "lon": 78.4390226,
   "osm_name": "Ohris",
-  "osm_url": "https://www.openstreetmap.org/node/2352108916"
+  "osm_url": "https://www.openstreetmap.org/node/2352108916",
+  "v": 3
  },
  "hyderabad:olive-bistro": {
-  "checked": 1798422150,
+  "checked": 1798576531,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "hyderabad:oye-kake": {
   "approx": "Sattva Knowledge City",
-  "checked": 1798204173,
+  "checked": 1798576531,
   "lat": 17.4337929,
   "lon": 78.3814049,
-  "v": 2
+  "v": 3
  },
  "hyderabad:panchakattu-dosa": {
-  "checked": 1798204173,
-  "lat": null,
-  "v": 2
+  "approx": "Begumpet",
+  "checked": 1798576531,
+  "lat": 17.446195,
+  "lon": 78.463016,
+  "v": 3
  },
  "hyderabad:pancharatan": {
   "approx": "Kacheguda",
@@ -10799,10 +10878,10 @@
  },
  "hyderabad:parampara": {
   "approx": "Banjara Hills",
-  "checked": 1798204173,
+  "checked": 1798576531,
   "lat": 17.4177464,
   "lon": 78.4399014,
-  "v": 2
+  "v": 3
  },
  "hyderabad:peni": {
   "checked": 1798204173,
@@ -10810,19 +10889,19 @@
   "v": 2
  },
  "hyderabad:peshawar": {
-  "checked": 1798422150,
-  "lat": 17.402817,
-  "lon": 78.4615197,
+  "checked": 1798576531,
+  "lat": 17.3709237,
+  "lon": 78.5004657,
   "osm_name": "Peshawar",
-  "osm_url": "https://www.openstreetmap.org/node/6187870086",
-  "v": 2
+  "osm_url": "https://www.openstreetmap.org/node/10087099043",
+  "v": 3
  },
  "hyderabad:pista-house": {
-  "checked": 1798189863,
-  "lat": 17.356383,
-  "lon": 78.4734859,
-  "osm_name": "Pista House",
-  "osm_url": "https://www.openstreetmap.org/node/8978050171"
+  "approx": "Tolichowki",
+  "checked": 1798576531,
+  "lat": 17.4002904,
+  "lon": 78.4118051,
+  "v": 3
  },
  "hyderabad:ps-cheese": {
   "approx": "Madhapur",
@@ -10832,63 +10911,66 @@
   "v": 2
  },
  "hyderabad:raghavendra-tiffins": {
-  "checked": 1798422150,
+  "checked": 1798576531,
   "lat": 17.3992124,
   "lon": 78.512253,
   "osm_name": "RAGHAVENDRA TIFFINS",
   "osm_url": "https://www.openstreetmap.org/way/331355959",
-  "v": 2
+  "v": 3
  },
  "hyderabad:rameshwaram-cafe": {
-  "checked": 1798189910,
+  "checked": 1798576531,
   "lat": 17.4474941,
   "lon": 78.3861532,
   "osm_name": "The Rameshwaram Cafe",
-  "osm_url": "https://www.openstreetmap.org/way/744820578"
+  "osm_url": "https://www.openstreetmap.org/way/744820578",
+  "v": 3
  },
  "hyderabad:rayalaseema-ruchulu": {
-  "checked": 1798189928,
-  "lat": 17.4466084,
-  "lon": 78.38426,
+  "checked": 1798576531,
+  "lat": 17.4029099,
+  "lon": 78.4629818,
   "osm_name": "Rayalaseema Ruchulu",
-  "osm_url": "https://www.openstreetmap.org/node/5970759667"
+  "osm_url": "https://www.openstreetmap.org/node/2052606568",
+  "v": 3
  },
  "hyderabad:roastery-coffee-house": {
   "approx": "Banjara Hills",
-  "checked": 1798422150,
+  "checked": 1798576531,
   "lat": 17.4177464,
   "lon": 78.4399014,
-  "v": 2
+  "v": 3
  },
  "hyderabad:santosh-dhaba": {
-  "checked": 1798422150,
+  "checked": 1798576531,
   "lat": 17.4410918,
   "lon": 78.3605047,
   "osm_name": "Santosh dhaba",
   "osm_url": "https://www.openstreetmap.org/node/5405056315",
-  "v": 2
+  "v": 3
  },
  "hyderabad:sarvi": {
-  "checked": 1798189886,
-  "lat": 17.4129094,
-  "lon": 78.4497861,
-  "osm_name": "Sarvi Restaurant",
-  "osm_url": "https://www.openstreetmap.org/node/13536807336"
+  "checked": 1798576531,
+  "lat": 17.4131835,
+  "lon": 78.459351,
+  "osm_name": "Cafe Sarvi",
+  "osm_url": "https://www.openstreetmap.org/node/892055989",
+  "v": 3
  },
  "hyderabad:sattvam": {
   "approx": "Banjara Hills",
-  "checked": 1798204173,
+  "checked": 1798576531,
   "lat": 17.4177464,
   "lon": 78.4399014,
-  "v": 2
+  "v": 3
  },
  "hyderabad:shah-ghouse": {
-  "checked": 1798422150,
+  "checked": 1798576531,
   "lat": 17.4266793,
   "lon": 78.3764491,
   "osm_name": "Shah Ghouse",
   "osm_url": "https://www.openstreetmap.org/node/7248877413",
-  "v": 2
+  "v": 3
  },
  "hyderabad:shoyu": {
   "checked": 1798204173,
@@ -10897,10 +10979,10 @@
  },
  "hyderabad:sorrel": {
   "approx": "Madhapur",
-  "checked": 1798204173,
+  "checked": 1798576531,
   "lat": 17.4408924,
   "lon": 78.3916304,
-  "v": 2
+  "v": 3
  },
  "hyderabad:spice-6": {
   "checked": 1798189987,
@@ -10910,18 +10992,20 @@
   "osm_url": "https://www.openstreetmap.org/node/7246517950"
  },
  "hyderabad:spicy-venue": {
-  "checked": 1798189970,
+  "checked": 1798576531,
   "lat": 17.4350835,
   "lon": 78.4109333,
   "osm_name": "The Spicy Venue",
-  "osm_url": "https://www.openstreetmap.org/way/356287939"
+  "osm_url": "https://www.openstreetmap.org/way/356287939",
+  "v": 3
  },
  "hyderabad:sri-kanya": {
-  "checked": 1798189939,
+  "checked": 1798576531,
   "lat": 17.4296516,
   "lon": 78.4554308,
   "osm_name": "Sri Kanya Comfort",
-  "osm_url": "https://www.openstreetmap.org/node/6771713700"
+  "osm_url": "https://www.openstreetmap.org/node/6771713700",
+  "v": 3
  },
  "hyderabad:swaad-of-south": {
   "approx": "Basheerbagh",
@@ -10931,48 +11015,49 @@
   "v": 2
  },
  "hyderabad:sweekar": {
-  "checked": 1798189919,
+  "checked": 1798576531,
   "lat": 17.3901808,
   "lon": 78.4908195,
   "osm_name": "Sweekar",
-  "osm_url": "https://www.openstreetmap.org/node/4980149821"
+  "osm_url": "https://www.openstreetmap.org/node/4980149821",
+  "v": 3
  },
  "hyderabad:tahinah": {
   "approx": "Tolichowki",
-  "checked": 1798204173,
+  "checked": 1798576531,
   "lat": 17.4002904,
   "lon": 78.4118051,
-  "v": 2
+  "v": 3
  },
  "hyderabad:taj-mahal": {
-  "checked": 1798204173,
+  "checked": 1798576531,
   "lat": 17.3994045,
   "lon": 78.4925404,
   "osm_name": "Taj Mahal",
   "osm_url": "https://www.openstreetmap.org/node/636456841",
-  "v": 2
+  "v": 3
  },
  "hyderabad:tattva": {
   "approx": "Begumpet",
-  "checked": 1798422150,
+  "checked": 1798576531,
   "lat": 17.446195,
   "lon": 78.463016,
-  "v": 2
+  "v": 3
  },
  "hyderabad:tatva": {
   "approx": "Banjara Hills",
-  "checked": 1798204173,
+  "checked": 1798576531,
   "lat": 17.4177464,
   "lon": 78.4399014,
-  "v": 2
+  "v": 3
  },
  "hyderabad:telangana-spice-kitchen": {
-  "checked": 1798422150,
+  "checked": 1798576531,
   "lat": 17.428695,
   "lon": 78.4197433,
   "osm_name": "Telangana Spice Kitchen Bar&Grill",
   "osm_url": "https://www.openstreetmap.org/way/356458936",
-  "v": 2
+  "v": 3
  },
  "hyderabad:telusa": {
   "approx": "Kokapet",
@@ -10982,21 +11067,22 @@
   "v": 2
  },
  "hyderabad:tre-forni": {
-  "checked": 1798422150,
+  "checked": 1798576531,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "hyderabad:true-black": {
-  "checked": 1798189879,
+  "checked": 1798576531,
   "lat": 17.414278,
   "lon": 78.4080205,
   "osm_name": "True Black Filmnagar",
-  "osm_url": "https://www.openstreetmap.org/node/14253889909"
+  "osm_url": "https://www.openstreetmap.org/node/14253889909",
+  "v": 3
  },
  "hyderabad:udan-yatri-cafe": {
-  "checked": 1798204173,
+  "checked": 1798576531,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "hyderabad:vedham": {
   "checked": 1798204173,
@@ -11005,17 +11091,17 @@
  },
  "hyderabad:veg-park": {
   "approx": "Basheerbagh",
-  "checked": 1798204173,
+  "checked": 1798576531,
   "lat": 17.4010906,
   "lon": 78.4758795,
-  "v": 2
+  "v": 3
  },
  "hyderabad:vivaha-bhojanambu": {
   "approx": "Jubilee Hills",
-  "checked": 1798568798,
+  "checked": 1798576531,
   "lat": 17.4308362,
   "lon": 78.4102882,
-  "v": 2
+  "v": 3
  },
  "hyderabad:zam-zam": {
   "checked": 1798189978,
