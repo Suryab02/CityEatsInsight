@@ -25,6 +25,8 @@ export default function App() {
           CityEatsInsight
         </Link>
       </header>
+      {/* reserve a screen of height so the footer doesn't jump when a page's data arrives */}
+      <div style={{ minHeight: "100svh" }}>
       <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/city/:slug" element={<CityLayout />}>
@@ -42,6 +44,7 @@ export default function App() {
         </Route>
         <Route path="*" element={<NotFound />} />
       </Routes>
+      </div>
       <footer className="mt-24 py-10 text-sm muted grid gap-3 md:grid-cols-2" style={{ borderTop: "1px solid var(--oat)" }}>
         <p>
           Rankings come from public Reddit threads. An AI model reads each comment and notes which places it recommends
