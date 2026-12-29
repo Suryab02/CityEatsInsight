@@ -63,3 +63,40 @@ def sentence_with(name: str, text: str, limit: int = 220) -> str:
 def is_verbatim(quote: str, text: str) -> bool:
     q = fold(quote)
     return len(q) >= 8 and q in fold(text)
+
+
+# Joining words kept lowercase inside a name: "B for Biriyani", "Kake da Hotel".
+SMALL_WORDS = {"and", "of", "the", "for", "da", "di", "ka", "ki", "ke", "de", "la", "by", "on", "n", "&", "to", "at", "in"}
+
+
+def _cap(word: str, first: bool) -> str:
+    if not word[:1].isalpha():
+        return word
+    if not first and word.lower() in SMALL_WORDS:
+        return word.lower()
+    if word.isupper() and len(word) <= 4:  # KFC, MTR, RRR
+        return word
+    if any(c.isupper() for c in word[1:]) and not word.isupper():  # HotBox, McDonald's
+        return word
+    return word[0].upper() + word[1:].lower()
+
+
+def tidy_name(name: str, spellings=(), city_words=frozenset()) -> str:
+    """A clean display name: 'hot box' -> 'Hot Box', 'NOORIYA' -> 'Nooriya',
+    'Broadway coimbatore' -> 'Broadway'. A well-written spelling people used wins."""
+    words = name.split()
+    while len(words) > 1 and fold(words[-1]) in city_words and name_tokens(" ".join(words[:-1])):
+        words.pop()
+    name = " ".join(words)
+    if _well_cased(name) or (name.isupper() and len(name) <= 4):
+        return name
+    good = [s.strip() for s in spellings if fold(s) == fold(name) and _well_cased(s.strip())]
+    if good:
+        return max(set(good), key=good.count)
+    return " ".join(_cap(w, i == 0) for i, w in enumerate(name.split()))
+
+
+def _well_cased(name: str) -> bool:
+    words = [w for w in name.split() if w[:1].isalpha()]
+    return bool(words) and not name.isupper() and all(
+        w[0].isupper() or w.lower() in SMALL_WORDS for w in words) and words[0][0].isupper()

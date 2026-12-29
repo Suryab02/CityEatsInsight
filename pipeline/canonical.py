@@ -46,9 +46,11 @@ For every new name return:
 - raw: the new name exactly as given.
 - place: the canonical name. If it is a known place (any spelling, abbreviation, or a branch of it),
   use the known name exactly. If several new names are the same place, give them the same canonical name.
-  Otherwise give the clean, commonly used name (e.g. "Shah Ghouse", not "shah ghouse hotel tolichowki").
+  Otherwise give the clean, commonly used name in Title Case (e.g. "Shah Ghouse", not "shah ghouse hotel tolichowki").
+  Fix obvious misspellings, keep the place's own styling ("HotBox", "MTR"), and leave out the city name.
 - branch: the branch or neighbourhood if the name includes one ("RTC X Roads"), else "".
-- not_a_place: true if it is a generic description, a dish, a chain category or a delivery app, not one place.
+- not_a_place: true if it is a generic description, a dish, a chain category, a delivery app, or a place that
+  doesn't serve food (a mall, cinema, park or shop), not one eatery.
 Different businesses that merely share a word are NOT the same place."""
 
 DISH_SCHEMA = {
@@ -133,12 +135,14 @@ def merge_duplicate_places(store, log=print) -> int:
             counts[pid] += 1
     order = sorted(names["places"], key=lambda pid: -counts[pid])
     keys = {pid: squashed(names["places"][pid]["name"]) for pid in order}
+    joined = {pid: fold(names["places"][pid]["name"]).replace(" ", "") for pid in order}  # 'bake house' = 'bakehouse'
     merged = {}
     for i, pid in enumerate(order):
         if pid in merged:
             continue
         for other in order[i + 1:]:
-            if other not in merged and _same_name(keys[pid], keys[other]):
+            if other not in merged and (_same_name(keys[pid], keys[other])
+                                        or (len(joined[pid]) >= 6 and joined[pid] == joined[other])):
                 merged[other] = pid
     for entry in names["raw"].values():
         if entry.get("place") in merged:

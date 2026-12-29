@@ -21,7 +21,7 @@ import time
 from collections import Counter, defaultdict
 from urllib.parse import quote_plus
 
-from .text import fold
+from .text import fold, tidy_name
 
 HALF_LIFE_DAYS = 365
 TRENDING_DAYS = 30
@@ -121,7 +121,9 @@ def _quotes(ms: list[dict]) -> list[dict]:
     return sorted(picked, key=lambda q: q["upvotes"], reverse=True)
 
 
-def build_place(pid: str, name: str, ms: list[dict], city_name: str, now: float, geo: dict | None) -> dict:
+def build_place(pid: str, name: str, ms: list[dict], city_name: str, now: float, geo: dict | None,
+                city_words=frozenset()) -> dict:
+    name = tidy_name(name, [m["place"] for m in ms], city_words)
     vs = votes(ms, now)
     counts = Counter(v["sentiment"] for v in vs)
 
@@ -260,7 +262,9 @@ def combine(mentions: list[dict], names: dict, dish_map: dict, city: dict, stats
 
 
 def _build_places(grouped, names, city, now, geocode, skip=frozenset()) -> list[dict]:
-    return [build_place(pid, names["places"][pid]["name"], ms, city["name"], now, geocode.get(f"{city['slug']}:{pid}"))
+    city_words = {fold(w) for w in (city["slug"], city["name"], *city.get("aliases", ()))}
+    return [build_place(pid, names["places"][pid]["name"], ms, city["name"], now, geocode.get(f"{city['slug']}:{pid}"),
+                        city_words)
             for pid, ms in grouped.items()
             if pid not in skip and len({m["author"] for m in ms}) >= MIN_VOTERS]
 
