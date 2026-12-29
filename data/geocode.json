@@ -1640,13 +1640,39 @@
   "lat": 15.4878853,
   "lon": 73.8262582
  },
+ "area:goa:anjuna and siolim road": {
+  "lat": null
+ },
  "area:goa:assagao": {
   "lat": 15.5981002,
   "lon": 73.7721529
  },
+ "area:goa:bambolim": {
+  "lat": 15.4581062,
+  "lon": 73.8514475
+ },
+ "area:goa:benaulim": {
+  "lat": 15.2601367,
+  "lon": 73.9275675
+ },
+ "area:goa:betalbatim": {
+  "lat": 15.300881,
+  "lon": 73.9203
+ },
  "area:goa:calangute": {
   "lat": 15.545594,
   "lon": 73.7646182
+ },
+ "area:goa:fatima convent": {
+  "lat": null
+ },
+ "area:goa:fontainhas": {
+  "lat": 15.496656,
+  "lon": 73.831081
+ },
+ "area:goa:khorlim": {
+  "lat": 15.5938714,
+  "lon": 73.8031589
  },
  "area:goa:mapusa": {
   "lat": null
@@ -1669,7 +1695,17 @@
  "area:goa:north goa": {
   "lat": null
  },
+ "area:goa:palolem": {
+  "lat": 15.012796,
+  "lon": 74.0219498
+ },
+ "area:goa:panaji": {
+  "lat": null
+ },
  "area:goa:panjim": {
+  "lat": null
+ },
+ "area:goa:panjim church": {
   "lat": null
  },
  "area:goa:porvorim": {
@@ -1697,6 +1733,10 @@
  "area:goa:taleigao": {
   "lat": 15.4702665,
   "lon": 73.8225674
+ },
+ "area:goa:vasco": {
+  "lat": 15.3984159,
+  "lon": 73.8128829
  },
  "area:guwahati:adabari": {
   "lat": null
@@ -8712,99 +8752,98 @@
   "v": 3
  },
  "goa:affo": {
-  "checked": 1798276168,
+  "checked": 1798573059,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "goa:aflatoon": {
-  "checked": 1798276168,
-  "lat": 15.5899611,
-  "lon": 73.8139486,
+  "checked": 1798573059,
+  "lat": 15.5899314,
+  "lon": 73.8138112,
   "osm_name": "Aflatoon",
-  "osm_url": "https://www.openstreetmap.org/node/13064706469",
-  "v": 2
+  "osm_url": "https://www.openstreetmap.org/node/13064706472",
+  "v": 3
  },
  "goa:ali-home-cafe": {
   "approx": "Porvorim",
-  "checked": 1798472559,
+  "checked": 1798573059,
   "lat": 15.5251356,
   "lon": 73.828272,
-  "v": 2
+  "v": 3
  },
  "goa:anantashram": {
-  "checked": 1798276168,
+  "checked": 1798573059,
   "lat": 15.398416,
   "lon": 73.812515,
   "osm_name": "Hotel Anantashram",
   "osm_url": "https://www.openstreetmap.org/node/4286205195",
-  "v": 2
+  "v": 3
  },
  "goa:ashok": {
-  "checked": 1798276168,
+  "checked": 1798573059,
   "lat": 15.4988436,
   "lon": 73.8328352,
   "osm_name": "Ashok Bar And Restaurant",
   "osm_url": "https://www.openstreetmap.org/node/13867425295",
-  "v": 2
+  "v": 3
  },
  "goa:aunty-maria": {
-  "checked": 1798276168,
+  "checked": 1798573059,
   "lat": 15.4972302,
   "lon": 73.8248028,
   "osm_name": "Aunty Maria",
   "osm_url": "https://www.openstreetmap.org/node/4077117122",
-  "v": 2
+  "v": 3
  },
  "goa:babaji": {
-  "checked": 1798472559,
-  "lat": 15.6296696,
-  "lon": 73.7655752,
-  "osm_name": "babaji",
-  "osm_url": "https://www.openstreetmap.org/node/6124833087",
-  "v": 2
+  "checked": 1798573059,
+  "lat": 15.5909807,
+  "lon": 73.8100237,
+  "osm_name": "Babaji Cafeteria",
+  "osm_url": "https://www.openstreetmap.org/node/1656637300",
+  "v": 3
  },
  "goa:bakers-street": {
   "approx": "Porvorim",
-  "checked": 1798276168,
+  "checked": 1798573059,
   "lat": 15.5251356,
   "lon": 73.828272,
-  "v": 2
+  "v": 3
  },
  "goa:bawarchi-biryani": {
-  "checked": 1798276168,
-  "lat": 15.6268953,
-  "lon": 73.7623064,
-  "osm_name": "Bawarchi Royal Biryani",
-  "osm_url": "https://www.openstreetmap.org/node/14503001957",
-  "v": 2
+  "approx": "Porvorim",
+  "checked": 1798573059,
+  "lat": 15.5251356,
+  "lon": 73.828272,
+  "v": 3
  },
  "goa:bawri": {
-  "checked": 1798276168,
+  "checked": 1798573059,
   "lat": 15.5967271,
   "lon": 73.7884304,
   "osm_name": "Bawri",
   "osm_url": "https://www.openstreetmap.org/node/11792018488",
-  "v": 2
+  "v": 3
  },
  "goa:biryani-by-kilo": {
   "approx": "Miramar",
-  "checked": 1798276168,
+  "checked": 1798573059,
   "lat": 15.4827569,
   "lon": 73.8093495,
-  "v": 2
+  "v": 3
  },
  "goa:biryani-more-2-0": {
-  "checked": 1798276168,
+  "checked": 1798573059,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "goa:biryani-palace": {
-  "checked": 1798276168,
+  "checked": 1798573059,
   "lat": 15.530895,
   "lon": 73.82665,
   "osm_name": "Biryani Palace",
   "osm_url": "https://www.openstreetmap.org/node/4298797694",
-  "v": 2
+  "v": 3
  },
  "goa:bombil": {
   "checked": 1798276168,
@@ -8816,310 +8855,308 @@
  },
  "goa:breaking-bread": {
   "approx": "Sangolda",
-  "checked": 1798472559,
+  "checked": 1798573059,
   "lat": 15.5454334,
   "lon": 73.8114185,
-  "v": 2
+  "v": 3
  },
  "goa:cafe-bhonsle": {
-  "checked": 1798276168,
+  "checked": 1798573059,
   "lat": 15.5343954,
   "lon": 73.8212131,
   "osm_name": "Cafe Bhonsle",
   "osm_url": "https://www.openstreetmap.org/node/7085453085",
-  "v": 2
+  "v": 3
  },
  "goa:cafe-st-francis-xavier": {
-  "checked": 1798472559,
+  "checked": 1798573059,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "goa:cafe-tatos": {
-  "checked": 1798472559,
+  "checked": 1798573059,
   "lat": 15.4937137,
   "lon": 73.8358411,
   "osm_name": "Tato's",
   "osm_url": "https://www.openstreetmap.org/node/4075492681",
-  "v": 2
+  "v": 3
  },
  "goa:cantina-bodega": {
   "approx": "Altinho",
-  "checked": 1798472559,
+  "checked": 1798573059,
   "lat": 15.4878853,
   "lon": 73.8262582,
-  "v": 2
+  "v": 3
  },
  "goa:casanoni": {
-  "checked": 1798472559,
+  "checked": 1798573059,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "goa:cavatina": {
-  "checked": 1798276168,
+  "checked": 1798573059,
   "lat": 15.243052,
   "lon": 73.929855,
   "osm_name": "Cavatina Cuchina",
   "osm_url": "https://www.openstreetmap.org/node/4107837420",
-  "v": 2
+  "v": 3
  },
  "goa:cheeky-chilli-restaurant": {
-  "checked": 1798472559,
+  "checked": 1798573059,
   "lat": 15.0125192,
   "lon": 74.023715,
   "osm_name": "Cheeky Chilli",
   "osm_url": "https://www.openstreetmap.org/node/5503255724",
-  "v": 2
+  "v": 3
  },
  "goa:coffee-cove": {
-  "checked": 1798276168,
+  "checked": 1798573059,
   "lat": 15.5342913,
   "lon": 73.8217111,
   "osm_name": "Coffee Cove",
   "osm_url": "https://www.openstreetmap.org/node/4680218500",
-  "v": 2
+  "v": 3
  },
  "goa:copperleaf": {
-  "checked": 1798276168,
+  "checked": 1798573059,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "goa:cream-centre": {
-  "checked": 1798276168,
+  "checked": 1798573059,
   "lat": 15.272499,
   "lon": 73.97122,
   "osm_name": "Shiv Sai Ice Cream & Fast Food Centre",
   "osm_url": "https://www.openstreetmap.org/node/4247890800",
-  "v": 2
+  "v": 3
  },
  "goa:creme-choc": {
   "approx": "Porvorim",
-  "checked": 1798276168,
+  "checked": 1798573059,
   "lat": 15.5251356,
   "lon": 73.828272,
-  "v": 2
+  "v": 3
  },
  "goa:delfinos": {
   "approx": "Porvorim",
-  "checked": 1798276168,
+  "checked": 1798573059,
   "lat": 15.5251356,
   "lon": 73.828272,
-  "v": 2
+  "v": 3
  },
  "goa:florentime": {
   "approx": "Saligao",
-  "checked": 1798276168,
+  "checked": 1798573059,
   "lat": 15.5462074,
   "lon": 73.7891386,
-  "v": 2
+  "v": 3
  },
  "goa:house-of-hyderabad-biryani": {
   "approx": "Taleigao",
-  "checked": 1798276168,
+  "checked": 1798573059,
   "lat": 15.4702665,
   "lon": 73.8225674,
-  "v": 2
+  "v": 3
  },
  "goa:khyber": {
   "approx": "Navelim",
-  "checked": 1798276168,
+  "checked": 1798573059,
   "lat": 15.2565946,
   "lon": 73.9664212,
-  "v": 2
+  "v": 3
  },
  "goa:larder-and-folk": {
-  "checked": 1798276168,
+  "checked": 1798573059,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "goa:mana-andhra-ruchulu": {
   "approx": "Calangute",
-  "checked": 1798276168,
+  "checked": 1798573059,
   "lat": 15.545594,
   "lon": 73.7646182,
-  "v": 2
+  "v": 3
  },
  "goa:mars-supermarket": {
-  "checked": 1798472559,
+  "checked": 1798573059,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "goa:martins-corner": {
-  "checked": 1798276168,
+  "checked": 1798573059,
   "lat": 15.3037967,
   "lon": 73.914422,
   "osm_name": "Martin's Corner",
   "osm_url": "https://www.openstreetmap.org/node/3148966211",
-  "v": 2
+  "v": 3
  },
  "goa:maverick-&-farmer": {
-  "checked": 1798276168,
+  "checked": 1798573059,
   "lat": 15.499219,
   "lon": 73.8321784,
   "osm_name": "Maverick & Farmer Coffee",
   "osm_url": "https://www.openstreetmap.org/node/13273604201",
-  "v": 2
+  "v": 3
  },
  "goa:moksha": {
   "approx": "Porvorim",
-  "checked": 1798276168,
+  "checked": 1798573059,
   "lat": 15.5251356,
   "lon": 73.828272,
-  "v": 2
+  "v": 3
  },
  "goa:monas": {
   "approx": "Porvorim",
-  "checked": 1798276168,
+  "checked": 1798573059,
   "lat": 15.5251356,
   "lon": 73.828272,
-  "v": 2
+  "v": 3
  },
  "goa:mothers-kitchen": {
-  "checked": 1798472559,
-  "lat": 15.7232608,
-  "lon": 73.7195029,
-  "osm_name": "Mother's kitchen",
-  "osm_url": "https://www.openstreetmap.org/node/6315442185",
-  "v": 2
+  "approx": "Benaulim",
+  "checked": 1798573059,
+  "lat": 15.2601367,
+  "lon": 73.9275675,
+  "v": 3
  },
  "goa:navtara": {
-  "checked": 1798472559,
-  "lat": 15.626521,
-  "lon": 73.7654716,
-  "osm_name": "Navtara",
-  "osm_url": "https://www.openstreetmap.org/node/4740906625",
-  "v": 2
+  "approx": "Vasco",
+  "checked": 1798573059,
+  "lat": 15.3984159,
+  "lon": 73.8128829,
+  "v": 3
  },
  "goa:niyaaz": {
-  "checked": 1798276168,
-  "lat": 15.537264,
-  "lon": 73.8192054,
+  "checked": 1798573059,
+  "lat": 15.478928,
+  "lon": 73.848735,
   "osm_name": "Niyaaz",
-  "osm_url": "https://www.openstreetmap.org/node/8496208717",
-  "v": 2
+  "osm_url": "https://www.openstreetmap.org/node/4291053292",
+  "v": 3
  },
  "goa:niyaz": {
-  "checked": 1798276168,
+  "checked": 1798573059,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "goa:omio": {
-  "checked": 1798276168,
+  "checked": 1798573059,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "goa:padaria-prazeres": {
-  "checked": 1798276168,
+  "checked": 1798573059,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "goa:pakiza": {
-  "checked": 1798276168,
+  "checked": 1798573059,
   "lat": 15.4989803,
   "lon": 73.8311317,
   "osm_name": "Pakiza Restaurant",
   "osm_url": "https://www.openstreetmap.org/node/4299633099",
-  "v": 2
+  "v": 3
  },
  "goa:peep-kitchen": {
-  "checked": 1798276168,
+  "checked": 1798573059,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "goa:petisco": {
-  "checked": 1798276168,
+  "checked": 1798573059,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "goa:poie-re": {
-  "checked": 1798472559,
+  "checked": 1798573059,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "goa:praca-prazeres": {
-  "checked": 1798472559,
+  "checked": 1798573059,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "goa:reis-corner": {
-  "checked": 1798276168,
+  "checked": 1798573059,
   "lat": 15.587485,
   "lon": 73.8129849,
   "osm_name": "Reis Corner",
   "osm_url": "https://www.openstreetmap.org/node/13329632277",
-  "v": 2
+  "v": 3
  },
  "goa:ritz-classics": {
-  "checked": 1798276168,
+  "checked": 1798573059,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "goa:sartaj": {
-  "checked": 1798472559,
+  "checked": 1798573059,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "goa:shagun": {
-  "checked": 1798276168,
+  "checked": 1798573059,
   "lat": 15.270406,
   "lon": 73.960754,
   "osm_name": "Hotel Shagun",
   "osm_url": "https://www.openstreetmap.org/node/4247812092",
-  "v": 2
+  "v": 3
  },
  "goa:snows-bakery": {
   "approx": "Margao",
-  "checked": 1798472559,
+  "checked": 1798573059,
   "lat": 15.272923,
   "lon": 73.9583159,
-  "v": 2
+  "v": 3
  },
  "goa:soups-&-troops": {
   "approx": "Siolim",
-  "checked": 1798276168,
+  "checked": 1798573059,
   "lat": 15.6270222,
   "lon": 73.7656851,
-  "v": 2
+  "v": 3
  },
  "goa:st-joseph-bakery": {
-  "checked": 1798472559,
+  "checked": 1798573059,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "goa:sukha": {
   "approx": "Assagao",
-  "checked": 1798276168,
+  "checked": 1798573059,
   "lat": 15.5981002,
   "lon": 73.7721529,
-  "v": 2
+  "v": 3
  },
  "goa:the-fishermans-wharf": {
-  "checked": 1798276168,
+  "checked": 1798573059,
   "lat": 15.157889,
   "lon": 73.951799,
   "osm_name": "The Fisherman's Wharf",
   "osm_url": "https://www.openstreetmap.org/node/4280446567",
-  "v": 2
+  "v": 3
  },
  "goa:the-riverfront": {
-  "checked": 1798276168,
+  "checked": 1798573059,
   "lat": 15.4989311,
   "lon": 73.8334054,
   "osm_name": "Riverfront / Down the Road",
   "osm_url": "https://www.openstreetmap.org/node/10242164147",
-  "v": 2
+  "v": 3
  },
  "goa:zakis": {
-  "checked": 1798276168,
+  "checked": 1798573059,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "goa:zantyes": {
-  "checked": 1798276168,
-  "lat": 15.5366738,
-  "lon": 73.8199979,
+  "checked": 1798573059,
+  "lat": 15.5343081,
+  "lon": 73.8217473,
   "osm_name": "Zantye's",
-  "osm_url": "https://www.openstreetmap.org/node/4680218506",
-  "v": 2
+  "osm_url": "https://www.openstreetmap.org/node/4680218503",
+  "v": 3
  },
  "guwahati:aikya": {
   "approx": "Paltan Bazar",
