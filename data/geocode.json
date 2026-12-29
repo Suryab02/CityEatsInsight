@@ -722,9 +722,16 @@
  "area:bhopal:bansal one": {
   "lat": null
  },
+ "area:bhopal:basant kunj e 8": {
+  "lat": 23.1999673,
+  "lon": 77.4359402
+ },
  "area:bhopal:bawadiya kalan": {
   "lat": 23.1836482,
   "lon": 77.4386602
+ },
+ "area:bhopal:bharat mata chowk": {
+  "lat": null
  },
  "area:bhopal:bharat talkies": {
   "lat": null
@@ -754,6 +761,13 @@
  "area:bhopal:fast": {
   "lat": null
  },
+ "area:bhopal:gulmohar colony": {
+  "lat": 23.1857251,
+  "lon": 77.4361653
+ },
+ "area:bhopal:hamidia road": {
+  "lat": null
+ },
  "area:bhopal:hoshangabad road": {
   "lat": 23.1876646,
   "lon": 77.4529413
@@ -779,6 +793,9 @@
  "area:bhopal:kerwa dam": {
   "lat": null
  },
+ "area:bhopal:kohefiza": {
+  "lat": null
+ },
  "area:bhopal:kolar": {
   "lat": 23.1823869,
   "lon": 77.4176278
@@ -789,6 +806,9 @@
  "area:bhopal:lalghati square": {
   "lat": null
  },
+ "area:bhopal:mansarover": {
+  "lat": null
+ },
  "area:bhopal:minal": {
   "lat": 23.2743912,
   "lon": 77.4586763
@@ -796,6 +816,15 @@
  "area:bhopal:mp nagar": {
   "lat": 23.1666795,
   "lon": 77.4166773
+ },
+ "area:bhopal:near aura": {
+  "lat": null
+ },
+ "area:bhopal:near bels hospital": {
+  "lat": null
+ },
+ "area:bhopal:peoples mall": {
+  "lat": null
  },
  "area:bhopal:rohit nagar": {
   "lat": 23.1818071,
@@ -3643,6 +3672,14 @@
   "lon": 77.4176278,
   "v": 2
  },
+ "bhopal:ashoka-lake-view": {
+  "checked": 1798566082,
+  "lat": 23.2402252,
+  "lon": 77.3903835,
+  "osm_name": "Hotel Lake View Ashoka",
+  "osm_url": "https://www.openstreetmap.org/way/377972150",
+  "v": 2
+ },
  "bhopal:ba-dastoor": {
   "checked": 1798359944,
   "lat": null,
@@ -3678,6 +3715,13 @@
  "bhopal:baskin-robbins": {
   "checked": 1798333614,
   "lat": null,
+  "v": 2
+ },
+ "bhopal:bella-vita": {
+  "approx": "Gulmohar Colony",
+  "checked": 1798566082,
+  "lat": 23.1857251,
+  "lon": 77.4361653,
   "v": 2
  },
  "bhopal:berry-n-bliss": {
@@ -3722,6 +3766,18 @@
  },
  "bhopal:dev-panipuri": {
   "checked": 1798359944,
+  "lat": null,
+  "v": 2
+ },
+ "bhopal:e-square": {
+  "approx": "Basant Kunj E-8",
+  "checked": 1798566082,
+  "lat": 23.1999673,
+  "lon": 77.4359402,
+  "v": 2
+ },
+ "bhopal:echoes": {
+  "checked": 1798566082,
   "lat": null,
   "v": 2
  },
@@ -3773,6 +3829,13 @@
   "osm_url": "https://www.openstreetmap.org/node/13928812414",
   "v": 2
  },
+ "bhopal:handcrafted": {
+  "approx": "10 No.",
+  "checked": 1798566082,
+  "lat": 23.2267976,
+  "lon": 77.4322568,
+  "v": 2
+ },
  "bhopal:ich": {
   "checked": 1798359944,
   "lat": 23.2349253,
@@ -3796,6 +3859,13 @@
   "osm_url": "https://www.openstreetmap.org/way/997689613",
   "v": 2
  },
+ "bhopal:infinity": {
+  "approx": "Mp Nagar",
+  "checked": 1798566082,
+  "lat": 23.1666795,
+  "lon": 77.4166773,
+  "v": 2
+ },
  "bhopal:ith": {
   "checked": 1798333614,
   "lat": null,
@@ -3804,6 +3874,13 @@
  "bhopal:jaffa": {
   "checked": 1798333614,
   "lat": null,
+  "v": 2
+ },
+ "bhopal:jain-rajhans-thali": {
+  "approx": "Mp Nagar",
+  "checked": 1798566082,
+  "lat": 23.1666795,
+  "lon": 77.4166773,
   "v": 2
  },
  "bhopal:jehan-numa": {
@@ -3836,8 +3913,18 @@
   "lon": 77.4324197,
   "v": 2
  },
+ "bhopal:khan-sahab": {
+  "checked": 1798566082,
+  "lat": null,
+  "v": 2
+ },
  "bhopal:kuber-dairy": {
   "checked": 1798333614,
+  "lat": null,
+  "v": 2
+ },
+ "bhopal:la-kuchina": {
+  "checked": 1798566082,
   "lat": null,
   "v": 2
  },
@@ -3860,6 +3947,11 @@
  },
  "bhopal:manohar": {
   "checked": 1798333614,
+  "lat": null,
+  "v": 2
+ },
+ "bhopal:mantar": {
+  "checked": 1798566082,
   "lat": null,
   "v": 2
  },
@@ -3888,8 +3980,18 @@
   "osm_url": "https://www.openstreetmap.org/node/8137094017",
   "v": 2
  },
+ "bhopal:mings-dynasty": {
+  "checked": 1798566082,
+  "lat": null,
+  "v": 2
+ },
  "bhopal:minto-hall": {
   "checked": 1798359944,
+  "lat": null,
+  "v": 2
+ },
+ "bhopal:mitho-wok": {
+  "checked": 1798566082,
   "lat": null,
   "v": 2
  },
@@ -3928,8 +4030,18 @@
   "lon": 77.4322568,
   "v": 2
  },
+ "bhopal:picknik-restaurant": {
+  "checked": 1798566082,
+  "lat": null,
+  "v": 2
+ },
  "bhopal:pirates-of-grill": {
   "checked": 1798359944,
+  "lat": null,
+  "v": 2
+ },
+ "bhopal:pizzeria": {
+  "checked": 1798566082,
   "lat": null,
   "v": 2
  },
@@ -3962,8 +4074,18 @@
   "lat": null,
   "v": 2
  },
+ "bhopal:rajhans-regent": {
+  "checked": 1798566082,
+  "lat": null,
+  "v": 2
+ },
  "bhopal:resrv": {
   "checked": 1798333614,
+  "lat": null,
+  "v": 2
+ },
+ "bhopal:rice-bowl": {
+  "checked": 1798566082,
   "lat": null,
   "v": 2
  },
@@ -4008,6 +4130,11 @@
   "lat": null,
   "v": 2
  },
+ "bhopal:tak": {
+  "checked": 1798566082,
+  "lat": null,
+  "v": 2
+ },
  "bhopal:tan-coffee": {
   "checked": 1798333614,
   "lat": null,
@@ -4030,6 +4157,16 @@
  },
  "bhopal:the-ten": {
   "checked": 1798333614,
+  "lat": null,
+  "v": 2
+ },
+ "bhopal:the-varnam-cafe": {
+  "checked": 1798566082,
+  "lat": null,
+  "v": 2
+ },
+ "bhopal:tilakram": {
+  "checked": 1798566082,
   "lat": null,
   "v": 2
  },
