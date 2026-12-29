@@ -1,16 +1,24 @@
 # Monthly, grouped update PRs for libraries and actions; CI checks each one before merge.
+# Only minor and patch versions: a major version can change how Reddit, Gemini or the
+# build behave in ways the offline tests can't catch, so those are upgraded by hand.
 version: 2
 updates:
   - package-ecosystem: npm
     directory: /frontend
     schedule: { interval: monthly }
     groups:
-      frontend: { patterns: ["*"] }
+      frontend: { patterns: ["*"], update-types: [minor, patch] }
+    ignore:
+      - dependency-name: "*"
+        update-types: ["version-update:semver-major"]
   - package-ecosystem: pip
     directory: /
     schedule: { interval: monthly }
     groups:
-      pipeline: { patterns: ["*"] }
+      pipeline: { patterns: ["*"], update-types: [minor, patch] }
+    ignore:
+      - dependency-name: "*"
+        update-types: ["version-update:semver-major"]
   - package-ecosystem: github-actions
     directory: /
     schedule: { interval: monthly }
