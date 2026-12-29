@@ -17,3 +17,11 @@ def test_packaged_brands_are_not_places():
     from pipeline.text import is_packaged_brand
     assert is_packaged_brand("Amul") and is_packaged_brand("Arun Ice Creams") and is_packaged_brand("Kwality Walls")
     assert not is_packaged_brand("Paradise") and not is_packaged_brand("Amul Dosa Corner")
+
+
+def test_malls_and_cinemas_are_not_eateries():
+    from pipeline.text import is_not_an_eatery
+    assert is_not_an_eatery("Lulu Mall") and is_not_an_eatery("PVR") and is_not_an_eatery("Inox Cinemas")
+    assert is_not_an_eatery("Amul")
+    assert not is_not_an_eatery("Green Park") and not is_not_an_eatery("Fish Market Restaurant")
+    assert not is_not_an_eatery("Mall Road Dhaba")
