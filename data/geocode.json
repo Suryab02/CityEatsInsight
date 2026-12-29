@@ -2805,6 +2805,12 @@
  "area:madurai:west masi st": {
   "lat": null
  },
+ "area:mangalore:adduka": {
+  "lat": null
+ },
+ "area:mangalore:art": {
+  "lat": null
+ },
  "area:mangalore:athena hospital": {
   "lat": null
  },
@@ -2815,6 +2821,9 @@
  "area:mangalore:balmatta": {
   "lat": null
  },
+ "area:mangalore:barath mall": {
+  "lat": null
+ },
  "area:mangalore:bejai": {
   "lat": null
  },
@@ -2822,16 +2831,26 @@
   "lat": 12.8722219,
   "lon": 74.8555075
  },
+ "area:mangalore:bendoorwell kankanady": {
+  "lat": null
+ },
  "area:mangalore:between kunil complex and pumpwell circle road": {
   "lat": null
  },
  "area:mangalore:bms": {
   "lat": null
  },
+ "area:mangalore:bunder": {
+  "lat": 12.8617428,
+  "lon": 74.8328088
+ },
  "area:mangalore:bunts hostel": {
   "lat": null
  },
  "area:mangalore:car street": {
+  "lat": null
+ },
+ "area:mangalore:city centre": {
   "lat": null
  },
  "area:mangalore:city centre mall": {
@@ -2854,6 +2873,10 @@
   "lat": 12.8646481,
   "lon": 74.8600033
  },
+ "area:mangalore:mannagudda": {
+  "lat": 12.8832638,
+  "lon": 74.8355978
+ },
  "area:mangalore:mg road": {
   "lat": 12.8791922,
   "lon": 74.8416285
@@ -2861,7 +2884,13 @@
  "area:mangalore:nandigudda opp retreat house": {
   "lat": null
  },
+ "area:mangalore:near bunts hostel": {
+  "lat": null
+ },
  "area:mangalore:near city center": {
+  "lat": null
+ },
+ "area:mangalore:near ghs": {
   "lat": null
  },
  "area:mangalore:opp city center": {
@@ -2870,7 +2899,16 @@
  "area:mangalore:opp city centre": {
   "lat": null
  },
+ "area:mangalore:opposite milagres church": {
+  "lat": null
+ },
+ "area:mangalore:opposite of cc": {
+  "lat": null
+ },
  "area:mangalore:peninsula del mar": {
+  "lat": null
+ },
+ "area:mangalore:peninsular del mar": {
   "lat": null
  },
  "area:mangalore:railway station": {
@@ -14208,46 +14246,46 @@
   "v": 2
  },
  "mangalore:7th-heaven": {
-  "checked": 1798288887,
+  "checked": 1798574600,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "mangalore:aayans-kitchen": {
   "approx": "Attavar",
-  "checked": 1798475771,
+  "checked": 1798574600,
   "lat": 12.860548,
   "lon": 74.8480626,
-  "v": 2
+  "v": 3
  },
  "mangalore:aj-grand": {
-  "checked": 1798288887,
+  "checked": 1798574600,
   "lat": 12.8498005,
   "lon": 74.8683717,
   "osm_name": "AJ Grand Elite",
   "osm_url": "https://www.openstreetmap.org/node/3351168890",
-  "v": 2
+  "v": 3
  },
  "mangalore:albatross": {
   "approx": "Attavar",
-  "checked": 1798288887,
+  "checked": 1798574600,
   "lat": 12.860548,
   "lon": 74.8480626,
-  "v": 2
+  "v": 3
  },
  "mangalore:andhra-house": {
-  "checked": 1798288887,
+  "checked": 1798574600,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "mangalore:andhra-vaibhavam": {
-  "checked": 1798288887,
+  "checked": 1798574600,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "mangalore:anmol": {
-  "checked": 1798288887,
+  "checked": 1798574600,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "mangalore:ballis": {
   "checked": 1798288887,
@@ -14260,119 +14298,121 @@
   "v": 2
  },
  "mangalore:bekal-house": {
-  "checked": 1798475771,
+  "checked": 1798574600,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "mangalore:bollywood-adda": {
-  "checked": 1798288887,
+  "checked": 1798574600,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "mangalore:bombay-lucky": {
-  "checked": 1798288887,
-  "lat": null,
-  "v": 2
+  "approx": "Bunder",
+  "checked": 1798574600,
+  "lat": 12.8617428,
+  "lon": 74.8328088,
+  "v": 3
  },
  "mangalore:bryans-cake-house": {
-  "checked": 1798288887,
+  "checked": 1798574600,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "mangalore:buco": {
-  "checked": 1798288887,
+  "checked": 1798574600,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "mangalore:cafe-flourista": {
-  "checked": 1798288887,
+  "checked": 1798574600,
   "lat": 12.8736423,
   "lon": 74.8403013,
   "osm_name": "Cafe Flourista",
   "osm_url": "https://www.openstreetmap.org/node/13506175118",
-  "v": 2
+  "v": 3
  },
  "mangalore:capella": {
-  "checked": 1798288887,
+  "checked": 1798574600,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "mangalore:charminar": {
-  "checked": 1798288887,
+  "checked": 1798574600,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "mangalore:chutney": {
-  "checked": 1798288887,
+  "checked": 1798574600,
   "lat": 12.8777596,
   "lon": 74.8417904,
   "osm_name": "Chutney",
   "osm_url": "https://www.openstreetmap.org/node/13465213052",
-  "v": 2
+  "v": 3
  },
  "mangalore:cinepolis": {
-  "checked": 1798288887,
+  "checked": 1798574600,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "mangalore:cochin-village": {
   "approx": "Kankanady",
-  "checked": 1798288887,
+  "checked": 1798574600,
   "lat": 12.8646481,
   "lon": 74.8600033,
-  "v": 2
+  "v": 3
  },
  "mangalore:coverse": {
-  "checked": 1798288887,
+  "checked": 1798574600,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "mangalore:crave": {
-  "checked": 1798288887,
+  "checked": 1798574600,
   "lat": 12.8739103,
   "lon": 74.8527503,
   "osm_name": "Crave",
   "osm_url": "https://www.openstreetmap.org/node/3836710557",
-  "v": 2
+  "v": 3
  },
  "mangalore:damana": {
-  "checked": 1798475771,
+  "checked": 1798574600,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "mangalore:deepa-comforts": {
-  "checked": 1798288887,
+  "checked": 1798574600,
   "lat": 12.8778304,
   "lon": 74.8418512,
   "osm_name": "Deepa Comforts",
   "osm_url": "https://www.openstreetmap.org/way/143831524",
-  "v": 2
+  "v": 3
  },
  "mangalore:diesel-cafe": {
-  "checked": 1798288887,
+  "checked": 1798574600,
   "lat": 12.8737978,
   "lon": 74.8526586,
   "osm_name": "Diesel Café",
   "osm_url": "https://www.openstreetmap.org/node/14013534124",
-  "v": 2
+  "v": 3
  },
  "mangalore:dinky-dine": {
-  "checked": 1798288887,
+  "checked": 1798574600,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "mangalore:dominos": {
-  "checked": 1798288887,
+  "checked": 1798574600,
   "lat": 12.9918265,
   "lon": 74.7987802,
   "osm_name": "Dominos",
   "osm_url": "https://www.openstreetmap.org/node/12624730253",
-  "v": 2
+  "v": 3
  },
  "mangalore:drithis": {
-  "checked": 1798288887,
+  "checked": 1798574600,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "mangalore:durga-canteen": {
   "checked": 1798288887,
@@ -14380,126 +14420,126 @@
   "v": 2
  },
  "mangalore:froth-on-top": {
-  "checked": 1798288887,
+  "checked": 1798574600,
   "lat": 12.8735993,
   "lon": 74.8518393,
   "osm_name": "Froth On Top",
   "osm_url": "https://www.openstreetmap.org/node/1197417800",
-  "v": 2
+  "v": 3
  },
  "mangalore:giri-manjas": {
-  "checked": 1798288887,
+  "checked": 1798574600,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "mangalore:hollywood": {
   "approx": "Kankanady",
-  "checked": 1798288887,
+  "checked": 1798574600,
   "lat": 12.8646481,
   "lon": 74.8600033,
-  "v": 2
+  "v": 3
  },
  "mangalore:hotel-janatha-deluxe": {
   "approx": "Mg Road",
-  "checked": 1798288887,
+  "checked": 1798574600,
   "lat": 12.8791922,
   "lon": 74.8416285,
-  "v": 2
+  "v": 3
  },
  "mangalore:hotel-narayana": {
-  "checked": 1798288887,
+  "checked": 1798574600,
   "lat": 12.8619185,
   "lon": 74.833441,
   "osm_name": "Hotel Narayana",
   "osm_url": "https://www.openstreetmap.org/node/1573960399",
-  "v": 2
+  "v": 3
  },
  "mangalore:hotel-shivsagar": {
-  "checked": 1798288887,
+  "checked": 1798574600,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "mangalore:ideal-cafe": {
-  "checked": 1798288887,
+  "checked": 1798574600,
   "lat": 12.8698639,
   "lon": 74.8406577,
   "osm_name": "Ideal Cafe",
   "osm_url": "https://www.openstreetmap.org/node/1715737941",
-  "v": 2
+  "v": 3
  },
  "mangalore:indra-bhavan": {
-  "checked": 1798288887,
+  "checked": 1798574600,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "mangalore:juice-junction": {
-  "checked": 1798475771,
+  "checked": 1798574600,
   "lat": 12.8733745,
   "lon": 74.8512085,
   "osm_name": "Juice Junction",
   "osm_url": "https://www.openstreetmap.org/node/1452250161",
-  "v": 2
+  "v": 3
  },
  "mangalore:just-sundaes-by-naturals": {
-  "checked": 1798288887,
+  "checked": 1798574600,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "mangalore:kadri-cafe": {
   "approx": "Kadri",
-  "checked": 1798288887,
+  "checked": 1798574600,
   "lat": 12.8897288,
   "lon": 74.8501424,
-  "v": 2
+  "v": 3
  },
  "mangalore:kairali": {
-  "checked": 1798288887,
-  "lat": 12.8665265,
-  "lon": 74.8445753,
-  "osm_name": "Kairali Restaurant",
-  "osm_url": "https://www.openstreetmap.org/node/8188053614",
-  "v": 2
+  "checked": 1798574600,
+  "lat": 12.8651406,
+  "lon": 74.8445814,
+  "osm_name": "Hotel Kairali",
+  "osm_url": "https://www.openstreetmap.org/node/3361917819",
+  "v": 3
  },
  "mangalore:kesari-military-hotel": {
-  "checked": 1798288887,
+  "checked": 1798574600,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "mangalore:kfc": {
-  "checked": 1798475771,
+  "checked": 1798574600,
   "lat": 12.8805125,
   "lon": 74.8593967,
   "osm_name": "KFC",
   "osm_url": "https://www.openstreetmap.org/node/2364157147",
-  "v": 2
+  "v": 3
  },
  "mangalore:kook": {
-  "checked": 1798288887,
+  "checked": 1798574600,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "mangalore:krishna-vilas": {
-  "checked": 1798288887,
+  "checked": 1798574600,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "mangalore:las-carnitas": {
-  "checked": 1798288887,
+  "checked": 1798574600,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "mangalore:liquid-lounge": {
-  "checked": 1798475771,
+  "checked": 1798574600,
   "lat": 12.8706142,
   "lon": 74.8467463,
   "osm_name": "The Liquid Lounge",
   "osm_url": "https://www.openstreetmap.org/way/561201562",
-  "v": 2
+  "v": 3
  },
  "mangalore:maharaja-family-restaurant": {
-  "checked": 1798288887,
+  "checked": 1798574600,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "mangalore:malnad-donne-biriyani": {
   "checked": 1798288887,
@@ -14512,76 +14552,76 @@
   "v": 2
  },
  "mangalore:mangala": {
-  "checked": 1798288887,
+  "checked": 1798574600,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "mangalore:mashawi-house": {
-  "checked": 1798288887,
+  "checked": 1798574600,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "mangalore:meghnas-biryani": {
-  "checked": 1798288887,
+  "checked": 1798574600,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "mangalore:nandini-fish-bowl": {
-  "checked": 1798288887,
+  "checked": 1798574600,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "mangalore:naturals": {
-  "checked": 1798475771,
+  "checked": 1798574600,
   "lat": 12.8859346,
   "lon": 74.8328283,
   "osm_name": "Naturals",
   "osm_url": "https://www.openstreetmap.org/node/6032570343",
-  "v": 2
+  "v": 3
  },
  "mangalore:ocean-pearl": {
-  "checked": 1798288887,
+  "checked": 1798574600,
   "lat": 12.8753104,
   "lon": 74.8404435,
   "osm_name": "The Ocean Pearl",
   "osm_url": "https://www.openstreetmap.org/way/209734720",
-  "v": 2
+  "v": 3
  },
  "mangalore:paakashala": {
-  "checked": 1798288887,
+  "checked": 1798574600,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "mangalore:pabbas": {
-  "checked": 1798288887,
+  "checked": 1798574600,
   "lat": 12.8862912,
   "lon": 74.8383251,
   "osm_name": "PABBA'S",
   "osm_url": "https://www.openstreetmap.org/node/11975082640",
-  "v": 2
+  "v": 3
  },
  "mangalore:pai-tiffins": {
-  "checked": 1798288887,
+  "checked": 1798574600,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "mangalore:palmgrove": {
-  "checked": 1798475771,
+  "checked": 1798574600,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "mangalore:punjabi-dhaba": {
-  "checked": 1798288887,
+  "checked": 1798574600,
   "lat": 12.8635167,
   "lon": 74.8467673,
   "osm_name": "Rinku Punjabi Dhaba",
   "osm_url": "https://www.openstreetmap.org/node/3361917832",
-  "v": 2
+  "v": 3
  },
  "mangalore:pvr": {
-  "checked": 1798288887,
+  "checked": 1798574600,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "mangalore:rajkamal-kankanady-veg-restaurant": {
   "approx": "Kankanady",
@@ -14591,149 +14631,149 @@
   "v": 2
  },
  "mangalore:royal-darbar": {
-  "checked": 1798288887,
+  "checked": 1798574600,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "mangalore:royal-treat": {
   "approx": "Bendoor",
-  "checked": 1798288887,
+  "checked": 1798574600,
   "lat": 12.8722219,
   "lon": 74.8555075,
-  "v": 2
+  "v": 3
  },
  "mangalore:sagar-ratna": {
-  "checked": 1798288887,
+  "checked": 1798574600,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "mangalore:sai-palace": {
-  "checked": 1798288887,
+  "checked": 1798574600,
   "lat": 12.8716695,
   "lon": 74.8417867,
   "osm_name": "Hotel Sai Palace",
   "osm_url": "https://www.openstreetmap.org/way/209732316",
-  "v": 2
+  "v": 3
  },
  "mangalore:sanadige": {
-  "checked": 1798288887,
+  "checked": 1798574600,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "mangalore:shri-shankara-bhavan": {
   "approx": "Yeyyadi",
-  "checked": 1798288887,
+  "checked": 1798574600,
   "lat": 12.8979468,
   "lon": 74.861564,
-  "v": 2
+  "v": 3
  },
  "mangalore:sol": {
-  "checked": 1798288887,
+  "checked": 1798574600,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "mangalore:soma": {
-  "checked": 1798288887,
+  "checked": 1798574600,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "mangalore:srinivas": {
-  "checked": 1798475771,
+  "checked": 1798574600,
   "lat": 12.8688507,
   "lon": 74.8404787,
   "osm_name": "Hotel Srinivas",
   "osm_url": "https://www.openstreetmap.org/node/1715737937",
-  "v": 2
+  "v": 3
  },
  "mangalore:swadisht": {
   "approx": "Kankanady",
-  "checked": 1798475771,
+  "checked": 1798574600,
   "lat": 12.8646481,
   "lon": 74.8600033,
-  "v": 2
+  "v": 3
  },
  "mangalore:taj-mahal-cafe": {
-  "checked": 1798288887,
+  "checked": 1798574600,
   "lat": 12.8755432,
   "lon": 74.8409099,
   "osm_name": "Taj Mahal Cafe",
   "osm_url": "https://www.openstreetmap.org/node/1197417907",
-  "v": 2
+  "v": 3
  },
  "mangalore:tandoor": {
-  "checked": 1798288887,
+  "checked": 1798574600,
   "lat": 12.8684504,
   "lon": 74.9255625,
   "osm_name": "Tandoor",
   "osm_url": "https://www.openstreetmap.org/way/1219080330",
-  "v": 2
+  "v": 3
  },
  "mangalore:texas-brisket-house": {
-  "checked": 1798288887,
+  "checked": 1798574600,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "mangalore:tgg-steakhouse": {
-  "checked": 1798288887,
+  "checked": 1798574600,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "mangalore:thimmappa": {
-  "checked": 1798288887,
+  "checked": 1798574600,
   "lat": 12.8851598,
   "lon": 74.8403977,
   "osm_name": "Thimmappa",
   "osm_url": "https://www.openstreetmap.org/node/14330975192",
-  "v": 2
+  "v": 3
  },
  "mangalore:tlc-cafe": {
-  "checked": 1798288887,
+  "checked": 1798574600,
   "lat": 12.898761,
   "lon": 74.8414106,
   "osm_name": "TLC Art Cafe",
   "osm_url": "https://www.openstreetmap.org/node/12370412741",
-  "v": 2
+  "v": 3
  },
  "mangalore:udupi-cafe": {
-  "checked": 1798288887,
+  "checked": 1798574600,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "mangalore:udupi-garden": {
-  "checked": 1798288887,
+  "checked": 1798574600,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "mangalore:usha-kiran": {
-  "checked": 1798475771,
+  "checked": 1798574600,
   "lat": 12.8705096,
   "lon": 74.8350722,
   "osm_name": "Hotel Usha Kiran",
   "osm_url": "https://www.openstreetmap.org/node/8188059107",
-  "v": 2
+  "v": 3
  },
  "mangalore:vanas-hotel": {
-  "checked": 1798475771,
+  "checked": 1798574600,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "mangalore:vishnu-vaibhav": {
-  "checked": 1798288887,
+  "checked": 1798574600,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "mangalore:woodlands": {
-  "checked": 1798475771,
+  "checked": 1798574600,
   "lat": 12.8746829,
   "lon": 74.8484013,
   "osm_name": "Woodlands",
   "osm_url": "https://www.openstreetmap.org/node/14330898425",
-  "v": 2
+  "v": 3
  },
  "mangalore:wrkwrk": {
-  "checked": 1798288887,
+  "checked": 1798574600,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "mumbai:aadeshwari": {
   "checked": 1798205133,
