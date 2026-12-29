@@ -2847,10 +2847,23 @@
  "area:madurai:ambiga cinemas": {
   "lat": null
  },
+ "area:madurai:anna nagar": {
+  "lat": 9.9216749,
+  "lon": 78.1481372
+ },
  "area:madurai:arapalayam": {
   "lat": null
  },
  "area:madurai:backside of st marys": {
+  "lat": null
+ },
+ "area:madurai:byepass road": {
+  "lat": null
+ },
+ "area:madurai:bypass": {
+  "lat": null
+ },
+ "area:madurai:bypass road": {
   "lat": null
  },
  "area:madurai:chokikulam": {
@@ -2858,6 +2871,10 @@
  },
  "area:madurai:dhanappa mudali st": {
   "lat": null
+ },
+ "area:madurai:ellis nagar": {
+  "lat": 9.9137361,
+  "lon": 78.1015782
  },
  "area:madurai:ellisnagar": {
   "lat": null
@@ -2869,8 +2886,15 @@
   "lat": 9.9677788,
   "lon": 78.1363804
  },
+ "area:madurai:k k nagar": {
+  "lat": null
+ },
  "area:madurai:kaalavasal": {
   "lat": null
+ },
+ "area:madurai:kalavasal": {
+  "lat": 9.9300999,
+  "lon": 78.0957002
  },
  "area:madurai:keelavasal": {
   "lat": null
@@ -2886,6 +2910,13 @@
  "area:madurai:maatuthavani": {
   "lat": null
  },
+ "area:madurai:mattuthavani": {
+  "lat": 9.9477206,
+  "lon": 78.1568941
+ },
+ "area:madurai:matuthavani": {
+  "lat": null
+ },
  "area:madurai:melur": {
   "lat": null
  },
@@ -2896,8 +2927,21 @@
   "lat": 9.9261846,
   "lon": 78.0963034
  },
+ "area:madurai:near govt hospital": {
+  "lat": null
+ },
  "area:madurai:near the cdr mall": {
   "lat": null
+ },
+ "area:madurai:near velammal medical college": {
+  "lat": null
+ },
+ "area:madurai:netaji road": {
+  "lat": null
+ },
+ "area:madurai:nethaji road": {
+  "lat": 9.9277269,
+  "lon": 78.0898213
  },
  "area:madurai:opp to bus stand": {
   "lat": null
@@ -2911,19 +2955,47 @@
  "area:madurai:pandikovil ringroad": {
   "lat": null
  },
+ "area:madurai:puthu mahalipatti road": {
+  "lat": null
+ },
  "area:madurai:simmakkal": {
   "lat": null
+ },
+ "area:madurai:sree": {
+  "lat": 9.9190382,
+  "lon": 78.1489186
  },
  "area:madurai:tallakulam": {
   "lat": null
  },
+ "area:madurai:tamil sangam road": {
+  "lat": null
+ },
+ "area:madurai:teppakulam": {
+  "lat": null
+ },
  "area:madurai:thalakulam": {
+  "lat": null
+ },
+ "area:madurai:therkuvasal": {
+  "lat": null
+ },
+ "area:madurai:thiruparankundram": {
+  "lat": null
+ },
+ "area:madurai:town hall road": {
   "lat": null
  },
  "area:madurai:townhall dindigul road": {
   "lat": null
  },
  "area:madurai:vandiur park": {
+  "lat": null
+ },
+ "area:madurai:vilakkuthoon": {
+  "lat": null
+ },
+ "area:madurai:west chitrai st": {
   "lat": null
  },
  "area:madurai:west masi st": {
@@ -13976,53 +14048,55 @@
   "v": 3
  },
  "madurai:12-mani-biriyani": {
-  "checked": 1798361200,
+  "checked": 1798576103,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "madurai:alagar-mess": {
-  "checked": 1798361200,
+  "checked": 1798576103,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "madurai:amma-mess": {
-  "checked": 1798361200,
+  "checked": 1798576103,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "madurai:amman-restaurant": {
-  "checked": 1798361200,
-  "lat": 9.9141061,
-  "lon": 78.143241,
-  "osm_name": "Amman Family Veg Restaurant",
-  "osm_url": "https://www.openstreetmap.org/node/11578547773",
-  "v": 2
+  "checked": 1798576103,
+  "lat": 9.9201123,
+  "lon": 78.1252943,
+  "osm_name": "AMMAN VEG RESTAURANT",
+  "osm_url": "https://www.openstreetmap.org/node/11380010069",
+  "v": 3
  },
  "madurai:amsavalli": {
-  "checked": 1798361200,
+  "checked": 1798576103,
   "lat": 9.9209321,
   "lon": 78.1253232,
   "osm_name": "Amsavalli Bhavan Hotel",
   "osm_url": "https://www.openstreetmap.org/node/5205666222",
-  "v": 2
+  "v": 3
  },
  "madurai:anandha-hotel": {
-  "checked": 1798567954,
-  "lat": null,
-  "v": 2
+  "approx": "Kk Nagar",
+  "checked": 1798576103,
+  "lat": 9.934513,
+  "lon": 78.1469303,
+  "v": 3
  },
  "madurai:anjappar": {
-  "checked": 1798567954,
+  "checked": 1798576103,
   "lat": 9.9358288,
   "lon": 78.142806,
   "osm_name": "Anjappar Chettinad Restaurant",
   "osm_url": "https://www.openstreetmap.org/node/13874532306",
-  "v": 2
+  "v": 3
  },
  "madurai:annapoorna-mithai": {
-  "checked": 1798361200,
+  "checked": 1798576103,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "madurai:ar-biriyani": {
   "approx": "Kk Nagar",
@@ -14032,32 +14106,32 @@
   "v": 2
  },
  "madurai:arumugam-hotel": {
-  "checked": 1798567954,
+  "checked": 1798576103,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "madurai:bamboo-garden": {
-  "checked": 1798567954,
+  "checked": 1798576103,
   "lat": 9.932224,
   "lon": 78.1442191,
   "osm_name": "Subbu Bamboo Garden",
   "osm_url": "https://www.openstreetmap.org/node/10681201805",
-  "v": 2
+  "v": 3
  },
  "madurai:baskin-robbins": {
-  "checked": 1798567954,
+  "checked": 1798576103,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "madurai:beijing-bites": {
-  "checked": 1798567954,
+  "checked": 1798576103,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "madurai:bell-hotel": {
-  "checked": 1798567954,
+  "checked": 1798576103,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "madurai:black-forest": {
   "checked": 1798361200,
@@ -14070,62 +14144,60 @@
   "v": 2
  },
  "madurai:blind-chemistry": {
-  "checked": 1798567954,
+  "checked": 1798576103,
   "lat": 9.9226824,
   "lon": 78.0942304,
   "osm_name": "Blind Chemistry",
   "osm_url": "https://www.openstreetmap.org/node/12465650401",
-  "v": 2
+  "v": 3
  },
  "madurai:british-bakery": {
-  "checked": 1798567954,
+  "checked": 1798576103,
   "lat": 9.9171201,
   "lon": 78.1115071,
   "osm_name": "British Bakery Cafe",
   "osm_url": "https://www.openstreetmap.org/node/3191698561",
-  "v": 2
+  "v": 3
  },
  "madurai:buhari": {
-  "checked": 1798567954,
+  "checked": 1798576103,
   "lat": 9.825964,
   "lon": 78.0835809,
   "osm_name": "Hotel Buhari",
   "osm_url": "https://www.openstreetmap.org/node/9249684738",
-  "v": 2
+  "v": 3
  },
  "madurai:cafe-cakebee": {
-  "checked": 1798361200,
+  "checked": 1798576103,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "madurai:cafe-coffe-day": {
   "approx": "Iyer Bungalow",
-  "checked": 1798567954,
+  "checked": 1798576103,
   "lat": 9.9677788,
   "lon": 78.1363804,
-  "v": 2
+  "v": 3
  },
  "madurai:carnival": {
-  "checked": 1798567954,
+  "checked": 1798576103,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "madurai:casa-della-pizza": {
-  "checked": 1798567954,
+  "checked": 1798576103,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "madurai:cdp-pizza": {
-  "checked": 1798567954,
+  "checked": 1798576103,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "madurai:chandran-mess": {
-  "approx": "Kk Nagar",
-  "checked": 1798361200,
-  "lat": 9.934513,
-  "lon": 78.1469303,
-  "v": 2
+  "checked": 1798576103,
+  "lat": null,
+  "v": 3
  },
  "madurai:charles-chicken": {
   "checked": 1798361200,
@@ -14133,191 +14205,195 @@
   "v": 2
  },
  "madurai:cibo": {
-  "checked": 1798567954,
+  "checked": 1798576103,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "madurai:famous-jigarthanda": {
-  "checked": 1798361200,
+  "checked": 1798576103,
   "lat": 9.9208853,
   "lon": 78.1485419,
   "osm_name": "Famous Jigarthanda",
   "osm_url": "https://www.openstreetmap.org/way/1484716286",
-  "v": 2
+  "v": 3
  },
  "madurai:fortune-pandian": {
-  "checked": 1798567954,
+  "checked": 1798576103,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "madurai:fruitbae": {
-  "checked": 1798361200,
+  "checked": 1798576103,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "madurai:gopu-iyengars": {
-  "checked": 1798361200,
+  "checked": 1798576103,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "madurai:gowri-krishna": {
-  "checked": 1798361200,
+  "checked": 1798576103,
   "lat": 9.9130456,
   "lon": 78.0964624,
   "osm_name": "Gowri Krishna",
   "osm_url": "https://www.openstreetmap.org/way/1169023700",
-  "v": 2
+  "v": 3
  },
  "madurai:gowri-parvathi-bhavan": {
-  "checked": 1798361200,
+  "checked": 1798576103,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "madurai:grand-madurai-by-grt": {
-  "checked": 1798567954,
+  "checked": 1798576103,
   "lat": 9.8857008,
   "lon": 78.1491703,
   "osm_name": "Grand Madurai by GRT Hotels",
   "osm_url": "https://www.openstreetmap.org/way/1436406806",
-  "v": 2
+  "v": 3
  },
  "madurai:hotel-marudheeswara": {
-  "checked": 1798361200,
+  "checked": 1798576103,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "madurai:house-of-paneer": {
-  "checked": 1798361200,
+  "checked": 1798576103,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "madurai:irish-cafe": {
   "approx": "Kk Nagar",
-  "checked": 1798361200,
+  "checked": 1798576103,
   "lat": 9.934513,
   "lon": 78.1469303,
-  "v": 2
+  "v": 3
  },
  "madurai:jade": {
-  "checked": 1798361200,
-  "lat": null,
-  "v": 2
+  "approx": "Kk Nagar",
+  "checked": 1798576103,
+  "lat": 9.934513,
+  "lon": 78.1469303,
+  "v": 3
  },
  "madurai:janakiram": {
-  "checked": 1798361200,
+  "checked": 1798576103,
   "lat": 9.9485221,
   "lon": 78.1608,
   "osm_name": "Hotel Janakiram nonveg",
   "osm_url": "https://www.openstreetmap.org/node/13641411101",
-  "v": 2
+  "v": 3
  },
  "madurai:jayaram-bakery": {
-  "checked": 1798567954,
+  "checked": 1798576103,
   "lat": 9.9168384,
   "lon": 78.1121995,
   "osm_name": "Jayaram Bakery",
   "osm_url": "https://www.openstreetmap.org/node/6633362813",
-  "v": 2
+  "v": 3
  },
  "madurai:jc-residency": {
-  "checked": 1798567954,
+  "checked": 1798576103,
   "lat": 9.9374784,
   "lon": 78.1325723,
   "osm_name": "JC Residency Hotel",
   "osm_url": "https://www.openstreetmap.org/node/7368813277",
-  "v": 2
+  "v": 3
  },
  "madurai:jeyavilas": {
-  "checked": 1798361200,
+  "checked": 1798576103,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "madurai:jkans": {
-  "checked": 1798361200,
+  "checked": 1798576103,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "madurai:kailash-parbhat": {
   "approx": "Iyer Bungalow",
-  "checked": 1798567954,
+  "checked": 1798576103,
   "lat": 9.9677788,
   "lon": 78.1363804,
-  "v": 2
+  "v": 3
  },
  "madurai:kalyan-mess": {
-  "checked": 1798567954,
+  "checked": 1798576103,
   "lat": 9.9401424,
   "lon": 78.1319552,
   "osm_name": "Kalyan Mess Nonveg",
   "osm_url": "https://www.openstreetmap.org/node/11949635998",
-  "v": 2
+  "v": 3
  },
  "madurai:keerthana-hotel": {
-  "checked": 1798361200,
+  "checked": 1798576103,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "madurai:konar-mess": {
-  "checked": 1798361200,
+  "checked": 1798576103,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "madurai:krishnan-mess": {
-  "checked": 1798361200,
+  "checked": 1798576103,
   "lat": 9.9136442,
   "lon": 78.1438085,
   "osm_name": "Krishnan Mess",
   "osm_url": "https://www.openstreetmap.org/node/12307991201",
-  "v": 2
+  "v": 3
  },
  "madurai:kumar-mess": {
-  "checked": 1798361200,
+  "checked": 1798576103,
   "lat": 9.9177959,
   "lon": 78.0939751,
   "osm_name": "Kumar Mess",
   "osm_url": "https://www.openstreetmap.org/node/13266861695",
-  "v": 2
+  "v": 3
  },
  "madurai:lakshmi-bhavan": {
-  "checked": 1798361200,
+  "checked": 1798576103,
   "lat": 9.9243528,
   "lon": 78.0939446,
   "osm_name": "Shrew Lakshmi Bhavan",
   "osm_url": "https://www.openstreetmap.org/node/13290562702",
-  "v": 2
+  "v": 3
  },
  "madurai:lara-cafe": {
-  "checked": 1798361200,
-  "lat": null,
-  "v": 2
+  "approx": "Mattuthavani",
+  "checked": 1798576103,
+  "lat": 9.9477206,
+  "lon": 78.1568941,
+  "v": 3
  },
  "madurai:manapatti-samayal": {
-  "checked": 1798361200,
+  "checked": 1798576103,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "madurai:master-bakery": {
-  "checked": 1798567954,
+  "checked": 1798576103,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "madurai:mayandi-mutton-stall": {
-  "checked": 1798361200,
+  "checked": 1798576103,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "madurai:meenakshi-bhavan": {
-  "checked": 1798567954,
+  "checked": 1798576103,
   "lat": 9.9538596,
   "lon": 78.179782,
   "osm_name": "Meenakshi Bhavan",
   "osm_url": "https://www.openstreetmap.org/node/4701651117",
-  "v": 2
+  "v": 3
  },
  "madurai:meenakshi-bun-parotta": {
-  "checked": 1798567954,
+  "checked": 1798576103,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "madurai:meenam-restaurant": {
   "approx": "Kochadai",
@@ -14327,139 +14403,147 @@
   "v": 2
  },
  "madurai:modern-restaurant": {
-  "checked": 1798361200,
+  "checked": 1798576103,
   "lat": 9.9174488,
   "lon": 78.1166776,
   "osm_name": "The Modern Restaurant",
   "osm_url": "https://www.openstreetmap.org/node/6815206985",
-  "v": 2
+  "v": 3
  },
  "madurai:mohan-bhojanalya": {
-  "checked": 1798567954,
+  "checked": 1798576103,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "madurai:mug-&-beans": {
-  "checked": 1798361200,
+  "checked": 1798576103,
   "lat": 9.8920541,
   "lon": 78.076358,
   "osm_name": "Mug and Beans",
   "osm_url": "https://www.openstreetmap.org/node/7899245166",
-  "v": 2
+  "v": 3
  },
  "madurai:murugan-idly": {
-  "checked": 1798567954,
+  "checked": 1798576103,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "madurai:nagalakshmi-annex": {
-  "checked": 1798567954,
+  "checked": 1798576103,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "madurai:new-janani-mess": {
-  "checked": 1798361200,
+  "checked": 1798576103,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "madurai:noshta": {
-  "checked": 1798361200,
+  "checked": 1798576103,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "madurai:othakadai-selvam": {
-  "checked": 1798361200,
+  "checked": 1798576103,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "madurai:panaimarathu-biryani-kadai": {
-  "checked": 1798567954,
+  "checked": 1798576103,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "madurai:phils-bistro": {
-  "checked": 1798567954,
+  "checked": 1798576103,
   "lat": 9.9326914,
   "lon": 78.1480993,
   "osm_name": "Phil's Bistro",
   "osm_url": "https://www.openstreetmap.org/node/7020233396",
-  "v": 2
+  "v": 3
  },
  "madurai:ponram": {
-  "checked": 1798567954,
+  "checked": 1798576103,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "madurai:power-hotel": {
   "approx": "Navalar Nagar",
-  "checked": 1798361200,
+  "checked": 1798576103,
   "lat": 9.9261846,
   "lon": 78.0963034,
-  "v": 2
+  "v": 3
  },
  "madurai:power-kadai": {
-  "checked": 1798361200,
-  "lat": null,
-  "v": 2
+  "approx": "Kalavasal",
+  "checked": 1798576103,
+  "lat": 9.9300999,
+  "lon": 78.0957002,
+  "v": 3
  },
  "madurai:prema-vilas": {
-  "checked": 1798361200,
+  "checked": 1798576103,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "madurai:punjabi-dhaba": {
-  "checked": 1798361200,
+  "checked": 1798576103,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "madurai:puppys": {
-  "checked": 1798361200,
-  "lat": null,
-  "v": 2
+  "approx": "Anna Nagar",
+  "checked": 1798576103,
+  "lat": 9.9216749,
+  "lon": 78.1481372,
+  "v": 3
  },
  "madurai:raaha": {
-  "checked": 1798361200,
+  "checked": 1798576103,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "madurai:raaja-barley": {
-  "checked": 1798567954,
-  "lat": null,
-  "v": 2
+  "approx": "Nethaji Road",
+  "checked": 1798576103,
+  "lat": 9.9277269,
+  "lon": 78.0898213,
+  "v": 3
  },
  "madurai:rawther-biriyani-shop": {
-  "checked": 1798361200,
+  "checked": 1798576103,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "madurai:sabarees": {
-  "checked": 1798361200,
-  "lat": 9.9180341,
-  "lon": 78.1127156,
-  "osm_name": "Sree Sabarees",
-  "osm_url": "https://www.openstreetmap.org/node/1166263058",
-  "v": 2
+  "checked": 1798576103,
+  "lat": 9.9205197,
+  "lon": 78.1170586,
+  "osm_name": "Sabarees Residency",
+  "osm_url": "https://www.openstreetmap.org/node/6606071186",
+  "v": 3
  },
  "madurai:smaa-catering": {
-  "checked": 1798567954,
-  "lat": null,
-  "v": 2
+  "approx": "Ellis Nagar",
+  "checked": 1798576103,
+  "lat": 9.9137361,
+  "lon": 78.1015782,
+  "v": 3
  },
  "madurai:sri-krishna": {
-  "checked": 1798567954,
+  "checked": 1798576103,
   "lat": 9.9204773,
   "lon": 78.0938046,
   "osm_name": "Sri Krishna sweets",
   "osm_url": "https://www.openstreetmap.org/node/13299593201",
-  "v": 2
+  "v": 3
  },
  "madurai:sulthan-hotel": {
-  "checked": 1798361200,
+  "checked": 1798576103,
   "lat": 9.9457531,
   "lon": 78.1562823,
   "osm_name": "Sulthan Hotel",
   "osm_url": "https://www.openstreetmap.org/node/9569028509",
-  "v": 2
+  "v": 3
  },
  "madurai:tamilaga-unavu-vidudhi": {
   "checked": 1798361200,
@@ -14467,12 +14551,11 @@
   "v": 2
  },
  "madurai:temple-city": {
-  "checked": 1798567954,
-  "lat": 9.9172286,
-  "lon": 78.1115263,
-  "osm_name": "Temple City",
-  "osm_url": "https://www.openstreetmap.org/node/13287684681",
-  "v": 2
+  "approx": "Mattuthavani",
+  "checked": 1798576103,
+  "lat": 9.9477206,
+  "lon": 78.1568941,
+  "v": 3
  },
  "madurai:the-red-box": {
   "checked": 1798361200,
@@ -14480,27 +14563,27 @@
   "v": 2
  },
  "madurai:uma-catering": {
-  "checked": 1798361200,
+  "checked": 1798576103,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "madurai:vadipatti-mahaa-hotel": {
-  "checked": 1798567954,
+  "checked": 1798576103,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "madurai:visalam-cofee": {
-  "checked": 1798361200,
+  "checked": 1798576103,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "madurai:zaitoon": {
-  "checked": 1798567954,
+  "checked": 1798576103,
   "lat": 9.9226626,
   "lon": 78.1489359,
   "osm_name": "Zaitoon",
   "osm_url": "https://www.openstreetmap.org/way/1484099733",
-  "v": 2
+  "v": 3
  },
  "mangalore:7th-heaven": {
   "checked": 1798574600,
