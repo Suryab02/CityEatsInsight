@@ -88,7 +88,13 @@ jobs:
             git add data frontend/public/data
             if ! git diff --cached --quiet; then
               git commit -q -m "Refresh $city rankings"
-              git pull -q --rebase origin "${GITHUB_REF_NAME}" && git push -q || echo "::warning title=Push failed::$city"
+              # GitHub sometimes rejects a push for a moment: try a few times before giving up
+              for try in 1 2 3 4; do
+                git pull -q --rebase origin "${GITHUB_REF_NAME}" && git push -q && break
+                [ "$try" = 4 ] && echo "::warning title=Push failed::$city (kept for the next city's push)"
+                git rebase --abort 2>/dev/null || true
+                sleep $((try * 15))
+              done
             fi
             echo "::endgroup::"
           done

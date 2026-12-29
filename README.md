@@ -63,3 +63,19 @@ pip install pytest && pytest -q
 ```
 
 The tests use made-up threads, a fake Reddit, a fake AI and a fake map server, so they need no network or keys.
+`tests/test_published_data.py` also checks every file the site serves: ranks in order, unique ids,
+https-only links and sane map pins.
+
+## Safeguards
+
+- **Bad runs never reach the site.** A city that finds no places, or would suddenly lose more than half of
+  them, keeps its previous rankings. Each city is its own process with a 45-minute limit.
+- **Free AI quota.** When Gemini's free daily quota runs out, the run stops cleanly and the remaining cities
+  wait for the next day. Oldest cities go first, so all of them stay fresh.
+- **Pushes are retried** a few times, since GitHub occasionally rejects one for a moment.
+- **The page never goes blank.** A crash shows a reload button instead.
+- **Security headers** (CSP, no framing, no tracking permissions) are set in `frontend/vercel.json`.
+  Location is allowed only for this site, for "Near me", and never leaves the browser.
+- **Link previews and search.** Each city page is built with its own title, description, canonical link and
+  preview image, plus `sitemap.xml` and `robots.txt`.
+- **Dependencies** get grouped monthly update PRs from Dependabot; CI checks each one.

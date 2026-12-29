@@ -25,6 +25,13 @@ function cityPreviews() {
       } catch {
         return; // no data yet: every page keeps the general preview
       }
+      // a sitemap and robots.txt so search engines find every city page
+      const day = (t) => new Date(t * 1000).toISOString().slice(0, 10);
+      const urls = [`  <url><loc>${site}/</loc></url>`, ...cities.flatMap((c) =>
+        ["", "/dishes", "/map"].map((p) => `  <url><loc>${site}/city/${c.slug}${p}</loc><lastmod>${day(c.generated_at)}</lastmod></url>`))];
+      writeFileSync(join(dist, "sitemap.xml"),
+        `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.join("\n")}\n</urlset>\n`);
+      writeFileSync(join(dist, "robots.txt"), `User-agent: *\nAllow: /\nSitemap: ${site}/sitemap.xml\n`);
       for (const c of cities) {
         const views = { "": "Best food", dishes: "Best dishes", map: "Food map" };
         for (const [path, what] of Object.entries(views)) {
@@ -37,7 +44,8 @@ function cityPreviews() {
             .replace(/(<meta name="description" content=")[^"]*/, `$1${esc(desc)}`)
             .replace(/(<meta property="og:title" content=")[^"]*/, `$1${esc(title)}`)
             .replace(/(<meta property="og:description" content=")[^"]*/, `$1${esc(desc)}`)
-            .replace(/(<meta property="og:url" content=")[^"]*/, `$1${esc(url)}`);
+            .replace(/(<meta property="og:url" content=")[^"]*/, `$1${esc(url)}`)
+            .replace(/(<link rel="canonical" href=")[^"]*/, `$1${esc(url)}`);
           const file = join(dist, "city", c.slug, path, "index.html");
           mkdirSync(dirname(file), { recursive: true });
           writeFileSync(file, html);
