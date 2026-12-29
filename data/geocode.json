@@ -1261,13 +1261,56 @@
   "lat": 11.011709,
   "lon": 77.0213881
  },
+ "area:dehradun:ajabpur khurd": {
+  "lat": null
+ },
+ "area:dehradun:astley hall": {
+  "lat": null
+ },
+ "area:dehradun:ballupur": {
+  "lat": null
+ },
+ "area:dehradun:ballupur chowk": {
+  "lat": null
+ },
  "area:dehradun:bengali kothi": {
+  "lat": null
+ },
+ "area:dehradun:bindal bridge": {
+  "lat": null
+ },
+ "area:dehradun:budha temple": {
+  "lat": null
+ },
+ "area:dehradun:by nomads": {
+  "lat": null
+ },
+ "area:dehradun:clement town": {
+  "lat": 30.2613281,
+  "lon": 78.0120117
+ },
+ "area:dehradun:congress bhavan": {
   "lat": null
  },
  "area:dehradun:dharampur": {
   "lat": null
  },
+ "area:dehradun:dwarka store": {
+  "lat": null
+ },
+ "area:dehradun:gandhi park": {
+  "lat": null
+ },
+ "area:dehradun:garhi cantt": {
+  "lat": null
+ },
+ "area:dehradun:ghantaghar": {
+  "lat": null
+ },
  "area:dehradun:isbt": {
+  "lat": null
+ },
+ "area:dehradun:jakhan": {
   "lat": null
  },
  "area:dehradun:kargi": {
@@ -1280,17 +1323,61 @@
   "lat": 30.2709721,
   "lon": 77.9826459
  },
+ "area:dehradun:moti bazar": {
+  "lat": null
+ },
+ "area:dehradun:mussoorie road": {
+  "lat": null
+ },
+ "area:dehradun:near suri chowk": {
+  "lat": null
+ },
  "area:dehradun:nehru colony": {
   "lat": null
  },
  "area:dehradun:old mussoorie": {
   "lat": null
  },
+ "area:dehradun:old mussoorie road": {
+  "lat": null
+ },
+ "area:dehradun:old rajpur road": {
+  "lat": null
+ },
+ "area:dehradun:opp lhasa": {
+  "lat": null
+ },
+ "area:dehradun:opposite to cross road mall": {
+  "lat": null
+ },
+ "area:dehradun:outside of carman school dalanwala": {
+  "lat": null
+ },
+ "area:dehradun:paltan bazaar": {
+  "lat": null
+ },
+ "area:dehradun:raipur": {
+  "lat": 30.3099468,
+  "lon": 78.0949147
+ },
  "area:dehradun:rajpur": {
   "lat": 30.3819398,
   "lon": 78.0887349
  },
  "area:dehradun:rajpur road": {
+  "lat": null
+ },
+ "area:dehradun:sahastradhara crossing": {
+  "lat": null
+ },
+ "area:dehradun:suddhowala": {
+  "lat": null
+ },
+ "area:dehradun:tibet market": {
+  "lat": 30.25962,
+  "lon": 77.99807
+ },
+ "area:dehradun:vasant vihar": {
   "lat": null
  },
  "area:delhi:chandni chownk": {
@@ -6584,12 +6671,39 @@
   "lat": null,
   "v": 2
  },
+ "dehradun:aghana": {
+  "checked": 1798566406,
+  "lat": null,
+  "v": 2
+ },
  "dehradun:ama-cafe": {
   "checked": 1798360170,
   "lat": 30.34685,
   "lon": 78.0625597,
   "osm_name": "Kalsang Ama Cafe",
   "osm_url": "https://www.openstreetmap.org/node/4209258115",
+  "v": 2
+ },
+ "dehradun:amdo": {
+  "approx": "Clement Town",
+  "checked": 1798566406,
+  "lat": 30.2613281,
+  "lon": 78.0120117,
+  "v": 2
+ },
+ "dehradun:ammy": {
+  "checked": 1798566406,
+  "lat": null,
+  "v": 2
+ },
+ "dehradun:angeethi-by-gaurav": {
+  "checked": 1798566406,
+  "lat": null,
+  "v": 2
+ },
+ "dehradun:bakingo": {
+  "checked": 1798566406,
+  "lat": null,
   "v": 2
  },
  "dehradun:bawarchi": {
@@ -6599,6 +6713,16 @@
  },
  "dehradun:black-pepper": {
   "checked": 1798360170,
+  "lat": null,
+  "v": 2
+ },
+ "dehradun:chetan-puri": {
+  "checked": 1798566406,
+  "lat": null,
+  "v": 2
+ },
+ "dehradun:choeden-restaurant": {
+  "checked": 1798566406,
   "lat": null,
   "v": 2
  },
@@ -6612,13 +6736,145 @@
   "lat": null,
   "v": 2
  },
+ "dehradun:doon-triple-nine": {
+  "checked": 1798566406,
+  "lat": null,
+  "v": 2
+ },
+ "dehradun:dwarka-store": {
+  "checked": 1798566406,
+  "lat": null,
+  "v": 2
+ },
+ "dehradun:eddies": {
+  "checked": 1798566406,
+  "lat": null,
+  "v": 2
+ },
+ "dehradun:enso": {
+  "checked": 1798566406,
+  "lat": null,
+  "v": 2
+ },
+ "dehradun:food-truck": {
+  "checked": 1798566406,
+  "lat": null,
+  "v": 2
+ },
  "dehradun:forresta": {
   "checked": 1798360170,
   "lat": null,
   "v": 2
  },
+ "dehradun:fresh-and-easy": {
+  "approx": "Rajpur",
+  "checked": 1798566406,
+  "lat": 30.3819398,
+  "lon": 78.0887349,
+  "v": 2
+ },
+ "dehradun:gulsarai-kashmiri-cafe-and-studio": {
+  "checked": 1798566406,
+  "lat": null,
+  "v": 2
+ },
+ "dehradun:handi-punjab-ki": {
+  "checked": 1798566406,
+  "lat": null,
+  "v": 2
+ },
+ "dehradun:himachali-siddu": {
+  "checked": 1798566406,
+  "lat": null,
+  "v": 2
+ },
+ "dehradun:hungry-eye": {
+  "checked": 1798566406,
+  "lat": null,
+  "v": 2
+ },
+ "dehradun:hyatt": {
+  "checked": 1798566406,
+  "lat": null,
+  "v": 2
+ },
+ "dehradun:kalsung": {
+  "checked": 1798566406,
+  "lat": null,
+  "v": 2
+ },
+ "dehradun:koi": {
+  "checked": 1798566406,
+  "lat": null,
+  "v": 2
+ },
+ "dehradun:kumars": {
+  "checked": 1798566406,
+  "lat": null,
+  "v": 2
+ },
+ "dehradun:lakshmi-restaurant": {
+  "checked": 1798566406,
+  "lat": null,
+  "v": 2
+ },
+ "dehradun:lauki-momo": {
+  "approx": "Raipur",
+  "checked": 1798566406,
+  "lat": 30.3099468,
+  "lon": 78.0949147,
+  "v": 2
+ },
  "dehradun:lemon-chilli": {
   "checked": 1798360170,
+  "lat": null,
+  "v": 2
+ },
+ "dehradun:lhasa": {
+  "checked": 1798566406,
+  "lat": 30.3936019,
+  "lon": 78.0953979,
+  "osm_name": "Lhasa Restaurant",
+  "osm_url": "https://www.openstreetmap.org/node/13375886010",
+  "v": 2
+ },
+ "dehradun:lou-lou": {
+  "checked": 1798566406,
+  "lat": null,
+  "v": 2
+ },
+ "dehradun:madrasi-dosa": {
+  "checked": 1798566406,
+  "lat": null,
+  "v": 2
+ },
+ "dehradun:manna-dosa": {
+  "checked": 1798566406,
+  "lat": null,
+  "v": 2
+ },
+ "dehradun:mcdonalds": {
+  "checked": 1798566406,
+  "lat": 30.3279079,
+  "lon": 78.0460471,
+  "osm_name": "McDonald's",
+  "osm_url": "https://www.openstreetmap.org/node/3500421874",
+  "v": 2
+ },
+ "dehradun:metok": {
+  "approx": "Rajpur",
+  "checked": 1798566406,
+  "lat": 30.3819398,
+  "lon": 78.0887349,
+  "v": 2
+ },
+ "dehradun:mitho": {
+  "checked": 1798566406,
+  "lat": null,
+  "v": 2
+ },
+ "dehradun:momo-mania": {
+  "checked": 1798566406,
   "lat": null,
   "v": 2
  },
@@ -6627,9 +6883,44 @@
   "lat": null,
   "v": 2
  },
+ "dehradun:nanus-kitchen": {
+  "checked": 1798566406,
+  "lat": null,
+  "v": 2
+ },
+ "dehradun:nath": {
+  "checked": 1798566406,
+  "lat": null,
+  "v": 2
+ },
+ "dehradun:national-juice-house": {
+  "checked": 1798566406,
+  "lat": null,
+  "v": 2
+ },
  "dehradun:nazish-kathi-roll": {
   "checked": 1798360170,
   "lat": null,
+  "v": 2
+ },
+ "dehradun:negi": {
+  "approx": "Clement Town",
+  "checked": 1798566406,
+  "lat": 30.2613281,
+  "lon": 78.0120117,
+  "v": 2
+ },
+ "dehradun:olivio-cafe": {
+  "checked": 1798566406,
+  "lat": null,
+  "v": 2
+ },
+ "dehradun:orchard": {
+  "checked": 1798566406,
+  "lat": 30.3894893,
+  "lon": 78.0947391,
+  "osm_name": "Orchard Restaurant",
+  "osm_url": "https://www.openstreetmap.org/node/1219134811",
   "v": 2
  },
  "dehradun:orchid": {
@@ -6637,6 +6928,11 @@
   "checked": 1798360170,
   "lat": 30.3819398,
   "lon": 78.0887349,
+  "v": 2
+ },
+ "dehradun:pano-by-marriott": {
+  "checked": 1798566406,
+  "lat": null,
   "v": 2
  },
  "dehradun:pappu-momos": {
@@ -6660,6 +6956,27 @@
   "osm_url": "https://www.openstreetmap.org/node/6276854373",
   "v": 2
  },
+ "dehradun:punjab-restaurant": {
+  "checked": 1798566406,
+  "lat": 30.3256076,
+  "lon": 78.0434828,
+  "osm_name": "Punjab Restaurant",
+  "osm_url": "https://www.openstreetmap.org/node/5989291513",
+  "v": 2
+ },
+ "dehradun:rahul-dairy": {
+  "checked": 1798566406,
+  "lat": 30.2997616,
+  "lon": 78.0549905,
+  "osm_name": "Rahul Dairy",
+  "osm_url": "https://www.openstreetmap.org/node/3405973545",
+  "v": 2
+ },
+ "dehradun:rawat-dhaba": {
+  "checked": 1798566406,
+  "lat": null,
+  "v": 2
+ },
  "dehradun:saino-restaurant": {
   "approx": "Mohabbewala",
   "checked": 1798360170,
@@ -6667,8 +6984,83 @@
   "lon": 77.9826459,
   "v": 2
  },
+ "dehradun:sardarji": {
+  "checked": 1798566406,
+  "lat": null,
+  "v": 2
+ },
+ "dehradun:sethi-chole-katlambe": {
+  "checked": 1798566406,
+  "lat": null,
+  "v": 2
+ },
  "dehradun:shagun-restaurant": {
   "checked": 1798360170,
+  "lat": null,
+  "v": 2
+ },
+ "dehradun:shawarma-king": {
+  "checked": 1798566406,
+  "lat": null,
+  "v": 2
+ },
+ "dehradun:singhs-corner": {
+  "checked": 1798566406,
+  "lat": null,
+  "v": 2
+ },
+ "dehradun:slake-cafe": {
+  "checked": 1798566406,
+  "lat": null,
+  "v": 2
+ },
+ "dehradun:smoke-house-deli": {
+  "checked": 1798566406,
+  "lat": null,
+  "v": 2
+ },
+ "dehradun:sonams-kitchen": {
+  "approx": "Tibet Market",
+  "checked": 1798566406,
+  "lat": 30.25962,
+  "lon": 77.99807,
+  "v": 2
+ },
+ "dehradun:sosoru": {
+  "checked": 1798566406,
+  "lat": null,
+  "v": 2
+ },
+ "dehradun:sunrise": {
+  "checked": 1798566406,
+  "lat": 30.3459101,
+  "lon": 78.0610941,
+  "osm_name": "Hotel Sunrise",
+  "osm_url": "https://www.openstreetmap.org/node/6121571817",
+  "v": 2
+ },
+ "dehradun:taj": {
+  "checked": 1798566406,
+  "lat": null,
+  "v": 2
+ },
+ "dehradun:tandon": {
+  "checked": 1798566406,
+  "lat": null,
+  "v": 2
+ },
+ "dehradun:tapri": {
+  "checked": 1798566406,
+  "lat": null,
+  "v": 2
+ },
+ "dehradun:tbistro": {
+  "checked": 1798566406,
+  "lat": null,
+  "v": 2
+ },
+ "dehradun:the-biryani-life": {
+  "checked": 1798566406,
   "lat": null,
   "v": 2
  },
@@ -6679,13 +7071,43 @@
   "lon": 78.0887349,
   "v": 2
  },
+ "dehradun:tibetan-restaurant": {
+  "checked": 1798566406,
+  "lat": null,
+  "v": 2
+ },
+ "dehradun:tirupati-restaurant": {
+  "checked": 1798566406,
+  "lat": null,
+  "v": 2
+ },
  "dehradun:tulsi-bhojnalaya": {
   "checked": 1798360170,
   "lat": null,
   "v": 2
  },
+ "dehradun:uncle-chicken": {
+  "checked": 1798566406,
+  "lat": null,
+  "v": 2
+ },
+ "dehradun:us-da-dhabha": {
+  "checked": 1798566406,
+  "lat": null,
+  "v": 2
+ },
+ "dehradun:vicky-bun-tikki": {
+  "checked": 1798566406,
+  "lat": null,
+  "v": 2
+ },
  "dehradun:walk-in-woods": {
   "checked": 1798360170,
+  "lat": null,
+  "v": 2
+ },
+ "dehradun:wok-this-way": {
+  "checked": 1798566406,
   "lat": null,
   "v": 2
  },
