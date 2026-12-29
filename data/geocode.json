@@ -12959,9 +12959,12 @@
   "osm_url": "https://www.openstreetmap.org/node/11070735508"
  },
  "kochi:mercy": {
-  "checked": 1798204682,
-  "lat": null,
-  "v": 2
+  "checked": 1798577636,
+  "lat": 9.9584925,
+  "lon": 76.2886795,
+  "osm_name": "The Mercy",
+  "osm_url": "https://www.openstreetmap.org/way/1191607517",
+  "v": 3
  },
  "kochi:milano": {
   "checked": 1798572164,
