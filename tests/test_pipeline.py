@@ -611,3 +611,14 @@ def test_geocoder_picks_the_branch_near_the_named_area():
                            {"id": "dadus", "name": "Dadu's", "area": "Himayatnagar"}], now=NOW)
     assert cache["hyderabad:bawarchi"]["osm_url"].endswith("/node/2")
     assert cache["hyderabad:dadus"]["approx"] == "Himayatnagar"
+
+
+def test_a_city_that_lost_most_places_is_not_published(tmp_path):
+    import pytest
+    from pipeline.run import check_not_shrunk
+    path = tmp_path / "x.json"
+    path.write_text(json.dumps({"places": [{}] * 80}))
+    check_not_shrunk(path, {"places": [{}] * 70})                 # normal churn is fine
+    with pytest.raises(RuntimeError, match="from 80 to 10"):
+        check_not_shrunk(path, {"places": [{}] * 10})
+    check_not_shrunk(tmp_path / "new.json", {"places": [{}] * 3})  # a new city has nothing to compare

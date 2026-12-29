@@ -59,6 +59,18 @@ def write_index(out_dir: Path) -> None:
     write_json(out_dir / "index.json", {"cities": cities, "upcoming": upcoming})
 
 
+def check_not_shrunk(path: Path, data: dict) -> None:
+    """Refuse to publish a city that suddenly lost most of its places: that points to a
+    broken run (Reddit or the AI misbehaving), and the page people see should stay good."""
+    try:
+        before = len(json.loads(path.read_text())["places"])
+    except (OSError, ValueError, KeyError):
+        return
+    after = len(data["places"])
+    if before >= 20 and after < before / 2:
+        raise RuntimeError(f"rankings would drop from {before} to {after} places; keeping the previous rankings")
+
+
 def update_city(slug: str, *, model, source, geocoder, data_dir: Path, out_dir: Path,
                 shared: SharedStore, offline=False, cache_dir: Path | None = CACHE_DIR, log=print) -> dict:
     city = get_city(slug)
@@ -92,6 +104,7 @@ def update_city(slug: str, *, model, source, geocoder, data_dir: Path, out_dir: 
     store.save()  # history is kept even if ranking finds nothing new
     if not data["places"]:
         raise RuntimeError("no places ranked; keeping the previous rankings")
+    check_not_shrunk(out_dir / f"{slug}.json", data)
     write_json(out_dir / f"{slug}.json", data)
     return data
 
