@@ -23,6 +23,22 @@ NOT_PLACES = {
     "mom", "my place", "office", "college", "hostel",
 }
 
+# Packaged food and drink brands people mention ("Amul", "Arun ice cream"). They are
+# products sold everywhere, not places to eat, so they are left out of the rankings.
+PACKAGED_BRANDS = {
+    "amul", "arun", "kwality walls", "kwality wall", "havmor", "vadilal", "mother dairy", "aavin", "milma",
+    "verka", "cadbury", "nestle", "britannia", "parle", "maggi", "lays", "kurkure", "bisleri", "coca cola",
+    "coke", "pepsi", "thums up", "red bull", "hide and seek", "dairy milk", "kinley", "frooti", "maaza",
+}
+
+
+def is_packaged_brand(name: str) -> bool:
+    f = fold(name)
+    for tail in (" ice creams", " ice cream", " icecream", " milk"):
+        if f.endswith(tail):
+            f = f[: -len(tail)]
+    return f in PACKAGED_BRANDS
+
 
 def fold(text: str) -> str:
     """Lowercase, strip accents and punctuation, collapse spaces: 'Café Niloufer!' -> 'cafe niloufer'."""

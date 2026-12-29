@@ -43,13 +43,13 @@ export default function Home() {
 
   return (
     <main>
-      <section className="pt-6 pb-10 md:pt-16 md:pb-20 grid gap-5 md:gap-8 md:grid-cols-12 items-end">
-        <h1 className="display md:col-span-8">
+      <section className="pt-1 pb-7 md:pt-16 md:pb-20 grid gap-3 md:gap-8 md:grid-cols-12 items-end">
+        <h1 className="display home-title md:col-span-8">
           Where locals <em>say</em> to eat.
         </h1>
         <p className="md:col-span-4 m-0 md:text-lg">
           Biryani joints, messes, cafes and street stalls, ranked by what people in each city's subreddit actually
-          recommend, with their comments to back it up.
+          recommend<span className="hidden sm:inline">, with their comments to back it up</span>.
         </p>
       </section>
 

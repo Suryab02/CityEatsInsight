@@ -89,6 +89,18 @@ a { color: inherit; }
 .chip:hover { border-color: var(--ink); }
 .chip[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: var(--sand); }
 
+/* City tabs stay at the top while scrolling a long list. */
+.city-tabs {
+  position: sticky; top: 0; z-index: 1100; display: flex; flex-wrap: wrap; gap: 4px;
+  margin-inline: -8px; padding: 8px; background: var(--sand); border-bottom: 1px solid transparent;
+}
+.city-tabs.stuck { border-bottom-color: var(--oat); box-shadow: 0 8px 16px -14px rgba(43, 36, 24, 0.5); }
+@media (max-width: 639px) {
+  .home-title { font-size: clamp(34px, 10.5vw, 48px); }
+  .city-title:not(.display-long) { font-size: clamp(36px, 11vw, 56px); }
+  .city-tabs .tab { padding: 7px 14px; }
+}
+
 .tab {
   text-decoration: none; padding: 8px 16px; border-radius: 999px; font-weight: 500;
   transition: background 300ms var(--ease), color 300ms var(--ease);
