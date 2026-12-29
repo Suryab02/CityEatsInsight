@@ -2579,25 +2579,72 @@
  "area:nashik:wadala naka nagji road": {
   "lat": null
  },
+ "area:patna:a n college": {
+  "lat": null
+ },
+ "area:patna:anisabad": {
+  "lat": 25.5858278,
+  "lon": 85.0964126
+ },
+ "area:patna:ashiyana": {
+  "lat": null
+ },
+ "area:patna:ats bhavan": {
+  "lat": null
+ },
+ "area:patna:bander bagicha": {
+  "lat": null
+ },
+ "area:patna:bari path": {
+  "lat": null
+ },
  "area:patna:bhagwat nagar": {
   "lat": 25.5936303,
   "lon": 85.1800402
  },
+ "area:patna:bhootnath bypass": {
+  "lat": null
+ },
  "area:patna:boring road": {
+  "lat": null
+ },
+ "area:patna:boring road checkpost": {
   "lat": null
  },
  "area:patna:citycentre": {
   "lat": null
  },
+ "area:patna:dak bunglow road": {
+  "lat": null
+ },
+ "area:patna:dakbunglow road": {
+  "lat": null
+ },
  "area:patna:danapur": {
+  "lat": null
+ },
+ "area:patna:exhibition road": {
   "lat": null
  },
  "area:patna:gandhi maidan": {
   "lat": null
  },
+ "area:patna:glass box": {
+  "lat": null
+ },
+ "area:patna:hanuman nagar": {
+  "lat": 25.5910105,
+  "lon": 85.1601143
+ },
+ "area:patna:kadamkuan": {
+  "lat": null
+ },
  "area:patna:kankarbagh": {
   "lat": 25.5978353,
   "lon": 85.1528569
+ },
+ "area:patna:maurya complex": {
+  "lat": null
  },
  "area:patna:maurya lok": {
   "lat": null
@@ -2605,10 +2652,23 @@
  "area:patna:patliputra": {
   "lat": null
  },
+ "area:patna:rajendra nagar": {
+  "lat": 25.6005216,
+  "lon": 85.1640085
+ },
+ "area:patna:s k puri": {
+  "lat": null
+ },
  "area:patna:saguna more": {
   "lat": null
  },
+ "area:patna:shalimar mor": {
+  "lat": null
+ },
  "area:patna:sk puri": {
+  "lat": null
+ },
+ "area:patna:srikrishnapuri": {
   "lat": null
  },
  "area:pune:aundh": {
@@ -15258,13 +15318,47 @@
   "lat": null,
   "v": 2
  },
+ "patna:9-to-9-takeaway-express": {
+  "checked": 1798567381,
+  "lat": null,
+  "v": 2
+ },
+ "patna:a-one-muradabadi": {
+  "checked": 1798567381,
+  "lat": null,
+  "v": 2
+ },
  "patna:afraa": {
   "checked": 1798360871,
   "lat": null,
   "v": 2
  },
+ "patna:alba": {
+  "checked": 1798567381,
+  "lat": null,
+  "v": 2
+ },
  "patna:amrapali-cafe": {
   "checked": 1798360871,
+  "lat": null,
+  "v": 2
+ },
+ "patna:amritsari-haveli": {
+  "approx": "Kankarbagh",
+  "checked": 1798567381,
+  "lat": 25.5978353,
+  "lon": 85.1528569,
+  "v": 2
+ },
+ "patna:arshalan-biryani": {
+  "approx": "Anisabad",
+  "checked": 1798567381,
+  "lat": 25.5858278,
+  "lon": 85.0964126,
+  "v": 2
+ },
+ "patna:baked-it": {
+  "checked": 1798567381,
   "lat": null,
   "v": 2
  },
@@ -15275,13 +15369,69 @@
   "lon": 85.1800402,
   "v": 2
  },
+ "patna:banjaara": {
+  "checked": 1798567381,
+  "lat": null,
+  "v": 2
+ },
+ "patna:bansi-vihar": {
+  "checked": 1798567381,
+  "lat": null,
+  "v": 2
+ },
  "patna:barbeque-nation": {
   "checked": 1798360871,
   "lat": null,
   "v": 2
  },
+ "patna:barista": {
+  "checked": 1798567381,
+  "lat": 25.6130835,
+  "lon": 85.1142328,
+  "osm_name": "Barista",
+  "osm_url": "https://www.openstreetmap.org/node/10564848109",
+  "v": 2
+ },
+ "patna:barkaas": {
+  "checked": 1798567381,
+  "lat": null,
+  "v": 2
+ },
+ "patna:basant-vihar": {
+  "checked": 1798567381,
+  "lat": null,
+  "v": 2
+ },
+ "patna:behrouz": {
+  "checked": 1798567381,
+  "lat": null,
+  "v": 2
+ },
+ "patna:bikkgane-biryani": {
+  "checked": 1798567381,
+  "lat": null,
+  "v": 2
+ },
+ "patna:biryani-by-kilo": {
+  "checked": 1798567381,
+  "lat": 25.6117507,
+  "lon": 85.0572118,
+  "osm_name": "Biryani By Kilo",
+  "osm_url": "https://www.openstreetmap.org/node/12593581895",
+  "v": 2
+ },
  "patna:biryani-mahal": {
   "checked": 1798360871,
+  "lat": null,
+  "v": 2
+ },
+ "patna:biryani-wale-anna": {
+  "checked": 1798567381,
+  "lat": null,
+  "v": 2
+ },
+ "patna:blue-moon": {
+  "checked": 1798567381,
   "lat": null,
   "v": 2
  },
@@ -15297,14 +15447,37 @@
   "lat": null,
   "v": 2
  },
+ "patna:cafe-hideout": {
+  "checked": 1798567381,
+  "lat": 25.6287602,
+  "lon": 85.106645,
+  "osm_name": "Cafe Hideout",
+  "osm_url": "https://www.openstreetmap.org/node/10686817956",
+  "v": 2
+ },
  "patna:cafe-the-cartel": {
   "checked": 1798360871,
   "lat": null,
   "v": 2
  },
+ "patna:champaran-meat-house": {
+  "checked": 1798567381,
+  "lat": 25.613841,
+  "lon": 85.0565399,
+  "osm_name": "Champaran meat house",
+  "osm_url": "https://www.openstreetmap.org/node/12596332556",
+  "v": 2
+ },
  "patna:chelvies-cafe": {
   "checked": 1798360871,
   "lat": null,
+  "v": 2
+ },
+ "patna:chennai-express": {
+  "approx": "Rajendra Nagar",
+  "checked": 1798567381,
+  "lat": 25.6005216,
+  "lon": 85.1640085,
   "v": 2
  },
  "patna:dauji": {
@@ -15319,8 +15492,18 @@
   "lat": null,
   "v": 2
  },
+ "patna:dragon-flames": {
+  "checked": 1798567381,
+  "lat": null,
+  "v": 2
+ },
  "patna:dream-shakes": {
   "checked": 1798360871,
+  "lat": null,
+  "v": 2
+ },
+ "patna:dumsafar": {
+  "checked": 1798567381,
   "lat": null,
   "v": 2
  },
@@ -15331,6 +15514,29 @@
  },
  "patna:fifth-avenue": {
   "checked": 1798360871,
+  "lat": null,
+  "v": 2
+ },
+ "patna:gargee-grand": {
+  "checked": 1798567381,
+  "lat": null,
+  "v": 2
+ },
+ "patna:gokul": {
+  "checked": 1798567381,
+  "lat": 25.61766,
+  "lon": 85.1485339,
+  "osm_name": "Gokul",
+  "osm_url": "https://www.openstreetmap.org/node/7205313004",
+  "v": 2
+ },
+ "patna:goodluck-kolkata": {
+  "checked": 1798567381,
+  "lat": null,
+  "v": 2
+ },
+ "patna:gypsy": {
+  "checked": 1798567381,
   "lat": null,
   "v": 2
  },
@@ -15385,6 +15591,14 @@
   "lat": null,
   "v": 2
  },
+ "patna:krishnashree": {
+  "checked": 1798567381,
+  "lat": 25.6291475,
+  "lon": 85.104413,
+  "osm_name": "KrishnaShree",
+  "osm_url": "https://www.openstreetmap.org/way/1098708041",
+  "v": 2
+ },
  "patna:lavou-bakery": {
   "checked": 1798360871,
   "lat": null,
@@ -15392,6 +15606,52 @@
  },
  "patna:lighthouse-cafe": {
   "checked": 1798360871,
+  "lat": null,
+  "v": 2
+ },
+ "patna:madras-meals": {
+  "checked": 1798567381,
+  "lat": null,
+  "v": 2
+ },
+ "patna:mahadev-misthan": {
+  "checked": 1798567381,
+  "lat": null,
+  "v": 2
+ },
+ "patna:miel-&-creme": {
+  "checked": 1798567381,
+  "lat": null,
+  "v": 2
+ },
+ "patna:mings-chimney": {
+  "checked": 1798567381,
+  "lat": null,
+  "v": 2
+ },
+ "patna:monginis": {
+  "checked": 1798567381,
+  "lat": 25.6351234,
+  "lon": 85.1071533,
+  "osm_name": "Monginis",
+  "osm_url": "https://www.openstreetmap.org/node/10090004753",
+  "v": 2
+ },
+ "patna:motu-seth": {
+  "checked": 1798567381,
+  "lat": 25.6157932,
+  "lon": 85.0518872,
+  "osm_name": "Motu Seth Restaurant",
+  "osm_url": "https://www.openstreetmap.org/node/12595589267",
+  "v": 2
+ },
+ "patna:nirvana": {
+  "checked": 1798567381,
+  "lat": null,
+  "v": 2
+ },
+ "patna:paparika": {
+  "checked": 1798567381,
   "lat": null,
   "v": 2
  },
@@ -15423,14 +15683,59 @@
   "lat": null,
   "v": 2
  },
+ "patna:rajdhani": {
+  "checked": 1798567381,
+  "lat": null,
+  "v": 2
+ },
+ "patna:rare-window": {
+  "checked": 1798567381,
+  "lat": null,
+  "v": 2
+ },
+ "patna:roll-mafia": {
+  "checked": 1798567381,
+  "lat": null,
+  "v": 2
+ },
  "patna:romeo-lane": {
   "checked": 1798360871,
+  "lat": null,
+  "v": 2
+ },
+ "patna:santushti": {
+  "checked": 1798567381,
+  "lat": 25.6120929,
+  "lon": 85.1169518,
+  "osm_name": "Santushti",
+  "osm_url": "https://www.openstreetmap.org/way/1102659557",
+  "v": 2
+ },
+ "patna:saran-chicken-litti": {
+  "checked": 1798567381,
+  "lat": null,
+  "v": 2
+ },
+ "patna:sardar-bakshh": {
+  "checked": 1798567381,
   "lat": null,
   "v": 2
  },
  "patna:sardar-ji-baksh": {
   "checked": 1798360871,
   "lat": null,
+  "v": 2
+ },
+ "patna:shama-dhaba": {
+  "checked": 1798567381,
+  "lat": null,
+  "v": 2
+ },
+ "patna:takur-da-rasoi": {
+  "approx": "Hanuman Nagar",
+  "checked": 1798567381,
+  "lat": 25.5910105,
+  "lon": 85.1601143,
   "v": 2
  },
  "patna:tan": {
@@ -15446,8 +15751,23 @@
   "lat": null,
   "v": 2
  },
+ "patna:the-glass-box": {
+  "checked": 1798567381,
+  "lat": null,
+  "v": 2
+ },
  "patna:true-kebabs": {
   "checked": 1798360871,
+  "lat": null,
+  "v": 2
+ },
+ "patna:vrindavan": {
+  "checked": 1798567381,
+  "lat": null,
+  "v": 2
+ },
+ "patna:yo-china": {
+  "checked": 1798567381,
   "lat": null,
   "v": 2
  },
