@@ -1773,9 +1773,6 @@
   "pump-house": {
    "name": "Pump House"
   },
-  "pumphouse": {
-   "name": "Pumphouse"
-  },
   "punjab-grill": {
    "name": "Punjab Grill"
   },
@@ -2114,9 +2111,6 @@
   },
   "smoke-house-deli": {
    "name": "Smoke House Deli"
-  },
-  "smokehouse-deli": {
-   "name": "Smokehouse Deli"
   },
   "smoky-docky": {
    "name": "Smoky Docky"
@@ -6008,7 +6002,7 @@
   },
   "pumphouse": {
    "branch": "Jp nagar",
-   "place": "pumphouse"
+   "place": "pump-house"
   },
   "punjab grill": {
    "branch": "",
@@ -6652,7 +6646,7 @@
   },
   "smokehouse deli": {
    "branch": "",
-   "place": "smokehouse-deli"
+   "place": "smoke-house-deli"
   },
   "smoky docky": {
    "branch": "",
