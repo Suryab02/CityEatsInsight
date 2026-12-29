@@ -3439,6 +3439,9 @@
  "area:nagpur:zilla sadar": {
   "lat": null
  },
+ "area:nashik:abp circle": {
+  "lat": null
+ },
  "area:nashik:amruthdham": {
   "lat": null
  },
@@ -3450,6 +3453,10 @@
  },
  "area:nashik:behind iti": {
   "lat": null
+ },
+ "area:nashik:chandak circle": {
+  "lat": 19.9930128,
+  "lon": 73.7762924
  },
  "area:nashik:clg road": {
   "lat": null
@@ -3490,6 +3497,12 @@
   "lat": 19.9417237,
   "lon": 73.7753498
  },
+ "area:nashik:pathardi phata nashik": {
+  "lat": null
+ },
+ "area:nashik:ravivar karanja": {
+  "lat": null
+ },
  "area:nashik:sarda circle": {
   "lat": null
  },
@@ -3499,6 +3512,10 @@
  },
  "area:nashik:someshwar": {
   "lat": null
+ },
+ "area:nashik:vakil vadi": {
+  "lat": 20.0055039,
+  "lon": 73.7860627
  },
  "area:nashik:wadala naka nagji road": {
   "lat": null
@@ -17061,239 +17078,239 @@
   "v": 2
  },
  "nashik:al-arabian": {
-  "checked": 1798361600,
+  "checked": 1798576315,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "nashik:ambika": {
-  "checked": 1798361600,
+  "checked": 1798576315,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "nashik:ammas-tiffin": {
-  "checked": 1798568415,
+  "checked": 1798576315,
   "lat": 20.0104262,
   "lon": 73.7580042,
   "osm_name": "Amma’s Tiffin",
   "osm_url": "https://www.openstreetmap.org/node/11215110075",
-  "v": 2
+  "v": 3
  },
  "nashik:anna-idli": {
-  "checked": 1798568415,
+  "checked": 1798576315,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "nashik:anna-misal": {
-  "checked": 1798568415,
+  "checked": 1798576315,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "nashik:bagga-sweets": {
-  "checked": 1798361600,
+  "checked": 1798576315,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "nashik:bhagat-tarachand": {
-  "checked": 1798568415,
+  "checked": 1798576315,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "nashik:california-burrito": {
-  "checked": 1798568415,
+  "checked": 1798576315,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "nashik:chakravyu": {
-  "checked": 1798568415,
+  "checked": 1798576315,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "nashik:chetna-dining-hall": {
-  "checked": 1798568415,
+  "checked": 1798576315,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "nashik:chhote-miyan": {
-  "checked": 1798568415,
+  "checked": 1798576315,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "nashik:chirag": {
-  "checked": 1798361600,
+  "checked": 1798576315,
   "lat": 19.9692544,
   "lon": 73.7552158,
   "osm_name": "Chirag Biryani",
   "osm_url": "https://www.openstreetmap.org/node/13704744206",
-  "v": 2
+  "v": 3
  },
  "nashik:curry-leaves": {
-  "checked": 1798568415,
+  "checked": 1798576315,
   "lat": 20.0126278,
   "lon": 73.755778,
   "osm_name": "Curry Leaves",
   "osm_url": "https://www.openstreetmap.org/node/5924228371",
-  "v": 2
+  "v": 3
  },
  "nashik:dakkhan-biryani": {
-  "checked": 1798568415,
+  "checked": 1798576315,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "nashik:divtya-budhalya": {
-  "checked": 1798568415,
+  "checked": 1798576315,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "nashik:dragon-masala": {
-  "checked": 1798568415,
+  "checked": 1798576315,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "nashik:fodni": {
-  "checked": 1798568415,
+  "checked": 1798576315,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "nashik:four-lost-cats-cafe": {
-  "checked": 1798568415,
+  "checked": 1798576315,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "nashik:gokul": {
-  "checked": 1798361600,
+  "checked": 1798576315,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "nashik:grape-embassy": {
-  "checked": 1798568415,
+  "checked": 1798576315,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "nashik:haji-delux": {
-  "checked": 1798568415,
+  "checked": 1798576315,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "nashik:hotel-vihar": {
-  "checked": 1798568415,
+  "checked": 1798576315,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "nashik:house-of-naples": {
-  "checked": 1798361600,
+  "checked": 1798576315,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "nashik:ibiza": {
-  "checked": 1798361600,
+  "checked": 1798576315,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "nashik:inayat-cafe": {
-  "checked": 1798568415,
+  "checked": 1798576315,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "nashik:kayyum-caterers": {
-  "checked": 1798361600,
+  "checked": 1798576315,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "nashik:khalbat": {
-  "checked": 1798568415,
+  "checked": 1798576315,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "nashik:kokni-darbar": {
-  "checked": 1798361600,
+  "checked": 1798576315,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "nashik:krave": {
-  "checked": 1798361600,
+  "checked": 1798576315,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "nashik:krishna-vijay": {
-  "checked": 1798568415,
+  "checked": 1798576315,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "nashik:larive": {
-  "checked": 1798361600,
+  "checked": 1798576315,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "nashik:lebanon": {
-  "checked": 1798568415,
+  "checked": 1798576315,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "nashik:luscious-layers": {
-  "checked": 1798361600,
+  "checked": 1798576315,
   "lat": 20.009121,
   "lon": 73.7575453,
   "osm_name": "Luscious Layers",
   "osm_url": "https://www.openstreetmap.org/node/8010756531",
-  "v": 2
+  "v": 3
  },
  "nashik:m2h": {
-  "checked": 1798568415,
+  "checked": 1798576315,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "nashik:maharashtra-darbar": {
-  "checked": 1798568415,
+  "checked": 1798576315,
   "lat": 19.9899116,
   "lon": 73.7240415,
   "osm_name": "Maharashtra Darbar",
   "osm_url": "https://www.openstreetmap.org/node/11416658232",
-  "v": 2
+  "v": 3
  },
  "nashik:marriott": {
-  "checked": 1798568415,
+  "checked": 1798576315,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "nashik:mayur-lunch-home": {
-  "checked": 1798568415,
+  "checked": 1798576315,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "nashik:melba": {
-  "checked": 1798361600,
+  "checked": 1798576315,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "nashik:millionaire-restaurant": {
-  "checked": 1798568415,
+  "checked": 1798576315,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "nashik:modern-cafe": {
-  "checked": 1798568415,
+  "checked": 1798576315,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "nashik:mtdc-boat-club": {
-  "checked": 1798361600,
+  "checked": 1798576315,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "nashik:mykonos": {
-  "checked": 1798568415,
+  "checked": 1798576315,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "nashik:myohmy": {
-  "checked": 1798361600,
+  "checked": 1798576315,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "nashik:nandan": {
-  "checked": 1798568415,
+  "checked": 1798576315,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "nashik:nashik-lunch-home": {
   "checked": 1798361600,
@@ -17304,29 +17321,31 @@
   "v": 2
  },
  "nashik:next-level": {
-  "checked": 1798361600,
+  "checked": 1798576315,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "nashik:nipha": {
-  "checked": 1798361600,
+  "checked": 1798576315,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "nashik:panchavati-hotel": {
-  "checked": 1798568415,
-  "lat": null,
-  "v": 2
+  "approx": "Vakil Vadi",
+  "checked": 1798576315,
+  "lat": 20.0055039,
+  "lon": 73.7860627,
+  "v": 3
  },
  "nashik:panchayat": {
-  "checked": 1798361600,
+  "checked": 1798576315,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "nashik:panorama": {
-  "checked": 1798568415,
+  "checked": 1798576315,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "nashik:pilgrim": {
   "checked": 1798361600,
@@ -17335,91 +17354,89 @@
  },
  "nashik:purohit": {
   "approx": "Nashik Road",
-  "checked": 1798568415,
+  "checked": 1798576315,
   "lat": 19.9504778,
   "lon": 73.8388538,
-  "v": 2
+  "v": 3
  },
  "nashik:purohit-thali": {
   "approx": "Nashik Road",
-  "checked": 1798568415,
+  "checked": 1798576315,
   "lat": 19.9504778,
   "lon": 73.8388538,
-  "v": 2
+  "v": 3
  },
  "nashik:radha-krishna": {
-  "checked": 1798568415,
+  "checked": 1798576315,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "nashik:radisson": {
-  "checked": 1798568415,
+  "checked": 1798576315,
   "lat": 19.9461641,
   "lon": 73.7557127,
   "osm_name": "Radisson Blu Nashik",
   "osm_url": "https://www.openstreetmap.org/way/1466082846",
-  "v": 2
+  "v": 3
  },
  "nashik:rajubhai-dabeliwale": {
   "approx": "Nashik Road",
-  "checked": 1798568415,
+  "checked": 1798576315,
   "lat": 19.9504778,
   "lon": 73.8388538,
-  "v": 2
+  "v": 3
  },
  "nashik:red-bucket-biryani": {
-  "checked": 1798361600,
+  "checked": 1798576315,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "nashik:riverdine": {
-  "checked": 1798361600,
+  "checked": 1798576315,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "nashik:sadhna-missal": {
-  "checked": 1798568415,
+  "checked": 1798576315,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "nashik:samartha-juice-centres": {
-  "checked": 1798361600,
+  "checked": 1798576315,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "nashik:second-empire": {
-  "checked": 1798568415,
+  "checked": 1798576315,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "nashik:shalimar-biryani": {
-  "checked": 1798361600,
+  "checked": 1798576315,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "nashik:shamsundar": {
   "approx": "Satpur",
-  "checked": 1798568415,
+  "checked": 1798576315,
   "lat": 20.0004922,
   "lon": 73.7376531,
-  "v": 2
+  "v": 3
  },
  "nashik:shiv-sagar": {
-  "approx": "Pathardi",
-  "checked": 1798361600,
-  "lat": 19.9417237,
-  "lon": 73.7753498,
-  "v": 2
+  "checked": 1798576315,
+  "lat": null,
+  "v": 3
  },
  "nashik:sm-imperial": {
-  "checked": 1798568415,
+  "checked": 1798576315,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "nashik:soma-vineyard": {
-  "checked": 1798568415,
+  "checked": 1798576315,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "nashik:spice-route": {
   "checked": 1798361600,
@@ -17430,95 +17447,95 @@
   "v": 2
  },
  "nashik:ssk": {
-  "checked": 1798568415,
-  "lat": 20.0125366,
-  "lon": 73.7464497,
-  "osm_name": "The SSK Solitaire - Boutique Hotel",
-  "osm_url": "https://www.openstreetmap.org/node/13754399101",
-  "v": 2
+  "checked": 1798576315,
+  "lat": 19.9335176,
+  "lon": 73.7644603,
+  "osm_name": "The SSK World Club",
+  "osm_url": "https://www.openstreetmap.org/node/13232288676",
+  "v": 3
  },
  "nashik:starbucks": {
-  "checked": 1798361600,
+  "checked": 1798576315,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "nashik:sula-vineyards": {
-  "checked": 1798361600,
+  "checked": 1798576315,
   "lat": 20.0046995,
   "lon": 73.6869947,
   "osm_name": "Sula Vineyards",
   "osm_url": "https://www.openstreetmap.org/node/650501215",
-  "v": 2
+  "v": 3
  },
  "nashik:swad-nx": {
-  "checked": 1798361600,
+  "checked": 1798576315,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "nashik:tales-n-spirits": {
-  "checked": 1798361600,
+  "checked": 1798576315,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "nashik:the-breakfast-story": {
-  "checked": 1798568415,
+  "checked": 1798576315,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "nashik:the-white-mug": {
-  "checked": 1798568415,
+  "checked": 1798576315,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "nashik:theobroma": {
-  "checked": 1798568415,
+  "checked": 1798576315,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "nashik:topchi": {
-  "checked": 1798361600,
+  "checked": 1798576315,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "nashik:treat-hotel": {
   "approx": "Govind Nagar",
-  "checked": 1798361600,
+  "checked": 1798576315,
   "lat": 19.9833412,
   "lon": 73.7793088,
-  "v": 2
+  "v": 3
  },
  "nashik:udupi-tadkas": {
-  "checked": 1798568415,
+  "checked": 1798576315,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "nashik:varan-puran": {
-  "checked": 1798361600,
+  "checked": 1798576315,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "nashik:veg-aroma": {
-  "checked": 1798568415,
+  "checked": 1798576315,
   "lat": 20.0120431,
   "lon": 73.7461903,
   "osm_name": "Veg Aroma",
   "osm_url": "https://www.openstreetmap.org/node/5758975182",
-  "v": 2
+  "v": 3
  },
  "nashik:veggie-earth-barbecue": {
-  "checked": 1798568415,
+  "checked": 1798576315,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "nashik:whisk-and-thyme": {
-  "checked": 1798568415,
+  "checked": 1798576315,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "nashik:zakis": {
-  "checked": 1798361600,
+  "checked": 1798576315,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "patna:9-to-9-takeaway-express": {
   "checked": 1798575880,
