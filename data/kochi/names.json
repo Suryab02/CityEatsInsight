@@ -291,9 +291,6 @@
   "ceylon-bake-house": {
    "name": "Ceylon bake house"
   },
-  "ceylon-bakehouse": {
-   "name": "ceylon bakehouse"
-  },
   "ceylon-biriyani": {
    "name": "ceylon biriyani"
   },
@@ -2104,7 +2101,7 @@
   },
   "ceylon bakehouse": {
    "branch": "",
-   "place": "ceylon-bakehouse"
+   "place": "ceylon-bake-house"
   },
   "ceylon biriyani": {
    "branch": "",
