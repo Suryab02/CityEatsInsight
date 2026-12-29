@@ -3237,6 +3237,14 @@
   "osm_name": "A2B",
   "osm_url": "https://www.openstreetmap.org/node/13372172901"
  },
+ "bangalore:adigas": {
+  "checked": 1798569116,
+  "lat": 12.921875,
+  "lon": 77.620121,
+  "osm_name": "Adigas",
+  "osm_url": "https://www.openstreetmap.org/node/1474819117",
+  "v": 2
+ },
  "bangalore:aditya-nati-style-hotel": {
   "approx": "Mahalakshmipuram",
   "checked": 1798204595,
@@ -3286,6 +3294,14 @@
   "lon": 77.5826946,
   "osm_name": "Star Biriyani Ambur",
   "osm_url": "https://www.openstreetmap.org/node/2954412630"
+ },
+ "bangalore:anand-sweets": {
+  "checked": 1798569116,
+  "lat": 12.9166534,
+  "lon": 77.6732112,
+  "osm_name": "Anand Sweets",
+  "osm_url": "https://www.openstreetmap.org/way/631225161",
+  "v": 2
  },
  "bangalore:annapurna": {
   "checked": 1798193586,
@@ -3442,12 +3458,22 @@
   "lon": 77.5866067,
   "v": 2
  },
+ "bangalore:eatnaru": {
+  "checked": 1798569116,
+  "lat": null,
+  "v": 2
+ },
  "bangalore:empire-restaurant": {
   "checked": 1798193541,
   "lat": 12.8831068,
   "lon": 77.5486654,
   "osm_name": "Empire Restaurant",
   "osm_url": "https://www.openstreetmap.org/node/10285017654"
+ },
+ "bangalore:esteem-mall": {
+  "checked": 1798569116,
+  "lat": null,
+  "v": 2
  },
  "bangalore:fat-smash": {
   "checked": 1798204595,
@@ -3494,6 +3520,14 @@
   "osm_url": "https://www.openstreetmap.org/node/12764582624",
   "v": 2
  },
+ "bangalore:hotel-nalapaka": {
+  "checked": 1798569116,
+  "lat": 12.9979227,
+  "lon": 77.5522341,
+  "osm_name": "Hotel Nalapaka",
+  "osm_url": "https://www.openstreetmap.org/node/5227399587",
+  "v": 2
+ },
  "bangalore:hotel-navayuga": {
   "approx": "Gandhinagara",
   "checked": 1798204595,
@@ -3521,6 +3555,14 @@
   "osm_url": "https://www.openstreetmap.org/node/7178929299",
   "v": 2
  },
+ "bangalore:janatha-hotel": {
+  "checked": 1798569116,
+  "lat": 12.9483365,
+  "lon": 77.5988241,
+  "osm_name": "Janatha Hotel",
+  "osm_url": "https://www.openstreetmap.org/node/4062014201",
+  "v": 2
+ },
  "bangalore:jethros": {
   "checked": 1798204595,
   "lat": null,
@@ -3539,6 +3581,22 @@
   "lon": 77.5799668,
   "osm_name": "Kailash Parbat",
   "osm_url": "https://www.openstreetmap.org/node/10572417835",
+  "v": 2
+ },
+ "bangalore:kanti-sweets": {
+  "checked": 1798569116,
+  "lat": 13.0567383,
+  "lon": 77.5469649,
+  "osm_name": "Kanti Sweets",
+  "osm_url": "https://www.openstreetmap.org/node/7227496203",
+  "v": 2
+ },
+ "bangalore:koshys": {
+  "checked": 1798569116,
+  "lat": 12.9756318,
+  "lon": 77.6014761,
+  "osm_name": "Koshy's",
+  "osm_url": "https://www.openstreetmap.org/node/349291886",
   "v": 2
  },
  "bangalore:kritunga": {
@@ -3659,6 +3717,14 @@
  "bangalore:ngt": {
   "checked": 1798422409,
   "lat": null,
+  "v": 2
+ },
+ "bangalore:only-place": {
+  "checked": 1798569116,
+  "lat": 12.9715481,
+  "lon": 77.613247,
+  "osm_name": "The Only Place",
+  "osm_url": "https://www.openstreetmap.org/node/595411386",
   "v": 2
  },
  "bangalore:original-burger-co": {
@@ -3816,6 +3882,22 @@
   "osm_name": "Smash Guys",
   "osm_url": "https://www.openstreetmap.org/node/13816702096"
  },
+ "bangalore:sri-krishna-sweets": {
+  "checked": 1798569116,
+  "lat": 12.9422931,
+  "lon": 77.5717552,
+  "osm_name": "Sri Krishna Sweets",
+  "osm_url": "https://www.openstreetmap.org/node/9709504796",
+  "v": 2
+ },
+ "bangalore:sri-venkateshwara-sweets": {
+  "checked": 1798569116,
+  "lat": 13.0566388,
+  "lon": 77.5471368,
+  "osm_name": "Sri Venkateshwara Bengali Sweets",
+  "osm_url": "https://www.openstreetmap.org/node/12676265216",
+  "v": 2
+ },
  "bangalore:star-biryani": {
   "checked": 1798193524,
   "lat": 12.914592,
@@ -3836,6 +3918,11 @@
   "lon": 77.5845146,
   "osm_name": "Taj West End",
   "osm_url": "https://www.openstreetmap.org/way/38872927",
+  "v": 2
+ },
+ "bangalore:teaology": {
+  "checked": 1798569116,
+  "lat": null,
   "v": 2
  },
  "bangalore:tenzin-kitchen": {
@@ -3872,6 +3959,14 @@
   "lon": 77.5741018,
   "osm_name": "Udupi Sri Krishna Bhavan",
   "osm_url": "https://www.openstreetmap.org/node/6419145385"
+ },
+ "bangalore:umesh-refreshments": {
+  "checked": 1798569116,
+  "lat": 12.9684828,
+  "lon": 77.6409515,
+  "osm_name": "Umesh Refreshments",
+  "osm_url": "https://www.openstreetmap.org/node/9689539837",
+  "v": 2
  },
  "bangalore:upahara-darshini": {
   "checked": 1798422409,
