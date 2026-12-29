@@ -587,3 +587,27 @@ def test_used_up_quota_is_named_in_the_error():
         assert "unavailable right now" in str(e) and "429 RESOURCE_EXHAUSTED" in str(e)
     else:
         raise AssertionError("expected an error")
+
+
+def test_geocoder_picks_the_branch_near_the_named_area():
+    def fake_get(params):
+        q = params.get("q") or params.get("amenity")
+        if q == "Hyderabad, India":
+            return [{"boundingbox": ["17.2", "17.6", "78.2", "78.7"]}]
+        if q.lower() == "rtc x roads, hyderabad":
+            return [{"type": "suburb", "name": "RTC X Roads", "lat": "17.405", "lon": "78.497"}]
+        if q.lower().startswith("himayatnagar"):
+            return [{"type": "suburb", "name": "Himayatnagar", "lat": "17.401", "lon": "78.486"}]
+        if q.startswith("Bawarchi"):  # a far branch first, then the one people mean
+            return [{"type": "restaurant", "name": "Bawarchi", "lat": "17.441", "lon": "78.359", "osm_type": "node", "osm_id": 1},
+                    {"type": "restaurant", "name": "Bawarchi", "lat": "17.406", "lon": "78.498", "osm_type": "node", "osm_id": 2}]
+        if q.startswith("Dadu"):      # only a far branch
+            return [{"type": "bakery", "name": "Dadu's", "lat": "17.447", "lon": "78.364", "osm_type": "node", "osm_id": 3}]
+        return []
+
+    cache = {"hyderabad:bawarchi": {"lat": 17.441, "lon": 78.359, "osm_url": "x", "checked": NOW}}  # old far pin
+    g = Geocoder(cache, get=fake_get, delay=0, **QUIET)
+    g.locate_places(CITY, [{"id": "bawarchi", "name": "Bawarchi", "area": "RTC X Roads"},
+                           {"id": "dadus", "name": "Dadu's", "area": "Himayatnagar"}], now=NOW)
+    assert cache["hyderabad:bawarchi"]["osm_url"].endswith("/node/2")
+    assert cache["hyderabad:dadus"]["approx"] == "Himayatnagar"
