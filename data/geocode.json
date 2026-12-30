@@ -2542,6 +2542,9 @@
  "area:indore:56": {
   "lat": null
  },
+ "area:indore:56 dukaan": {
+  "lat": null
+ },
  "area:indore:78": {
   "lat": null
  },
@@ -2567,10 +2570,19 @@
  "area:indore:bhanwarkua": {
   "lat": null
  },
+ "area:indore:c21": {
+  "lat": null
+ },
+ "area:indore:c21 mall": {
+  "lat": null
+ },
  "area:indore:chappan": {
   "lat": null
  },
  "area:indore:chhappan": {
+  "lat": null
+ },
+ "area:indore:dewas naka": {
   "lat": null
  },
  "area:indore:eighteen": {
@@ -2597,6 +2609,10 @@
  "area:indore:in front of gandhi hall sessions court": {
   "lat": null
  },
+ "area:indore:janjeerwala square": {
+  "lat": 22.7265934,
+  "lon": 75.8810078
+ },
  "area:indore:jawahar nagar": {
   "lat": null
  },
@@ -2605,6 +2621,9 @@
   "lon": 75.9022847
  },
  "area:indore:khatiwala tank": {
+  "lat": null
+ },
+ "area:indore:lalaram nagar": {
   "lat": null
  },
  "area:indore:madhumilan square": {
@@ -2638,6 +2657,15 @@
  "area:indore:phoenix": {
   "lat": null
  },
+ "area:indore:rajwada": {
+  "lat": null
+ },
+ "area:indore:rajwada side": {
+  "lat": null
+ },
+ "area:indore:rambag": {
+  "lat": null
+ },
  "area:indore:rau": {
   "lat": null
  },
@@ -2659,6 +2687,9 @@
   "lat": null
  },
  "area:indore:sarwate bus stand": {
+  "lat": null
+ },
+ "area:indore:sarwatte": {
   "lat": null
  },
  "area:indore:satya sai": {
@@ -2691,6 +2722,9 @@
   "lat": null
  },
  "area:indore:the hub": {
+  "lat": null
+ },
+ "area:indore:ti": {
   "lat": null
  },
  "area:indore:tilak nagar": {
@@ -11712,6 +11746,16 @@
   "osm_name": "Zam Zam",
   "osm_url": "https://www.openstreetmap.org/node/9369819268"
  },
+ "indore:aamchi-mumbai": {
+  "checked": 1798652906,
+  "lat": null,
+  "v": 3
+ },
+ "indore:absolute-coffee-brewers": {
+  "checked": 1798652906,
+  "lat": null,
+  "v": 3
+ },
  "indore:al-aribi-falafel": {
   "approx": "Guitar Square",
   "checked": 1798572580,
@@ -11761,6 +11805,11 @@
   "lon": 75.8967627,
   "v": 3
  },
+ "indore:banana-leaf": {
+  "checked": 1798652906,
+  "lat": null,
+  "v": 3
+ },
  "indore:barkaas": {
   "approx": "Vijay Nagar",
   "checked": 1798572580,
@@ -11795,6 +11844,11 @@
  },
  "indore:bikganne": {
   "checked": 1798572580,
+  "lat": null,
+  "v": 3
+ },
+ "indore:biryani-by-kilo": {
+  "checked": 1798652906,
   "lat": null,
   "v": 3
  },
@@ -11869,6 +11923,11 @@
   "lon": 75.8333435,
   "v": 3
  },
+ "indore:dum-safar": {
+  "checked": 1798652906,
+  "lat": null,
+  "v": 3
+ },
  "indore:eggoz": {
   "checked": 1798275019,
   "lat": null,
@@ -11887,12 +11946,17 @@
   "v": 2
  },
  "indore:gfc": {
-  "checked": 1798275019,
+  "checked": 1798652906,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "indore:ground-baking-co": {
   "checked": 1798572580,
+  "lat": null,
+  "v": 3
+ },
+ "indore:gurukripa": {
+  "checked": 1798652906,
   "lat": null,
   "v": 3
  },
@@ -11900,6 +11964,11 @@
   "checked": 1798275019,
   "lat": null,
   "v": 2
+ },
+ "indore:heera-lassi": {
+  "checked": 1798652906,
+  "lat": null,
+  "v": 3
  },
  "indore:hinkargiri": {
   "checked": 1798275019,
@@ -11996,6 +12065,11 @@
  },
  "indore:kibo": {
   "checked": 1798572580,
+  "lat": null,
+  "v": 3
+ },
+ "indore:lal-balti": {
+  "checked": 1798652906,
   "lat": null,
   "v": 3
  },
@@ -12115,10 +12189,20 @@
   "lat": null,
   "v": 3
  },
+ "indore:prashant-nashta-corner": {
+  "checked": 1798652906,
+  "lat": null,
+  "v": 3
+ },
  "indore:radhe-radhe": {
   "checked": 1798275019,
   "lat": null,
   "v": 2
+ },
+ "indore:raja-ram": {
+  "checked": 1798652906,
+  "lat": null,
+  "v": 3
  },
  "indore:ramesh-dosa": {
   "checked": 1798572580,
@@ -12153,6 +12237,14 @@
   "lat": null,
   "v": 3
  },
+ "indore:sams-momos": {
+  "checked": 1798652906,
+  "lat": 22.7242865,
+  "lon": 75.8844852,
+  "osm_name": "Sam's Momos",
+  "osm_url": "https://www.openstreetmap.org/node/13912310505",
+  "v": 3
+ },
  "indore:sanchi-point": {
   "checked": 1798572580,
   "lat": 22.6452549,
@@ -12174,6 +12266,14 @@
   "lon": 75.8894866,
   "osm_name": "Sayaji Hotel",
   "osm_url": "https://www.openstreetmap.org/way/191619561",
+  "v": 3
+ },
+ "indore:shawarma-grill": {
+  "checked": 1798652906,
+  "lat": 22.6979739,
+  "lon": 75.8644941,
+  "osm_name": "Shawarma Grill & Momo Station",
+  "osm_url": "https://www.openstreetmap.org/node/4114694001",
   "v": 3
  },
  "indore:shiva-chinese": {
@@ -12200,12 +12300,11 @@
   "v": 3
  },
  "indore:shyam-sandwich": {
-  "checked": 1798275019,
-  "lat": 22.724773,
-  "lon": 75.8250408,
-  "osm_name": "Shyam Sandwich",
-  "osm_url": "https://www.openstreetmap.org/node/13914270036",
-  "v": 2
+  "approx": "Janjeerwala Square",
+  "checked": 1798652906,
+  "lat": 22.7265934,
+  "lon": 75.8810078,
+  "v": 3
  },
  "indore:si-nonna": {
   "checked": 1798572580,
@@ -12291,6 +12390,11 @@
  },
  "indore:yazu": {
   "checked": 1798572580,
+  "lat": null,
+  "v": 3
+ },
+ "indore:young-tarang": {
+  "checked": 1798652906,
   "lat": null,
   "v": 3
  },
