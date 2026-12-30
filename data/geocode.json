@@ -1756,6 +1756,12 @@
  "area:coimbatore:avinashi road": {
   "lat": null
  },
+ "area:coimbatore:bharathi park": {
+  "lat": null
+ },
+ "area:coimbatore:chengapalli": {
+  "lat": null
+ },
  "area:coimbatore:cross cut road": {
   "lat": null
  },
@@ -1778,6 +1784,9 @@
   "lon": 77.0370419
  },
  "area:coimbatore:keernatham": {
+  "lat": null
+ },
+ "area:coimbatore:kmch": {
   "lat": null
  },
  "area:coimbatore:kotaimedu": {
@@ -8441,10 +8450,18 @@
   "lon": 76.9051251,
   "v": 3
  },
- "coimbatore:annalakshmi": {
-  "checked": 1798277586,
+ "coimbatore:anko": {
+  "checked": 1798653778,
   "lat": null,
-  "v": 2
+  "v": 3
+ },
+ "coimbatore:annalakshmi": {
+  "checked": 1798653778,
+  "lat": 11.0228719,
+  "lon": 76.9134179,
+  "osm_name": "Annalakshmi Hotel",
+  "osm_url": "https://www.openstreetmap.org/way/1233058260",
+  "v": 3
  },
  "coimbatore:annam": {
   "approx": "Saibaba Colony",
@@ -8454,12 +8471,12 @@
   "v": 3
  },
  "coimbatore:annapoorna": {
-  "checked": 1798277586,
-  "lat": 11.0069705,
-  "lon": 76.9516839,
-  "osm_name": "ANNAPOORNA",
-  "osm_url": "https://www.openstreetmap.org/node/1472619294",
-  "v": 2
+  "checked": 1798653778,
+  "lat": 10.9938098,
+  "lon": 76.963401,
+  "osm_name": "Annapoorna",
+  "osm_url": "https://www.openstreetmap.org/node/1474490983",
+  "v": 3
  },
  "coimbatore:annapurna": {
   "checked": 1798573217,
@@ -8467,6 +8484,13 @@
   "lon": 76.9726023,
   "osm_name": "Annapurna Sundarapuram",
   "osm_url": "https://www.openstreetmap.org/way/773124939",
+  "v": 3
+ },
+ "coimbatore:arc-sasi": {
+  "approx": "Saibaba Colony",
+  "checked": 1798653778,
+  "lat": 11.024334,
+  "lon": 76.9447875,
   "v": 3
  },
  "coimbatore:arya-bhavan": {
@@ -8546,6 +8570,13 @@
   "lon": 76.9447875,
   "v": 3
  },
+ "coimbatore:chettinad-canteen": {
+  "approx": "Saibaba Colony",
+  "checked": 1798653778,
+  "lat": 11.024334,
+  "lon": 76.9447875,
+  "v": 3
+ },
  "coimbatore:chives": {
   "approx": "Gandhipuram",
   "checked": 1798573217,
@@ -8600,6 +8631,11 @@
   "lat": null,
   "v": 3
  },
+ "coimbatore:d-r-sivaji": {
+  "checked": 1798653778,
+  "lat": null,
+  "v": 3
+ },
  "coimbatore:delhiwala": {
   "checked": 1798573217,
   "lat": null,
@@ -8638,6 +8674,13 @@
   "checked": 1798277586,
   "lat": null,
   "v": 2
+ },
+ "coimbatore:hangouts": {
+  "approx": "Saibaba Colony",
+  "checked": 1798653778,
+  "lat": 11.024334,
+  "lon": 76.9447875,
+  "v": 3
  },
  "coimbatore:haribhavanam": {
   "checked": 1798573217,
@@ -8755,6 +8798,16 @@
   "lat": 11.0277825,
   "lon": 76.9986157,
   "v": 2
+ },
+ "coimbatore:mojoe-house": {
+  "checked": 1798653778,
+  "lat": null,
+  "v": 3
+ },
+ "coimbatore:nilgiris": {
+  "checked": 1798653778,
+  "lat": null,
+  "v": 3
  },
  "coimbatore:oh-by-tamara": {
   "checked": 1798573217,
@@ -8880,6 +8933,14 @@
   "lat": null,
   "v": 3
  },
+ "coimbatore:starbucks": {
+  "checked": 1798653778,
+  "lat": 11.0131694,
+  "lon": 76.9869366,
+  "osm_name": "Starbucks",
+  "osm_url": "https://www.openstreetmap.org/node/13613702869",
+  "v": 3
+ },
  "coimbatore:sticksy": {
   "approx": "Racecourse",
   "checked": 1798573217,
@@ -8895,12 +8956,12 @@
   "v": 3
  },
  "coimbatore:subbu-mess": {
-  "checked": 1798277586,
+  "checked": 1798653778,
   "lat": 11.016231,
   "lon": 76.9681587,
   "osm_name": "Subbu Mess",
   "osm_url": "https://www.openstreetmap.org/node/832795022",
-  "v": 2
+  "v": 3
  },
  "coimbatore:terminal-2": {
   "checked": 1798573217,
@@ -8925,6 +8986,11 @@
   "checked": 1798573217,
   "lat": 11.0059885,
   "lon": 76.9701336,
+  "v": 3
+ },
+ "coimbatore:the-red-door": {
+  "checked": 1798653778,
+  "lat": null,
   "v": 3
  },
  "coimbatore:thyme-and-whisk": {
