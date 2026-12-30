@@ -3967,6 +3967,9 @@
  "area:patna:srikrishnapuri": {
   "lat": null
  },
+ "area:pune:akurdi": {
+  "lat": null
+ },
  "area:pune:amanora": {
   "lat": null
  },
@@ -3993,7 +3996,13 @@
  "area:pune:camp and dp road": {
   "lat": null
  },
+ "area:pune:camp balewadi": {
+  "lat": null
+ },
  "area:pune:camp or kothrud": {
+  "lat": null
+ },
+ "area:pune:chandan nagar": {
   "lat": null
  },
  "area:pune:dadar station": {
@@ -4005,6 +4014,10 @@
  },
  "area:pune:east street": {
   "lat": null
+ },
+ "area:pune:erandwane": {
+  "lat": 18.5087486,
+  "lon": 73.8318432
  },
  "area:pune:fc road": {
   "lat": null
@@ -4022,6 +4035,10 @@
   "lat": 18.5481382,
   "lon": 73.9025513
  },
+ "area:pune:karve nagar": {
+  "lat": 18.4894205,
+  "lon": 73.821347
+ },
  "area:pune:keshav nagar": {
   "lat": 18.5322658,
   "lon": 73.9383844
@@ -4029,6 +4046,9 @@
  "area:pune:kharadi": {
   "lat": 18.5512763,
   "lon": 73.9416575
+ },
+ "area:pune:kharadi wtc": {
+  "lat": null
  },
  "area:pune:khed shivapur": {
   "lat": null
@@ -4052,6 +4072,13 @@
   "lat": 18.5733175,
   "lon": 73.7558142
  },
+ "area:pune:main street": {
+  "lat": null
+ },
+ "area:pune:model colony": {
+  "lat": 18.5314302,
+  "lon": 73.8374513
+ },
  "area:pune:mundhwa": {
   "lat": 18.5343218,
   "lon": 73.9298264
@@ -4066,6 +4093,9 @@
  "area:pune:nyati mall": {
   "lat": null
  },
+ "area:pune:phoenix mall": {
+  "lat": null
+ },
  "area:pune:phoenix marketcity": {
   "lat": null
  },
@@ -4078,6 +4108,9 @@
  "area:pune:sahakar nagar": {
   "lat": 18.4900796,
   "lon": 73.8475301
+ },
+ "area:pune:sancheti hospital": {
+  "lat": null
  },
  "area:pune:sb road": {
   "lat": null
@@ -18458,6 +18491,13 @@
   "lat": null,
   "v": 2
  },
+ "pune:abhishek": {
+  "approx": "Erandwane",
+  "checked": 1798650538,
+  "lat": 18.5087486,
+  "lon": 73.8318432,
+  "v": 3
+ },
  "pune:ahling": {
   "checked": 1798571161,
   "lat": null,
@@ -18530,11 +18570,29 @@
   "lon": 73.9133336,
   "v": 3
  },
+ "pune:baba-nagpal": {
+  "checked": 1798650538,
+  "lat": null,
+  "v": 3
+ },
+ "pune:badshahi": {
+  "checked": 1798650538,
+  "lat": null,
+  "v": 3
+ },
  "pune:bai-mu-dan": {
   "approx": "Kp",
   "checked": 1798571161,
   "lat": 18.5033601,
   "lon": 73.9184674,
+  "v": 3
+ },
+ "pune:bangalore-canteen": {
+  "checked": 1798650538,
+  "lat": 18.4930778,
+  "lon": 73.8251591,
+  "osm_name": "Bangalore canteen karve nagar",
+  "osm_url": "https://www.openstreetmap.org/node/14091375701",
   "v": 3
  },
  "pune:beanery-cafe": {
@@ -18551,9 +18609,9 @@
   "v": 3
  },
  "pune:behrouz-biryani": {
-  "checked": 1798204459,
+  "checked": 1798650538,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "pune:blue-nile": {
   "checked": 1798571161,
@@ -18601,11 +18659,12 @@
   "v": 3
  },
  "pune:coffee-house": {
-  "checked": 1798192169,
+  "checked": 1798650538,
   "lat": 18.5187719,
   "lon": 73.8772441,
   "osm_name": "Coffee House",
-  "osm_url": "https://www.openstreetmap.org/node/672232247"
+  "osm_url": "https://www.openstreetmap.org/node/672232247",
+  "v": 3
  },
  "pune:crazanto": {
   "approx": "Viman Nagar",
@@ -18615,11 +18674,12 @@
   "v": 3
  },
  "pune:cream-craver": {
-  "checked": 1798192161,
+  "checked": 1798650538,
   "lat": 18.5459699,
   "lon": 73.9064354,
   "osm_name": "Cream Craver",
-  "osm_url": "https://www.openstreetmap.org/node/6186406667"
+  "osm_url": "https://www.openstreetmap.org/node/6186406667",
+  "v": 3
  },
  "pune:deccan-nawabs": {
   "approx": "Nibm",
@@ -18631,6 +18691,14 @@
  "pune:dehaati": {
   "checked": 1798571161,
   "lat": null,
+  "v": 3
+ },
+ "pune:dhaba-shaba": {
+  "checked": 1798650538,
+  "lat": 18.53277,
+  "lon": 73.8969993,
+  "osm_name": "Dhaba Shaba Indian Veg Bistro",
+  "osm_url": "https://www.openstreetmap.org/node/11726897049",
   "v": 3
  },
  "pune:diamond-queen": {
@@ -18646,6 +18714,19 @@
   "checked": 1798571161,
   "lat": 18.5033601,
   "lon": 73.9184674,
+  "v": 3
+ },
+ "pune:dorabjees": {
+  "checked": 1798650538,
+  "lat": null,
+  "v": 3
+ },
+ "pune:effingut": {
+  "checked": 1798650538,
+  "lat": 18.5164489,
+  "lon": 73.8794043,
+  "osm_name": "Effingut",
+  "osm_url": "https://www.openstreetmap.org/node/10159297170",
   "v": 3
  },
  "pune:fab-chaupati": {
@@ -18687,6 +18768,13 @@
   "osm_name": "gather",
   "osm_url": "https://www.openstreetmap.org/node/14168864887"
  },
+ "pune:gatti-chutney": {
+  "approx": "Kp",
+  "checked": 1798650538,
+  "lat": 18.5033601,
+  "lon": 73.9184674,
+  "v": 3
+ },
  "pune:george": {
   "checked": 1798571161,
   "lat": 18.5173226,
@@ -18725,6 +18813,13 @@
   "lon": 73.9184674,
   "v": 3
  },
+ "pune:haryana-handi": {
+  "approx": "Viman Nagar",
+  "checked": 1798650538,
+  "lat": 18.5703877,
+  "lon": 73.9133336,
+  "v": 3
+ },
  "pune:hidden-place": {
   "approx": "Kp",
   "checked": 1798571161,
@@ -18737,6 +18832,22 @@
   "lat": null,
   "v": 3
  },
+ "pune:irani-cafe": {
+  "checked": 1798650538,
+  "lat": 18.5945954,
+  "lon": 73.7594696,
+  "osm_name": "Irani cafe",
+  "osm_url": "https://www.openstreetmap.org/node/10913563337",
+  "v": 3
+ },
+ "pune:ishaan-pure-veg": {
+  "checked": 1798650538,
+  "lat": 18.4980231,
+  "lon": 73.8406976,
+  "osm_name": "Ishaan Pure Veg",
+  "osm_url": "https://www.openstreetmap.org/node/13624326086",
+  "v": 3
+ },
  "pune:jagdamba": {
   "checked": 1798571161,
   "lat": 18.5988307,
@@ -18745,12 +18856,33 @@
   "osm_url": "https://www.openstreetmap.org/node/11192926674",
   "v": 3
  },
+ "pune:jayashree": {
+  "checked": 1798650538,
+  "lat": 18.5536478,
+  "lon": 73.807103,
+  "osm_name": "Jayashree",
+  "osm_url": "https://www.openstreetmap.org/node/11621623601",
+  "v": 3
+ },
+ "pune:kalyani-veg": {
+  "checked": 1798650538,
+  "lat": 18.5457379,
+  "lon": 73.9058142,
+  "osm_name": "Kalyani Veg",
+  "osm_url": "https://www.openstreetmap.org/node/2550695928",
+  "v": 3
+ },
  "pune:kapila": {
   "checked": 1798571161,
   "lat": 18.5340845,
   "lon": 73.8765697,
   "osm_name": "Kapila",
   "osm_url": "https://www.openstreetmap.org/node/6201856578",
+  "v": 3
+ },
+ "pune:katakirr": {
+  "checked": 1798650538,
+  "lat": null,
   "v": 3
  },
  "pune:kfc": {
@@ -18840,6 +18972,11 @@
   "lon": 73.9184674,
   "v": 3
  },
+ "pune:mona-foods": {
+  "checked": 1798650538,
+  "lat": null,
+  "v": 3
+ },
  "pune:nafees-caterers": {
   "approx": "Dhanori Pune",
   "checked": 1798204459,
@@ -18922,6 +19059,11 @@
   "osm_url": "https://www.openstreetmap.org/way/1504486526",
   "v": 3
  },
+ "pune:ramakrishna": {
+  "checked": 1798650538,
+  "lat": null,
+  "v": 3
+ },
  "pune:reddys-andhra-meals-&-hyderabadi-dum-biryani": {
   "checked": 1798571161,
   "lat": null,
@@ -18936,9 +19078,11 @@
   "v": 3
  },
  "pune:rihla-bakehouse": {
-  "checked": 1798204459,
-  "lat": null,
-  "v": 2
+  "approx": "Baner",
+  "checked": 1798650538,
+  "lat": 18.5589937,
+  "lon": 73.7845232,
+  "v": 3
  },
  "pune:rupali": {
   "checked": 1798571161,
@@ -18969,6 +19113,13 @@
   "lon": 73.8157499,
   "osm_name": "Sairat Biryani",
   "osm_url": "https://www.openstreetmap.org/way/1261394960"
+ },
+ "pune:samudra-veg": {
+  "approx": "Erandwane",
+  "checked": 1798650538,
+  "lat": 18.5087486,
+  "lon": 73.8318432,
+  "v": 3
  },
  "pune:sandeep": {
   "checked": 1798571161,
@@ -19005,12 +19156,12 @@
   "v": 3
  },
  "pune:shreyas": {
-  "checked": 1798204459,
+  "checked": 1798650538,
   "lat": 18.5194183,
   "lon": 73.8440083,
   "osm_name": "Shreyas",
   "osm_url": "https://www.openstreetmap.org/node/4520428092",
-  "v": 2
+  "v": 3
  },
  "pune:si-nonnas": {
   "checked": 1798571161,
@@ -19027,6 +19178,22 @@
  "pune:sp-biryani": {
   "checked": 1798571161,
   "lat": null,
+  "v": 3
+ },
+ "pune:squisito": {
+  "checked": 1798650538,
+  "lat": 18.5363572,
+  "lon": 73.8973584,
+  "osm_name": "Squisito - The Italian Ristorante",
+  "osm_url": "https://www.openstreetmap.org/node/11733830067",
+  "v": 3
+ },
+ "pune:starbucks": {
+  "checked": 1798650538,
+  "lat": 18.5523494,
+  "lon": 73.9480824,
+  "osm_name": "Starbucks",
+  "osm_url": "https://www.openstreetmap.org/node/10082191331",
   "v": 3
  },
  "pune:sudama-che-pohe": {
@@ -19074,6 +19241,11 @@
   "osm_name": "Taste of Indore",
   "osm_url": "https://www.openstreetmap.org/node/14486251506"
  },
+ "pune:te-amo": {
+  "checked": 1798650538,
+  "lat": null,
+  "v": 3
+ },
  "pune:the-french-window-pasterie": {
   "checked": 1798571161,
   "lat": null,
@@ -19085,12 +19257,28 @@
   "v": 2
  },
  "pune:the-sassy-spoon": {
-  "checked": 1798204459,
+  "checked": 1798650538,
   "lat": 18.5339401,
   "lon": 73.8987288,
   "osm_name": "The Sassy Spoon Pune",
   "osm_url": "https://www.openstreetmap.org/node/4354672915",
-  "v": 2
+  "v": 3
+ },
+ "pune:the-verandah": {
+  "checked": 1798650538,
+  "lat": 18.5049649,
+  "lon": 73.8314747,
+  "osm_name": "The Verandah",
+  "osm_url": "https://www.openstreetmap.org/node/9174863571",
+  "v": 3
+ },
+ "pune:third-wave-coffee": {
+  "checked": 1798650538,
+  "lat": 18.5391027,
+  "lon": 73.9000346,
+  "osm_name": "Third Wave Coffee",
+  "osm_url": "https://www.openstreetmap.org/node/10054088273",
+  "v": 3
  },
  "pune:tiranga": {
   "checked": 1798571161,
@@ -19161,6 +19349,14 @@
  "pune:wheat-leaf": {
   "checked": 1798571161,
   "lat": null,
+  "v": 3
+ },
+ "pune:world-of-veg": {
+  "checked": 1798650538,
+  "lat": 18.5899183,
+  "lon": 73.7672636,
+  "osm_name": "The Gazebo world of Veg",
+  "osm_url": "https://www.openstreetmap.org/node/10021297574",
   "v": 3
  },
  "pune:yenna-dosa": {
