@@ -1433,10 +1433,16 @@
  "area:chandigarh:elante": {
   "lat": null
  },
+ "area:chandigarh:elante mall": {
+  "lat": null
+ },
  "area:chandigarh:industrial area": {
   "lat": null
  },
  "area:chandigarh:leisure valley": {
+  "lat": null
+ },
+ "area:chandigarh:mdc sector 5": {
   "lat": null
  },
  "area:chandigarh:mohali": {
@@ -1467,6 +1473,9 @@
   "lat": null
  },
  "area:chandigarh:sec 26": {
+  "lat": null
+ },
+ "area:chandigarh:sec 30": {
   "lat": null
  },
  "area:chandigarh:sec 32": {
@@ -1542,6 +1551,9 @@
   "lat": null
  },
  "area:chandigarh:sector 9 chandigarh": {
+  "lat": null
+ },
+ "area:chandigarh:tdi golf links market": {
   "lat": null
  },
  "area:chandigarh:xo and saffron": {
@@ -6908,6 +6920,14 @@
   "lat": null,
   "v": 3
  },
+ "chandigarh:aroma": {
+  "checked": 1798653218,
+  "lat": 30.7301068,
+  "lon": 76.773381,
+  "osm_name": "Hotel Aroma Complex,Sector 22-C",
+  "osm_url": "https://www.openstreetmap.org/node/344729072",
+  "v": 3
+ },
  "chandigarh:au-four": {
   "checked": 1798572814,
   "lat": null,
@@ -6940,9 +6960,9 @@
   "v": 3
  },
  "chandigarh:bansal-amritsari-kulcha": {
-  "checked": 1798275732,
+  "checked": 1798653218,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "chandigarh:beige": {
   "checked": 1798275732,
@@ -6951,6 +6971,11 @@
   "osm_name": "Beige cafe & bakery",
   "osm_url": "https://www.openstreetmap.org/node/12632106041",
   "v": 2
+ },
+ "chandigarh:biryani-by-kilo": {
+  "checked": 1798653218,
+  "lat": null,
+  "v": 3
  },
  "chandigarh:blue-tokai": {
   "checked": 1798572814,
@@ -6982,8 +7007,18 @@
   "lat": null,
   "v": 3
  },
+ "chandigarh:burma-burma": {
+  "checked": 1798653218,
+  "lat": null,
+  "v": 3
+ },
  "chandigarh:cafe-olio": {
   "checked": 1798572814,
+  "lat": null,
+  "v": 3
+ },
+ "chandigarh:cafeteria-and-co": {
+  "checked": 1798653218,
   "lat": null,
   "v": 3
  },
@@ -7008,9 +7043,9 @@
   "v": 3
  },
  "chandigarh:cbtl": {
-  "checked": 1798275732,
+  "checked": 1798653218,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "chandigarh:chennai-maratha": {
   "checked": 1798572814,
@@ -7067,15 +7102,25 @@
   "lat": null,
   "v": 2
  },
+ "chandigarh:devs-american-cafe": {
+  "checked": 1798653218,
+  "lat": null,
+  "v": 3
+ },
  "chandigarh:dochi": {
   "checked": 1798572814,
   "lat": null,
   "v": 3
  },
- "chandigarh:dum-noorani": {
-  "checked": 1798275732,
+ "chandigarh:dosa-ghar": {
+  "checked": 1798653218,
   "lat": null,
-  "v": 2
+  "v": 3
+ },
+ "chandigarh:dum-noorani": {
+  "checked": 1798653218,
+  "lat": null,
+  "v": 3
  },
  "chandigarh:fries-empire": {
   "checked": 1798572814,
@@ -7231,6 +7276,11 @@
   "lat": null,
   "v": 3
  },
+ "chandigarh:midpoint-cafe": {
+  "checked": 1798653218,
+  "lat": null,
+  "v": 3
+ },
  "chandigarh:moti-mahal": {
   "checked": 1798572814,
   "lat": null,
@@ -7371,6 +7421,14 @@
   "lat": null,
   "v": 3
  },
+ "chandigarh:starbucks": {
+  "checked": 1798653218,
+  "lat": 30.6197594,
+  "lon": 76.8241757,
+  "osm_name": "Starbucks",
+  "osm_url": "https://www.openstreetmap.org/way/1101860122",
+  "v": 3
+ },
  "chandigarh:stu-c": {
   "checked": 1798572814,
   "lat": null,
@@ -7410,9 +7468,9 @@
   "v": 2
  },
  "chandigarh:third-wave-coffee": {
-  "checked": 1798275732,
+  "checked": 1798653218,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "chandigarh:tintin": {
   "checked": 1798572814,
