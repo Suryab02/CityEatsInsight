@@ -4886,12 +4886,25 @@
  "area:vizag:novotel": {
   "lat": null
  },
+ "area:vizag:opp varun inox": {
+  "lat": null
+ },
+ "area:vizag:opposite 7 hills": {
+  "lat": null
+ },
+ "area:vizag:pm palem": {
+  "lat": null
+ },
  "area:vizag:ram nagar": {
   "lat": 17.7189376,
   "lon": 83.3092799
  },
  "area:vizag:rtc complex": {
   "lat": null
+ },
+ "area:vizag:rushikonda": {
+  "lat": 17.7930699,
+  "lon": 83.3848672
  },
  "area:vizag:s kota": {
   "lat": null
@@ -4913,6 +4926,9 @@
   "lat": null
  },
  "area:vizag:vijaynagaram": {
+  "lat": null
+ },
+ "area:vizag:waltair": {
   "lat": null
  },
  "area:vizag:yendada": {
@@ -21913,8 +21929,20 @@
   "lat": null,
   "v": 3
  },
+ "vizag:biriyanis-and-more": {
+  "approx": "Siripuram",
+  "checked": 1798651782,
+  "lat": 17.7208185,
+  "lon": 83.3172191,
+  "v": 3
+ },
  "vizag:bismillah-shawarma": {
   "checked": 1798571776,
+  "lat": null,
+  "v": 3
+ },
+ "vizag:bombay-restaurant": {
+  "checked": 1798651782,
   "lat": null,
   "v": 3
  },
@@ -21930,6 +21958,11 @@
   "checked": 1798273635,
   "lat": null,
   "v": 2
+ },
+ "vizag:cabritoz": {
+  "checked": 1798651782,
+  "lat": null,
+  "v": 3
  },
  "vizag:celebrations": {
   "approx": "Midhilapuri",
@@ -22011,6 +22044,13 @@
   "lon": 83.3173497,
   "osm_name": "Fresh Choice",
   "osm_url": "https://www.openstreetmap.org/node/11609434388",
+  "v": 3
+ },
+ "vizag:fusion-foods": {
+  "approx": "Siripuram",
+  "checked": 1798651782,
+  "lat": 17.7208185,
+  "lon": 83.3172191,
   "v": 3
  },
  "vizag:gana-mama": {
@@ -22147,6 +22187,11 @@
   "osm_url": "https://www.openstreetmap.org/node/13418621533",
   "v": 3
  },
+ "vizag:makkan-masala": {
+  "checked": 1798651782,
+  "lat": null,
+  "v": 3
+ },
  "vizag:mandi-croods": {
   "approx": "Siripuram",
   "checked": 1798571776,
@@ -22154,9 +22199,22 @@
   "lon": 83.3172191,
   "v": 3
  },
+ "vizag:maong-kitchen": {
+  "checked": 1798651782,
+  "lat": null,
+  "v": 3
+ },
  "vizag:maya": {
   "checked": 1798571776,
   "lat": null,
+  "v": 3
+ },
+ "vizag:meghalaya": {
+  "checked": 1798651782,
+  "lat": 17.7233762,
+  "lon": 83.3096253,
+  "osm_name": "Meghalaya",
+  "osm_url": "https://www.openstreetmap.org/way/133957987",
   "v": 3
  },
  "vizag:mekong": {
@@ -22200,6 +22258,11 @@
   "lat": null,
   "v": 3
  },
+ "vizag:nethi-vindu": {
+  "checked": 1798651782,
+  "lat": null,
+  "v": 3
+ },
  "vizag:new-dhaba-city-punjab": {
   "checked": 1798571776,
   "lat": null,
@@ -22211,6 +22274,13 @@
   "lon": 83.3159274,
   "osm_name": "Novotel",
   "osm_url": "https://www.openstreetmap.org/way/1357997852",
+  "v": 3
+ },
+ "vizag:panchali-kitchen": {
+  "approx": "Ram Nagar",
+  "checked": 1798651782,
+  "lat": 17.7189376,
+  "lon": 83.3092799,
   "v": 3
  },
  "vizag:paradise": {
@@ -22249,14 +22319,38 @@
   "lat": null,
   "v": 3
  },
+ "vizag:red-velvet": {
+  "checked": 1798651782,
+  "lat": 17.740738,
+  "lon": 83.247286,
+  "osm_name": "Red Velvet",
+  "osm_url": "https://www.openstreetmap.org/node/11703280591",
+  "v": 3
+ },
  "vizag:rishi-valley": {
   "checked": 1798571776,
   "lat": null,
   "v": 3
  },
+ "vizag:rockdale": {
+  "checked": 1798651782,
+  "lat": 17.7163638,
+  "lon": 83.3083471,
+  "osm_name": "Rockdale",
+  "osm_url": "https://www.openstreetmap.org/node/8318371134",
+  "v": 3
+ },
  "vizag:ruchi-lounge": {
   "checked": 1798571776,
   "lat": null,
+  "v": 3
+ },
+ "vizag:sai-priya": {
+  "checked": 1798651782,
+  "lat": 17.7856951,
+  "lon": 83.3840766,
+  "osm_name": "Sai Priya Restaurant",
+  "osm_url": "https://www.openstreetmap.org/way/1344822888",
   "v": 3
  },
  "vizag:sairam-tiffins": {
@@ -22269,6 +22363,11 @@
  },
  "vizag:sams-griddle": {
   "checked": 1798571776,
+  "lat": null,
+  "v": 3
+ },
+ "vizag:satyam": {
+  "checked": 1798651782,
   "lat": null,
   "v": 3
  },
@@ -22305,6 +22404,11 @@
   "lat": null,
   "v": 3
  },
+ "vizag:subbayya": {
+  "checked": 1798651782,
+  "lat": null,
+  "v": 3
+ },
  "vizag:tan-cafe": {
   "checked": 1798571776,
   "lat": null,
@@ -22320,6 +22424,11 @@
  },
  "vizag:the-shack": {
   "checked": 1798571776,
+  "lat": null,
+  "v": 3
+ },
+ "vizag:uk-parlour": {
+  "checked": 1798651782,
   "lat": null,
   "v": 3
  },
