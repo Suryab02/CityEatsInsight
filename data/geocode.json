@@ -2806,6 +2806,14 @@
  "area:kolkata:bhawanipore": {
   "lat": null
  },
+ "area:kolkata:bhowanipore": {
+  "lat": 22.5325844,
+  "lon": 88.3454429
+ },
+ "area:kolkata:bijoygarh": {
+  "lat": 22.4872704,
+  "lon": 88.3685589
+ },
  "area:kolkata:cc1": {
   "lat": null
  },
@@ -2839,11 +2847,22 @@
  "area:kolkata:forum mall": {
   "lat": null
  },
+ "area:kolkata:gariahat": {
+  "lat": null
+ },
  "area:kolkata:golpark": {
   "lat": null
  },
  "area:kolkata:hatibagan": {
   "lat": null
+ },
+ "area:kolkata:ho chi minh": {
+  "lat": 22.5438431,
+  "lon": 88.3484987
+ },
+ "area:kolkata:itc": {
+  "lat": 22.551529,
+  "lon": 88.3499784
  },
  "area:kolkata:kalyani": {
   "lat": null
@@ -2864,6 +2883,10 @@
  "area:kolkata:mg road": {
   "lat": 22.6001891,
   "lon": 88.4061743
+ },
+ "area:kolkata:middleton street": {
+  "lat": 22.548977,
+  "lon": 88.3511498
  },
  "area:kolkata:near esplanade": {
   "lat": null
@@ -2901,6 +2924,9 @@
   "lat": 22.5363359,
   "lon": 88.4390387
  },
+ "area:kolkata:saltlake": {
+  "lat": null
+ },
  "area:kolkata:serampore": {
   "lat": null
  },
@@ -2908,6 +2934,9 @@
   "lat": null
  },
  "area:kolkata:sodepur": {
+  "lat": null
+ },
+ "area:kolkata:south city mall": {
   "lat": null
  },
  "area:kolkata:south kolkata": {
@@ -13277,6 +13306,11 @@
   "osm_url": "https://www.openstreetmap.org/node/5151718328",
   "v": 3
  },
+ "kolkata:aaheli": {
+  "checked": 1798650891,
+  "lat": null,
+  "v": 3
+ },
  "kolkata:akira": {
   "checked": 1798204778,
   "lat": null,
@@ -13301,6 +13335,11 @@
   "lon": 88.354238,
   "osm_name": "Arsalan",
   "osm_url": "https://www.openstreetmap.org/node/2599246808",
+  "v": 3
+ },
+ "kolkata:babu-culture": {
+  "checked": 1798650891,
+  "lat": null,
   "v": 3
  },
  "kolkata:baig-sahab": {
@@ -13366,6 +13405,13 @@
   "lat": null,
   "v": 3
  },
+ "kolkata:blue-poppy": {
+  "approx": "Middleton Street",
+  "checked": 1798650891,
+  "lat": 22.548977,
+  "lon": 88.3511498,
+  "v": 3
+ },
  "kolkata:blue-tokai": {
   "checked": 1798571351,
   "lat": 22.5271206,
@@ -13420,6 +13466,13 @@
   "lat": 22.5378855,
   "lon": 88.368246,
   "v": 2
+ },
+ "kolkata:denzong": {
+  "approx": "Bijoygarh",
+  "checked": 1798650891,
+  "lat": 22.4872704,
+  "lon": 88.3685589,
+  "v": 3
  },
  "kolkata:dough-as-you-like": {
   "checked": 1798571351,
@@ -13486,6 +13539,13 @@
   "lat": null,
   "v": 3
  },
+ "kolkata:hamro-momo": {
+  "approx": "Bhowanipore",
+  "checked": 1798650891,
+  "lat": 22.5325844,
+  "lon": 88.3454429,
+  "v": 3
+ },
  "kolkata:hanglaatherium": {
   "approx": "Lake Gardens",
   "checked": 1798571351,
@@ -13534,6 +13594,14 @@
   "osm_url": "https://www.openstreetmap.org/node/6143232471",
   "v": 3
  },
+ "kolkata:koshe-kosha": {
+  "checked": 1798650891,
+  "lat": 22.5537095,
+  "lon": 88.3544382,
+  "osm_name": "Koshe Kosha",
+  "osm_url": "https://www.openstreetmap.org/node/7053793930",
+  "v": 3
+ },
  "kolkata:little-pleasures": {
   "checked": 1798571351,
   "lat": null,
@@ -13556,10 +13624,17 @@
  },
  "kolkata:master-jackie": {
   "approx": "Elgin",
-  "checked": 1798204778,
+  "checked": 1798650891,
   "lat": 22.5369072,
   "lon": 88.350945,
-  "v": 2
+  "v": 3
+ },
+ "kolkata:mehico": {
+  "approx": "Ho Chi Minh",
+  "checked": 1798650891,
+  "lat": 22.5438431,
+  "lon": 88.3484987,
+  "v": 3
  },
  "kolkata:mezzuna": {
   "checked": 1798571351,
@@ -13574,12 +13649,27 @@
   "osm_url": "https://www.openstreetmap.org/node/12778278592",
   "v": 3
  },
+ "kolkata:mirabelle": {
+  "approx": "Salt Lake",
+  "checked": 1798650891,
+  "lat": 22.5363359,
+  "lon": 88.4390387,
+  "v": 3
+ },
  "kolkata:mitra-cafe": {
   "checked": 1798571351,
   "lat": 22.6194826,
   "lon": 88.3918249,
   "osm_name": "Mitra Cafe",
   "osm_url": "https://www.openstreetmap.org/node/13023099259",
+  "v": 3
+ },
+ "kolkata:momo-i-am": {
+  "checked": 1798650891,
+  "lat": 22.5904744,
+  "lon": 88.4082609,
+  "osm_name": "Momo i am",
+  "osm_url": "https://www.openstreetmap.org/node/6700782253",
   "v": 3
  },
  "kolkata:mukherjees-restaurant": {
@@ -13619,6 +13709,13 @@
   "osm_url": "https://www.openstreetmap.org/node/2461251700",
   "v": 3
  },
+ "kolkata:ottimo": {
+  "approx": "Itc",
+  "checked": 1798650891,
+  "lat": 22.551529,
+  "lon": 88.3499784,
+  "v": 3
+ },
  "kolkata:oudh": {
   "approx": "Salt Lake",
   "checked": 1798571351,
@@ -13635,11 +13732,20 @@
   "v": 3
  },
  "kolkata:papaya": {
-  "checked": 1798197383,
+  "checked": 1798650891,
   "lat": 22.5510609,
   "lon": 88.353222,
   "osm_name": "Papaya",
-  "osm_url": "https://www.openstreetmap.org/node/13290845372"
+  "osm_url": "https://www.openstreetmap.org/node/13290845372",
+  "v": 3
+ },
+ "kolkata:peter-cat": {
+  "checked": 1798650891,
+  "lat": 22.5524479,
+  "lon": 88.3526151,
+  "osm_name": "Peter Cat",
+  "osm_url": "https://www.openstreetmap.org/node/3565448998",
+  "v": 3
  },
  "kolkata:pico": {
   "checked": 1798204778,
@@ -13647,9 +13753,9 @@
   "v": 2
  },
  "kolkata:pronto": {
-  "checked": 1798204778,
+  "checked": 1798650891,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "kolkata:punjab-restaurant": {
   "checked": 1798197370,
@@ -13805,6 +13911,14 @@
   "lat": null,
   "v": 3
  },
+ "kolkata:trincas": {
+  "checked": 1798650891,
+  "lat": 22.5541391,
+  "lon": 88.3515875,
+  "osm_name": "Trincas",
+  "osm_url": "https://www.openstreetmap.org/node/12567355137",
+  "v": 3
+ },
  "kolkata:tung-fong": {
   "checked": 1798571351,
   "lat": 22.5533895,
@@ -13815,6 +13929,11 @@
  },
  "kolkata:tung-nam": {
   "checked": 1798571351,
+  "lat": null,
+  "v": 3
+ },
+ "kolkata:veneto": {
+  "checked": 1798650891,
   "lat": null,
   "v": 3
  },
