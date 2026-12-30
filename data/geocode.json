@@ -4475,6 +4475,9 @@
  "area:surat:ambikaniketan": {
   "lat": null
  },
+ "area:surat:athwa gate": {
+  "lat": null
+ },
  "area:surat:bardoli": {
   "lat": null
  },
@@ -4518,13 +4521,22 @@
  "area:surat:khaudhra gali": {
   "lat": null
  },
+ "area:surat:lp savani road": {
+  "lat": null
+ },
  "area:surat:nanpura": {
   "lat": null
  },
  "area:surat:near athwagate": {
   "lat": null
  },
+ "area:surat:near moti talkies railway station": {
+  "lat": null
+ },
  "area:surat:near prime arcade": {
+  "lat": null
+ },
+ "area:surat:near s d jain school": {
   "lat": null
  },
  "area:surat:opposite gokulam dairy": {
@@ -4567,6 +4579,9 @@
   "lat": null
  },
  "area:surat:um road": {
+  "lat": null
+ },
+ "area:surat:ved road": {
   "lat": null
  },
  "area:surat:vesu": {
@@ -20389,6 +20404,11 @@
   "lon": 73.9133336,
   "v": 3
  },
+ "surat:aiko": {
+  "checked": 1798654649,
+  "lat": null,
+  "v": 3
+ },
  "surat:al-khalifa": {
   "checked": 1798573684,
   "lat": null,
@@ -20396,6 +20416,16 @@
  },
  "surat:albela-coco": {
   "checked": 1798573684,
+  "lat": null,
+  "v": 3
+ },
+ "surat:aman-chicken": {
+  "checked": 1798654649,
+  "lat": null,
+  "v": 3
+ },
+ "surat:antarvan": {
+  "checked": 1798654649,
   "lat": null,
   "v": 3
  },
@@ -20434,6 +20464,11 @@
   "lat": null,
   "v": 3
  },
+ "surat:blue-boketto": {
+  "checked": 1798654649,
+  "lat": null,
+  "v": 3
+ },
  "surat:bollywood-biryani-centre": {
   "checked": 1798573684,
   "lat": null,
@@ -20441,6 +20476,11 @@
  },
  "surat:bouee": {
   "checked": 1798573684,
+  "lat": null,
+  "v": 3
+ },
+ "surat:broast-&-rolls": {
+  "checked": 1798654649,
   "lat": null,
   "v": 3
  },
@@ -20477,6 +20517,14 @@
  "surat:cucina-marinara": {
   "checked": 1798573684,
   "lat": null,
+  "v": 3
+ },
+ "surat:dominos": {
+  "checked": 1798654649,
+  "lat": 21.2247183,
+  "lon": 72.8074072,
+  "osm_name": "Domino's",
+  "osm_url": "https://www.openstreetmap.org/node/7097592073",
   "v": 3
  },
  "surat:dumb-dessert": {
@@ -20582,6 +20630,11 @@
   "lat": null,
   "v": 3
  },
+ "surat:jw-marriott": {
+  "checked": 1798654649,
+  "lat": null,
+  "v": 3
+ },
  "surat:kailash-parbat": {
   "checked": 1798573684,
   "lat": null,
@@ -20617,6 +20670,16 @@
   "lat": null,
   "v": 3
  },
+ "surat:ks-verandah": {
+  "checked": 1798654649,
+  "lat": null,
+  "v": 3
+ },
+ "surat:kshetrapal-khaman": {
+  "checked": 1798654649,
+  "lat": null,
+  "v": 3
+ },
  "surat:leonardo": {
   "checked": 1798573684,
   "lat": null,
@@ -20632,12 +20695,30 @@
   "lat": null,
   "v": 3
  },
+ "surat:madhi-ni-khamni": {
+  "checked": 1798654649,
+  "lat": null,
+  "v": 3
+ },
  "surat:mahalaxmi": {
   "checked": 1798573684,
   "lat": 21.2240848,
   "lon": 72.8067742,
   "osm_name": "Mahalaxmi Juice And Fast Food Corner",
   "osm_url": "https://www.openstreetmap.org/node/14227032488",
+  "v": 3
+ },
+ "surat:matcha-labs": {
+  "checked": 1798654649,
+  "lat": null,
+  "v": 3
+ },
+ "surat:mcdonalds": {
+  "checked": 1798654649,
+  "lat": 21.1447394,
+  "lon": 72.7579799,
+  "osm_name": "McDonald's",
+  "osm_url": "https://www.openstreetmap.org/node/7095203711",
   "v": 3
  },
  "surat:meraki": {
@@ -20647,6 +20728,16 @@
  },
  "surat:mirch-masala": {
   "checked": 1798573684,
+  "lat": null,
+  "v": 3
+ },
+ "surat:mysore-cafe": {
+  "checked": 1798654649,
+  "lat": null,
+  "v": 3
+ },
+ "surat:p-bhagat-tarachand": {
+  "checked": 1798654649,
   "lat": null,
   "v": 3
  },
@@ -20710,6 +20801,11 @@
   "lat": null,
   "v": 3
  },
+ "surat:sansai": {
+  "checked": 1798654649,
+  "lat": null,
+  "v": 3
+ },
  "surat:shawarma-delight": {
   "checked": 1798573684,
   "lat": null,
@@ -20717,6 +20813,11 @@
  },
  "surat:shree-laksshmi-restaurant": {
   "checked": 1798573684,
+  "lat": null,
+  "v": 3
+ },
+ "surat:shree-sainath-aloopuri": {
+  "checked": 1798654649,
   "lat": null,
   "v": 3
  },
@@ -20765,6 +20866,11 @@
   "lat": null,
   "v": 3
  },
+ "surat:the-commoners-kitchen": {
+  "checked": 1798654649,
+  "lat": null,
+  "v": 3
+ },
  "surat:the-dough-pizzeria": {
   "checked": 1798573684,
   "lat": null,
@@ -20782,6 +20888,11 @@
  },
  "surat:thundercane": {
   "checked": 1798573684,
+  "lat": null,
+  "v": 3
+ },
+ "surat:thyme-&-whisk": {
+  "checked": 1798654649,
   "lat": null,
   "v": 3
  },
