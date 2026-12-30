@@ -2190,6 +2190,12 @@
   "lat": 15.4581062,
   "lon": 73.8514475
  },
+ "area:goa:bandra": {
+  "lat": null
+ },
+ "area:goa:bandra east": {
+  "lat": null
+ },
  "area:goa:benaulim": {
   "lat": 15.2601367,
   "lon": 73.9275675
@@ -2202,12 +2208,28 @@
   "lat": 15.545594,
   "lon": 73.7646182
  },
+ "area:goa:campal": {
+  "lat": 15.4941168,
+  "lon": 73.8195699
+ },
+ "area:goa:candolim": {
+  "lat": 15.5201532,
+  "lon": 73.7659422
+ },
+ "area:goa:colva": {
+  "lat": 15.2773035,
+  "lon": 73.9202034
+ },
  "area:goa:fatima convent": {
   "lat": null
  },
  "area:goa:fontainhas": {
   "lat": 15.496656,
   "lon": 73.831081
+ },
+ "area:goa:gogol": {
+  "lat": 15.285712,
+  "lon": 73.978116
  },
  "area:goa:khorlim": {
   "lat": 15.5938714,
@@ -2219,6 +2241,9 @@
  "area:goa:margao": {
   "lat": 15.272923,
   "lon": 73.9583159
+ },
+ "area:goa:matunga west": {
+  "lat": null
  },
  "area:goa:miramar": {
   "lat": 15.4827569,
@@ -2232,6 +2257,12 @@
   "lat": null
  },
  "area:goa:north goa": {
+  "lat": null
+ },
+ "area:goa:old station road": {
+  "lat": null
+ },
+ "area:goa:pajifond": {
   "lat": null
  },
  "area:goa:palolem": {
@@ -2267,6 +2298,9 @@
   "lat": null
  },
  "area:goa:st inez panjim": {
+  "lat": null
+ },
+ "area:goa:talegaon": {
   "lat": null
  },
  "area:goa:taleigao": {
@@ -10118,6 +10152,11 @@
   "osm_url": "https://www.openstreetmap.org/node/13064706472",
   "v": 3
  },
+ "goa:al-zargham": {
+  "checked": 1798653447,
+  "lat": null,
+  "v": 3
+ },
  "goa:ali-home-cafe": {
   "approx": "Porvorim",
   "checked": 1798573059,
@@ -10263,6 +10302,14 @@
   "osm_url": "https://www.openstreetmap.org/node/5503255724",
   "v": 3
  },
+ "goa:coastal-tawa": {
+  "checked": 1798653447,
+  "lat": 15.2687312,
+  "lon": 73.9685673,
+  "osm_name": "The Coastal Tawa",
+  "osm_url": "https://www.openstreetmap.org/node/12598770901",
+  "v": 3
+ },
  "goa:coffee-cove": {
   "checked": 1798573059,
   "lat": 15.5342913,
@@ -10298,11 +10345,39 @@
   "lon": 73.828272,
   "v": 3
  },
+ "goa:dsilvas": {
+  "approx": "Miramar",
+  "checked": 1798653447,
+  "lat": 15.4827569,
+  "lon": 73.8093495,
+  "v": 3
+ },
  "goa:florentime": {
   "approx": "Saligao",
   "checked": 1798573059,
   "lat": 15.5462074,
   "lon": 73.7891386,
+  "v": 3
+ },
+ "goa:gaylin": {
+  "checked": 1798653447,
+  "lat": 15.2748618,
+  "lon": 73.9593861,
+  "osm_name": "Gaylin",
+  "osm_url": "https://www.openstreetmap.org/node/8452006518",
+  "v": 3
+ },
+ "goa:goa-portuguesa": {
+  "checked": 1798653447,
+  "lat": 15.5582423,
+  "lon": 73.755101,
+  "osm_name": "Casa Portuguesa",
+  "osm_url": "https://www.openstreetmap.org/node/2656687915",
+  "v": 3
+ },
+ "goa:highway-gomantak": {
+  "checked": 1798653447,
+  "lat": null,
   "v": 3
  },
  "goa:house-of-hyderabad-biryani": {
@@ -10312,6 +10387,11 @@
   "lon": 73.8225674,
   "v": 3
  },
+ "goa:kailash-parbat": {
+  "checked": 1798653447,
+  "lat": null,
+  "v": 3
+ },
  "goa:khyber": {
   "approx": "Navelim",
   "checked": 1798573059,
@@ -10319,8 +10399,36 @@
   "lon": 73.9664212,
   "v": 3
  },
+ "goa:kinara": {
+  "checked": 1798653447,
+  "lat": 15.276642,
+  "lon": 73.9167,
+  "osm_name": "Sagar kinara",
+  "osm_url": "https://www.openstreetmap.org/node/4275220896",
+  "v": 3
+ },
+ "goa:kokum-curry": {
+  "approx": "Candolim",
+  "checked": 1798653447,
+  "lat": 15.5201532,
+  "lon": 73.7659422,
+  "v": 3
+ },
+ "goa:krishna": {
+  "checked": 1798653447,
+  "lat": 15.286398,
+  "lon": 73.978355,
+  "osm_name": "Krishna Multi Cuisine Veg Restaurant",
+  "osm_url": "https://www.openstreetmap.org/node/4252610096",
+  "v": 3
+ },
  "goa:larder-and-folk": {
   "checked": 1798573059,
+  "lat": null,
+  "v": 3
+ },
+ "goa:lilys": {
+  "checked": 1798653447,
   "lat": null,
   "v": 3
  },
@@ -10366,11 +10474,23 @@
   "lon": 73.828272,
   "v": 3
  },
+ "goa:mother-recipes": {
+  "approx": "Benaulim",
+  "checked": 1798653447,
+  "lat": 15.2601367,
+  "lon": 73.9275675,
+  "v": 3
+ },
  "goa:mothers-kitchen": {
   "approx": "Benaulim",
   "checked": 1798573059,
   "lat": 15.2601367,
   "lon": 73.9275675,
+  "v": 3
+ },
+ "goa:nanbai": {
+  "checked": 1798653447,
+  "lat": null,
   "v": 3
  },
  "goa:navtara": {
@@ -10426,6 +10546,13 @@
   "lat": null,
   "v": 3
  },
+ "goa:porto-fino-tavern": {
+  "approx": "Colva",
+  "checked": 1798653447,
+  "lat": 15.2773035,
+  "lon": 73.9202034,
+  "v": 3
+ },
  "goa:praca-prazeres": {
   "checked": 1798573059,
   "lat": null,
@@ -10439,8 +10566,21 @@
   "osm_url": "https://www.openstreetmap.org/node/13329632277",
   "v": 3
  },
+ "goa:rice-bowl": {
+  "checked": 1798653447,
+  "lat": 15.2766887,
+  "lon": 73.9580999,
+  "osm_name": "Rice bowl",
+  "osm_url": "https://www.openstreetmap.org/node/8015501286",
+  "v": 3
+ },
  "goa:ritz-classics": {
   "checked": 1798573059,
+  "lat": null,
+  "v": 3
+ },
+ "goa:roochik": {
+  "checked": 1798653447,
   "lat": null,
   "v": 3
  },
@@ -10457,11 +10597,21 @@
   "osm_url": "https://www.openstreetmap.org/node/4247812092",
   "v": 3
  },
+ "goa:shahi-darbar": {
+  "checked": 1798653447,
+  "lat": null,
+  "v": 3
+ },
  "goa:snows-bakery": {
   "approx": "Margao",
   "checked": 1798573059,
   "lat": 15.272923,
   "lon": 73.9583159,
+  "v": 3
+ },
+ "goa:soul-fry": {
+  "checked": 1798653447,
+  "lat": null,
   "v": 3
  },
  "goa:soups-&-troops": {
@@ -10497,6 +10647,13 @@
   "lon": 73.8334054,
   "osm_name": "Riverfront / Down the Road",
   "osm_url": "https://www.openstreetmap.org/node/10242164147",
+  "v": 3
+ },
+ "goa:xpanse": {
+  "approx": "Campal",
+  "checked": 1798653447,
+  "lat": 15.4941168,
+  "lon": 73.8195699,
   "v": 3
  },
  "goa:zakis": {
