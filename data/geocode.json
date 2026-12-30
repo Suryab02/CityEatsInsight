@@ -4823,6 +4823,9 @@
  "area:vadodara:in front of ellora milk centre": {
   "lat": null
  },
+ "area:vadodara:inner city": {
+  "lat": null
+ },
  "area:vadodara:inorbit mall": {
   "lat": null
  },
@@ -4841,6 +4844,10 @@
  "area:vadodara:makarpura": {
   "lat": null
  },
+ "area:vadodara:manjalpur": {
+  "lat": 22.2758686,
+  "lon": 73.1879304
+ },
  "area:vadodara:natubhai": {
   "lat": null
  },
@@ -4848,6 +4855,9 @@
   "lat": null
  },
  "area:vadodara:near gipcl circle": {
+  "lat": null
+ },
+ "area:vadodara:near shakti greens": {
   "lat": null
  },
  "area:vadodara:new vip road": {
@@ -21659,6 +21669,13 @@
   "lat": null,
   "v": 2
  },
+ "vadodara:bac-and-basil": {
+  "approx": "Manjalpur",
+  "checked": 1798655015,
+  "lat": 22.2758686,
+  "lon": 73.1879304,
+  "v": 3
+ },
  "vadodara:banana-leaf": {
   "checked": 1798573928,
   "lat": null,
@@ -21667,6 +21684,13 @@
  "vadodara:bendys": {
   "checked": 1798573928,
   "lat": null,
+  "v": 3
+ },
+ "vadodara:bengaluru-cafe": {
+  "approx": "Alkapuri",
+  "checked": 1798655015,
+  "lat": 22.3101726,
+  "lon": 73.1756893,
   "v": 3
  },
  "vadodara:bento-b": {
@@ -21678,6 +21702,11 @@
   "checked": 1798279873,
   "lat": null,
   "v": 2
+ },
+ "vadodara:black-fox": {
+  "checked": 1798655015,
+  "lat": null,
+  "v": 3
  },
  "vadodara:bombay-bhatiyara": {
   "approx": "Tandalja",
@@ -21716,10 +21745,15 @@
   "lat": null,
   "v": 2
  },
- "vadodara:casaro": {
-  "checked": 1798279873,
+ "vadodara:canera-coffee-house": {
+  "checked": 1798655015,
   "lat": null,
-  "v": 2
+  "v": 3
+ },
+ "vadodara:casaro": {
+  "checked": 1798655015,
+  "lat": null,
+  "v": 3
  },
  "vadodara:champaran": {
   "checked": 1798573928,
@@ -21727,9 +21761,9 @@
   "v": 3
  },
  "vadodara:charmant-cafe": {
-  "checked": 1798279873,
+  "checked": 1798655015,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "vadodara:chung-fa": {
   "checked": 1798573928,
@@ -21760,8 +21794,20 @@
   "lon": 73.2535718,
   "v": 3
  },
+ "vadodara:delhi-ke-mashoor-chole-kulche": {
+  "approx": "Manjalpur",
+  "checked": 1798655015,
+  "lat": 22.2758686,
+  "lon": 73.1879304,
+  "v": 3
+ },
  "vadodara:dosbros": {
   "checked": 1798573928,
+  "lat": null,
+  "v": 3
+ },
+ "vadodara:dragon-momo": {
+  "checked": 1798655015,
   "lat": null,
   "v": 3
  },
@@ -21769,6 +21815,11 @@
   "checked": 1798279873,
   "lat": null,
   "v": 2
+ },
+ "vadodara:epicure-cafe": {
+  "checked": 1798655015,
+  "lat": null,
+  "v": 3
  },
  "vadodara:finca": {
   "approx": "Bhayli",
@@ -21818,9 +21869,9 @@
   "v": 3
  },
  "vadodara:greenr": {
-  "checked": 1798279873,
+  "checked": 1798655015,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "vadodara:grills-&-gravies": {
   "checked": 1798573928,
@@ -21858,9 +21909,16 @@
   "v": 3
  },
  "vadodara:italian-affair": {
-  "checked": 1798279873,
+  "checked": 1798655015,
   "lat": null,
-  "v": 2
+  "v": 3
+ },
+ "vadodara:jagdish-farshan": {
+  "approx": "Op Road",
+  "checked": 1798655015,
+  "lat": 22.3272413,
+  "lon": 73.2138004,
+  "v": 3
  },
  "vadodara:jassi-de-parathe": {
   "checked": 1798573928,
@@ -21966,6 +22024,11 @@
   "lat": null,
   "v": 3
  },
+ "vadodara:millenium": {
+  "checked": 1798655015,
+  "lat": null,
+  "v": 3
+ },
  "vadodara:mirch-masala": {
   "checked": 1798573928,
   "lat": null,
@@ -22013,10 +22076,10 @@
  },
  "vadodara:paras-pan": {
   "approx": "Alkapuri",
-  "checked": 1798279873,
+  "checked": 1798655015,
   "lat": 22.3101726,
   "lon": 73.1756893,
-  "v": 2
+  "v": 3
  },
  "vadodara:peshawari": {
   "checked": 1798573928,
@@ -22043,6 +22106,11 @@
   "lat": null,
   "v": 3
  },
+ "vadodara:pyarelal-kachori": {
+  "checked": 1798655015,
+  "lat": null,
+  "v": 3
+ },
  "vadodara:rajesthan-panipuri": {
   "approx": "Op Road",
   "checked": 1798279873,
@@ -22050,10 +22118,17 @@
   "lon": 73.2138004,
   "v": 2
  },
+ "vadodara:raju-omlet": {
+  "approx": "Manjalpur",
+  "checked": 1798655015,
+  "lat": 22.2758686,
+  "lon": 73.1879304,
+  "v": 3
+ },
  "vadodara:rangoli": {
-  "checked": 1798279873,
+  "checked": 1798655015,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "vadodara:regal": {
   "approx": "Alkapuri",
@@ -22069,6 +22144,11 @@
  },
  "vadodara:sakura": {
   "checked": 1798573928,
+  "lat": null,
+  "v": 3
+ },
+ "vadodara:sasuma-gujarati-thali": {
+  "checked": 1798655015,
   "lat": null,
   "v": 3
  },
@@ -22133,6 +22213,11 @@
   "checked": 1798279873,
   "lat": null,
   "v": 2
+ },
+ "vadodara:tasty-vadapav": {
+  "checked": 1798655015,
+  "lat": null,
+  "v": 3
  },
  "vadodara:the-bombay-kitchn": {
   "checked": 1798573928,
