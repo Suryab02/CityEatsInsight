@@ -2706,7 +2706,20 @@
  "area:indore:vijaynagar": {
   "lat": null
  },
+ "area:jaipur:22 godam": {
+  "lat": null
+ },
  "area:jaipur:ajmer road": {
+  "lat": null
+ },
+ "area:jaipur:ajmeri gate": {
+  "lat": null
+ },
+ "area:jaipur:ambabari": {
+  "lat": 26.9446462,
+  "lon": 75.7783245
+ },
+ "area:jaipur:badi chopad": {
   "lat": null
  },
  "area:jaipur:behing icg sfs mansarovar": {
@@ -2721,13 +2734,29 @@
  "area:jaipur:civil lines": {
   "lat": null
  },
+ "area:jaipur:durgapura": {
+  "lat": 26.8506271,
+  "lon": 75.784527
+ },
+ "area:jaipur:gt malaviya nagar": {
+  "lat": null
+ },
  "area:jaipur:hawa mahal": {
   "lat": null
  },
  "area:jaipur:hawamahal": {
   "lat": null
  },
+ "area:jaipur:janpath": {
+  "lat": null
+ },
+ "area:jaipur:janta store": {
+  "lat": null
+ },
  "area:jaipur:jkk": {
+  "lat": null
+ },
+ "area:jaipur:jln": {
   "lat": null
  },
  "area:jaipur:khajaane waalo ka rasta": {
@@ -2785,10 +2814,16 @@
  "area:jaipur:sardar patel marg": {
   "lat": null
  },
+ "area:jaipur:statue circle": {
+  "lat": null
+ },
  "area:jaipur:subhash nagar": {
   "lat": null
  },
  "area:jaipur:tonk road": {
+  "lat": null
+ },
+ "area:jaipur:tonk road near b2 bypass": {
   "lat": null
  },
  "area:jaipur:vaishali": {
@@ -12290,6 +12325,11 @@
   "lat": null,
   "v": 3
  },
+ "jaipur:baradari": {
+  "checked": 1798652119,
+  "lat": null,
+  "v": 3
+ },
  "jaipur:bento-b": {
   "checked": 1798571956,
   "lat": null,
@@ -12297,6 +12337,11 @@
  },
  "jaipur:bikkgane-biryani": {
   "checked": 1798571956,
+  "lat": null,
+  "v": 3
+ },
+ "jaipur:bonkeys": {
+  "checked": 1798652119,
   "lat": null,
   "v": 3
  },
@@ -12310,6 +12355,14 @@
   "lat": null,
   "v": 3
  },
+ "jaipur:burger-farm": {
+  "checked": 1798652119,
+  "lat": 26.9474638,
+  "lon": 75.7249773,
+  "osm_name": "Burger Farm",
+  "osm_url": "https://www.openstreetmap.org/node/11697104756",
+  "v": 3
+ },
  "jaipur:cafe-earnest": {
   "checked": 1798571956,
   "lat": 26.9103022,
@@ -12320,6 +12373,11 @@
  },
  "jaipur:camiano": {
   "checked": 1798571956,
+  "lat": null,
+  "v": 3
+ },
+ "jaipur:chaap-dude": {
+  "checked": 1798652119,
   "lat": null,
   "v": 3
  },
@@ -12349,6 +12407,13 @@
   "lon": 75.794676,
   "osm_name": "Coffee Sutra",
   "osm_url": "https://www.openstreetmap.org/node/10013086817",
+  "v": 3
+ },
+ "jaipur:crazy-coffee": {
+  "approx": "Durgapura",
+  "checked": 1798652119,
+  "lat": 26.8506271,
+  "lon": 75.784527,
   "v": 3
  },
  "jaipur:crossword": {
@@ -12382,12 +12447,20 @@
   "osm_url": "https://www.openstreetmap.org/node/12384988439",
   "v": 3
  },
+ "jaipur:gvd": {
+  "approx": "Vaishali",
+  "checked": 1798652119,
+  "lat": 26.9095703,
+  "lon": 75.7391732,
+  "v": 3
+ },
  "jaipur:half-light": {
-  "checked": 1798200962,
+  "checked": 1798652119,
   "lat": 26.9073874,
   "lon": 75.7954138,
   "osm_name": "Half Light Coffee Roasters",
-  "osm_url": "https://www.openstreetmap.org/node/11260402237"
+  "osm_url": "https://www.openstreetmap.org/node/11260402237",
+  "v": 3
  },
  "jaipur:handi": {
   "checked": 1798571956,
@@ -12447,6 +12520,11 @@
   "osm_url": "https://www.openstreetmap.org/node/10259447809",
   "v": 3
  },
+ "jaipur:johari-spice-court": {
+  "checked": 1798652119,
+  "lat": null,
+  "v": 3
+ },
  "jaipur:kaefin": {
   "checked": 1798571956,
   "lat": null,
@@ -12496,6 +12574,11 @@
   "lon": 75.7509072,
   "v": 3
  },
+ "jaipur:la-faimmma": {
+  "checked": 1798652119,
+  "lat": null,
+  "v": 3
+ },
  "jaipur:lala-laya-burger": {
   "approx": "Nursery Circle",
   "checked": 1798571956,
@@ -12511,6 +12594,11 @@
   "osm_url": "https://www.openstreetmap.org/node/4895076721",
   "v": 3
  },
+ "jaipur:love-over-coffee": {
+  "checked": 1798652119,
+  "lat": null,
+  "v": 3
+ },
  "jaipur:mad-about-crust": {
   "checked": 1798571956,
   "lat": null,
@@ -12523,6 +12611,16 @@
  },
  "jaipur:mahaveer-rabdi-bhandar": {
   "checked": 1798571956,
+  "lat": null,
+  "v": 3
+ },
+ "jaipur:mambos": {
+  "checked": 1798652119,
+  "lat": null,
+  "v": 3
+ },
+ "jaipur:mamma-taco": {
+  "checked": 1798652119,
   "lat": null,
   "v": 3
  },
@@ -12546,6 +12644,11 @@
   "lat": null,
   "v": 3
  },
+ "jaipur:nanglo": {
+  "checked": 1798652119,
+  "lat": null,
+  "v": 3
+ },
  "jaipur:napoli": {
   "checked": 1798571956,
   "lat": null,
@@ -12554,6 +12657,14 @@
  "jaipur:native": {
   "checked": 1798571956,
   "lat": null,
+  "v": 3
+ },
+ "jaipur:nest-cafe": {
+  "checked": 1798652119,
+  "lat": 26.938739,
+  "lon": 75.7838425,
+  "osm_name": "Nest",
+  "osm_url": "https://www.openstreetmap.org/node/14055707026",
   "v": 3
  },
  "jaipur:niros": {
@@ -12574,6 +12685,11 @@
   "lat": null,
   "v": 3
  },
+ "jaipur:opera": {
+  "checked": 1798652119,
+  "lat": null,
+  "v": 3
+ },
  "jaipur:padao": {
   "checked": 1798571956,
   "lat": 26.9373551,
@@ -12590,6 +12706,14 @@
   "osm_url": "https://www.openstreetmap.org/node/4706796989",
   "v": 3
  },
+ "jaipur:pandit-kulfi": {
+  "checked": 1798652119,
+  "lat": 26.9267387,
+  "lon": 75.8277588,
+  "osm_name": "Pandit Kulfi",
+  "osm_url": "https://www.openstreetmap.org/node/6132611585",
+  "v": 3
+ },
  "jaipur:pandit-pav-bhaji": {
   "checked": 1798571956,
   "lat": null,
@@ -12598,6 +12722,14 @@
  "jaipur:primitive": {
   "checked": 1798571956,
   "lat": null,
+  "v": 3
+ },
+ "jaipur:ramchandra-kulfi": {
+  "checked": 1798652119,
+  "lat": 26.922995,
+  "lon": 75.8257091,
+  "osm_name": "Ramchandra Kulfi Bhandar",
+  "osm_url": "https://www.openstreetmap.org/node/5242384122",
   "v": 3
  },
  "jaipur:rawat": {
@@ -12631,6 +12763,19 @@
   "lon": 75.822143,
   "osm_name": "Samrat street food",
   "osm_url": "https://www.openstreetmap.org/node/7159785285",
+  "v": 3
+ },
+ "jaipur:sanjay-omelette": {
+  "checked": 1798652119,
+  "lat": null,
+  "v": 3
+ },
+ "jaipur:saras-parlour": {
+  "checked": 1798652119,
+  "lat": 26.8666132,
+  "lon": 75.801778,
+  "osm_name": "Saras Parlour",
+  "osm_url": "https://www.openstreetmap.org/way/866422928",
   "v": 3
  },
  "jaipur:savoury-bites": {
@@ -12669,6 +12814,11 @@
  },
  "jaipur:sodhani": {
   "checked": 1798571956,
+  "lat": null,
+  "v": 3
+ },
+ "jaipur:statue-circle": {
+  "checked": 1798652119,
   "lat": null,
   "v": 3
  },
@@ -12729,9 +12879,21 @@
   "osm_url": "https://www.openstreetmap.org/node/13704865113",
   "v": 3
  },
+ "jaipur:u-and-me-soya-chaap": {
+  "checked": 1798652119,
+  "lat": null,
+  "v": 3
+ },
  "jaipur:ustaadi": {
   "checked": 1798571956,
   "lat": null,
+  "v": 3
+ },
+ "jaipur:vaidantam": {
+  "approx": "Vaishali",
+  "checked": 1798652119,
+  "lat": 26.9095703,
+  "lon": 75.7391732,
   "v": 3
  },
  "jaipur:zolocrust": {
