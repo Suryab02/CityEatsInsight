@@ -3955,6 +3955,9 @@
  "area:nagpur:bajaj nagar": {
   "lat": null
  },
+ "area:nagpur:ca road": {
+  "lat": null
+ },
  "area:nagpur:centre point hotel": {
   "lat": null
  },
@@ -3977,6 +3980,9 @@
  "area:nagpur:dharampeth": {
   "lat": 21.1409684,
   "lon": 79.0624344
+ },
+ "area:nagpur:friends colony near union bank": {
+  "lat": null
  },
  "area:nagpur:gaddigodam": {
   "lat": null
@@ -4002,6 +4008,9 @@
  "area:nagpur:jaitala": {
   "lat": null
  },
+ "area:nagpur:krida square": {
+  "lat": null
+ },
  "area:nagpur:le meridien": {
   "lat": null
  },
@@ -4012,6 +4021,9 @@
   "lat": null
  },
  "area:nagpur:manish nagar": {
+  "lat": null
+ },
+ "area:nagpur:mate square": {
   "lat": null
  },
  "area:nagpur:mount road": {
@@ -4040,6 +4052,10 @@
  "area:nagpur:pratapnagar": {
   "lat": null
  },
+ "area:nagpur:raghuji nagar": {
+  "lat": 21.1250747,
+  "lon": 79.1111292
+ },
  "area:nagpur:ram nagar": {
   "lat": 21.1038625,
   "lon": 79.1143726
@@ -4050,6 +4066,9 @@
  "area:nagpur:ramdaspeth": {
   "lat": 21.1365853,
   "lon": 79.0749872
+ },
+ "area:nagpur:randaspeth": {
+  "lat": null
  },
  "area:nagpur:rtps colony surendra nagar": {
   "lat": null
@@ -17941,14 +17960,32 @@
   "osm_url": "https://www.openstreetmap.org/node/9847968117",
   "v": 3
  },
- "nagpur:al-lazeez": {
-  "checked": 1798278678,
+ "nagpur:303": {
+  "checked": 1798654243,
   "lat": null,
-  "v": 2
+  "v": 3
+ },
+ "nagpur:abdullahs": {
+  "checked": 1798654243,
+  "lat": null,
+  "v": 3
+ },
+ "nagpur:al-lazeez": {
+  "checked": 1798654243,
+  "lat": null,
+  "v": 3
  },
  "nagpur:al-rahman": {
   "checked": 1798573451,
   "lat": null,
+  "v": 3
+ },
+ "nagpur:al-zam-zam": {
+  "checked": 1798654243,
+  "lat": 21.149313,
+  "lon": 79.1138638,
+  "osm_name": "Hotel Al Zam Zam",
+  "osm_url": "https://www.openstreetmap.org/node/4434565682",
   "v": 3
  },
  "nagpur:amaira": {
@@ -18038,6 +18075,11 @@
   "lat": null,
   "v": 3
  },
+ "nagpur:burgerbar": {
+  "checked": 1798654243,
+  "lat": null,
+  "v": 3
+ },
  "nagpur:burghar": {
   "approx": "Pratap Nagar Square",
   "checked": 1798573451,
@@ -18052,10 +18094,18 @@
   "lon": 79.0749872,
   "v": 3
  },
+ "nagpur:calcutta-rolls": {
+  "checked": 1798654243,
+  "lat": 21.1360854,
+  "lon": 79.0609246,
+  "osm_name": "Calcutta Rolls",
+  "osm_url": "https://www.openstreetmap.org/node/4539680400",
+  "v": 3
+ },
  "nagpur:checkers": {
-  "checked": 1798278678,
+  "checked": 1798654243,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "nagpur:chitnavis-centre": {
   "checked": 1798278678,
@@ -18065,6 +18115,14 @@
  "nagpur:clap": {
   "checked": 1798573451,
   "lat": null,
+  "v": 3
+ },
+ "nagpur:cluckers": {
+  "checked": 1798654243,
+  "lat": 21.122289,
+  "lon": 79.056697,
+  "osm_name": "Cluckers",
+  "osm_url": "https://www.openstreetmap.org/node/8913989924",
   "v": 3
  },
  "nagpur:collective-blends": {
@@ -18200,6 +18258,11 @@
   "lat": null,
   "v": 2
  },
+ "nagpur:kanchan-momos": {
+  "checked": 1798654243,
+  "lat": null,
+  "v": 3
+ },
  "nagpur:kareems": {
   "checked": 1798573451,
   "lat": null,
@@ -18232,6 +18295,11 @@
  },
  "nagpur:little-italy": {
   "checked": 1798573451,
+  "lat": null,
+  "v": 3
+ },
+ "nagpur:little-owl": {
+  "checked": 1798654243,
   "lat": null,
   "v": 3
  },
@@ -18294,9 +18362,11 @@
   "v": 2
  },
  "nagpur:piccolo": {
-  "checked": 1798278678,
-  "lat": null,
-  "v": 2
+  "approx": "Dharampeth",
+  "checked": 1798654243,
+  "lat": 21.1409684,
+  "lon": 79.0624344,
+  "v": 3
  },
  "nagpur:pizzaole": {
   "checked": 1798278678,
@@ -18339,9 +18409,9 @@
   "v": 3
  },
  "nagpur:seven-o-eleven": {
-  "checked": 1798278678,
+  "checked": 1798654243,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "nagpur:shabana": {
   "checked": 1798573451,
@@ -18354,6 +18424,13 @@
  "nagpur:shankar-saoji": {
   "checked": 1798573451,
   "lat": null,
+  "v": 3
+ },
+ "nagpur:sherubhai": {
+  "approx": "Raghuji Nagar",
+  "checked": 1798654243,
+  "lat": 21.1250747,
+  "lon": 79.1111292,
   "v": 3
  },
  "nagpur:shree-heera-sweets": {
@@ -18461,6 +18538,11 @@
  },
  "nagpur:veggietude": {
   "checked": 1798573451,
+  "lat": null,
+  "v": 3
+ },
+ "nagpur:ya-taj": {
+  "checked": 1798654243,
   "lat": null,
   "v": 3
  },
