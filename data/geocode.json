@@ -1946,11 +1946,17 @@
  "area:dehradun:centrio mall": {
   "lat": null
  },
+ "area:dehradun:chakrata road": {
+  "lat": null
+ },
  "area:dehradun:clement town": {
   "lat": 30.2613281,
   "lon": 78.0120117
  },
  "area:dehradun:congress bhavan": {
+  "lat": null
+ },
+ "area:dehradun:dalanwala": {
   "lat": null
  },
  "area:dehradun:dharampur": {
@@ -2020,6 +2026,9 @@
  "area:dehradun:paltan bazar": {
   "lat": null
  },
+ "area:dehradun:patel nagar": {
+  "lat": null
+ },
  "area:dehradun:racecourse": {
   "lat": null
  },
@@ -2028,6 +2037,9 @@
   "lon": 78.0949147
  },
  "area:dehradun:raipur chowk": {
+  "lat": null
+ },
+ "area:dehradun:rajendra nagar": {
   "lat": null
  },
  "area:dehradun:rajpur": {
@@ -9343,8 +9355,28 @@
   "lat": null,
   "v": 3
  },
+ "dehradun:biryani-by-kilo": {
+  "checked": 1798738631,
+  "lat": null,
+  "v": 3
+ },
  "dehradun:black-pepper": {
   "checked": 1798575441,
+  "lat": null,
+  "v": 3
+ },
+ "dehradun:blue-tokai": {
+  "checked": 1798738631,
+  "lat": null,
+  "v": 3
+ },
+ "dehradun:budaan": {
+  "checked": 1798738631,
+  "lat": null,
+  "v": 3
+ },
+ "dehradun:cafe-tavaasa": {
+  "checked": 1798738631,
   "lat": null,
   "v": 3
  },
@@ -9358,6 +9390,16 @@
   "lat": null,
   "v": 3
  },
+ "dehradun:chole-katlambe": {
+  "checked": 1798738631,
+  "lat": null,
+  "v": 3
+ },
+ "dehradun:coco": {
+  "checked": 1798738631,
+  "lat": null,
+  "v": 3
+ },
  "dehradun:coco-osteria": {
   "checked": 1798575441,
   "lat": null,
@@ -9366,6 +9408,13 @@
  "dehradun:delhi-chicken-point": {
   "checked": 1798575441,
   "lat": null,
+  "v": 3
+ },
+ "dehradun:dnd-restaurant": {
+  "approx": "Clement Town",
+  "checked": 1798738631,
+  "lat": 30.2613281,
+  "lon": 78.0120117,
   "v": 3
  },
  "dehradun:doon-triple-nine": {
@@ -9380,6 +9429,11 @@
  },
  "dehradun:eddies": {
   "checked": 1798575441,
+  "lat": null,
+  "v": 3
+ },
+ "dehradun:ellora": {
+  "checked": 1798738631,
   "lat": null,
   "v": 3
  },
@@ -9435,8 +9489,20 @@
   "lat": null,
   "v": 3
  },
+ "dehradun:kimchi": {
+  "approx": "Clement Town",
+  "checked": 1798738631,
+  "lat": 30.2613281,
+  "lon": 78.0120117,
+  "v": 3
+ },
  "dehradun:koi": {
   "checked": 1798575441,
+  "lat": null,
+  "v": 3
+ },
+ "dehradun:kolkata-kitchen": {
+  "checked": 1798738631,
   "lat": null,
   "v": 3
  },
@@ -9483,6 +9549,11 @@
   "lat": null,
   "v": 3
  },
+ "dehradun:maulyar": {
+  "checked": 1798738631,
+  "lat": null,
+  "v": 3
+ },
  "dehradun:mcdonalds": {
   "checked": 1798575441,
   "lat": 30.3279079,
@@ -9498,6 +9569,11 @@
   "lon": 78.0887349,
   "v": 3
  },
+ "dehradun:ministry-of-sound": {
+  "checked": 1798738631,
+  "lat": null,
+  "v": 3
+ },
  "dehradun:mitho": {
   "checked": 1798575441,
   "lat": null,
@@ -9505,6 +9581,11 @@
  },
  "dehradun:momo-mania": {
   "checked": 1798575441,
+  "lat": null,
+  "v": 3
+ },
+ "dehradun:monas-biryani": {
+  "checked": 1798738631,
   "lat": null,
   "v": 3
  },
@@ -9649,6 +9730,11 @@
   "lat": null,
   "v": 3
  },
+ "dehradun:social": {
+  "checked": 1798738631,
+  "lat": null,
+  "v": 3
+ },
  "dehradun:sonams-kitchen": {
   "approx": "Tibet Market",
   "checked": 1798575441,
@@ -9686,6 +9772,11 @@
  },
  "dehradun:tbistro": {
   "checked": 1798575441,
+  "lat": null,
+  "v": 3
+ },
+ "dehradun:thapa-momos": {
+  "checked": 1798738631,
   "lat": null,
   "v": 3
  },
@@ -9741,6 +9832,11 @@
  },
  "dehradun:yellow-hills": {
   "checked": 1798575441,
+  "lat": null,
+  "v": 3
+ },
+ "dehradun:ziba-house": {
+  "checked": 1798738631,
   "lat": null,
   "v": 3
  },
