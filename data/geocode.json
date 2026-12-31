@@ -4654,6 +4654,10 @@
   "lat": 8.5162706,
   "lon": 76.9679403
  },
+ "area:trivandrum:kaithamukku": {
+  "lat": 8.4892658,
+  "lon": 76.9394982
+ },
  "area:trivandrum:kalabhavan mani road near womens college vazhutuakkad": {
   "lat": null
  },
@@ -4697,11 +4701,18 @@
   "lat": 8.5146047,
   "lon": 76.9278145
  },
+ "area:trivandrum:kunnumpuram": {
+  "lat": 8.557614,
+  "lon": 76.8904
+ },
  "area:trivandrum:kuravankonam": {
   "lat": 8.5235718,
   "lon": 76.9533504
  },
  "area:trivandrum:kuravnkonam junction": {
+  "lat": null
+ },
+ "area:trivandrum:kuruvankonam": {
   "lat": null
  },
  "area:trivandrum:lulu": {
@@ -4742,6 +4753,10 @@
   "lat": 8.5030538,
   "lon": 76.9500997
  },
+ "area:trivandrum:pettah": {
+  "lat": 8.4956092,
+  "lon": 76.9293622
+ },
  "area:trivandrum:pmg": {
   "lat": 8.5093458,
   "lon": 76.9491531
@@ -4765,6 +4780,9 @@
   "lat": 8.4876666,
   "lon": 76.952434
  },
+ "area:trivandrum:trivandrum": {
+  "lat": null
+ },
  "area:trivandrum:ulloor": {
   "lat": 8.5300054,
   "lon": 76.928621
@@ -4784,6 +4802,10 @@
  },
  "area:trivandrum:vellaybalam junction": {
   "lat": null
+ },
+ "area:trivandrum:venpalavattom": {
+  "lat": 8.5080937,
+  "lon": 76.9083254
  },
  "area:trivandrum:west street": {
   "lat": null
@@ -21266,6 +21288,13 @@
   "lat": null,
   "v": 3
  },
+ "trivandrum:balans-kamalam": {
+  "approx": "Kaithamukku",
+  "checked": 1798737933,
+  "lat": 8.4892658,
+  "lon": 76.9394982,
+  "v": 3
+ },
  "trivandrum:bbq-nation": {
   "checked": 1798574793,
   "lat": null,
@@ -21380,12 +21409,17 @@
   "v": 2
  },
  "trivandrum:eves-coffee": {
-  "checked": 1798289533,
+  "checked": 1798737933,
   "lat": 8.5027143,
   "lon": 76.9195024,
   "osm_name": "Eve's Coffee",
   "osm_url": "https://www.openstreetmap.org/node/9951556719",
-  "v": 2
+  "v": 3
+ },
+ "trivandrum:flame-n-go": {
+  "checked": 1798737933,
+  "lat": null,
+  "v": 3
  },
  "trivandrum:food-text": {
   "approx": "Palayam",
@@ -21400,6 +21434,14 @@
   "lon": 76.9697869,
   "osm_name": "Good Morning Hotel",
   "osm_url": "https://www.openstreetmap.org/way/957081055",
+  "v": 3
+ },
+ "trivandrum:grandios": {
+  "checked": 1798737933,
+  "lat": 8.5105286,
+  "lon": 76.9050587,
+  "osm_name": "Grandios Biriyani",
+  "osm_url": "https://www.openstreetmap.org/way/763037923",
   "v": 3
  },
  "trivandrum:highland": {
@@ -21461,6 +21503,19 @@
   "checked": 1798289533,
   "lat": null,
   "v": 2
+ },
+ "trivandrum:johnnys": {
+  "checked": 1798737933,
+  "lat": null,
+  "v": 3
+ },
+ "trivandrum:kadalas": {
+  "checked": 1798737933,
+  "lat": 8.5214318,
+  "lon": 76.9487575,
+  "osm_name": "Kadalas",
+  "osm_url": "https://www.openstreetmap.org/node/13919134861",
+  "v": 3
  },
  "trivandrum:kethels-chicken": {
   "checked": 1798574793,
@@ -21603,6 +21658,20 @@
   "osm_url": "https://www.openstreetmap.org/node/11067370106",
   "v": 3
  },
+ "trivandrum:old-skool": {
+  "approx": "Kuravankonam",
+  "checked": 1798737933,
+  "lat": 8.5235718,
+  "lon": 76.9533504,
+  "v": 3
+ },
+ "trivandrum:openhouse-restaurant": {
+  "approx": "Kunnumpuram",
+  "checked": 1798737933,
+  "lat": 8.557614,
+  "lon": 76.8904,
+  "v": 3
+ },
  "trivandrum:ovenly": {
   "checked": 1798574793,
   "lat": 8.5064519,
@@ -21632,12 +21701,20 @@
   "v": 3
  },
  "trivandrum:pauls-creamery": {
-  "checked": 1798289533,
-  "lat": 8.5151005,
-  "lon": 76.8981105,
+  "checked": 1798737933,
+  "lat": 8.5193277,
+  "lon": 76.9599097,
   "osm_name": "Paul's Creamery",
-  "osm_url": "https://www.openstreetmap.org/node/9343660555",
-  "v": 2
+  "osm_url": "https://www.openstreetmap.org/node/7469356467",
+  "v": 3
+ },
+ "trivandrum:pazhayidom-ruchi": {
+  "checked": 1798737933,
+  "lat": 8.4790019,
+  "lon": 76.9465057,
+  "osm_name": "Pazhayidom Ruchi",
+  "osm_url": "https://www.openstreetmap.org/node/14499219801",
+  "v": 3
  },
  "trivandrum:punjabi-dhaba": {
   "checked": 1798574793,
@@ -21734,6 +21811,14 @@
   "lat": null,
   "v": 3
  },
+ "trivandrum:starbucks": {
+  "checked": 1798737933,
+  "lat": 8.5108034,
+  "lon": 76.9626067,
+  "osm_name": "Starbucks",
+  "osm_url": "https://www.openstreetmap.org/node/13951857653",
+  "v": 3
+ },
  "trivandrum:supaloud": {
   "checked": 1798574793,
   "lat": null,
@@ -21774,6 +21859,13 @@
   "checked": 1798289533,
   "lat": null,
   "v": 2
+ },
+ "trivandrum:thampis": {
+  "approx": "Karamana",
+  "checked": 1798737933,
+  "lat": 8.4817066,
+  "lon": 76.9663027,
+  "v": 3
  },
  "trivandrum:the-burger-kitchen": {
   "checked": 1798574793,
