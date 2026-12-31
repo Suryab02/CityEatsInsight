@@ -2381,6 +2381,9 @@
  "area:guwahati:city centre and apollo international hospital": {
   "lat": null
  },
+ "area:guwahati:cotton college": {
+  "lat": null
+ },
  "area:guwahati:dakhingaon": {
   "lat": null
  },
@@ -2401,6 +2404,10 @@
  },
  "area:guwahati:ganesh guri": {
   "lat": null
+ },
+ "area:guwahati:ganeshguri": {
+  "lat": 26.1458219,
+  "lon": 91.7894301
  },
  "area:guwahati:gnb road": {
   "lat": null
@@ -2448,6 +2455,13 @@
  "area:guwahati:pan bazar": {
   "lat": 26.1853214,
   "lon": 91.7472508
+ },
+ "area:guwahati:panbazaar": {
+  "lat": null
+ },
+ "area:guwahati:rajgarh": {
+  "lat": 26.1720851,
+  "lon": 91.7701251
  },
  "area:guwahati:rukmini gaon": {
   "lat": null
@@ -11100,6 +11114,11 @@
   "lat": null,
   "v": 3
  },
+ "guwahati:barbeque-nation": {
+  "checked": 1798738850,
+  "lat": null,
+  "v": 3
+ },
  "guwahati:bark-bark-cafe": {
   "checked": 1798575674,
   "lat": 26.1736799,
@@ -11147,6 +11166,11 @@
   "osm_url": "https://www.openstreetmap.org/node/13511238153",
   "v": 3
  },
+ "guwahati:bombay-brasserie": {
+  "checked": 1798738850,
+  "lat": null,
+  "v": 3
+ },
  "guwahati:burger-tree": {
   "checked": 1798360515,
   "lat": null,
@@ -11184,6 +11208,11 @@
   "checked": 1798360515,
   "lat": null,
   "v": 2
+ },
+ "guwahati:cotton-college-canteen": {
+  "checked": 1798738850,
+  "lat": null,
+  "v": 3
  },
  "guwahati:cut-the-damn-cake": {
   "checked": 1798575674,
@@ -11429,6 +11458,11 @@
   "lat": null,
   "v": 3
  },
+ "guwahati:maroon-room": {
+  "checked": 1798738850,
+  "lat": null,
+  "v": 3
+ },
  "guwahati:mast-biryani": {
   "checked": 1798575674,
   "lat": 26.1375357,
@@ -11485,6 +11519,28 @@
   "osm_url": "https://www.openstreetmap.org/node/11357559357",
   "v": 3
  },
+ "guwahati:odin": {
+  "checked": 1798738850,
+  "lat": null,
+  "v": 3
+ },
+ "guwahati:old-town-cafe": {
+  "checked": 1798738850,
+  "lat": null,
+  "v": 3
+ },
+ "guwahati:piquant": {
+  "approx": "Ganeshguri",
+  "checked": 1798738850,
+  "lat": 26.1458219,
+  "lon": 91.7894301,
+  "v": 3
+ },
+ "guwahati:popchi": {
+  "checked": 1798738850,
+  "lat": null,
+  "v": 3
+ },
  "guwahati:qala": {
   "checked": 1798575674,
   "lat": null,
@@ -11494,6 +11550,14 @@
   "checked": 1798360515,
   "lat": null,
   "v": 2
+ },
+ "guwahati:red-hot-chilli-pepper": {
+  "checked": 1798738850,
+  "lat": 26.1521466,
+  "lon": 91.784145,
+  "osm_name": "Red Hot Chilli Pepper",
+  "osm_url": "https://www.openstreetmap.org/node/11687968099",
+  "v": 3
  },
  "guwahati:sagar-ratna": {
   "checked": 1798575674,
@@ -11546,6 +11610,11 @@
   "osm_url": "https://www.openstreetmap.org/node/11880877922",
   "v": 3
  },
+ "guwahati:sunga-&-sparta": {
+  "checked": 1798738850,
+  "lat": null,
+  "v": 3
+ },
  "guwahati:talukdar-chat-house": {
   "checked": 1798575674,
   "lat": null,
@@ -11564,6 +11633,19 @@
  "guwahati:ujonir-ekhaj": {
   "checked": 1798575674,
   "lat": null,
+  "v": 3
+ },
+ "guwahati:uptown-escape": {
+  "checked": 1798738850,
+  "lat": null,
+  "v": 3
+ },
+ "guwahati:vanilla-grain": {
+  "checked": 1798738850,
+  "lat": 26.1749067,
+  "lon": 91.7728823,
+  "osm_name": "VANILLA GRAIN BAKERY &CAFE",
+  "osm_url": "https://www.openstreetmap.org/node/12976374611",
   "v": 3
  },
  "guwahati:vivanta": {
