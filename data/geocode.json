@@ -4213,10 +4213,19 @@
   "lat": 19.9930128,
   "lon": 73.7762924
  },
+ "area:nashik:chandicha ganpati": {
+  "lat": null
+ },
  "area:nashik:clg road": {
   "lat": null
  },
  "area:nashik:college road": {
+  "lat": null
+ },
+ "area:nashik:doodh market": {
+  "lat": null
+ },
+ "area:nashik:dsouza colony": {
   "lat": null
  },
  "area:nashik:gangapur road": {
@@ -4226,10 +4235,17 @@
   "lat": 19.9833412,
   "lon": 73.7793088
  },
+ "area:nashik:indira nagar": {
+  "lat": 19.9734698,
+  "lon": 73.7812185
+ },
  "area:nashik:jehan circle": {
   "lat": null
  },
  "area:nashik:mughal garden": {
+  "lat": null
+ },
+ "area:nashik:mumbai agra highway": {
   "lat": null
  },
  "area:nashik:mumbai naka": {
@@ -4243,6 +4259,15 @@
   "lat": null
  },
  "area:nashik:near muslim high school": {
+  "lat": null
+ },
+ "area:nashik:near nandan college road": {
+  "lat": null
+ },
+ "area:nashik:near rehnuma school": {
+  "lat": null
+ },
+ "area:nashik:old city": {
   "lat": null
  },
  "area:nashik:opposite ndcc bank": {
@@ -19227,6 +19252,14 @@
   "lat": null,
   "v": 3
  },
+ "nashik:budha-halwai": {
+  "checked": 1798739645,
+  "lat": 20.001967,
+  "lon": 73.7920761,
+  "osm_name": "Budha Halwai",
+  "osm_url": "https://www.openstreetmap.org/node/11499553955",
+  "v": 3
+ },
  "nashik:california-burrito": {
   "checked": 1798576315,
   "lat": null,
@@ -19268,6 +19301,11 @@
   "lat": null,
   "v": 3
  },
+ "nashik:desi-swad": {
+  "checked": 1798739645,
+  "lat": null,
+  "v": 3
+ },
  "nashik:divtya-budhalya": {
   "checked": 1798576315,
   "lat": null,
@@ -19298,6 +19336,14 @@
   "lat": null,
   "v": 3
  },
+ "nashik:haji-darbar": {
+  "checked": 1798739645,
+  "lat": 19.9968745,
+  "lon": 73.7904885,
+  "osm_name": "Haji darbar",
+  "osm_url": "https://www.openstreetmap.org/node/4849889225",
+  "v": 3
+ },
  "nashik:haji-delux": {
   "checked": 1798576315,
   "lat": null,
@@ -19323,6 +19369,18 @@
   "lat": null,
   "v": 3
  },
+ "nashik:kajwa-biryani": {
+  "checked": 1798739645,
+  "lat": null,
+  "v": 3
+ },
+ "nashik:kake-da-dhaba": {
+  "approx": "Indira Nagar",
+  "checked": 1798739645,
+  "lat": 19.9734698,
+  "lon": 73.7812185,
+  "v": 3
+ },
  "nashik:kayyum-caterers": {
   "checked": 1798576315,
   "lat": null,
@@ -19330,6 +19388,11 @@
  },
  "nashik:khalbat": {
   "checked": 1798576315,
+  "lat": null,
+  "v": 3
+ },
+ "nashik:khalsa-punjab": {
+  "checked": 1798739645,
   "lat": null,
   "v": 3
  },
@@ -19379,6 +19442,11 @@
   "osm_url": "https://www.openstreetmap.org/node/11416658232",
   "v": 3
  },
+ "nashik:majhali": {
+  "checked": 1798739645,
+  "lat": null,
+  "v": 3
+ },
  "nashik:marriott": {
   "checked": 1798576315,
   "lat": null,
@@ -19387,6 +19455,14 @@
  "nashik:mayur-lunch-home": {
   "checked": 1798576315,
   "lat": null,
+  "v": 3
+ },
+ "nashik:mcdonalds": {
+  "checked": 1798739645,
+  "lat": 19.9566385,
+  "lon": 73.758925,
+  "osm_name": "McDonald's",
+  "osm_url": "https://www.openstreetmap.org/node/13482222651",
   "v": 3
  },
  "nashik:melba": {
@@ -19409,6 +19485,16 @@
   "lat": null,
   "v": 3
  },
+ "nashik:mughal-darbar": {
+  "checked": 1798739645,
+  "lat": null,
+  "v": 3
+ },
+ "nashik:mughal-garden": {
+  "checked": 1798739645,
+  "lat": null,
+  "v": 3
+ },
  "nashik:mykonos": {
   "checked": 1798576315,
   "lat": null,
@@ -19425,12 +19511,12 @@
   "v": 3
  },
  "nashik:nashik-lunch-home": {
-  "checked": 1798361600,
+  "checked": 1798739645,
   "lat": 20.0104055,
   "lon": 73.7449626,
   "osm_name": "Nashik Lunch Home",
   "osm_url": "https://www.openstreetmap.org/node/14067933101",
-  "v": 2
+  "v": 3
  },
  "nashik:next-level": {
   "checked": 1798576315,
@@ -19442,11 +19528,26 @@
   "lat": null,
   "v": 3
  },
+ "nashik:om-tea-house": {
+  "checked": 1798739645,
+  "lat": null,
+  "v": 3
+ },
+ "nashik:origin": {
+  "checked": 1798739645,
+  "lat": null,
+  "v": 3
+ },
  "nashik:panchavati-hotel": {
   "approx": "Vakil Vadi",
   "checked": 1798576315,
   "lat": 20.0055039,
   "lon": 73.7860627,
+  "v": 3
+ },
+ "nashik:panchavati-yatri": {
+  "checked": 1798739645,
+  "lat": null,
   "v": 3
  },
  "nashik:panchayat": {
@@ -19456,6 +19557,11 @@
  },
  "nashik:panorama": {
   "checked": 1798576315,
+  "lat": null,
+  "v": 3
+ },
+ "nashik:peruchi-wadi": {
+  "checked": 1798739645,
   "lat": null,
   "v": 3
  },
@@ -19513,6 +19619,14 @@
   "lat": null,
   "v": 3
  },
+ "nashik:sagar-sweets": {
+  "checked": 1798739645,
+  "lat": 20.0041745,
+  "lon": 73.7694355,
+  "osm_name": "Sagar Sweets",
+  "osm_url": "https://www.openstreetmap.org/node/7293955238",
+  "v": 3
+ },
  "nashik:samartha-juice-centres": {
   "checked": 1798576315,
   "lat": null,
@@ -19533,6 +19647,14 @@
   "checked": 1798576315,
   "lat": 20.0004922,
   "lon": 73.7376531,
+  "v": 3
+ },
+ "nashik:shawarma-bites": {
+  "checked": 1798739645,
+  "lat": 20.0107753,
+  "lon": 73.7579356,
+  "osm_name": "Shawarma Bites",
+  "osm_url": "https://www.openstreetmap.org/node/11915140409",
   "v": 3
  },
  "nashik:shiv-sagar": {
@@ -19569,6 +19691,14 @@
  "nashik:starbucks": {
   "checked": 1798576315,
   "lat": null,
+  "v": 3
+ },
+ "nashik:sugar-dough-cafe": {
+  "checked": 1798739645,
+  "lat": 20.0078206,
+  "lon": 73.755073,
+  "osm_name": "Love Sugar Dough",
+  "osm_url": "https://www.openstreetmap.org/node/4675688891",
   "v": 3
  },
  "nashik:sula-vineyards": {
@@ -19616,6 +19746,11 @@
   "lon": 73.7793088,
   "v": 3
  },
+ "nashik:tushar": {
+  "checked": 1798739645,
+  "lat": null,
+  "v": 3
+ },
  "nashik:udupi-tadkas": {
   "checked": 1798576315,
   "lat": null,
@@ -19637,6 +19772,14 @@
  "nashik:veggie-earth-barbecue": {
   "checked": 1798576315,
   "lat": null,
+  "v": 3
+ },
+ "nashik:vinayaka": {
+  "checked": 1798739645,
+  "lat": 20.0111288,
+  "lon": 73.7454072,
+  "osm_name": "Vinayaka - Veg & Non Veg",
+  "osm_url": "https://www.openstreetmap.org/node/14067937001",
   "v": 3
  },
  "nashik:whisk-and-thyme": {
