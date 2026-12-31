@@ -1172,6 +1172,9 @@
  "area:bhopal:mandideep": {
   "lat": null
  },
+ "area:bhopal:manipuram": {
+  "lat": null
+ },
  "area:bhopal:mansarover": {
   "lat": null
  },
@@ -1225,6 +1228,10 @@
  },
  "area:bhopal:salaiya": {
   "lat": null
+ },
+ "area:bhopal:shakti nagar": {
+  "lat": 23.2200035,
+  "lon": 77.4540365
  },
  "area:bhopal:shawarma": {
   "lat": null
@@ -6098,10 +6105,15 @@
   "lat": null,
   "v": 3
  },
- "bhopal:cafechino": {
-  "checked": 1798359944,
+ "bhopal:burger-bar": {
+  "checked": 1798738387,
   "lat": null,
-  "v": 2
+  "v": 3
+ },
+ "bhopal:cafechino": {
+  "checked": 1798738387,
+  "lat": null,
+  "v": 3
  },
  "bhopal:ccd": {
   "checked": 1798575189,
@@ -6109,6 +6121,14 @@
   "lon": 77.3817848,
   "osm_name": "Lake CCD",
   "osm_url": "https://www.openstreetmap.org/way/377972230",
+  "v": 3
+ },
+ "bhopal:chai-kaapi": {
+  "checked": 1798738387,
+  "lat": 23.2697045,
+  "lon": 77.4582974,
+  "osm_name": "Chai Kaapi",
+  "osm_url": "https://www.openstreetmap.org/node/13938737321",
   "v": 3
  },
  "bhopal:chai-leela": {
@@ -6279,6 +6299,13 @@
   "lat": null,
   "v": 3
  },
+ "bhopal:lalaji-ka-swad": {
+  "approx": "Rohit Nagar",
+  "checked": 1798738387,
+  "lat": 23.1818071,
+  "lon": 77.4324197,
+  "v": 3
+ },
  "bhopal:lazeez-hakeem": {
   "approx": "Mp Nagar",
   "checked": 1798575189,
@@ -6322,10 +6349,10 @@
  },
  "bhopal:meepleton": {
   "approx": "Saket Nagar",
-  "checked": 1798359944,
+  "checked": 1798738387,
   "lat": 23.2152945,
   "lon": 77.4600732,
-  "v": 2
+  "v": 3
  },
  "bhopal:milan": {
   "checked": 1798575189,
@@ -6434,6 +6461,13 @@
   "lat": null,
   "v": 3
  },
+ "bhopal:raju-tea-point": {
+  "approx": "Shakti Nagar",
+  "checked": 1798738387,
+  "lat": 23.2200035,
+  "lon": 77.4540365,
+  "v": 3
+ },
  "bhopal:resrv": {
   "checked": 1798575189,
   "lat": null,
@@ -6450,6 +6484,11 @@
   "lon": 77.4013655,
   "osm_name": "Sagar Gaire",
   "osm_url": "https://www.openstreetmap.org/node/13931041442",
+  "v": 3
+ },
+ "bhopal:sankalp": {
+  "checked": 1798738387,
+  "lat": null,
   "v": 3
  },
  "bhopal:shahi-durbar": {
@@ -6492,6 +6531,13 @@
   "checked": 1798575189,
   "lat": 23.2197173,
   "lon": 77.4320614,
+  "v": 3
+ },
+ "bhopal:taste-of-india": {
+  "approx": "Mp Nagar",
+  "checked": 1798738387,
+  "lat": 23.1666795,
+  "lon": 77.4166773,
   "v": 3
  },
  "bhopal:tbh-2-0": {
@@ -6557,9 +6603,9 @@
   "v": 3
  },
  "bhopal:veerji-malai-chaap-wale": {
-  "checked": 1798359944,
+  "checked": 1798738387,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "bhopal:vishnu": {
   "checked": 1798575189,
@@ -6571,10 +6617,10 @@
  },
  "bhopal:vrindavan": {
   "approx": "Hoshangabad Road",
-  "checked": 1798359944,
+  "checked": 1798738387,
   "lat": 23.1876646,
   "lon": 77.4529413,
-  "v": 2
+  "v": 3
  },
  "bhopal:white-barn-cafe": {
   "checked": 1798359944,
