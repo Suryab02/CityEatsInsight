@@ -1666,6 +1666,9 @@
   "lat": 13.0832149,
   "lon": 80.2379864
  },
+ "area:chennai:kilpauk and alwarpet": {
+  "lat": null
+ },
  "area:chennai:knk": {
   "lat": null
  },
@@ -7919,12 +7922,11 @@
   "v": 2
  },
  "chennai:akshayam": {
-  "checked": 1798422677,
-  "lat": 12.9733479,
-  "lon": 80.2195129,
-  "osm_name": "Sree Akshayam",
-  "osm_url": "https://www.openstreetmap.org/node/7652395379",
-  "v": 2
+  "approx": "Alwarpet",
+  "checked": 1798740151,
+  "lat": 13.0338602,
+  "lon": 80.2545491,
+  "v": 3
  },
  "chennai:amadora": {
   "approx": "Nungambakkam",
@@ -7934,9 +7936,11 @@
   "v": 3
  },
  "chennai:amaravathi": {
-  "checked": 1798422677,
-  "lat": null,
-  "v": 2
+  "approx": "Alwarpet",
+  "checked": 1798740151,
+  "lat": 13.0338602,
+  "lon": 80.2545491,
+  "v": 3
  },
  "chennai:ambur-canteen": {
   "approx": "T Nagar",
@@ -8094,6 +8098,11 @@
   "lon": 80.2499986,
   "osm_name": "Domino's",
   "osm_url": "https://www.openstreetmap.org/node/2375714082",
+  "v": 3
+ },
+ "chennai:eating-circle": {
+  "checked": 1798740151,
+  "lat": null,
   "v": 3
  },
  "chennai:elba-trading-company": {
@@ -8289,6 +8298,11 @@
   "lon": 80.2475712,
   "osm_name": "Little Italy",
   "osm_url": "https://www.openstreetmap.org/node/344405874",
+  "v": 3
+ },
+ "chennai:living-room": {
+  "checked": 1798740151,
+  "lat": null,
   "v": 3
  },
  "chennai:macaw": {
@@ -8510,6 +8524,14 @@
   "osm_url": "https://www.openstreetmap.org/node/332065806",
   "v": 3
  },
+ "chennai:santrupti": {
+  "checked": 1798740151,
+  "lat": 13.0203079,
+  "lon": 80.1845758,
+  "osm_name": "Santrupti Fine Dine",
+  "osm_url": "https://www.openstreetmap.org/node/11850592829",
+  "v": 3
+ },
  "chennai:saravana-bhavan": {
   "checked": 1798576932,
   "lat": 13.0512441,
@@ -8548,6 +8570,14 @@
   "checked": 1798576932,
   "lat": 13.0620626,
   "lon": 80.240487,
+  "v": 3
+ },
+ "chennai:southern-spice": {
+  "checked": 1798740151,
+  "lat": 13.0582098,
+  "lon": 80.2470479,
+  "osm_name": "Southern Spice",
+  "osm_url": "https://www.openstreetmap.org/node/12672392769",
   "v": 3
  },
  "chennai:soy-soi": {
@@ -8608,11 +8638,24 @@
   "lat": null,
   "v": 3
  },
+ "chennai:urban-square": {
+  "checked": 1798740151,
+  "lat": 13.0069496,
+  "lon": 80.2032791,
+  "osm_name": "iD Urban Square",
+  "osm_url": "https://www.openstreetmap.org/node/14197039887",
+  "v": 3
+ },
  "chennai:vb-world": {
   "approx": "Anna Nagar",
   "checked": 1798576932,
   "lat": 13.2073706,
   "lon": 80.3150292,
+  "v": 3
+ },
+ "chennai:watsons": {
+  "checked": 1798740151,
+  "lat": null,
   "v": 3
  },
  "chennai:welcome-hotel": {
