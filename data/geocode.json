@@ -3506,6 +3506,10 @@
  "area:madurai:k k nagar": {
   "lat": null
  },
+ "area:madurai:k pudur": {
+  "lat": 9.9550184,
+  "lon": 78.1506702
+ },
  "area:madurai:kaalavasal": {
   "lat": null
  },
@@ -3540,9 +3544,15 @@
  "area:madurai:moondrumavadi": {
   "lat": null
  },
+ "area:madurai:narimedu": {
+  "lat": null
+ },
  "area:madurai:navalar nagar": {
   "lat": 9.9261846,
   "lon": 78.0963034
+ },
+ "area:madurai:near chennai silks": {
+  "lat": null
  },
  "area:madurai:near govt hospital": {
   "lat": null
@@ -3561,6 +3571,9 @@
   "lon": 78.0898213
  },
  "area:madurai:opp to bus stand": {
+  "lat": null
+ },
+ "area:madurai:opp to high court": {
   "lat": null
  },
  "area:madurai:opposite to pothys": {
@@ -3612,7 +3625,20 @@
  "area:madurai:vilakkuthoon": {
   "lat": null
  },
+ "area:madurai:vilakuthoon": {
+  "lat": null
+ },
+ "area:madurai:villapuram": {
+  "lat": 9.8973924,
+  "lon": 78.1207943
+ },
+ "area:madurai:vishal mall": {
+  "lat": null
+ },
  "area:madurai:west chitrai st": {
+  "lat": null
+ },
+ "area:madurai:west chittirai street": {
   "lat": null
  },
  "area:madurai:west masi st": {
@@ -15978,6 +16004,11 @@
   "osm_url": "https://www.openstreetmap.org/node/12465650401",
   "v": 3
  },
+ "madurai:bocs-pizza": {
+  "checked": 1798739403,
+  "lat": null,
+  "v": 3
+ },
  "madurai:british-bakery": {
   "checked": 1798576103,
   "lat": 9.9171201,
@@ -16027,9 +16058,9 @@
   "v": 3
  },
  "madurai:charles-chicken": {
-  "checked": 1798361200,
+  "checked": 1798739403,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "madurai:cibo": {
   "checked": 1798576103,
@@ -16059,6 +16090,11 @@
   "lat": null,
   "v": 3
  },
+ "madurai:gopuram": {
+  "checked": 1798739403,
+  "lat": null,
+  "v": 3
+ },
  "madurai:gowri-krishna": {
   "checked": 1798576103,
   "lat": 9.9130456,
@@ -16078,6 +16114,22 @@
   "lon": 78.1491703,
   "osm_name": "Grand Madurai by GRT Hotels",
   "osm_url": "https://www.openstreetmap.org/way/1436406806",
+  "v": 3
+ },
+ "madurai:harish-bakery": {
+  "checked": 1798739403,
+  "lat": 9.9179088,
+  "lon": 78.1236476,
+  "osm_name": "Harish Bakery Sweets",
+  "osm_url": "https://www.openstreetmap.org/node/13013878401",
+  "v": 3
+ },
+ "madurai:heritage": {
+  "checked": 1798739403,
+  "lat": 9.9350051,
+  "lon": 78.087271,
+  "osm_name": "Heritage Madurai",
+  "osm_url": "https://www.openstreetmap.org/node/2119974060",
   "v": 3
  },
  "madurai:hotel-marudheeswara": {
@@ -16153,6 +16205,13 @@
   "osm_url": "https://www.openstreetmap.org/node/11949635998",
   "v": 3
  },
+ "madurai:kasthuri-bakery": {
+  "approx": "Villapuram",
+  "checked": 1798739403,
+  "lat": 9.8973924,
+  "lon": 78.1207943,
+  "v": 3
+ },
  "madurai:keerthana-hotel": {
   "checked": 1798576103,
   "lat": null,
@@ -16161,6 +16220,13 @@
  "madurai:konar-mess": {
   "checked": 1798576103,
   "lat": null,
+  "v": 3
+ },
+ "madurai:kps-restaurant": {
+  "approx": "K Pudur",
+  "checked": 1798739403,
+  "lat": 9.9550184,
+  "lon": 78.1506702,
   "v": 3
  },
  "madurai:krishnan-mess": {
@@ -16197,6 +16263,14 @@
  "madurai:manapatti-samayal": {
   "checked": 1798576103,
   "lat": null,
+  "v": 3
+ },
+ "madurai:marriott": {
+  "checked": 1798739403,
+  "lat": 9.9408768,
+  "lon": 78.1394538,
+  "osm_name": "Courtyard by Marriott Madurai",
+  "osm_url": "https://www.openstreetmap.org/way/910762498",
   "v": 3
  },
  "madurai:master-bakery": {
@@ -16260,9 +16334,22 @@
   "lat": null,
   "v": 3
  },
+ "madurai:natham-kunrathur-military-hotel": {
+  "checked": 1798739403,
+  "lat": null,
+  "v": 3
+ },
  "madurai:new-janani-mess": {
   "checked": 1798576103,
   "lat": null,
+  "v": 3
+ },
+ "madurai:new-mass": {
+  "checked": 1798739403,
+  "lat": 9.9210821,
+  "lon": 78.1434065,
+  "osm_name": "Hotel New Mass A/C",
+  "osm_url": "https://www.openstreetmap.org/node/13133178903",
   "v": 3
  },
  "madurai:noshta": {
@@ -16278,6 +16365,13 @@
  "madurai:panaimarathu-biryani-kadai": {
   "checked": 1798576103,
   "lat": null,
+  "v": 3
+ },
+ "madurai:pechiamman-non-veg": {
+  "approx": "Villapuram",
+  "checked": 1798739403,
+  "lat": 9.8973924,
+  "lon": 78.1207943,
   "v": 3
  },
  "madurai:phils-bistro": {
@@ -16349,6 +16443,11 @@
   "osm_url": "https://www.openstreetmap.org/node/6606071186",
   "v": 3
  },
+ "madurai:shri-ram-mess": {
+  "checked": 1798739403,
+  "lat": null,
+  "v": 3
+ },
  "madurai:smaa-catering": {
   "approx": "Ellis Nagar",
   "checked": 1798576103,
@@ -16385,9 +16484,9 @@
   "v": 3
  },
  "madurai:the-red-box": {
-  "checked": 1798361200,
+  "checked": 1798739403,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "madurai:uma-catering": {
   "checked": 1798576103,
@@ -16402,6 +16501,13 @@
  "madurai:visalam-cofee": {
   "checked": 1798576103,
   "lat": null,
+  "v": 3
+ },
+ "madurai:waffles-spot": {
+  "approx": "Anna Nagar",
+  "checked": 1798739403,
+  "lat": 9.9216749,
+  "lon": 78.1481372,
   "v": 3
  },
  "madurai:zaitoon": {
