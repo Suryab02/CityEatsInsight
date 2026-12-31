@@ -4976,6 +4976,9 @@
  "area:vijayawada:1town": {
   "lat": null
  },
+ "area:vijayawada:apsara theatre": {
+  "lat": null
+ },
  "area:vijayawada:auto nagar": {
   "lat": 16.5018047,
   "lon": 80.6759591
@@ -5010,6 +5013,9 @@
  "area:vijayawada:gandhinagar": {
   "lat": null
  },
+ "area:vijayawada:ganguru": {
+  "lat": null
+ },
  "area:vijayawada:gazetted officers colony": {
   "lat": null
  },
@@ -5039,6 +5045,9 @@
   "lat": 16.5187041,
   "lon": 80.612832
  },
+ "area:vijayawada:opp pvp": {
+  "lat": null
+ },
  "area:vijayawada:patamata": {
   "lat": 16.4948783,
   "lon": 80.662537
@@ -5060,6 +5069,9 @@
   "lat": null
  },
  "area:vijayawada:sky deck": {
+  "lat": null
+ },
+ "area:vijayawada:swathi theatre road": {
   "lat": null
  },
  "area:vijayawada:tadepalli": {
@@ -22624,6 +22636,11 @@
   "lon": 80.68948,
   "v": 3
  },
+ "vijayawada:babu-hotel": {
+  "checked": 1798738183,
+  "lat": null,
+  "v": 3
+ },
  "vijayawada:basil-pizzeria": {
   "checked": 1798574998,
   "lat": null,
@@ -22660,6 +22677,16 @@
   "lat": null,
   "v": 3
  },
+ "vijayawada:blasta-bakers": {
+  "checked": 1798738183,
+  "lat": null,
+  "v": 3
+ },
+ "vijayawada:boyapati-diary": {
+  "checked": 1798738183,
+  "lat": null,
+  "v": 3
+ },
  "vijayawada:brat": {
   "checked": 1798574998,
   "lat": null,
@@ -22690,6 +22717,14 @@
   "lon": 80.6759591,
   "v": 3
  },
+ "vijayawada:chillies": {
+  "checked": 1798738183,
+  "lat": 16.5065689,
+  "lon": 80.6157772,
+  "osm_name": "Red Chillies",
+  "osm_url": "https://www.openstreetmap.org/node/13207677272",
+  "v": 3
+ },
  "vijayawada:crab": {
   "checked": 1798574998,
   "lat": null,
@@ -22703,8 +22738,21 @@
   "osm_url": "https://www.openstreetmap.org/node/11586112591",
   "v": 3
  },
+ "vijayawada:crossroads": {
+  "checked": 1798738183,
+  "lat": 16.5234786,
+  "lon": 80.7801566,
+  "osm_name": "Crossroads",
+  "osm_url": "https://www.openstreetmap.org/node/12792065911",
+  "v": 3
+ },
  "vijayawada:delhi-highway": {
   "checked": 1798574998,
+  "lat": null,
+  "v": 3
+ },
+ "vijayawada:drip": {
+  "checked": 1798738183,
   "lat": null,
   "v": 3
  },
@@ -22726,6 +22774,11 @@
   "lat": null,
   "v": 3
  },
+ "vijayawada:element-7": {
+  "checked": 1798738183,
+  "lat": null,
+  "v": 3
+ },
  "vijayawada:food-republic": {
   "checked": 1798574998,
   "lat": null,
@@ -22741,6 +22794,11 @@
  },
  "vijayawada:gelafe-haus": {
   "checked": 1798574998,
+  "lat": null,
+  "v": 3
+ },
+ "vijayawada:gemini-bhavan": {
+  "checked": 1798738183,
   "lat": null,
   "v": 3
  },
@@ -22841,6 +22899,11 @@
   "lat": null,
   "v": 3
  },
+ "vijayawada:la-pinoz": {
+  "checked": 1798738183,
+  "lat": null,
+  "v": 3
+ },
  "vijayawada:leon": {
   "checked": 1798574998,
   "lat": null,
@@ -22856,11 +22919,21 @@
   "lat": null,
   "v": 3
  },
+ "vijayawada:melcho": {
+  "checked": 1798738183,
+  "lat": null,
+  "v": 3
+ },
  "vijayawada:milap-restaurant": {
   "approx": "One Town",
   "checked": 1798574998,
   "lat": 16.5187041,
   "lon": 80.612832,
+  "v": 3
+ },
+ "vijayawada:minerva-coffee-room": {
+  "checked": 1798738183,
+  "lat": null,
   "v": 3
  },
  "vijayawada:mtr": {
