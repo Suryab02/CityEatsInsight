@@ -11868,6 +11868,13 @@
   "osm_name": "Blue Tokai",
   "osm_url": "https://www.openstreetmap.org/node/14455071693"
  },
+ "hyderabad:broadway": {
+  "approx": "Abids",
+  "checked": 1798739957,
+  "lat": 17.3894783,
+  "lon": 78.477182,
+  "v": 3
+ },
  "hyderabad:burma-burma": {
   "approx": "Knowledge City",
   "checked": 1798576531,
@@ -11938,6 +11945,14 @@
   "lon": 78.440567,
   "osm_name": "Cake Exotica",
   "osm_url": "https://www.openstreetmap.org/node/6822126542",
+  "v": 3
+ },
+ "hyderabad:feranoz": {
+  "checked": 1798739957,
+  "lat": 17.4195233,
+  "lon": 78.4421158,
+  "osm_name": "Feranoz Patisserie and Cafe Banjara Hills",
+  "osm_url": "https://www.openstreetmap.org/node/6853049491",
   "v": 3
  },
  "hyderabad:film-nagar-club": {
@@ -12083,6 +12098,11 @@
   "lat": null,
   "v": 3
  },
+ "hyderabad:karafa": {
+  "checked": 1798739957,
+  "lat": null,
+  "v": 3
+ },
  "hyderabad:katha": {
   "checked": 1798576531,
   "lat": null,
@@ -12099,6 +12119,19 @@
   "lon": 78.4113051,
   "osm_name": "Krishnapatnam",
   "osm_url": "https://www.openstreetmap.org/node/10790483073",
+  "v": 3
+ },
+ "hyderabad:krishnas-kitchen": {
+  "checked": 1798739957,
+  "lat": 17.4357999,
+  "lon": 78.3946868,
+  "osm_name": "Krishna's Kitchen",
+  "osm_url": "https://www.openstreetmap.org/node/7025820842",
+  "v": 3
+ },
+ "hyderabad:leon-grill": {
+  "checked": 1798739957,
+  "lat": null,
   "v": 3
  },
  "hyderabad:little-italy": {
@@ -12187,9 +12220,9 @@
   "v": 3
  },
  "hyderabad:naintara": {
-  "checked": 1798204173,
+  "checked": 1798739957,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "hyderabad:nanking": {
   "checked": 1798576531,
@@ -12306,10 +12339,10 @@
  },
  "hyderabad:ps-cheese": {
   "approx": "Madhapur",
-  "checked": 1798204173,
+  "checked": 1798739957,
   "lat": 17.4408924,
   "lon": 78.3916304,
-  "v": 2
+  "v": 3
  },
  "hyderabad:raghavendra-tiffins": {
   "checked": 1798576531,
@@ -12333,6 +12366,13 @@
   "lon": 78.4629818,
   "osm_name": "Rayalaseema Ruchulu",
   "osm_url": "https://www.openstreetmap.org/node/2052606568",
+  "v": 3
+ },
+ "hyderabad:roast-24-7": {
+  "approx": "Banjara Hills",
+  "checked": 1798739957,
+  "lat": 17.4177464,
+  "lon": 78.4399014,
   "v": 3
  },
  "hyderabad:roastery-coffee-house": {
