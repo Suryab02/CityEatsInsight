@@ -3801,6 +3801,9 @@
   "lat": 19.0592671,
   "lon": 72.861326
  },
+ "area:mumbai:borivali": {
+  "lat": null
+ },
  "area:mumbai:byculla": {
   "lat": null
  },
@@ -3823,10 +3826,17 @@
   "lat": 18.9332665,
   "lon": 72.8345146
  },
+ "area:mumbai:fort kala ghoda": {
+  "lat": 18.9331523,
+  "lon": 72.8345312
+ },
  "area:mumbai:grant road": {
   "lat": null
  },
  "area:mumbai:hill road pali": {
+  "lat": null
+ },
+ "area:mumbai:irla": {
   "lat": null
  },
  "area:mumbai:itc maratha near t2": {
@@ -3867,6 +3877,9 @@
   "lon": 72.8412155
  },
  "area:mumbai:matunga": {
+  "lat": null
+ },
+ "area:mumbai:matunga station": {
   "lat": null
  },
  "area:mumbai:mumbai airport": {
@@ -17174,6 +17187,14 @@
   "osm_url": "https://www.openstreetmap.org/node/1579253699",
   "v": 3
  },
+ "mumbai:amar-juice-centre": {
+  "checked": 1798740434,
+  "lat": 19.1093895,
+  "lon": 72.836922,
+  "osm_name": "Amar Juice Centre",
+  "osm_url": "https://www.openstreetmap.org/way/1543023465",
+  "v": 3
+ },
  "mumbai:americano": {
   "approx": "Kala Ghoda",
   "checked": 1798577144,
@@ -17274,6 +17295,14 @@
   "lon": 72.8302669,
   "v": 2
  },
+ "mumbai:blue-tokai": {
+  "checked": 1798740434,
+  "lat": 19.0867321,
+  "lon": 72.8895963,
+  "osm_name": "Blue Tokai",
+  "osm_url": "https://www.openstreetmap.org/node/14486817434",
+  "v": 3
+ },
  "mumbai:bokka": {
   "checked": 1798577144,
   "lat": 19.0656452,
@@ -17357,6 +17386,14 @@
   "lon": 72.861326,
   "v": 3
  },
+ "mumbai:dakshinayan": {
+  "checked": 1798740434,
+  "lat": 19.1129321,
+  "lon": 72.8256368,
+  "osm_name": "Dakshinayan",
+  "osm_url": "https://www.openstreetmap.org/node/3021741492",
+  "v": 3
+ },
  "mumbai:delhi-darbar": {
   "checked": 1798577144,
   "lat": 18.9237537,
@@ -17424,6 +17461,14 @@
   "lon": 72.833968,
   "v": 2
  },
+ "mumbai:gokul": {
+  "checked": 1798740434,
+  "lat": 18.9231106,
+  "lon": 72.8322377,
+  "osm_name": "Gokul Bar & Wine shop",
+  "osm_url": "https://www.openstreetmap.org/way/40388243",
+  "v": 3
+ },
  "mumbai:grey-soul": {
   "checked": 1798577144,
   "lat": null,
@@ -17458,6 +17503,14 @@
   "lat": 19.054818,
   "lon": 72.8979713,
   "v": 2
+ },
+ "mumbai:harish-lunch-home": {
+  "checked": 1798740434,
+  "lat": 18.9345099,
+  "lon": 72.8348796,
+  "osm_name": "Harish Lunch Home",
+  "osm_url": "https://www.openstreetmap.org/node/13464335934",
+  "v": 3
  },
  "mumbai:hotel-deluxe": {
   "approx": "Fort",
@@ -17530,6 +17583,14 @@
   "lon": 72.8350511,
   "osm_name": "Jimmy Boy",
   "osm_url": "https://www.openstreetmap.org/node/1704905149",
+  "v": 3
+ },
+ "mumbai:kala-ghoda-cafe": {
+  "checked": 1798740434,
+  "lat": 18.928482,
+  "lon": 72.8323116,
+  "osm_name": "Kala Ghoda Cafe",
+  "osm_url": "https://www.openstreetmap.org/node/3366405791",
   "v": 3
  },
  "mumbai:kaspers": {
@@ -17654,12 +17715,12 @@
   "osm_url": "https://www.openstreetmap.org/way/1594702629"
  },
  "mumbai:nandan": {
-  "checked": 1798422981,
+  "checked": 1798740434,
   "lat": 18.9317064,
   "lon": 72.8319248,
   "osm_name": "Nandan Coffee",
   "osm_url": "https://www.openstreetmap.org/node/12848348712",
-  "v": 2
+  "v": 3
  },
  "mumbai:natural-ice-cream": {
   "approx": "Juhu",
@@ -17962,6 +18023,11 @@
   "lat": null,
   "v": 2
  },
+ "mumbai:udipi-shri-krishna-boarding": {
+  "checked": 1798740434,
+  "lat": null,
+  "v": 3
+ },
  "mumbai:universal": {
   "checked": 1798577144,
   "lat": 18.9360889,
@@ -17971,11 +18037,12 @@
   "v": 3
  },
  "mumbai:veronicas": {
-  "checked": 1798195934,
+  "checked": 1798740434,
   "lat": 19.0032964,
   "lon": 72.8276657,
   "osm_name": "Veronica’s",
-  "osm_url": "https://www.openstreetmap.org/node/14021974262"
+  "osm_url": "https://www.openstreetmap.org/node/14021974262",
+  "v": 3
  },
  "mumbai:yazdani": {
   "checked": 1798196003,
