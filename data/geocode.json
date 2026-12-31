@@ -4323,6 +4323,10 @@
   "lat": 25.5978353,
   "lon": 85.1528569
  },
+ "area:patna:lohanipur road": {
+  "lat": 25.6072359,
+  "lon": 85.1504373
+ },
  "area:patna:maurya complex": {
   "lat": null
  },
@@ -4347,11 +4351,17 @@
  "area:patna:r block": {
   "lat": null
  },
+ "area:patna:raja bazar": {
+  "lat": null
+ },
  "area:patna:rajendra nagar": {
   "lat": 25.6005216,
   "lon": 85.1640085
  },
  "area:patna:ram nagri more": {
+  "lat": null
+ },
+ "area:patna:road chef": {
   "lat": null
  },
  "area:patna:s k puri": {
@@ -4367,6 +4377,12 @@
   "lat": null
  },
  "area:patna:srikrishnapuri": {
+  "lat": null
+ },
+ "area:patna:station side": {
+  "lat": null
+ },
+ "area:patna:vishal mega mart": {
   "lat": null
  },
  "area:pune:akurdi": {
@@ -19527,6 +19543,11 @@
   "lat": null,
   "v": 3
  },
+ "patna:0612": {
+  "checked": 1798739158,
+  "lat": null,
+  "v": 3
+ },
  "patna:9-to-9-takeaway-express": {
   "checked": 1798575880,
   "lat": null,
@@ -19557,6 +19578,11 @@
   "checked": 1798575880,
   "lat": 25.5978353,
   "lon": 85.1528569,
+  "v": 3
+ },
+ "patna:angrezi-dhaba": {
+  "checked": 1798739158,
+  "lat": null,
   "v": 3
  },
  "patna:arshalan-biryani": {
@@ -19609,6 +19635,14 @@
  "patna:basant-vihar": {
   "checked": 1798575880,
   "lat": null,
+  "v": 3
+ },
+ "patna:batido": {
+  "checked": 1798739158,
+  "lat": 25.5977806,
+  "lon": 85.1511995,
+  "osm_name": "batido",
+  "osm_url": "https://www.openstreetmap.org/node/12596418930",
   "v": 3
  },
  "patna:behrouz": {
@@ -19677,6 +19711,19 @@
   "osm_url": "https://www.openstreetmap.org/node/12596332556",
   "v": 3
  },
+ "patna:chanakya": {
+  "checked": 1798739158,
+  "lat": 25.6010069,
+  "lon": 85.1260295,
+  "osm_name": "Hotel Chanakya",
+  "osm_url": "https://www.openstreetmap.org/node/2081737042",
+  "v": 3
+ },
+ "patna:chaurasiya-ji-litti": {
+  "checked": 1798739158,
+  "lat": null,
+  "v": 3
+ },
  "patna:chelvies-cafe": {
   "checked": 1798575880,
   "lat": null,
@@ -19701,6 +19748,11 @@
   "checked": 1798575880,
   "lat": 25.5978353,
   "lon": 85.1528569,
+  "v": 3
+ },
+ "patna:dk-litti": {
+  "checked": 1798739158,
+  "lat": null,
   "v": 3
  },
  "patna:dragon-flames": {
@@ -19730,6 +19782,11 @@
  },
  "patna:gargee-grand": {
   "checked": 1798575880,
+  "lat": null,
+  "v": 3
+ },
+ "patna:ghoomar": {
+  "checked": 1798739158,
   "lat": null,
   "v": 3
  },
@@ -19797,6 +19854,13 @@
   "osm_url": "https://www.openstreetmap.org/node/13708124269",
   "v": 3
  },
+ "patna:kolkata-snacks-and-cutlet-corner": {
+  "approx": "Lohanipur Road",
+  "checked": 1798739158,
+  "lat": 25.6072359,
+  "lon": 85.1504373,
+  "v": 3
+ },
  "patna:kraft-coffee": {
   "checked": 1798575880,
   "lat": null,
@@ -19858,6 +19922,16 @@
  },
  "patna:nirvana": {
   "checked": 1798575880,
+  "lat": null,
+  "v": 3
+ },
+ "patna:pacific": {
+  "checked": 1798739158,
+  "lat": null,
+  "v": 3
+ },
+ "patna:paneer-and-snacks-corner": {
+  "checked": 1798739158,
   "lat": null,
   "v": 3
  },
