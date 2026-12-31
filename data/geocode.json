@@ -1262,6 +1262,9 @@
   "lat": 20.2519712,
   "lon": 85.8231327
  },
+ "area:bhubaneswar:bapuji nagar": {
+  "lat": null
+ },
  "area:bhubaneswar:bbsr": {
   "lat": null
  },
@@ -1278,6 +1281,9 @@
   "lat": null
  },
  "area:bhubaneswar:cspur": {
+  "lat": null
+ },
+ "area:bhubaneswar:cuttack puri road": {
   "lat": null
  },
  "area:bhubaneswar:desi": {
@@ -1307,6 +1313,14 @@
  "area:bhubaneswar:jagamara": {
   "lat": null
  },
+ "area:bhubaneswar:jagamara road": {
+  "lat": 20.2614877,
+  "lon": 85.7963624
+ },
+ "area:bhubaneswar:kalinga nagar": {
+  "lat": 20.2680426,
+  "lon": 85.7623093
+ },
  "area:bhubaneswar:kalpana square": {
   "lat": null
  },
@@ -1318,6 +1332,9 @@
   "lat": null
  },
  "area:bhubaneswar:kiit road": {
+  "lat": null
+ },
+ "area:bhubaneswar:kiit square": {
   "lat": null
  },
  "area:bhubaneswar:laxmi sagar": {
@@ -1356,6 +1373,9 @@
   "lon": 85.8247661
  },
  "area:bhubaneswar:raghunathpur": {
+  "lat": null
+ },
+ "area:bhubaneswar:rajmahal square": {
   "lat": null
  },
  "area:bhubaneswar:ravi talkies": {
@@ -6583,6 +6603,11 @@
   "lat": null,
   "v": 3
  },
+ "bhubaneswar:behrouz": {
+  "checked": 1798737505,
+  "lat": null,
+  "v": 3
+ },
  "bhubaneswar:bengaluru-cafe": {
   "checked": 1798574170,
   "lat": null,
@@ -6608,6 +6633,14 @@
   "lat": null,
   "v": 3
  },
+ "bhubaneswar:bocca-cafe": {
+  "checked": 1798737505,
+  "lat": 20.2692954,
+  "lon": 85.8419605,
+  "osm_name": "Bocca Cafe",
+  "osm_url": "https://www.openstreetmap.org/node/5857412187",
+  "v": 3
+ },
  "bhubaneswar:burger-king": {
   "checked": 1798574170,
   "lat": 20.256441,
@@ -6623,6 +6656,11 @@
  },
  "bhubaneswar:chalo-calcutta": {
   "checked": 1798574170,
+  "lat": null,
+  "v": 3
+ },
+ "bhubaneswar:charlie": {
+  "checked": 1798737505,
   "lat": null,
   "v": 3
  },
@@ -6666,9 +6704,22 @@
   "lat": null,
   "v": 3
  },
+ "bhubaneswar:eat-street": {
+  "checked": 1798737505,
+  "lat": null,
+  "v": 3
+ },
  "bhubaneswar:ekaiva": {
   "checked": 1798574170,
   "lat": null,
+  "v": 3
+ },
+ "bhubaneswar:ganguram": {
+  "checked": 1798737505,
+  "lat": 20.2814376,
+  "lon": 85.8266059,
+  "osm_name": "Ganguram Sweet stall",
+  "osm_url": "https://www.openstreetmap.org/node/5598274157",
   "v": 3
  },
  "bhubaneswar:gato-house": {
@@ -6741,6 +6792,13 @@
   "lat": null,
   "v": 3
  },
+ "bhubaneswar:krutis": {
+  "approx": "Kalinga Nagar",
+  "checked": 1798737505,
+  "lat": 20.2680426,
+  "lon": 85.7623093,
+  "v": 3
+ },
  "bhubaneswar:lazeez-affaire": {
   "checked": 1798574170,
   "lat": null,
@@ -6779,6 +6837,16 @@
   "lon": 85.8247661,
   "v": 3
  },
+ "bhubaneswar:marigold": {
+  "checked": 1798737505,
+  "lat": null,
+  "v": 3
+ },
+ "bhubaneswar:momo-cafe": {
+  "checked": 1798737505,
+  "lat": null,
+  "v": 3
+ },
  "bhubaneswar:moody-blues": {
   "checked": 1798574170,
   "lat": null,
@@ -6797,6 +6865,14 @@
  "bhubaneswar:nandi-tales": {
   "checked": 1798574170,
   "lat": null,
+  "v": 3
+ },
+ "bhubaneswar:narula-sweets": {
+  "checked": 1798737505,
+  "lat": 20.2687273,
+  "lon": 85.8027287,
+  "osm_name": "Narula Sweets",
+  "osm_url": "https://www.openstreetmap.org/way/1334239905",
   "v": 3
  },
  "bhubaneswar:naturals-icecream": {
@@ -6827,6 +6903,11 @@
  },
  "bhubaneswar:oberai-bakers-and-cafe": {
   "checked": 1798574170,
+  "lat": null,
+  "v": 3
+ },
+ "bhubaneswar:oberois": {
+  "checked": 1798737505,
   "lat": null,
   "v": 3
  },
@@ -6881,6 +6962,13 @@
   "lat": null,
   "v": 3
  },
+ "bhubaneswar:saami": {
+  "approx": "Unit-9",
+  "checked": 1798737505,
+  "lat": 20.2891146,
+  "lon": 85.8383075,
+  "v": 3
+ },
  "bhubaneswar:sabooz": {
   "checked": 1798574170,
   "lat": null,
@@ -6893,6 +6981,11 @@
  },
  "bhubaneswar:sai-smruti": {
   "checked": 1798574170,
+  "lat": null,
+  "v": 3
+ },
+ "bhubaneswar:santoshi": {
+  "checked": 1798737505,
   "lat": null,
   "v": 3
  },
@@ -6933,6 +7026,11 @@
  },
  "bhubaneswar:the-brick-and-clay": {
   "checked": 1798574170,
+  "lat": null,
+  "v": 3
+ },
+ "bhubaneswar:three-chariots": {
+  "checked": 1798737505,
   "lat": null,
   "v": 3
  },
@@ -6979,6 +7077,11 @@
  },
  "bhubaneswar:yeti-the-monk": {
   "checked": 1798574170,
+  "lat": null,
+  "v": 3
+ },
+ "bhubaneswar:zafran-tales": {
+  "checked": 1798737505,
   "lat": null,
   "v": 3
  },
