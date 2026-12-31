@@ -3914,6 +3914,9 @@
  "area:mysore:jc college": {
   "lat": null
  },
+ "area:mysore:jc nagar": {
+  "lat": null
+ },
  "area:mysore:kd road": {
   "lat": null
  },
@@ -3923,6 +3926,9 @@
  "area:mysore:kuvempunagar": {
   "lat": 12.2861426,
   "lon": 76.6256919
+ },
+ "area:mysore:kuvempurnagar": {
+  "lat": null
  },
  "area:mysore:lakshmipuram": {
   "lat": null
@@ -3941,6 +3947,12 @@
   "lat": null
  },
  "area:mysore:near payana": {
+  "lat": null
+ },
+ "area:mysore:next to st josephs school": {
+  "lat": null
+ },
+ "area:mysore:opposite kukkarahalli kere": {
   "lat": null
  },
  "area:mysore:ramaswamy circle": {
@@ -17501,6 +17513,11 @@
   "lon": 76.6284048,
   "v": 3
  },
+ "mysore:amruth-gobi": {
+  "checked": 1798737674,
+  "lat": null,
+  "v": 3
+ },
  "mysore:amrutha-veg": {
   "checked": 1798574402,
   "lat": null,
@@ -17536,6 +17553,14 @@
   "lat": null,
   "v": 2
  },
+ "mysore:chakra-house": {
+  "checked": 1798737674,
+  "lat": 12.3312567,
+  "lon": 76.6291262,
+  "osm_name": "Sri Chakra House",
+  "osm_url": "https://www.openstreetmap.org/node/12558892701",
+  "v": 3
+ },
  "mysore:chamundeshwari": {
   "checked": 1798574402,
   "lat": null,
@@ -17556,6 +17581,11 @@
   "lat": null,
   "v": 2
  },
+ "mysore:cloverdale-cuisine": {
+  "checked": 1798737674,
+  "lat": null,
+  "v": 3
+ },
  "mysore:cubs-cakes-n-pastry": {
   "checked": 1798288351,
   "lat": null,
@@ -17572,6 +17602,13 @@
   "lon": 76.6401915,
   "osm_name": "Hotel Dasaprakash Paradise",
   "osm_url": "https://www.openstreetmap.org/way/315927373",
+  "v": 3
+ },
+ "mysore:depthngreen": {
+  "approx": "Gokulam",
+  "checked": 1798737674,
+  "lat": 12.3260989,
+  "lon": 76.628297,
   "v": 3
  },
  "mysore:downtown": {
@@ -17593,6 +17630,14 @@
  "mysore:folki": {
   "checked": 1798574402,
   "lat": null,
+  "v": 3
+ },
+ "mysore:fresh-catch": {
+  "checked": 1798737674,
+  "lat": 12.3269792,
+  "lon": 76.6274731,
+  "osm_name": "Fresh catch seafood",
+  "osm_url": "https://www.openstreetmap.org/node/9666138717",
   "v": 3
  },
  "mysore:frosting": {
@@ -17638,6 +17683,11 @@
  },
  "mysore:green-days": {
   "checked": 1798574402,
+  "lat": null,
+  "v": 3
+ },
+ "mysore:grub-monkeys": {
+  "checked": 1798737674,
   "lat": null,
   "v": 3
  },
@@ -17750,6 +17800,24 @@
   "lat": null,
   "v": 2
  },
+ "mysore:kamat-madhuvan": {
+  "checked": 1798737674,
+  "lat": null,
+  "v": 3
+ },
+ "mysore:kapoors-cafe": {
+  "checked": 1798737674,
+  "lat": 12.2952333,
+  "lon": 76.6128069,
+  "osm_name": "Kapoors Cafe",
+  "osm_url": "https://www.openstreetmap.org/node/13978733165",
+  "v": 3
+ },
+ "mysore:karavali-thindi": {
+  "checked": 1798737674,
+  "lat": null,
+  "v": 3
+ },
  "mysore:khana-khazana": {
   "approx": "Kuvempunagar",
   "checked": 1798574402,
@@ -17806,6 +17874,11 @@
   "lat": null,
   "v": 3
  },
+ "mysore:maurya-veg": {
+  "checked": 1798737674,
+  "lat": null,
+  "v": 3
+ },
  "mysore:metropole": {
   "checked": 1798574402,
   "lat": 12.3114826,
@@ -17836,6 +17909,11 @@
   "checked": 1798288351,
   "lat": null,
   "v": 2
+ },
+ "mysore:mulbagal-dosa": {
+  "checked": 1798737674,
+  "lat": null,
+  "v": 3
  },
  "mysore:myka-cafe": {
   "checked": 1798574402,
@@ -17878,6 +17956,11 @@
  },
  "mysore:nestaa-cafe": {
   "checked": 1798574402,
+  "lat": null,
+  "v": 3
+ },
+ "mysore:nfc": {
+  "checked": 1798737674,
   "lat": null,
   "v": 3
  },
@@ -17942,6 +18025,11 @@
   "lat": null,
   "v": 3
  },
+ "mysore:popeyes": {
+  "checked": 1798737674,
+  "lat": null,
+  "v": 3
+ },
  "mysore:prabhat-bakery": {
   "checked": 1798288351,
   "lat": null,
@@ -17959,6 +18047,13 @@
   "osm_name": "Radisson Blu Plaza Hotel",
   "osm_url": "https://www.openstreetmap.org/node/1649140635",
   "v": 2
+ },
+ "mysore:rajans-snack-plate": {
+  "approx": "Kuvempunagar",
+  "checked": 1798737674,
+  "lat": 12.2861426,
+  "lon": 76.6256919,
+  "v": 3
  },
  "mysore:ramya": {
   "checked": 1798574402,
@@ -17987,6 +18082,11 @@
   "lon": 76.6587377,
   "osm_name": "Hotel RRR",
   "osm_url": "https://www.openstreetmap.org/node/1065137570",
+  "v": 3
+ },
+ "mysore:ruchi-mess": {
+  "checked": 1798737674,
+  "lat": null,
   "v": 3
  },
  "mysore:saarangi": {
@@ -18025,6 +18125,14 @@
  "mysore:shreedevi": {
   "checked": 1798574402,
   "lat": null,
+  "v": 3
+ },
+ "mysore:spr": {
+  "checked": 1798737674,
+  "lat": 12.3258383,
+  "lon": 76.6257247,
+  "osm_name": "Hotel SPR",
+  "osm_url": "https://www.openstreetmap.org/way/486483968",
   "v": 3
  },
  "mysore:supriya": {
