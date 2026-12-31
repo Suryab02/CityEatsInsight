@@ -2071,6 +2071,12 @@
  "area:delhi:atul groove lane janpath": {
   "lat": null
  },
+ "area:delhi:chanakyapuri": {
+  "lat": null
+ },
+ "area:delhi:chandani chowk": {
+  "lat": null
+ },
  "area:delhi:chandni chownk": {
   "lat": null
  },
@@ -2096,6 +2102,9 @@
  "area:delhi:gk": {
   "lat": null
  },
+ "area:delhi:gk 2": {
+  "lat": null
+ },
  "area:delhi:hauz khas": {
   "lat": 28.5536023,
   "lon": 77.1948144
@@ -2106,6 +2115,12 @@
  "area:delhi:humayunpur": {
   "lat": 28.5612584,
   "lon": 77.1943617
+ },
+ "area:delhi:itc maurya": {
+  "lat": null
+ },
+ "area:delhi:jail road": {
+  "lat": null
  },
  "area:delhi:jama masjid": {
   "lat": null
@@ -2224,6 +2239,9 @@
   "lat": null
  },
  "area:delhi:vegas mall": {
+  "lat": null
+ },
+ "area:delhi:west delhi": {
   "lat": null
  },
  "area:goa:altinho": {
@@ -10088,6 +10106,11 @@
   "osm_url": "https://www.openstreetmap.org/node/14397972399",
   "v": 3
  },
+ "delhi:bukhara": {
+  "checked": 1798740666,
+  "lat": null,
+  "v": 3
+ },
  "delhi:burma-burma": {
   "checked": 1798570271,
   "lat": 28.528554,
@@ -10108,6 +10131,14 @@
   "checked": 1798204341,
   "lat": null,
   "v": 2
+ },
+ "delhi:cafe-delhi-heights": {
+  "checked": 1798740666,
+  "lat": 28.6002371,
+  "lon": 77.2274371,
+  "osm_name": "Cafe Delhi Heights",
+  "osm_url": "https://www.openstreetmap.org/node/10576178941",
+  "v": 3
  },
  "delhi:cafe-dolma": {
   "approx": "Majnu Ka Tila",
@@ -10144,6 +10175,14 @@
   "lat": 28.6317695,
   "lon": 77.2193804,
   "v": 2
+ },
+ "delhi:chaayos": {
+  "checked": 1798740666,
+  "lat": 28.5585835,
+  "lon": 77.1640835,
+  "osm_name": "Chaayos",
+  "osm_url": "https://www.openstreetmap.org/node/10770271851",
+  "v": 3
  },
  "delhi:chache-di-hatti": {
   "checked": 1798570271,
@@ -10189,6 +10228,14 @@
   "osm_url": "https://www.openstreetmap.org/node/9212682337",
   "v": 3
  },
+ "delhi:diggin": {
+  "checked": 1798740666,
+  "lat": 28.5950905,
+  "lon": 77.1979808,
+  "osm_name": "Diggin",
+  "osm_url": "https://www.openstreetmap.org/node/13249897007",
+  "v": 3
+ },
  "delhi:dilli-haat": {
   "checked": 1798570271,
   "lat": null,
@@ -10208,6 +10255,11 @@
   "lon": 77.206089,
   "osm_name": "EVOO Eatery & Pizzeria",
   "osm_url": "https://www.openstreetmap.org/node/6269340657",
+  "v": 3
+ },
+ "delhi:freedom-corner": {
+  "checked": 1798740666,
+  "lat": null,
   "v": 3
  },
  "delhi:galaxy-pizza": {
@@ -10282,6 +10334,11 @@
   "lon": 77.3008128,
   "v": 2
  },
+ "delhi:kaarigari": {
+  "checked": 1798740666,
+  "lat": null,
+  "v": 3
+ },
  "delhi:kake-da-hotel": {
   "checked": 1798570271,
   "lat": 28.5419842,
@@ -10326,6 +10383,14 @@
   "osm_url": "https://www.openstreetmap.org/node/6459196255",
   "v": 3
  },
+ "delhi:kuremals-kulfi": {
+  "checked": 1798740666,
+  "lat": 28.6296135,
+  "lon": 77.2324003,
+  "osm_name": "Kuremal's Kulfi",
+  "osm_url": "https://www.openstreetmap.org/node/11642004116",
+  "v": 3
+ },
  "delhi:kuttys": {
   "checked": 1798191693,
   "lat": 28.6367376,
@@ -10353,6 +10418,11 @@
  },
  "delhi:maa-taara": {
   "checked": 1798570271,
+  "lat": null,
+  "v": 3
+ },
+ "delhi:manjeet-chickens": {
+  "checked": 1798740666,
   "lat": null,
   "v": 3
  },
@@ -10442,6 +10512,11 @@
   "lon": 77.2856785,
   "osm_name": "Nazeer Foods",
   "osm_url": "https://www.openstreetmap.org/node/11817968227",
+  "v": 3
+ },
+ "delhi:new-sikkim-house": {
+  "checked": 1798740666,
+  "lat": null,
   "v": 3
  },
  "delhi:nizams": {
@@ -10650,10 +10725,10 @@
  },
  "delhi:wongdhen-restaurant": {
   "approx": "Majnu Ka Tila",
-  "checked": 1798204341,
+  "checked": 1798740666,
   "lat": 28.6986766,
   "lon": 77.2260118,
-  "v": 2
+  "v": 3
  },
  "delhi:yeti-himalayan-kitchen": {
   "approx": "Connaught Place",
