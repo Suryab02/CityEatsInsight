@@ -3003,6 +3003,10 @@
  "area:jaipur:vki area": {
   "lat": null
  },
+ "area:kochi:airport road": {
+  "lat": 10.0069969,
+  "lon": 76.3436869
+ },
  "area:kochi:aluva": {
   "lat": null
  },
@@ -3033,6 +3037,9 @@
   "lat": null
  },
  "area:kochi:kacheripadi": {
+  "lat": null
+ },
+ "area:kochi:kadavantara": {
   "lat": null
  },
  "area:kochi:kadavanthara": {
@@ -3076,6 +3083,9 @@
  "area:kochi:mg road": {
   "lat": null
  },
+ "area:kochi:near centre square": {
+  "lat": null
+ },
  "area:kochi:near forum mall": {
   "lat": null
  },
@@ -3101,6 +3111,9 @@
   "lat": 9.9627979,
   "lon": 76.2943869
  },
+ "area:kochi:panampilly kakkanad": {
+  "lat": null
+ },
  "area:kochi:panampilly nagar": {
   "lat": null
  },
@@ -3120,6 +3133,9 @@
   "lat": null
  },
  "area:kochi:thammanam": {
+  "lat": null
+ },
+ "area:kochi:townhall": {
   "lat": null
  },
  "area:kochi:tripunithura eroor": {
@@ -13955,6 +13971,14 @@
   "lat": null,
   "v": 3
  },
+ "kochi:1947": {
+  "checked": 1798741013,
+  "lat": 10.0153829,
+  "lon": 76.3557509,
+  "osm_name": "1947",
+  "osm_url": "https://www.openstreetmap.org/node/11161401517",
+  "v": 3
+ },
  "kochi:ajwa": {
   "checked": 1798572164,
   "lat": 10.0330297,
@@ -14088,8 +14112,20 @@
   "osm_url": "https://www.openstreetmap.org/node/7747052618",
   "v": 3
  },
+ "kochi:burgeria": {
+  "approx": "Kaloor",
+  "checked": 1798741013,
+  "lat": 9.9931326,
+  "lon": 76.2924851,
+  "v": 3
+ },
  "kochi:burgerry": {
   "checked": 1798572164,
+  "lat": null,
+  "v": 3
+ },
+ "kochi:burgeryin": {
+  "checked": 1798741013,
   "lat": null,
   "v": 3
  },
@@ -14217,6 +14253,14 @@
   "lat": null,
   "v": 3
  },
+ "kochi:flamin-hot-chicken": {
+  "checked": 1798741013,
+  "lat": 10.0160738,
+  "lon": 76.3658571,
+  "osm_name": "Flamin' Hot Chicken - Kakkanad",
+  "osm_url": "https://www.openstreetmap.org/node/14344773940",
+  "v": 3
+ },
  "kochi:francis": {
   "checked": 1798572164,
   "lat": 9.9655003,
@@ -14268,6 +14312,14 @@
   "lon": 76.3054573,
   "osm_name": "The Grill Lab",
   "osm_url": "https://www.openstreetmap.org/node/7478238952",
+  "v": 3
+ },
+ "kochi:hive": {
+  "checked": 1798741013,
+  "lat": 10.015332,
+  "lon": 76.3550043,
+  "osm_name": "The Hive Lounge",
+  "osm_url": "https://www.openstreetmap.org/node/11117178693",
   "v": 3
  },
  "kochi:hot-box": {
@@ -14419,6 +14471,14 @@
   "osm_url": "https://www.openstreetmap.org/way/1217283149",
   "v": 3
  },
+ "kochi:mings-wok": {
+  "checked": 1798741013,
+  "lat": 10.0147964,
+  "lon": 76.3646399,
+  "osm_name": "Mings Wok",
+  "osm_url": "https://www.openstreetmap.org/node/14339042829",
+  "v": 3
+ },
  "kochi:mra": {
   "checked": 1798572164,
   "lat": 10.0249274,
@@ -14450,6 +14510,14 @@
  "kochi:old-town-bake-house": {
   "checked": 1798572164,
   "lat": null,
+  "v": 3
+ },
+ "kochi:pai-dosa": {
+  "checked": 1798741013,
+  "lat": 10.030019,
+  "lon": 76.3049056,
+  "osm_name": "Pai Dosa",
+  "osm_url": "https://www.openstreetmap.org/way/799425831",
   "v": 3
  },
  "kochi:palaaram-restaurant": {
@@ -14513,9 +14581,9 @@
   "v": 3
  },
  "kochi:porkeato": {
-  "checked": 1798204682,
+  "checked": 1798741013,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "kochi:rahmania": {
   "checked": 1798572164,
@@ -14559,6 +14627,13 @@
   "osm_name": "The Renai Cochin",
   "osm_url": "https://www.openstreetmap.org/way/799588200"
  },
+ "kochi:salkara": {
+  "approx": "Airport Road",
+  "checked": 1798741013,
+  "lat": 10.0069969,
+  "lon": 76.3436869,
+  "v": 3
+ },
  "kochi:samridhi": {
   "checked": 1798572164,
   "lat": 9.9687613,
@@ -14587,12 +14662,24 @@
   "osm_name": "Seagull",
   "osm_url": "https://www.openstreetmap.org/node/11052460664"
  },
+ "kochi:shifus-momos": {
+  "approx": "Panampilly",
+  "checked": 1798741013,
+  "lat": 9.9627979,
+  "lon": 76.2943869,
+  "v": 3
+ },
  "kochi:siddiq-biriyani-factory": {
   "checked": 1798572164,
   "lat": 10.0163647,
   "lon": 76.3523744,
   "osm_name": "Siddiq Biriyani Factory",
   "osm_url": "https://www.openstreetmap.org/node/13964435801",
+  "v": 3
+ },
+ "kochi:smoke-culture": {
+  "checked": 1798741013,
+  "lat": null,
   "v": 3
  },
  "kochi:suburban": {
