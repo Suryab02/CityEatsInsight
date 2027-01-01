@@ -30,9 +30,9 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 240
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@v7
 
-      - uses: actions/setup-python@v6
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
           cache: pip
@@ -40,7 +40,7 @@ jobs:
       - run: pip install -r requirements.txt
 
       # AI replies are cached by prompt, so unchanged threads cost nothing on the next run.
-      - uses: actions/cache/restore@v5
+      - uses: actions/cache/restore@v6
         with:
           path: pipeline/.cache/extract
           key: extract-${{ github.run_id }}
@@ -104,7 +104,7 @@ jobs:
           if [ -n "$failed" ]; then echo "::error title=Cities failed::$failed"; exit 1; fi
 
       - if: always()
-        uses: actions/cache/save@v5
+        uses: actions/cache/save@v6
         with:
           path: pipeline/.cache/extract
           key: extract-${{ github.run_id }}
