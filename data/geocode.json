@@ -4825,6 +4825,9 @@
   "lat": 21.0878845,
   "lon": 72.712561
  },
+ "area:surat:dumas road": {
+  "lat": null
+ },
  "area:surat:gaurav path": {
   "lat": null
  },
@@ -4850,6 +4853,9 @@
   "lat": null
  },
  "area:surat:lp savani road": {
+  "lat": null
+ },
+ "area:surat:majura gate": {
   "lat": null
  },
  "area:surat:nanpura": {
@@ -4919,6 +4925,9 @@
   "lat": null
  },
  "area:surat:vr mall": {
+  "lat": null
+ },
+ "area:surat:west": {
   "lat": null
  },
  "area:surat:zampa bazaar": {
@@ -22233,6 +22242,11 @@
   "lat": null,
   "v": 3
  },
+ "surat:bakeaway": {
+  "checked": 1798827759,
+  "lat": null,
+  "v": 3
+ },
  "surat:banana-patra": {
   "checked": 1798573684,
   "lat": null,
@@ -22298,6 +22312,11 @@
   "lat": null,
   "v": 3
  },
+ "surat:chandan-omelette": {
+  "checked": 1798827759,
+  "lat": null,
+  "v": 3
+ },
  "surat:chota-miya": {
   "checked": 1798573684,
   "lat": null,
@@ -22341,6 +22360,11 @@
   "checked": 1798573684,
   "lat": 21.0878845,
   "lon": 72.712561,
+  "v": 3
+ },
+ "surat:flat-white": {
+  "checked": 1798827759,
+  "lat": null,
   "v": 3
  },
  "surat:frico": {
@@ -22439,6 +22463,11 @@
   "lat": null,
   "v": 3
  },
+ "surat:kansar": {
+  "checked": 1798827759,
+  "lat": null,
+  "v": 3
+ },
  "surat:kashmiri-biryani": {
   "checked": 1798573684,
   "lat": null,
@@ -22489,6 +22518,11 @@
   "lat": null,
   "v": 3
  },
+ "surat:live-stream": {
+  "checked": 1798827759,
+  "lat": null,
+  "v": 3
+ },
  "surat:madhi-ni-khamni": {
   "checked": 1798654649,
   "lat": null,
@@ -22527,6 +22561,18 @@
  },
  "surat:mysore-cafe": {
   "checked": 1798654649,
+  "lat": null,
+  "v": 3
+ },
+ "surat:nomads": {
+  "approx": "Dumas",
+  "checked": 1798827759,
+  "lat": 21.0878845,
+  "lon": 72.712561,
+  "v": 3
+ },
+ "surat:odd-three": {
+  "checked": 1798827759,
   "lat": null,
   "v": 3
  },
@@ -22597,6 +22643,11 @@
  },
  "surat:sansai": {
   "checked": 1798654649,
+  "lat": null,
+  "v": 3
+ },
+ "surat:sasuma-gujarati-thali": {
+  "checked": 1798827759,
   "lat": null,
   "v": 3
  },
@@ -22707,6 +22758,11 @@
  },
  "surat:zero": {
   "checked": 1798573684,
+  "lat": null,
+  "v": 3
+ },
+ "surat:zhingalala": {
+  "checked": 1798827759,
   "lat": null,
   "v": 3
  },
