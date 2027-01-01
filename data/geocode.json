@@ -4217,6 +4217,9 @@
  "area:nagpur:ahbhyankkar nagar": {
   "lat": null
  },
+ "area:nagpur:airport centre point": {
+  "lat": null
+ },
  "area:nagpur:bajaj nagar": {
   "lat": null
  },
@@ -4291,6 +4294,9 @@
  "area:nagpur:mate square": {
   "lat": null
  },
+ "area:nagpur:medical sq": {
+  "lat": null
+ },
  "area:nagpur:mount road": {
   "lat": null
  },
@@ -4349,6 +4355,10 @@
  },
  "area:nagpur:surendra nagar": {
   "lat": null
+ },
+ "area:nagpur:trimurti nagar": {
+  "lat": 21.1149228,
+  "lon": 79.0408514
  },
  "area:nagpur:vayusena nagar hingna road": {
   "lat": null
@@ -19526,6 +19536,11 @@
   "lat": null,
   "v": 3
  },
+ "nagpur:bablu-da-dhaba": {
+  "checked": 1798827537,
+  "lat": null,
+  "v": 3
+ },
  "nagpur:bakken-frisk": {
   "checked": 1798573451,
   "lat": null,
@@ -19549,6 +19564,11 @@
  },
  "nagpur:bhaiyaji-ka-vada-pav": {
   "checked": 1798573451,
+  "lat": null,
+  "v": 3
+ },
+ "nagpur:bikkgane-biryani": {
+  "checked": 1798827537,
   "lat": null,
   "v": 3
  },
@@ -19810,6 +19830,13 @@
   "lat": null,
   "v": 3
  },
+ "nagpur:loc-premium": {
+  "approx": "Trimurti Nagar",
+  "checked": 1798827537,
+  "lat": 21.1149228,
+  "lon": 79.0408514,
+  "v": 3
+ },
  "nagpur:lush-house": {
   "checked": 1798573451,
   "lat": null,
@@ -19830,6 +19857,11 @@
   "lat": null,
   "v": 2
  },
+ "nagpur:millo": {
+  "checked": 1798827537,
+  "lat": null,
+  "v": 3
+ },
  "nagpur:mishaello": {
   "checked": 1798573451,
   "lat": null,
@@ -19848,6 +19880,11 @@
   "lat": null,
   "v": 3
  },
+ "nagpur:nanking": {
+  "checked": 1798827537,
+  "lat": null,
+  "v": 3
+ },
  "nagpur:opera-house": {
   "checked": 1798573451,
   "lat": null,
@@ -19862,6 +19899,11 @@
   "checked": 1798278678,
   "lat": null,
   "v": 2
+ },
+ "nagpur:pappas-kitchen": {
+  "checked": 1798827537,
+  "lat": null,
+  "v": 3
  },
  "nagpur:patel-vada-pav": {
   "checked": 1798278678,
@@ -19984,6 +20026,11 @@
   "checked": 1798278678,
   "lat": null,
   "v": 2
+ },
+ "nagpur:tao": {
+  "checked": 1798827537,
+  "lat": null,
+  "v": 3
  },
  "nagpur:tgc": {
   "checked": 1798278678,
