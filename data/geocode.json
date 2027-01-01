@@ -2834,6 +2834,9 @@
   "lat": 22.7515036,
   "lon": 75.904292
  },
+ "area:indore:near collector office": {
+  "lat": null
+ },
  "area:indore:new palasia": {
   "lat": null
  },
@@ -2904,6 +2907,10 @@
  "area:indore:scheme 78": {
   "lat": null
  },
+ "area:indore:scheme no 78": {
+  "lat": 22.7515036,
+  "lon": 75.904292
+ },
  "area:indore:sindhi colony": {
   "lat": null
  },
@@ -2917,6 +2924,9 @@
   "lat": null
  },
  "area:indore:tilak nagar": {
+  "lat": null
+ },
+ "area:indore:tower chaurahe": {
   "lat": null
  },
  "area:indore:tower square": {
@@ -12883,6 +12893,11 @@
   "lat": null,
   "v": 3
  },
+ "indore:agarwal-sweets": {
+  "checked": 1798826667,
+  "lat": null,
+  "v": 3
+ },
  "indore:al-aribi-falafel": {
   "approx": "Guitar Square",
   "checked": 1798572580,
@@ -12954,6 +12969,13 @@
   "lat": null,
   "v": 3
  },
+ "indore:behrouz": {
+  "approx": "Scheme No 78",
+  "checked": 1798826667,
+  "lat": 22.7515036,
+  "lon": 75.904292,
+  "v": 3
+ },
  "indore:berlin": {
   "checked": 1798572580,
   "lat": null,
@@ -12976,6 +12998,11 @@
  },
  "indore:biryani-by-kilo": {
   "checked": 1798652906,
+  "lat": null,
+  "v": 3
+ },
+ "indore:biryani-on-wheels": {
+  "checked": 1798826667,
   "lat": null,
   "v": 3
  },
@@ -13048,6 +13075,11 @@
   "checked": 1798572580,
   "lat": 22.6946601,
   "lon": 75.8333435,
+  "v": 3
+ },
+ "indore:dripco": {
+  "checked": 1798826667,
+  "lat": null,
   "v": 3
  },
  "indore:dum-safar": {
@@ -13162,6 +13194,11 @@
   "lon": 75.8955492,
   "v": 3
  },
+ "indore:kaffeinated-mugs": {
+  "checked": 1798826667,
+  "lat": null,
+  "v": 3
+ },
  "indore:kaner-baag": {
   "checked": 1798572580,
   "lat": null,
@@ -13215,6 +13252,11 @@
  },
  "indore:madni-darbar": {
   "checked": 1798572580,
+  "lat": null,
+  "v": 3
+ },
+ "indore:mamagoto": {
+  "checked": 1798826667,
   "lat": null,
   "v": 3
  },
@@ -13285,6 +13327,11 @@
  },
  "indore:paakasala": {
   "checked": 1798572580,
+  "lat": null,
+  "v": 3
+ },
+ "indore:paksala": {
+  "checked": 1798826667,
   "lat": null,
   "v": 3
  },
@@ -13448,6 +13495,11 @@
   "checked": 1798572580,
   "lat": 22.6946601,
   "lon": 75.8333435,
+  "v": 3
+ },
+ "indore:south-avenue": {
+  "checked": 1798826667,
+  "lat": null,
   "v": 3
  },
  "indore:sraavyam-the-andhra-kitchen": {
