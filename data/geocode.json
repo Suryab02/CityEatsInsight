@@ -2443,6 +2443,9 @@
   "lat": 15.4702665,
   "lon": 73.8225674
  },
+ "area:goa:taleigaon": {
+  "lat": null
+ },
  "area:goa:vasco": {
   "lat": 15.3984159,
   "lon": 73.8128829
@@ -11425,6 +11428,14 @@
  "goa:sartaj": {
   "checked": 1798573059,
   "lat": null,
+  "v": 3
+ },
+ "goa:saukhyam": {
+  "checked": 1798827137,
+  "lat": 15.5263562,
+  "lon": 73.8267497,
+  "osm_name": "Saukhyam Prasadam",
+  "osm_url": "https://www.openstreetmap.org/node/14078001310",
   "v": 3
  },
  "goa:shagun": {

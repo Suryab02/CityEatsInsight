@@ -78,6 +78,9 @@
   "ashok": {
    "name": "Ashok"
   },
+  "asro-cafe": {
+   "name": "Asro Cafe"
+  },
   "aunty-maria": {
    "name": "Aunty Maria"
   },
@@ -162,6 +165,9 @@
   "bombil": {
    "name": "Bombil"
   },
+  "bombucha": {
+   "name": "bombucha"
+  },
   "bomras": {
    "name": "Bomra's"
   },
@@ -186,6 +192,9 @@
   "c-dsouza-marosas": {
    "name": "C D'Souza Marosa's"
   },
+  "cafe-108": {
+   "name": "Cafe 108"
+  },
   "cafe-arowana": {
    "name": "Cafe Arowana"
   },
@@ -203,6 +212,9 @@
   },
   "cafe-lento": {
    "name": "Cafe Lento"
+  },
+  "cafe-lilliput": {
+   "name": "Café Lilliput"
   },
   "cafe-lovii": {
    "name": "Cafe Lovii"
@@ -350,6 +362,9 @@
   },
   "eaters-den": {
    "name": "Eater's Den"
+  },
+  "elefant-cafe": {
+   "name": "elefant cafe"
   },
   "elephants-cafe": {
    "name": "Elephant's cafe"
@@ -561,6 +576,9 @@
   "ladida": {
    "name": "Ladida"
   },
+  "laepou": {
+   "name": "Laepou"
+  },
   "lapaz": {
    "name": "LaPaz"
   },
@@ -680,6 +698,9 @@
   },
   "mr-merchant": {
    "name": "Mr Merchant"
+  },
+  "muddoshi": {
+   "name": "Muddoshi"
   },
   "myles-high-bakehouse": {
    "name": "Myles High Bakehouse"
@@ -837,6 +858,9 @@
   "ritz-classics": {
    "name": "Ritz Classics"
   },
+  "romeo-pastry": {
+   "name": "Romeo Pastry"
+  },
   "roochik": {
    "name": "Roochik"
   },
@@ -872,6 +896,9 @@
   },
   "sartaj-biriyani": {
    "name": "Sartaj Biriyani"
+  },
+  "saukhyam": {
+   "name": "saukhyam"
   },
   "sea-view": {
    "name": "Sea view"
@@ -969,6 +996,9 @@
   "sweet-chilli": {
    "name": "Sweet Chilli"
   },
+  "swiss-happy-cow": {
+   "name": "Swiss Happy cow"
+  },
   "taj-mahal": {
    "name": "Taj Mahal"
   },
@@ -1010,6 +1040,9 @@
   },
   "the-southern-deck": {
    "name": "The southern deck"
+  },
+  "the-storyteller-cafe": {
+   "name": "The Storyteller Cafe"
   },
   "the-travelling-dome": {
    "name": "The Travelling Dome"
@@ -1067,6 +1100,9 @@
   },
   "viggis": {
    "name": "Viggis"
+  },
+  "vision": {
+   "name": "Vision"
   },
   "voltaire": {
    "name": "Voltaire"
@@ -1241,6 +1277,10 @@
    "branch": "Fatima Convent",
    "place": "ashok"
   },
+  "asro cafe": {
+   "branch": "",
+   "place": "asro-cafe"
+  },
   "aunty maria": {
    "branch": "Panaji",
    "place": "aunty-maria"
@@ -1397,6 +1437,10 @@
    "branch": "Panjim",
    "place": "bombil"
   },
+  "bombucha": {
+   "branch": "",
+   "place": "bombucha"
+  },
   "bomra": {
    "branch": "",
    "place": "bomras"
@@ -1429,6 +1473,10 @@
    "branch": "",
    "place": "c-dsouza-marosas"
   },
+  "cafe 108": {
+   "branch": "",
+   "place": "cafe-108"
+  },
   "cafe arowana": {
    "branch": "Morjim",
    "place": "cafe-arowana"
@@ -1460,6 +1508,10 @@
   "cafe lento": {
    "branch": "",
    "place": "cafe-lento"
+  },
+  "cafe lilliput": {
+   "branch": "",
+   "place": "cafe-lilliput"
   },
   "cafe lovii": {
    "branch": "Benaulim",
@@ -1700,6 +1752,10 @@
   "eaters den": {
    "branch": "Vasco",
    "place": "eaters-den"
+  },
+  "elefant cafe": {
+   "branch": "",
+   "place": "elefant-cafe"
   },
   "elephants cafe": {
    "branch": "",
@@ -2025,6 +2081,10 @@
    "branch": "Porvorim",
    "place": "ladida"
   },
+  "laepou": {
+   "branch": "",
+   "place": "laepou"
+  },
   "lapaz": {
    "branch": "Vasco",
    "place": "lapaz"
@@ -2228,6 +2288,10 @@
   "mr merchant": {
    "branch": "",
    "place": "mr-merchant"
+  },
+  "muddoshi": {
+   "branch": "",
+   "place": "muddoshi"
   },
   "muglai munch zakis biryani": {
    "branch": "St. Inez Panjim",
@@ -2501,6 +2565,10 @@
    "branch": "",
    "place": "the-riverfront"
   },
+  "romeo pastry": {
+   "branch": "",
+   "place": "romeo-pastry"
+  },
   "roochik": {
    "branch": "",
    "place": "roochik"
@@ -2552,6 +2620,10 @@
   "sartaj biriyani": {
    "branch": "Panaji",
    "place": "sartaj-biriyani"
+  },
+  "saukhyam": {
+   "branch": "",
+   "place": "saukhyam"
   },
   "sea view": {
    "branch": "Dona Paula",
@@ -2705,6 +2777,10 @@
    "branch": "Sinquerim",
    "place": "sweet-chilli"
   },
+  "swiss happy cow": {
+   "branch": "",
+   "place": "swiss-happy-cow"
+  },
   "taj mahal": {
    "branch": "",
    "place": "taj-mahal"
@@ -2764,6 +2840,10 @@
   "the southern deck": {
    "branch": "Benaulim",
    "place": "the-southern-deck"
+  },
+  "the storyteller cafe": {
+   "branch": "",
+   "place": "the-storyteller-cafe"
   },
   "the travelling dome": {
    "branch": "",
@@ -2844,6 +2924,10 @@
   "viggis": {
    "branch": "",
    "place": "viggis"
+  },
+  "vision": {
+   "branch": "",
+   "place": "vision"
   },
   "voltaire": {
    "branch": "Reis Magos",
