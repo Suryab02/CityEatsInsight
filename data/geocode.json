@@ -1547,6 +1547,9 @@
  "area:chandigarh:phase 10 mohali": {
   "lat": null
  },
+ "area:chandigarh:phase 5": {
+  "lat": null
+ },
  "area:chandigarh:pkl": {
   "lat": null
  },
@@ -1639,6 +1642,10 @@
  },
  "area:chandigarh:sector 9 chandigarh": {
   "lat": null
+ },
+ "area:chandigarh:sector 9d": {
+  "lat": 30.7450588,
+  "lon": 76.7880716
  },
  "area:chandigarh:tdi golf links market": {
   "lat": null
@@ -7622,6 +7629,13 @@
   "lat": null,
   "v": 3
  },
+ "chandigarh:cafe-de-piccolo": {
+  "approx": "Sector 9D",
+  "checked": 1798826935,
+  "lat": 30.7450588,
+  "lon": 76.7880716,
+  "v": 3
+ },
  "chandigarh:cafe-olio": {
   "checked": 1798572814,
   "lat": null,
@@ -7679,6 +7693,11 @@
  },
  "chandigarh:cocobollo": {
   "checked": 1798572814,
+  "lat": null,
+  "v": 3
+ },
+ "chandigarh:cocolo": {
+  "checked": 1798826935,
   "lat": null,
   "v": 3
  },
@@ -7842,6 +7861,11 @@
   "checked": 1798275732,
   "lat": null,
   "v": 2
+ },
+ "chandigarh:kulcha-theka": {
+  "checked": 1798826935,
+  "lat": null,
+  "v": 3
  },
  "chandigarh:kylin": {
   "checked": 1798572814,
