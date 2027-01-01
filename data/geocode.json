@@ -5154,6 +5154,10 @@
  "area:vadodara:dhanyavi": {
   "lat": null
  },
+ "area:vadodara:ellora park": {
+  "lat": 22.3188371,
+  "lon": 73.1573556
+ },
  "area:vadodara:ellorapark": {
   "lat": null
  },
@@ -5243,6 +5247,9 @@
   "lat": null
  },
  "area:vadodara:sarabhai campus": {
+  "lat": null
+ },
+ "area:vadodara:sarabhai campus subhanpura": {
   "lat": null
  },
  "area:vadodara:sarabhai complex": {
@@ -23554,6 +23561,13 @@
   "osm_url": "https://www.openstreetmap.org/node/13919152970",
   "v": 3
  },
+ "vadodara:0265-burgers": {
+  "approx": "Alkapuri",
+  "checked": 1798828003,
+  "lat": 22.3101726,
+  "lon": 73.1756893,
+  "v": 3
+ },
  "vadodara:1331": {
   "checked": 1798573928,
   "lat": null,
@@ -23616,6 +23630,13 @@
  "vadodara:black-fox": {
   "checked": 1798655015,
   "lat": null,
+  "v": 3
+ },
+ "vadodara:blue-oven": {
+  "approx": "Alkapuri",
+  "checked": 1798828003,
+  "lat": 22.3101726,
+  "lon": 73.1756893,
   "v": 3
  },
  "vadodara:bombay-bhatiyara": {
@@ -23718,6 +23739,11 @@
  },
  "vadodara:dragon-momo": {
   "checked": 1798655015,
+  "lat": null,
+  "v": 3
+ },
+ "vadodara:eggspress-dhaba": {
+  "checked": 1798828003,
   "lat": null,
   "v": 3
  },
@@ -23877,6 +23903,13 @@
   "lat": null,
   "v": 3
  },
+ "vadodara:lamour-patisserie": {
+  "approx": "Ellora Park",
+  "checked": 1798828003,
+  "lat": 22.3188371,
+  "lon": 73.1573556,
+  "v": 3
+ },
  "vadodara:lazeez": {
   "approx": "Alkapuri",
   "checked": 1798573928,
@@ -23956,6 +23989,11 @@
  },
  "vadodara:nanking": {
   "checked": 1798573928,
+  "lat": null,
+  "v": 3
+ },
+ "vadodara:niro-by-ninis": {
+  "checked": 1798828003,
   "lat": null,
   "v": 3
  },
