@@ -9060,6 +9060,14 @@
   "osm_url": "https://www.openstreetmap.org/node/1656551377",
   "v": 2
  },
+ "coimbatore:a1-chips": {
+  "checked": 1798827367,
+  "lat": 11.0065592,
+  "lon": 76.9512011,
+  "osm_name": "A1 CHIPS",
+  "osm_url": "https://www.openstreetmap.org/node/1472619297",
+  "v": 3
+ },
  "coimbatore:abitha": {
   "checked": 1798573217,
   "lat": null,
@@ -9404,6 +9412,14 @@
   "lon": 76.9501661,
   "v": 3
  },
+ "coimbatore:le-meridien": {
+  "checked": 1798827367,
+  "lat": 11.0592959,
+  "lon": 77.0748637,
+  "osm_name": "Le Méridien",
+  "osm_url": "https://www.openstreetmap.org/way/155612268",
+  "v": 3
+ },
  "coimbatore:little-soi": {
   "checked": 1798573217,
   "lat": null,
@@ -9561,6 +9577,11 @@
   "lat": 11.011709,
   "lon": 77.0213881,
   "v": 2
+ },
+ "coimbatore:srkp": {
+  "checked": 1798827367,
+  "lat": null,
+  "v": 3
  },
  "coimbatore:ss-hyderabadi": {
   "checked": 1798573217,
