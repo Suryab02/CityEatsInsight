@@ -4605,6 +4605,9 @@
  "area:pune:kharadi wtc": {
   "lat": null
  },
+ "area:pune:khardi": {
+  "lat": null
+ },
  "area:pune:khed shivapur": {
   "lat": null
  },
@@ -4638,6 +4641,9 @@
   "lat": 18.5343218,
   "lon": 73.9298264
  },
+ "area:pune:near vimlabai garware": {
+  "lat": null
+ },
  "area:pune:nibm": {
   "lat": 18.4646918,
   "lon": 73.8948992
@@ -4668,6 +4674,12 @@
   "lat": null
  },
  "area:pune:sb road": {
+  "lat": null
+ },
+ "area:pune:sweets": {
+  "lat": null
+ },
+ "area:pune:tilak rd": {
   "lat": null
  },
  "area:pune:tilak road": {
@@ -20874,6 +20886,11 @@
   "lat": null,
   "v": 3
  },
+ "pune:alto-vino": {
+  "checked": 1798825271,
+  "lat": null,
+  "v": 3
+ },
  "pune:anna-idli": {
   "checked": 1798571161,
   "lat": 18.5528456,
@@ -20929,6 +20946,14 @@
   "lat": null,
   "v": 3
  },
+ "pune:atithi": {
+  "checked": 1798825271,
+  "lat": 18.5636444,
+  "lon": 73.8133374,
+  "osm_name": "Atithi",
+  "osm_url": "https://www.openstreetmap.org/node/11525188922",
+  "v": 3
+ },
  "pune:atmosphere-6": {
   "approx": "Viman Nagar",
   "checked": 1798571161,
@@ -20979,6 +21004,11 @@
   "lat": null,
   "v": 3
  },
+ "pune:bipin": {
+  "checked": 1798825271,
+  "lat": null,
+  "v": 3
+ },
  "pune:blue-nile": {
   "checked": 1798571161,
   "lat": 18.5217526,
@@ -21022,6 +21052,14 @@
   "lon": 73.8794616,
   "osm_name": "Chinese Room",
   "osm_url": "https://www.openstreetmap.org/node/12140543530",
+  "v": 3
+ },
+ "pune:chitale-bandhu": {
+  "checked": 1798825271,
+  "lat": 18.5144327,
+  "lon": 73.7826068,
+  "osm_name": "Chitale Bandhu",
+  "osm_url": "https://www.openstreetmap.org/node/14183211927",
   "v": 3
  },
  "pune:coffee-house": {
@@ -21087,6 +21125,22 @@
   "lat": null,
   "v": 3
  },
+ "pune:durga": {
+  "checked": 1798825271,
+  "lat": 18.4954622,
+  "lon": 73.8102661,
+  "osm_name": "Durga cafe",
+  "osm_url": "https://www.openstreetmap.org/node/14092906801",
+  "v": 3
+ },
+ "pune:durvankur": {
+  "checked": 1798825271,
+  "lat": 18.5106902,
+  "lon": 73.8461159,
+  "osm_name": "Durvankur Dining Hall",
+  "osm_url": "https://www.openstreetmap.org/node/11370975969",
+  "v": 3
+ },
  "pune:effingut": {
   "checked": 1798650538,
   "lat": 18.5164489,
@@ -21126,6 +21180,13 @@
   "lon": 73.7798823,
   "osm_name": "Frozen Bottle",
   "osm_url": "https://www.openstreetmap.org/node/14172910801"
+ },
+ "pune:ganache": {
+  "approx": "Kothrud",
+  "checked": 1798825271,
+  "lat": 18.5072618,
+  "lon": 73.8056676,
+  "v": 3
  },
  "pune:gather": {
   "checked": 1798192194,
@@ -21273,6 +21334,13 @@
   "osm_url": "https://www.openstreetmap.org/node/11205398769",
   "v": 3
  },
+ "pune:krishna": {
+  "approx": "Kharadi",
+  "checked": 1798825271,
+  "lat": 18.5512763,
+  "lon": 73.9416575,
+  "v": 3
+ },
  "pune:kwality": {
   "checked": 1798571161,
   "lat": 18.550344,
@@ -21366,6 +21434,13 @@
   "osm_url": "https://www.openstreetmap.org/node/6113753529",
   "v": 3
  },
+ "pune:nisarg-sea-food": {
+  "approx": "Kothrud",
+  "checked": 1798825271,
+  "lat": 18.5072618,
+  "lon": 73.8056676,
+  "v": 3
+ },
  "pune:olympia": {
   "checked": 1798571161,
   "lat": 18.5140857,
@@ -21411,6 +21486,14 @@
   "lat": 18.5589937,
   "lon": 73.7845232,
   "v": 2
+ },
+ "pune:poetry": {
+  "checked": 1798825271,
+  "lat": 18.5703734,
+  "lon": 73.7742737,
+  "osm_name": "poetry",
+  "osm_url": "https://www.openstreetmap.org/node/6113753534",
+  "v": 3
  },
  "pune:potnis": {
   "checked": 1798204459,
@@ -21493,6 +21576,14 @@
   "lon": 73.8474846,
   "osm_name": "Sandeep",
   "osm_url": "https://www.openstreetmap.org/node/11363349548",
+  "v": 3
+ },
+ "pune:sante-spa": {
+  "checked": 1798825271,
+  "lat": 18.5333049,
+  "lon": 73.88742,
+  "osm_name": "Sante Spa Cuisine",
+  "osm_url": "https://www.openstreetmap.org/node/7194929645",
   "v": 3
  },
  "pune:sarjaa": {
