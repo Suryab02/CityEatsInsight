@@ -3160,6 +3160,9 @@
  "area:kochi:vytilla": {
   "lat": null
  },
+ "area:kolkata:anwar shah": {
+  "lat": null
+ },
  "area:kolkata:baghajatin": {
   "lat": 22.4838805,
   "lon": 88.3754447
@@ -3321,6 +3324,9 @@
   "lat": null
  },
  "area:kolkata:sudder st": {
+  "lat": null
+ },
+ "area:kolkata:surya sen street": {
   "lat": null
  },
  "area:kolkata:tangra": {
@@ -14877,6 +14883,11 @@
   "lat": null,
   "v": 3
  },
+ "kolkata:ajisai": {
+  "checked": 1798825557,
+  "lat": null,
+  "v": 3
+ },
  "kolkata:akira": {
   "checked": 1798204778,
   "lat": null,
@@ -15147,6 +15158,14 @@
   "osm_url": "https://www.openstreetmap.org/node/6700835187",
   "v": 3
  },
+ "kolkata:just-baked": {
+  "checked": 1798825557,
+  "lat": 22.6308246,
+  "lon": 88.3788239,
+  "osm_name": "Just Baked",
+  "osm_url": "https://www.openstreetmap.org/node/13890798017",
+  "v": 3
+ },
  "kolkata:karims": {
   "checked": 1798571351,
   "lat": null,
@@ -15263,9 +15282,9 @@
   "v": 3
  },
  "kolkata:nusrats": {
-  "checked": 1798204778,
+  "checked": 1798825557,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "kolkata:oh-calcutta": {
   "checked": 1798571351,
@@ -15313,6 +15332,14 @@
   "osm_url": "https://www.openstreetmap.org/node/3565448998",
   "v": 3
  },
+ "kolkata:peter-hu": {
+  "checked": 1798825557,
+  "lat": 22.5537973,
+  "lon": 88.353458,
+  "osm_name": "Peter Hu?",
+  "osm_url": "https://www.openstreetmap.org/node/13188446901",
+  "v": 3
+ },
  "kolkata:pico": {
   "checked": 1798204778,
   "lat": null,
@@ -15336,6 +15363,11 @@
   "lon": 88.392403,
   "osm_name": "Punjabee Rasoi",
   "osm_url": "https://www.openstreetmap.org/node/13299331901",
+  "v": 3
+ },
+ "kolkata:putiram": {
+  "checked": 1798825557,
+  "lat": null,
   "v": 3
  },
  "kolkata:rajs-spanish-cafe": {
@@ -15364,6 +15396,14 @@
  "kolkata:royal-indian-hotel": {
   "checked": 1798571351,
   "lat": null,
+  "v": 3
+ },
+ "kolkata:sabirs-hotel": {
+  "checked": 1798825557,
+  "lat": 22.5668511,
+  "lon": 88.3560252,
+  "osm_name": "Sabir's hotel",
+  "osm_url": "https://www.openstreetmap.org/node/9609438817",
   "v": 3
  },
  "kolkata:saffron-tree": {
