@@ -41,6 +41,11 @@
   "lon": 72.5635432,
   "v": 3
  },
+ "ahmedabad:apna-punjab-paratha": {
+  "checked": 1798825759,
+  "lat": null,
+  "v": 3
+ },
  "ahmedabad:aunty-de-parathe": {
   "approx": "Vastrapur",
   "checked": 1798651324,
@@ -106,8 +111,26 @@
   "lat": null,
   "v": 2
  },
+ "ahmedabad:brick-kitchen": {
+  "checked": 1798825759,
+  "lat": null,
+  "v": 3
+ },
  "ahmedabad:burma-burma-restaurant-&-tea-room": {
   "checked": 1798651324,
+  "lat": null,
+  "v": 3
+ },
+ "ahmedabad:cafe-unlocked": {
+  "checked": 1798825759,
+  "lat": 23.033026,
+  "lon": 72.5577346,
+  "osm_name": "Unlocked",
+  "osm_url": "https://www.openstreetmap.org/node/5329590125",
+  "v": 3
+ },
+ "ahmedabad:chaap-junction": {
+  "checked": 1798825759,
   "lat": null,
   "v": 3
  },
@@ -272,6 +295,11 @@
   "checked": 1798571559,
   "lat": 23.0400861,
   "lon": 72.5290418,
+  "v": 3
+ },
+ "ahmedabad:kaffa-coffee-roasters": {
+  "checked": 1798825759,
+  "lat": null,
   "v": 3
  },
  "ahmedabad:karnavati-dabeli": {
@@ -515,9 +543,9 @@
   "v": 2
  },
  "ahmedabad:saladific": {
-  "checked": 1798204026,
+  "checked": 1798825759,
   "lat": null,
-  "v": 2
+  "v": 3
  },
  "ahmedabad:sale-&-pape": {
   "checked": 1798571559,
@@ -540,6 +568,18 @@
  "ahmedabad:sandwichworkz": {
   "checked": 1798571559,
   "lat": null,
+  "v": 3
+ },
+ "ahmedabad:saray-by-tanoor": {
+  "checked": 1798825759,
+  "lat": null,
+  "v": 3
+ },
+ "ahmedabad:sato-ramen": {
+  "approx": "Shyamal",
+  "checked": 1798825759,
+  "lat": 23.0154366,
+  "lon": 72.5292622,
   "v": 3
  },
  "ahmedabad:sea-salt-cafe": {
@@ -711,6 +751,9 @@
   "lat": 23.0281861,
   "lon": 72.5871687
  },
+ "area:ahmedabad:commerce 6 six roads": {
+  "lat": null
+ },
  "area:ahmedabad:drive in theatre": {
   "lat": null
  },
@@ -793,6 +836,10 @@
  "area:ahmedabad:sg highway": {
   "lat": null
  },
+ "area:ahmedabad:shyamal": {
+  "lat": 23.0154366,
+  "lon": 72.5292622
+ },
  "area:ahmedabad:swastik char rasta": {
   "lat": null
  },
@@ -821,6 +868,9 @@
   "lat": null
  },
  "area:ahmedabad:vijay cross road": {
+  "lat": null
+ },
+ "area:ahmedabad:vijay cross roads": {
   "lat": null
  },
  "area:ahmedabad:vijay cross roads and bodakdev": {
