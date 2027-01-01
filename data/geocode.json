@@ -3717,6 +3717,9 @@
   "lat": 12.8722219,
   "lon": 74.8555075
  },
+ "area:mangalore:bendoorwell": {
+  "lat": null
+ },
  "area:mangalore:bendoorwell kankanady": {
   "lat": null
  },
@@ -3726,6 +3729,10 @@
  "area:mangalore:bms": {
   "lat": null
  },
+ "area:mangalore:bondel": {
+  "lat": 12.9227451,
+  "lon": 74.8696106
+ },
  "area:mangalore:bunder": {
   "lat": 12.8617428,
   "lon": 74.8328088
@@ -3734,6 +3741,9 @@
   "lat": null
  },
  "area:mangalore:car street": {
+  "lat": null
+ },
+ "area:mangalore:carstreet": {
   "lat": null
  },
  "area:mangalore:city centre": {
@@ -3748,6 +3758,9 @@
  "area:mangalore:derlakatte": {
   "lat": null
  },
+ "area:mangalore:fatima retreat house": {
+  "lat": null
+ },
  "area:mangalore:hampankatta": {
   "lat": null
  },
@@ -3758,6 +3771,12 @@
  "area:mangalore:kankanady": {
   "lat": 12.8646481,
   "lon": 74.8600033
+ },
+ "area:mangalore:kodialbail": {
+  "lat": null
+ },
+ "area:mangalore:light house": {
+  "lat": null
  },
  "area:mangalore:mannagudda": {
   "lat": 12.8832638,
@@ -3800,8 +3819,15 @@
  "area:mangalore:railway station": {
   "lat": null
  },
+ "area:mangalore:sai palace": {
+  "lat": null
+ },
  "area:mangalore:urwa store": {
   "lat": null
+ },
+ "area:mangalore:vamanjoor": {
+  "lat": 12.9169819,
+  "lon": 74.9005045
  },
  "area:mangalore:yeyyadi": {
   "lat": 12.8979468,
@@ -16916,6 +16942,11 @@
   "lat": null,
   "v": 3
  },
+ "mangalore:betta-restobar": {
+  "checked": 1798824957,
+  "lat": null,
+  "v": 3
+ },
  "mangalore:bollywood-adda": {
   "checked": 1798574600,
   "lat": null,
@@ -16926,6 +16957,18 @@
   "checked": 1798574600,
   "lat": 12.8617428,
   "lon": 74.8328088,
+  "v": 3
+ },
+ "mangalore:bon-bons": {
+  "approx": "Yeyyadi",
+  "checked": 1798824957,
+  "lat": 12.8979468,
+  "lon": 74.861564,
+  "v": 3
+ },
+ "mangalore:bonda-factory": {
+  "checked": 1798824957,
+  "lat": null,
   "v": 3
  },
  "mangalore:bryans-cake-house": {
@@ -16951,9 +16994,22 @@
   "lat": null,
   "v": 3
  },
+ "mangalore:chandu-chinese": {
+  "checked": 1798824957,
+  "lat": null,
+  "v": 3
+ },
  "mangalore:charminar": {
   "checked": 1798574600,
   "lat": null,
+  "v": 3
+ },
+ "mangalore:cherry-square": {
+  "checked": 1798824957,
+  "lat": 12.8748804,
+  "lon": 74.855309,
+  "osm_name": "Cherry Square",
+  "osm_url": "https://www.openstreetmap.org/node/2470698002",
   "v": 3
  },
  "mangalore:chutney": {
@@ -16989,8 +17045,18 @@
   "osm_url": "https://www.openstreetmap.org/node/3836710557",
   "v": 3
  },
+ "mangalore:curry-wok": {
+  "checked": 1798824957,
+  "lat": null,
+  "v": 3
+ },
  "mangalore:damana": {
   "checked": 1798574600,
+  "lat": null,
+  "v": 3
+ },
+ "mangalore:damannas": {
+  "checked": 1798824957,
   "lat": null,
   "v": 3
  },
@@ -17046,6 +17112,14 @@
   "lat": null,
   "v": 3
  },
+ "mangalore:hao-ming": {
+  "checked": 1798824957,
+  "lat": 12.8734842,
+  "lon": 74.8527432,
+  "osm_name": "Hao Ming",
+  "osm_url": "https://www.openstreetmap.org/node/1197490060",
+  "v": 3
+ },
  "mangalore:hollywood": {
   "approx": "Kankanady",
   "checked": 1798574600,
@@ -17070,6 +17144,11 @@
  },
  "mangalore:hotel-shivsagar": {
   "checked": 1798574600,
+  "lat": null,
+  "v": 3
+ },
+ "mangalore:house-of-flavours": {
+  "checked": 1798824957,
   "lat": null,
   "v": 3
  },
@@ -17127,13 +17206,31 @@
   "osm_url": "https://www.openstreetmap.org/node/2364157147",
   "v": 3
  },
+ "mangalore:koin-home": {
+  "checked": 1798824957,
+  "lat": null,
+  "v": 3
+ },
  "mangalore:kook": {
   "checked": 1798574600,
   "lat": null,
   "v": 3
  },
+ "mangalore:kori-rotti": {
+  "checked": 1798824957,
+  "lat": 12.8772415,
+  "lon": 74.8422522,
+  "osm_name": "Shetty's Kori Rotti",
+  "osm_url": "https://www.openstreetmap.org/node/1948196208",
+  "v": 3
+ },
  "mangalore:krishna-vilas": {
   "checked": 1798574600,
+  "lat": null,
+  "v": 3
+ },
+ "mangalore:kusum-lunch-home": {
+  "checked": 1798824957,
   "lat": null,
   "v": 3
  },
@@ -17148,6 +17245,14 @@
   "lon": 74.8467463,
   "osm_name": "The Liquid Lounge",
   "osm_url": "https://www.openstreetmap.org/way/561201562",
+  "v": 3
+ },
+ "mangalore:machali": {
+  "checked": 1798824957,
+  "lat": 12.8757166,
+  "lon": 74.8402002,
+  "osm_name": "Machali",
+  "osm_url": "https://www.openstreetmap.org/way/479063672",
   "v": 3
  },
  "mangalore:maharaja-family-restaurant": {
@@ -17167,6 +17272,16 @@
  },
  "mangalore:mangala": {
   "checked": 1798574600,
+  "lat": null,
+  "v": 3
+ },
+ "mangalore:mangalore-baking-company": {
+  "checked": 1798824957,
+  "lat": null,
+  "v": 3
+ },
+ "mangalore:martins": {
+  "checked": 1798824957,
   "lat": null,
   "v": 3
  },
@@ -17193,6 +17308,11 @@
   "osm_url": "https://www.openstreetmap.org/node/6032570343",
   "v": 3
  },
+ "mangalore:new-hao-hao": {
+  "checked": 1798824957,
+  "lat": null,
+  "v": 3
+ },
  "mangalore:ocean-pearl": {
   "checked": 1798574600,
   "lat": 12.8753104,
@@ -17216,6 +17336,11 @@
  },
  "mangalore:pai-tiffins": {
   "checked": 1798574600,
+  "lat": null,
+  "v": 3
+ },
+ "mangalore:palkhi": {
+  "checked": 1798824957,
   "lat": null,
   "v": 3
  },
@@ -17249,6 +17374,21 @@
   "lon": 74.8600033,
   "v": 3
  },
+ "mangalore:ramen-house": {
+  "checked": 1798824957,
+  "lat": 12.8986931,
+  "lon": 74.8407905,
+  "osm_name": "Ramen House 1974",
+  "osm_url": "https://www.openstreetmap.org/node/12311663607",
+  "v": 3
+ },
+ "mangalore:roberts": {
+  "approx": "Vamanjoor",
+  "checked": 1798824957,
+  "lat": 12.9169819,
+  "lon": 74.9005045,
+  "v": 3
+ },
  "mangalore:royal-darbar": {
   "checked": 1798574600,
   "lat": null,
@@ -17279,6 +17419,14 @@
   "lat": null,
   "v": 3
  },
+ "mangalore:shetty-lunch-home": {
+  "checked": 1798824957,
+  "lat": 12.8707203,
+  "lon": 74.8474866,
+  "osm_name": "shetty lunch home",
+  "osm_url": "https://www.openstreetmap.org/way/1567295893",
+  "v": 3
+ },
  "mangalore:shri-shankara-bhavan": {
   "approx": "Yeyyadi",
   "checked": 1798574600,
@@ -17293,6 +17441,11 @@
  },
  "mangalore:soma": {
   "checked": 1798574600,
+  "lat": null,
+  "v": 3
+ },
+ "mangalore:spindrift": {
+  "checked": 1798824957,
   "lat": null,
   "v": 3
  },
@@ -17376,8 +17529,21 @@
   "lat": null,
   "v": 3
  },
+ "mangalore:village": {
+  "checked": 1798824957,
+  "lat": 12.8988959,
+  "lon": 74.8593617,
+  "osm_name": "Madhuvan's - The Village",
+  "osm_url": "https://www.openstreetmap.org/node/3281405186",
+  "v": 3
+ },
  "mangalore:vishnu-vaibhav": {
   "checked": 1798574600,
+  "lat": null,
+  "v": 3
+ },
+ "mangalore:wine-gate": {
+  "checked": 1798824957,
   "lat": null,
   "v": 3
  },
