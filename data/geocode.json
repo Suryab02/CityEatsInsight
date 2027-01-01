@@ -913,6 +913,9 @@
   "lat": 12.9292731,
   "lon": 77.5824229
  },
+ "area:bangalore:jayanagar 8 block": {
+  "lat": null
+ },
  "area:bangalore:jeevan bhima nagar": {
   "lat": 12.9678074,
   "lon": 77.6568367
@@ -980,8 +983,15 @@
  "area:bangalore:museum road": {
   "lat": null
  },
+ "area:bangalore:nandi hills": {
+  "lat": null
+ },
  "area:bangalore:race course road": {
   "lat": null
+ },
+ "area:bangalore:rajajinagar": {
+  "lat": 12.9882338,
+  "lon": 77.554883
  },
  "area:bangalore:residency road": {
   "lat": null
@@ -5389,11 +5399,11 @@
   "v": 3
  },
  "bangalore:aligarh-house": {
-  "checked": 1798193568,
-  "lat": 12.964643,
-  "lon": 77.7173111,
-  "osm_name": "Aligarh House",
-  "osm_url": "https://www.openstreetmap.org/node/13114959387"
+  "approx": "Hsr",
+  "checked": 1798824685,
+  "lat": 12.9116225,
+  "lon": 77.6388622,
+  "v": 3
  },
  "bangalore:ambur-biryani": {
   "checked": 1798576736,
@@ -5477,6 +5487,13 @@
   "checked": 1798576736,
   "lat": 13.0461096,
   "lon": 77.5405435,
+  "v": 3
+ },
+ "bangalore:bheemas": {
+  "approx": "Church Street",
+  "checked": 1798824685,
+  "lat": 12.9746938,
+  "lon": 77.6525547,
   "v": 3
  },
  "bangalore:biryani-zest": {
@@ -5651,6 +5668,14 @@
   "osm_url": "https://www.openstreetmap.org/node/12764582624",
   "v": 3
  },
+ "bangalore:hotel-janardhan": {
+  "checked": 1798824685,
+  "lat": 12.9857927,
+  "lon": 77.5789851,
+  "osm_name": "Janardhan",
+  "osm_url": "https://www.openstreetmap.org/node/11268445215",
+  "v": 3
+ },
  "bangalore:hotel-nalapaka": {
   "checked": 1798576736,
   "lat": 12.9985137,
@@ -5678,6 +5703,14 @@
   "osm_name": "Indira Canteen",
   "osm_url": "https://www.openstreetmap.org/way/1347515205"
  },
+ "bangalore:iyengars-bakery": {
+  "checked": 1798824685,
+  "lat": 12.9716605,
+  "lon": 77.5439313,
+  "osm_name": "Iyengar's Bakery",
+  "osm_url": "https://www.openstreetmap.org/node/5873959815",
+  "v": 3
+ },
  "bangalore:iyer-idly": {
   "checked": 1798576736,
   "lat": 12.9724119,
@@ -5698,6 +5731,14 @@
   "checked": 1798204595,
   "lat": null,
   "v": 2
+ },
+ "bangalore:jw-marriott": {
+  "checked": 1798824685,
+  "lat": 12.9724281,
+  "lon": 77.5949595,
+  "osm_name": "JW Marriott",
+  "osm_url": "https://www.openstreetmap.org/way/107240640",
+  "v": 3
  },
  "bangalore:kaapi-katte": {
   "checked": 1798193547,
@@ -5766,12 +5807,12 @@
   "v": 2
  },
  "bangalore:mayuri": {
-  "checked": 1798422409,
+  "checked": 1798824685,
   "lat": 12.9128491,
   "lon": 77.585578,
   "osm_name": "Mayuri",
   "osm_url": "https://www.openstreetmap.org/node/13158114701",
-  "v": 2
+  "v": 3
  },
  "bangalore:meghana-foods": {
   "checked": 1798576736,
@@ -5885,6 +5926,14 @@
   "lon": 77.6525547,
   "v": 3
  },
+ "bangalore:paris-panini": {
+  "checked": 1798824685,
+  "lat": 12.912117,
+  "lon": 77.6471343,
+  "osm_name": "Paris Panini",
+  "osm_url": "https://www.openstreetmap.org/node/10049386158",
+  "v": 3
+ },
  "bangalore:pizza-bakery": {
   "checked": 1798576736,
   "lat": 12.9065116,
@@ -5981,11 +6030,12 @@
   "v": 2
  },
  "bangalore:sharief-bhai": {
-  "checked": 1798193552,
+  "checked": 1798824685,
   "lat": 12.9332287,
   "lon": 77.6146102,
   "osm_name": "Sharief Bhai",
-  "osm_url": "https://www.openstreetmap.org/node/9654389704"
+  "osm_url": "https://www.openstreetmap.org/node/9654389704",
+  "v": 3
  },
  "bangalore:shiv-sagar-signature": {
   "checked": 1798576736,
@@ -6115,6 +6165,14 @@
   "lon": 77.584422,
   "osm_name": "Upahara Darshini",
   "osm_url": "https://www.openstreetmap.org/node/595409635",
+  "v": 3
+ },
+ "bangalore:variar": {
+  "checked": 1798824685,
+  "lat": 12.9914598,
+  "lon": 77.5546233,
+  "osm_name": "O. G. Variar and Sons Bakery",
+  "osm_url": "https://www.openstreetmap.org/node/3209500886",
   "v": 3
  },
  "bangalore:veena-stores": {
