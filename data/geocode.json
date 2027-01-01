@@ -3489,6 +3489,9 @@
   "lat": 26.8971991,
   "lon": 80.9579448
  },
+ "area:lucknow:loreto": {
+  "lat": null
+ },
  "area:lucknow:lulu": {
   "lat": null
  },
@@ -3551,6 +3554,9 @@
   "lat": null
  },
  "area:lucknow:station road": {
+  "lat": null
+ },
+ "area:lucknow:taj mahal": {
   "lat": null
  },
  "area:lucknow:thakurganj": {
@@ -16163,12 +16169,39 @@
   "lat": null,
   "v": 3
  },
+ "lucknow:netram": {
+  "approx": "Aminabad",
+  "checked": 1798826534,
+  "lat": 26.8487,
+  "lon": 80.927,
+  "v": 3
+ },
  "lucknow:new-shukla-tea-stall": {
   "approx": "Hazratganj",
   "checked": 1798274244,
   "lat": 26.8475285,
   "lon": 80.9432003,
   "v": 2
+ },
+ "lucknow:nothing-before-coffee": {
+  "checked": 1798826534,
+  "lat": 26.8766512,
+  "lon": 80.9916886,
+  "osm_name": "Nothing Before Coffee",
+  "osm_url": "https://www.openstreetmap.org/node/14049337587",
+  "v": 3
+ },
+ "lucknow:nukkad": {
+  "approx": "Kapoorthala",
+  "checked": 1798826534,
+  "lat": 26.8827007,
+  "lon": 80.9459876,
+  "v": 3
+ },
+ "lucknow:oudhyana": {
+  "checked": 1798826534,
+  "lat": null,
+  "v": 3
  },
  "lucknow:overflow": {
   "checked": 1798572361,
@@ -16203,6 +16236,13 @@
   "lon": 80.9090131,
   "osm_name": "Prakash Ki Mashoor Kulfi",
   "osm_url": "https://www.openstreetmap.org/node/13712007122",
+  "v": 3
+ },
+ "lucknow:prem-non-veg-point": {
+  "approx": "Chowk",
+  "checked": 1798826534,
+  "lat": 26.8612001,
+  "lon": 80.9056099,
   "v": 3
  },
  "lucknow:radheylal-parampara": {
@@ -16293,6 +16333,14 @@
   "lon": 80.9346608,
   "osm_name": "Sakhawat",
   "osm_url": "https://www.openstreetmap.org/node/6005194985",
+  "v": 3
+ },
+ "lucknow:saraca": {
+  "checked": 1798826534,
+  "lat": 26.8342914,
+  "lon": 80.9479313,
+  "osm_name": "Saraca",
+  "osm_url": "https://www.openstreetmap.org/way/1376958816",
   "v": 3
  },
  "lucknow:sardar-ji-baksh": {
