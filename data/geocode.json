@@ -2951,6 +2951,9 @@
  "area:jaipur:c scheme": {
   "lat": null
  },
+ "area:jaipur:chaura rasta": {
+  "lat": null
+ },
  "area:jaipur:choti chopad": {
   "lat": null
  },
@@ -2983,6 +2986,9 @@
   "lat": null
  },
  "area:jaipur:khajaane waalo ka rasta": {
+  "lat": null
+ },
+ "area:jaipur:kishanpol": {
   "lat": null
  },
  "area:jaipur:laal kothi": {
@@ -13525,6 +13531,13 @@
   "lat": null,
   "v": 3
  },
+ "jaipur:agarwal-caterers": {
+  "approx": "Vaishali Nagar",
+  "checked": 1798826297,
+  "lat": 26.9095703,
+  "lon": 75.7391732,
+  "v": 3
+ },
  "jaipur:andhra-bhawan": {
   "checked": 1798571956,
   "lat": null,
@@ -13604,6 +13617,11 @@
   "osm_url": "https://www.openstreetmap.org/node/10015685917",
   "v": 3
  },
+ "jaipur:cafe-quaint": {
+  "checked": 1798826297,
+  "lat": null,
+  "v": 3
+ },
  "jaipur:camiano": {
   "checked": 1798571956,
   "lat": null,
@@ -13678,6 +13696,16 @@
   "lon": 75.7999042,
   "osm_name": "Fort",
   "osm_url": "https://www.openstreetmap.org/node/12384988439",
+  "v": 3
+ },
+ "jaipur:four-seasons": {
+  "checked": 1798826297,
+  "lat": null,
+  "v": 3
+ },
+ "jaipur:gcd": {
+  "checked": 1798826297,
+  "lat": null,
   "v": 3
  },
  "jaipur:gvd": {
@@ -13795,6 +13823,11 @@
   "lat": null,
   "v": 3
  },
+ "jaipur:khuteta-namkeen-bhandar": {
+  "checked": 1798826297,
+  "lat": null,
+  "v": 3
+ },
  "jaipur:krishna-bakery": {
   "checked": 1798571956,
   "lat": null,
@@ -13862,6 +13895,11 @@
   "lat": null,
   "v": 3
  },
+ "jaipur:midori": {
+  "checked": 1798826297,
+  "lat": null,
+  "v": 3
+ },
  "jaipur:mm-khan": {
   "checked": 1798571956,
   "lat": null,
@@ -13918,6 +13956,11 @@
   "lat": null,
   "v": 3
  },
+ "jaipur:once-upon-a-time-by-the-bagh": {
+  "checked": 1798826297,
+  "lat": null,
+  "v": 3
+ },
  "jaipur:opera": {
   "checked": 1798652119,
   "lat": null,
@@ -13952,8 +13995,18 @@
   "lat": null,
   "v": 3
  },
+ "jaipur:paro": {
+  "checked": 1798826297,
+  "lat": null,
+  "v": 3
+ },
  "jaipur:primitive": {
   "checked": 1798571956,
+  "lat": null,
+  "v": 3
+ },
+ "jaipur:puran-ji": {
+  "checked": 1798826297,
   "lat": null,
   "v": 3
  },
@@ -14053,6 +14106,14 @@
  "jaipur:statue-circle": {
   "checked": 1798652119,
   "lat": null,
+  "v": 3
+ },
+ "jaipur:surya-mahal": {
+  "checked": 1798826297,
+  "lat": 26.9163632,
+  "lon": 75.8105086,
+  "osm_name": "Surya mahal",
+  "osm_url": "https://www.openstreetmap.org/node/5043363421",
   "v": 3
  },
  "jaipur:tahir-bhai": {
