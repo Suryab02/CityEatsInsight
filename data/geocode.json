@@ -5349,6 +5349,9 @@
  "area:vizag:cbm compound": {
   "lat": null
  },
+ "area:vizag:dabagardens": {
+  "lat": null
+ },
  "area:vizag:diamond park": {
   "lat": null
  },
@@ -5360,6 +5363,10 @@
  },
  "area:vizag:green park": {
   "lat": null
+ },
+ "area:vizag:kirlampudi layout": {
+  "lat": 17.7212248,
+  "lon": 83.3321498
  },
  "area:vizag:kommadi": {
   "lat": 17.8306475,
@@ -5426,6 +5433,10 @@
  },
  "area:vizag:towards srikanya theatre": {
   "lat": null
+ },
+ "area:vizag:ushodaya junction mvp": {
+  "lat": 17.7371569,
+  "lon": 83.3348634
  },
  "area:vizag:vijaynagaram": {
   "lat": null
@@ -24445,6 +24456,13 @@
   "osm_url": "https://www.openstreetmap.org/way/400361067",
   "v": 3
  },
+ "vizag:amogham": {
+  "approx": "Ushodaya Junction Mvp",
+  "checked": 1798826020,
+  "lat": 17.7371569,
+  "lon": 83.3348634,
+  "v": 3
+ },
  "vizag:amritsar-haveli": {
   "checked": 1798571776,
   "lat": 17.7234725,
@@ -24767,6 +24785,14 @@
   "lat": null,
   "v": 3
  },
+ "vizag:masaledaar-desi-rasoi": {
+  "checked": 1798826020,
+  "lat": 17.7253366,
+  "lon": 83.3036399,
+  "osm_name": "Masaledaar Desi Rasoi",
+  "osm_url": "https://www.openstreetmap.org/node/11613192521",
+  "v": 3
+ },
  "vizag:maya": {
   "checked": 1798571776,
   "lat": null,
@@ -24867,6 +24893,13 @@
   "osm_url": "https://www.openstreetmap.org/way/1126724813",
   "v": 3
  },
+ "vizag:raju-gari-dhaba": {
+  "approx": "Rushikonda",
+  "checked": 1798826020,
+  "lat": 17.7930699,
+  "lon": 83.3848672,
+  "v": 3
+ },
  "vizag:rasa-by-vivaana": {
   "checked": 1798571776,
   "lat": null,
@@ -24901,6 +24934,13 @@
   "lon": 83.3083471,
   "osm_name": "Rockdale",
   "osm_url": "https://www.openstreetmap.org/node/8318371134",
+  "v": 3
+ },
+ "vizag:ruchi-dosa": {
+  "approx": "Kirlampudi Layout",
+  "checked": 1798826020,
+  "lat": 17.7212248,
+  "lon": 83.3321498,
   "v": 3
  },
  "vizag:ruchi-lounge": {
@@ -24970,6 +25010,19 @@
  "vizag:subbayya": {
   "checked": 1798651782,
   "lat": null,
+  "v": 3
+ },
+ "vizag:subbayya-hari-hotel": {
+  "checked": 1798826020,
+  "lat": null,
+  "v": 3
+ },
+ "vizag:sweet-india": {
+  "checked": 1798826020,
+  "lat": 17.7252335,
+  "lon": 83.3165614,
+  "osm_name": "Sweet India",
+  "osm_url": "https://www.openstreetmap.org/node/11609574138",
   "v": 3
  },
  "vizag:tan-cafe": {
