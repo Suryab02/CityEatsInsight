@@ -1362,6 +1362,10 @@
  "area:bhubaneswar:dlf cybercity": {
   "lat": null
  },
+ "area:bhubaneswar:ghatikia": {
+  "lat": 20.2669852,
+  "lon": 85.7683905
+ },
  "area:bhubaneswar:housing square": {
   "lat": null
  },
@@ -1383,6 +1387,9 @@
  "area:bhubaneswar:jagamara road": {
   "lat": 20.2614877,
   "lon": 85.7963624
+ },
+ "area:bhubaneswar:jaydev vihar": {
+  "lat": null
  },
  "area:bhubaneswar:kalinga nagar": {
   "lat": 20.2680426,
@@ -1432,7 +1439,14 @@
  "area:bhubaneswar:neeladri vihar": {
   "lat": null
  },
+ "area:bhubaneswar:old town": {
+  "lat": 20.2383012,
+  "lon": 85.8316755
+ },
  "area:bhubaneswar:pan asian": {
+  "lat": null
+ },
+ "area:bhubaneswar:pathargadia": {
   "lat": null
  },
  "area:bhubaneswar:patia": {
@@ -7074,6 +7088,14 @@
   "lat": null,
   "v": 3
  },
+ "bhubaneswar:biggies": {
+  "checked": 1798828264,
+  "lat": 20.3076294,
+  "lon": 85.8209159,
+  "osm_name": "Biggies' Burgers",
+  "osm_url": "https://www.openstreetmap.org/way/1335037107",
+  "v": 3
+ },
  "bhubaneswar:bikkgane-biryani": {
   "checked": 1798574170,
   "lat": null,
@@ -7167,6 +7189,11 @@
  },
  "bhubaneswar:ekaiva": {
   "checked": 1798574170,
+  "lat": null,
+  "v": 3
+ },
+ "bhubaneswar:foods-day": {
+  "checked": 1798828264,
   "lat": null,
   "v": 3
  },
@@ -7278,6 +7305,11 @@
   "lat": null,
   "v": 3
  },
+ "bhubaneswar:maa-ra-handishala": {
+  "checked": 1798828264,
+  "lat": null,
+  "v": 3
+ },
  "bhubaneswar:mainland-china": {
   "checked": 1798574170,
   "lat": 20.2922517,
@@ -7295,6 +7327,11 @@
  },
  "bhubaneswar:marigold": {
   "checked": 1798737505,
+  "lat": null,
+  "v": 3
+ },
+ "bhubaneswar:master-canteen": {
+  "checked": 1798828264,
   "lat": null,
   "v": 3
  },
@@ -7380,9 +7417,11 @@
   "v": 3
  },
  "bhubaneswar:old-town-cafe": {
-  "checked": 1798287841,
-  "lat": null,
-  "v": 2
+  "approx": "Old Town",
+  "checked": 1798828264,
+  "lat": 20.2383012,
+  "lon": 85.8316755,
+  "v": 3
  },
  "bhubaneswar:pahadi-momos": {
   "checked": 1798574170,
@@ -7475,6 +7514,11 @@
   "osm_url": "https://www.openstreetmap.org/way/1531408317",
   "v": 3
  },
+ "bhubaneswar:taste-of-china": {
+  "checked": 1798828264,
+  "lat": null,
+  "v": 3
+ },
  "bhubaneswar:te-amo": {
   "checked": 1798574170,
   "lat": null,
@@ -7539,6 +7583,13 @@
  "bhubaneswar:zafran-tales": {
   "checked": 1798737505,
   "lat": null,
+  "v": 3
+ },
+ "bhubaneswar:zenobia": {
+  "approx": "Ghatikia",
+  "checked": 1798828264,
+  "lat": 20.2669852,
+  "lon": 85.7683905,
   "v": 3
  },
  "bhubaneswar:zingiber": {
